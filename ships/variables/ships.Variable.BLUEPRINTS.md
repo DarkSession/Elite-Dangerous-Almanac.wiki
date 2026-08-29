@@ -1,0 +1,22 @@
+[@elite-dangerous-almanac/core](../wiki/modules) / [ships](../wiki/ships) / BLUEPRINTS
+
+# Variable: BLUEPRINTS
+
+> `const` **BLUEPRINTS**: `Readonly`\<`Record`\<`string`, [`Blueprint`](../wiki/ships.Interface.Blueprint)\>\>
+
+Defined in: [src/ships/blueprints.ts:65](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/ships/blueprints.ts#L65)
+
+Every blueprint, keyed by Frontier symbol (e.g. `"FSD_LongRange"`). Each is a
+[Blueprint](../wiki/ships.Interface.Blueprint) — its display `name` and its per-grade `grades`, where each grade
+carries its `features` (modifiers) and optional converted `damageDistribution`.
+
+## Example
+
+```ts
+import { BLUEPRINTS } from '@elite-dangerous-almanac/core/ships/blueprints';
+
+BLUEPRINTS['FSD_LongRange']?.name;               // -> 'Increased range'
+BLUEPRINTS['FSD_LongRange']?.grades['5']?.features;  // -> [{ label: 'Integrity', ... }, ...]
+BLUEPRINTS['BeamLaser_ThermalPlasmaConversion']?.grades['5']?.damageDistribution;
+// -> { thermal: 0.845, absolute: 0.155 }
+```

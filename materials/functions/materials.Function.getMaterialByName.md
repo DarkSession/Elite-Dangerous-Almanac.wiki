@@ -1,0 +1,43 @@
+[@elite-dangerous-almanac/core](../wiki/modules) / [materials](../wiki/materials) / getMaterialByName
+
+# Function: getMaterialByName()
+
+> **getMaterialByName**(`name`, `materials?`): [`Material`](../wiki/materials.Interface.Material) \| `null`
+
+Defined in: [src/materials/materials.ts:243](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/materials/materials.ts#L243)
+
+Look up a material by its display name (case-insensitive).
+
+## Parameters
+
+### name
+
+`string`
+
+The display name as the catalogue spells it, e.g. `"Grid Resistors"`.
+Leading/trailing whitespace and case are ignored.
+
+### materials?
+
+readonly [`Material`](../wiki/materials.Interface.Material)[] = `ALL_MATERIALS`
+
+Optional subset to search (see [getMaterialBySymbol](../wiki/materials.Function.getMaterialBySymbol)).
+
+## Returns
+
+[`Material`](../wiki/materials.Interface.Material) \| `null`
+
+The matching [Material](../wiki/materials.Interface.Material), or `null` if no material has that name.
+
+## Throws
+
+If `name` is present and not a string. A nullish
+`name` is a miss, answered the way an unrecognised one is.
+
+## Example
+
+```ts
+import { getMaterialByName } from '@elite-dangerous-almanac/core/materials/materials';
+
+getMaterialByName('imperial shielding')?.grade; // -> 5
+```
