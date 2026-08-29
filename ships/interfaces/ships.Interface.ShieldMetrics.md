@@ -2,7 +2,7 @@
 
 # Interface: ShieldMetrics
 
-Defined in: [src/ships/shields.ts:133](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/shields.ts#L133)
+Defined in: [src/ships/shields.ts:133](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/shields.ts#L133)
 
 A build's shield strength, where it comes from, and what it resists.
 
@@ -18,7 +18,7 @@ by assigning into one.
 
 > `readonly` **boosters**: `number`
 
-Defined in: [src/ships/shields.ts:139](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/shields.ts#L139)
+Defined in: [src/ships/shields.ts:139](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/shields.ts#L139)
 
 What the boosters add on top of the generator, in megajoules.
 
@@ -28,7 +28,7 @@ What the boosters add on top of the generator, in megajoules.
 
 > `readonly` **boostMultiplier**: `number`
 
-Defined in: [src/ships/shields.ts:152](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/shields.ts#L152)
+Defined in: [src/ships/shields.ts:152](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/shields.ts#L152)
 
 The boosters' combined multiplier, `1` with none fitted (`1.6` = +60%). `1` with
 no generator, whatever boosters are fitted — there is nothing for them to multiply.
@@ -39,7 +39,7 @@ no generator, whatever boosters are fitted — there is nothing for them to mult
 
 > `readonly` **effectiveHitPoints**: [`DamageTypeValues`](../wiki/ships.Interface.DamageTypeValues)
 
-Defined in: [src/ships/shields.ts:172](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/shields.ts#L172)
+Defined in: [src/ships/shields.ts:172](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/shields.ts#L172)
 
 Effective hit points against each damage type, in megajoules —
 `strength / (1 − resistance)`, the raw damage of that type the shield can soak.
@@ -51,7 +51,7 @@ Effective hit points against each damage type, in megajoules —
 
 > `readonly` **generator**: `number`
 
-Defined in: [src/ships/shields.ts:137](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/shields.ts#L137)
+Defined in: [src/ships/shields.ts:137](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/shields.ts#L137)
 
 The generator's own contribution, in megajoules.
 
@@ -61,7 +61,7 @@ The generator's own contribution, in megajoules.
 
 > `readonly` **massCurveMultiplier**: `number`
 
-Defined in: [src/ships/shields.ts:147](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/shields.ts#L147)
+Defined in: [src/ships/shields.ts:147](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/shields.ts#L147)
 
 The generator's strength multiplier at this hull mass. `0` with no generator.
 
@@ -71,7 +71,7 @@ The generator's strength multiplier at this hull mass. `0` with no generator.
 
 > `readonly` **reinforcement**: `number`
 
-Defined in: [src/ships/shields.ts:145](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/shields.ts#L145)
+Defined in: [src/ships/shields.ts:145](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/shields.ts#L145)
 
 What Guardian shield reinforcement packages add, in megajoules. `0` with no
 generator, whatever `reinforcement` was passed — a package has no shield to
@@ -83,7 +83,7 @@ reinforce.
 
 > `readonly` **resistances**: [`DamageTypeValues`](../wiki/ships.Interface.DamageTypeValues)
 
-Defined in: [src/ships/shields.ts:166](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/shields.ts#L166)
+Defined in: [src/ships/shields.ts:166](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/shields.ts#L166)
 
 Effective resistances, generator and boosters stacked with diminishing returns.
 The SYS pips are **not** in these — they belong to the capacitor, and
@@ -104,6 +104,6 @@ exactly these values.
 
 > `readonly` **strength**: `number`
 
-Defined in: [src/ships/shields.ts:135](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/shields.ts#L135)
+Defined in: [src/ships/shields.ts:135](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/shields.ts#L135)
 
 Total shield strength, in megajoules. `0` when no generator is fitted.

@@ -2,7 +2,7 @@
 
 # Interface: JumpOptions
 
-Defined in: [src/ships/build-metrics.ts:118](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/build-metrics.ts#L118)
+Defined in: [src/ships/build-metrics.ts:118](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/build-metrics.ts#L118)
 
 Optional mass overrides for a single calculation.
 
@@ -16,7 +16,7 @@ Optional mass overrides for a single calculation.
 
 > `readonly` `optional` **cargo?**: `number`
 
-Defined in: [src/ships/build-metrics.ts:122](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/build-metrics.ts#L122)
+Defined in: [src/ships/build-metrics.ts:122](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/build-metrics.ts#L122)
 
 Finite non-negative cargo load, in tonnes. Defaults to `0` (unladen).
 
@@ -26,6 +26,6 @@ Finite non-negative cargo load, in tonnes. Defaults to `0` (unladen).
 
 > `readonly` `optional` **fuel?**: `number`
 
-Defined in: [src/ships/build-metrics.ts:120](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/build-metrics.ts#L120)
+Defined in: [src/ships/build-metrics.ts:120](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/build-metrics.ts#L120)
 
 Finite non-negative fuel load, in tonnes. Defaults to the full main tank.

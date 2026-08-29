@@ -4,7 +4,7 @@
 
 > **materialsInLine**(`line`): [`Material`](../wiki/materials.Interface.Material)[]
 
-Defined in: [src/materials/materials.ts:330](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/materials/materials.ts#L330)
+Defined in: [src/materials/materials.ts:330](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/materials/materials.ts#L330)
 
 Every material in a given line, in catalogue order.
 

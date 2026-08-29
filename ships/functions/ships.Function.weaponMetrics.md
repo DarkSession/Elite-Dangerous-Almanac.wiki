@@ -4,7 +4,7 @@
 
 > **weaponMetrics**(`weapon`): [`WeaponMetrics`](../wiki/ships.Interface.WeaponMetrics)
 
-Defined in: [src/ships/weapons.ts:492](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/weapons.ts#L492)
+Defined in: [src/ships/weapons.ts:497](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/weapons.ts#L497)
 
 Everything an outfitting screen shows about one weapon: DPS, sustained DPS, the
 capacitor and heat cost of firing it, and the damage split by type.

@@ -4,7 +4,7 @@
 
 > **primaryAngularDiameter**(`body`, `primary`): `number` \| `null`
 
-Defined in: [src/astro/body-physics.ts:299](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/astro/body-physics.ts#L299)
+Defined in: [src/astro/body-physics.ts:299](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/astro/body-physics.ts#L299)
 
 How large the body it orbits appears in a body's sky, as an angular diameter in degrees.
 

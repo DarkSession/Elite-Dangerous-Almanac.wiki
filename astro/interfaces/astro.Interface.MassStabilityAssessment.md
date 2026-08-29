@@ -2,7 +2,7 @@
 
 # Interface: MassStabilityAssessment
 
-Defined in: [src/astro/star-physics.ts:85](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/astro/star-physics.ts#L85)
+Defined in: [src/astro/star-physics.ts:85](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/astro/star-physics.ts#L85)
 
 A star whose mass exceeds a limit its kind should not be able to exceed.
 
@@ -12,7 +12,7 @@ A star whose mass exceeds a limit its kind should not be able to exceed.
 
 > `readonly` **limit**: [`MassStabilityLimit`](../wiki/astro.TypeAlias.MassStabilityLimit)
 
-Defined in: [src/astro/star-physics.ts:87](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/astro/star-physics.ts#L87)
+Defined in: [src/astro/star-physics.ts:87](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/astro/star-physics.ts#L87)
 
 The limit that was passed.
 
@@ -22,7 +22,7 @@ The limit that was passed.
 
 > `readonly` **limitSolarMasses**: `number`
 
-Defined in: [src/astro/star-physics.ts:89](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/astro/star-physics.ts#L89)
+Defined in: [src/astro/star-physics.ts:89](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/astro/star-physics.ts#L89)
 
 That limit's value, in solar masses.
 
@@ -32,7 +32,7 @@ That limit's value, in solar masses.
 
 > `readonly` **severity**: `"warning"` \| `"danger"`
 
-Defined in: [src/astro/star-physics.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/astro/star-physics.ts#L96)
+Defined in: [src/astro/star-physics.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/astro/star-physics.ts#L96)
 
 How far outside expectation the star is: `warning` for a neutron star past the
 theoretical TOV limit but still in the mass range the game generates freely, `danger`

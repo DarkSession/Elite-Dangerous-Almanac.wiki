@@ -4,7 +4,7 @@
 
 > **ModuleEngineering** = [`BlueprintModuleEngineering`](../wiki/ships.Interface.BlueprintModuleEngineering)
 
-Defined in: [src/ships/slef.ts:121](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/slef.ts#L121)
+Defined in: [src/ships/slef.ts:121](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/slef.ts#L121)
 
 The durable modification applied to one module.
 

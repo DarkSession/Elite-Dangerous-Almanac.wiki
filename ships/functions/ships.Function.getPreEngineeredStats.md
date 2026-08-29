@@ -4,7 +4,7 @@
 
 > **getPreEngineeredStats**(`variant`): [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule) \| `null`
 
-Defined in: [src/ships/pre-engineered-stats.ts:431](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/pre-engineered-stats.ts#L431)
+Defined in: [src/ships/pre-engineered-stats.ts:440](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/pre-engineered-stats.ts#L440)
 
 A pre-engineered variant resolved into a module record you can fit.
 
@@ -21,6 +21,11 @@ A variant with no stat block (every `mercenary` row) resolves to a copy of the b
 record with only its baked experimental effect applied, which is the honest answer —
 the effect is published, the grade-1 pre-engineering those arrive with is not, so the
 catalogue does not guess at it.
+
+`rateOfFire` follows a moved firing cycle even though no recipe names it: an article
+whose burst interval, burst size or within-burst rate moves — by its own stat block or
+by the experimental effect baked into it — resolves the rate those parts produce, and
+it is the same figure [getPreEngineeredJournalModifiers](../wiki/ships.Function.getPreEngineeredJournalModifiers) states for the article.
 
 ## Parameters
 

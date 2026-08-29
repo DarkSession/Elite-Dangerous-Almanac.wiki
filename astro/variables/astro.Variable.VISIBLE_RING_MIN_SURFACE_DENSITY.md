@@ -4,7 +4,7 @@
 
 > `const` **VISIBLE\_RING\_MIN\_SURFACE\_DENSITY**: `0.1` = `0.1`
 
-Defined in: [src/astro/body-rings.ts:62](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/astro/body-rings.ts#L62)
+Defined in: [src/astro/body-rings.ts:62](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/astro/body-rings.ts#L62)
 
 Surface density, in Mt/km², at or above which the game draws a ring — see
 [isInvisibleRing](../wiki/astro.Function.isInvisibleRing).

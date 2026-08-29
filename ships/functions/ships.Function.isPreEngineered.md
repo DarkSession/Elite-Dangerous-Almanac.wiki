@@ -4,7 +4,7 @@
 
 > **isPreEngineered**(`symbol`): `boolean`
 
-Defined in: [src/ships/pre-engineered.ts:223](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/pre-engineered.ts#L223)
+Defined in: [src/ships/pre-engineered.ts:223](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/pre-engineered.ts#L223)
 
 Whether a module has at least one known pre-engineered form.
 
