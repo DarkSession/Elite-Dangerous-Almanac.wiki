@@ -2,7 +2,7 @@
 
 # Interface: GunsightPoint
 
-Defined in: [src/ships/gunsights.ts:46](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/ships/gunsights.ts#L46)
+Defined in: [src/ships/gunsights.ts:46](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/gunsights.ts#L46)
 
 A projected fixed-weapon point relative to the cockpit's forward direction.
 
@@ -12,7 +12,7 @@ A projected fixed-weapon point relative to the cockpit's forward direction.
 
 > `readonly` **horizontalTangent**: `number`
 
-Defined in: [src/ships/gunsights.ts:48](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/ships/gunsights.ts#L48)
+Defined in: [src/ships/gunsights.ts:48](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/gunsights.ts#L48)
 
 Dimensionless horizontal angular tangent; positive points right.
 
@@ -22,6 +22,6 @@ Dimensionless horizontal angular tangent; positive points right.
 
 > `readonly` **verticalTangent**: `number`
 
-Defined in: [src/ships/gunsights.ts:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/ships/gunsights.ts#L50)
+Defined in: [src/ships/gunsights.ts:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/gunsights.ts#L50)
 
 Dimensionless vertical angular tangent; positive points up.

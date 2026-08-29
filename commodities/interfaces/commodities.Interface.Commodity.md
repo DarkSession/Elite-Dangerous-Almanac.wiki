@@ -2,7 +2,7 @@
 
 # Interface: Commodity
 
-Defined in: [src/commodities/commodities.ts:95](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/commodities/commodities.ts#L95)
+Defined in: [src/commodities/commodities.ts:95](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/commodities/commodities.ts#L95)
 
 One tradable commodity in Frontier's market registry.
 
@@ -19,7 +19,7 @@ station is not carried (the library has no station registry to key it against).
 
 > `readonly` **category**: [`CommodityCategory`](../wiki/commodities.TypeAlias.CommodityCategory)
 
-Defined in: [src/commodities/commodities.ts:106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/commodities/commodities.ts#L106)
+Defined in: [src/commodities/commodities.ts:106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/commodities/commodities.ts#L106)
 
 The market group this commodity is sold under.
 
@@ -29,7 +29,7 @@ The market group this commodity is sold under.
 
 > `readonly` **name**: `string`
 
-Defined in: [src/commodities/commodities.ts:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/commodities/commodities.ts#L104)
+Defined in: [src/commodities/commodities.ts:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/commodities/commodities.ts#L104)
 
 Display name, e.g. `"Platinum"`.
 
@@ -39,7 +39,7 @@ Display name, e.g. `"Platinum"`.
 
 > `readonly` **rare**: `boolean`
 
-Defined in: [src/commodities/commodities.ts:115](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/commodities/commodities.ts#L115)
+Defined in: [src/commodities/commodities.ts:115](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/commodities/commodities.ts#L115)
 
 Whether this is a **rare** commodity — a location-specific luxury good produced
 at a single station — rather than a standard market good.
@@ -55,7 +55,7 @@ record is `true`, every [COMMODITIES](../wiki/commodities.Variable.COMMODITIES) 
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/commodities/commodities.ts:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/commodities/commodities.ts#L102)
+Defined in: [src/commodities/commodities.ts:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/commodities/commodities.ts#L102)
 
 Frontier's internal symbol, e.g. `"Platinum"` — the id the market and player
 journal report (case-insensitively, so `"platinum"` matches). This is the same

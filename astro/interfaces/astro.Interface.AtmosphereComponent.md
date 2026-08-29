@@ -2,7 +2,7 @@
 
 # Interface: AtmosphereComponent
 
-Defined in: [src/astro/body-scan.ts:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/astro/body-scan.ts#L78)
+Defined in: [src/astro/body-scan.ts:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/astro/body-scan.ts#L78)
 
 One gas in a body's atmosphere, as one entry of
 [BodyProperties.AtmosphereComposition](../wiki/astro.Interface.BodyProperties#atmospherecomposition).
@@ -13,7 +13,7 @@ One gas in a body's atmosphere, as one entry of
 
 > `readonly` **Name**: `string`
 
-Defined in: [src/astro/body-scan.ts:80](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/astro/body-scan.ts#L80)
+Defined in: [src/astro/body-scan.ts:80](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/astro/body-scan.ts#L80)
 
 The gas, as the game names it, e.g. `"Nitrogen"`, `"SulphurDioxide"`.
 
@@ -23,6 +23,6 @@ The gas, as the game names it, e.g. `"Nitrogen"`, `"SulphurDioxide"`.
 
 > `readonly` **Percent**: `number`
 
-Defined in: [src/astro/body-scan.ts:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/astro/body-scan.ts#L82)
+Defined in: [src/astro/body-scan.ts:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/astro/body-scan.ts#L82)
 
 Share of the atmosphere, as a **percentage** — `99.124542`, not `0.99124542`.

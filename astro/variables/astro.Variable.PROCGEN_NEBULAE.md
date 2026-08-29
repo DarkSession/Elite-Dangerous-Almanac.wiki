@@ -4,7 +4,7 @@
 
 > `const` **PROCGEN\_NEBULAE**: readonly [`Nebula`](../wiki/astro.Interface.Nebula)[]
 
-Defined in: [src/astro/nebulae-procgen.ts:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/astro/nebulae-procgen.ts#L35)
+Defined in: [src/astro/nebulae-procgen.ts:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/astro/nebulae-procgen.ts#L35)
 
 All 166 procedurally generated nebulae, sorted by name.
 

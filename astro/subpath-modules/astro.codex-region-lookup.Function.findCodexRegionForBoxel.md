@@ -4,7 +4,7 @@
 
 > **findCodexRegionForBoxel**(`id64`): [`BoxelCodexRegionLookup`](../wiki/astro.codex-region-lookup.Interface.BoxelCodexRegionLookup)
 
-Defined in: [src/astro/codex-region-lookup.ts:246](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/astro/codex-region-lookup.ts#L246)
+Defined in: [src/astro/codex-region-lookup.ts:246](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/astro/codex-region-lookup.ts#L246)
 
 Find the galactic region of a system's boxel, from its system address (`id64`).
 

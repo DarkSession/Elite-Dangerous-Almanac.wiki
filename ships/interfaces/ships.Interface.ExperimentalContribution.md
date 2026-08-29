@@ -2,7 +2,7 @@
 
 # Interface: ExperimentalContribution
 
-Defined in: [src/ships/engineering.ts:90](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/ships/engineering.ts#L90)
+Defined in: [src/ships/engineering.ts:90](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/engineering.ts#L90)
 
 One stat an experimental effect modifies (a fixed contribution).
 
@@ -12,7 +12,7 @@ One stat an experimental effect modifies (a fixed contribution).
 
 > `readonly` **label**: `string`
 
-Defined in: [src/ships/engineering.ts:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/ships/engineering.ts#L92)
+Defined in: [src/ships/engineering.ts:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/engineering.ts#L92)
 
 The journal Modifier Label.
 
@@ -22,7 +22,7 @@ The journal Modifier Label.
 
 > `readonly` **method**: [`ModifierMethod`](../wiki/ships.TypeAlias.ModifierMethod)
 
-Defined in: [src/ships/engineering.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/ships/engineering.ts#L94)
+Defined in: [src/ships/engineering.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/engineering.ts#L94)
 
 How the value applies.
 
@@ -32,6 +32,6 @@ How the value applies.
 
 > `readonly` **value**: `number`
 
-Defined in: [src/ships/engineering.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/ships/engineering.ts#L96)
+Defined in: [src/ships/engineering.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/engineering.ts#L96)
 
 The contribution value (a fraction for percentage modifiers).

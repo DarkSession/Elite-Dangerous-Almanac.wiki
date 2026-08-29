@@ -4,7 +4,7 @@
 
 > **EngineeringGroupId** = `"powerPlants"` \| `"guardianPowerPlants"` \| `"thrusters"` \| `"frameShiftDrives"` \| `"powerDistributors"` \| `"guardianPowerDistributors"` \| `"frameShiftDrivesSCO"` \| `"shieldGenerators"` \| `"shieldCellBanks"` \| `"hullReinforcements"` \| `"guardianHullReinforcements"` \| `"pulseLasers"` \| `"burstLasers"` \| `"beamLasers"` \| `"cannons"` \| `"fragmentCannons"` \| `"multiCannons"` \| `"plasmaAccelerators"` \| `"railGuns"` \| `"missiles"` \| `"mines"` \| `"torpedoes"` \| `"shieldBoosters"` \| `"bulkheads"` \| `"lifeSupports"` \| `"sensors"` \| `"autoFieldMaintenanceUnits"` \| `"collectionLimpets"` \| `"fsdBoosters"` \| `"fsdInterdictors"` \| `"fuelScoops"` \| `"fuelTransferLimpets"` \| `"hatchBreakerLimpets"` \| `"moduleReinforcements"` \| `"prospectingLimpets"` \| `"refineries"` \| `"shieldReinforcements"` \| `"surfaceScanners"` \| `"chaffLaunchers"` \| `"ecms"` \| `"heatSinkLaunchers"` \| `"killWarrantScanners"` \| `"manifestScanners"` \| `"pointDefence"` \| `"wakeScanners"` \| `"guardianGauss"` \| `"guardianPlasma"` \| `"guardianShard"`
 
-Defined in: [src/ships/engineering-options.ts:87](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/ships/engineering-options.ts#L87)
+Defined in: [src/ships/engineering-options.ts:87](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/engineering-options.ts#L87)
 
 A stable identifier for an engineering-menu family.
 

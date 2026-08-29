@@ -4,7 +4,7 @@
 
 > `const` **ALL\_MATERIALS**: readonly [`Material`](../wiki/materials.Interface.Material)[]
 
-Defined in: [src/materials/materials-all.ts:27](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/materials/materials-all.ts#L27)
+Defined in: [src/materials/materials-all.ts:27](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/materials/materials-all.ts#L27)
 
 All 146 materials across every category, raw then manufactured then encoded.
 

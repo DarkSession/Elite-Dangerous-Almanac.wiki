@@ -4,7 +4,7 @@
 
 > **getPersonalWeaponGrade**(`weapon`, `grade`): [`PersonalWeaponGrade`](../wiki/equipment.Interface.PersonalWeaponGrade) \| `null`
 
-Defined in: [src/equipment/weapons.ts:139](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/equipment/weapons.ts#L139)
+Defined in: [src/equipment/weapons.ts:139](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/equipment/weapons.ts#L139)
 
 Read one handheld weapon's stats at a grade.
 

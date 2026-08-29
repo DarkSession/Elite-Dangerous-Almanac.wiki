@@ -4,7 +4,7 @@
 
 > **getCommodityByName**(`name`, `commodities?`): [`Commodity`](../wiki/commodities.Interface.Commodity) \| `null`
 
-Defined in: [src/commodities/commodities.ts:169](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/commodities/commodities.ts#L169)
+Defined in: [src/commodities/commodities.ts:169](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/commodities/commodities.ts#L169)
 
 Look up a commodity by its display name (case-insensitive).
 

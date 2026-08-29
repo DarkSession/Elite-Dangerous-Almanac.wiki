@@ -4,7 +4,7 @@
 
 > **SystemAddressInput** = `bigint` \| `number` \| `string`
 
-Defined in: [src/astro/system-address-input.ts:29](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/astro/system-address-input.ts#L29)
+Defined in: [src/astro/system-address-input.ts:29](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/astro/system-address-input.ts#L29)
 
 A system address as a caller is likely to hold it.
 

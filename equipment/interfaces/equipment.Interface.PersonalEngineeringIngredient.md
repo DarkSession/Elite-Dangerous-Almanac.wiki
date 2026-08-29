@@ -2,7 +2,7 @@
 
 # Interface: PersonalEngineeringIngredient
 
-Defined in: [src/equipment/engineering.ts:8](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/equipment/engineering.ts#L8)
+Defined in: [src/equipment/engineering.ts:8](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/equipment/engineering.ts#L8)
 
 One Odyssey micro resource consumed by a personal-equipment engineering step.
 
@@ -12,7 +12,7 @@ One Odyssey micro resource consumed by a personal-equipment engineering step.
 
 > `readonly` **count**: `number`
 
-Defined in: [src/equipment/engineering.ts:12](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/equipment/engineering.ts#L12)
+Defined in: [src/equipment/engineering.ts:12](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/equipment/engineering.ts#L12)
 
 Units consumed.
 
@@ -22,6 +22,6 @@ Units consumed.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/equipment/engineering.ts:10](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/equipment/engineering.ts#L10)
+Defined in: [src/equipment/engineering.ts:10](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/equipment/engineering.ts#L10)
 
 Frontier micro-resource symbol; join it to `materials/micro-resources`.

@@ -4,7 +4,7 @@
 
 > `const` **REAL\_NEBULAE**: readonly [`Nebula`](../wiki/astro.Interface.Nebula)[]
 
-Defined in: [src/astro/nebulae-real.ts:36](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/astro/nebulae-real.ts#L36)
+Defined in: [src/astro/nebulae-real.ts:36](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/astro/nebulae-real.ts#L36)
 
 All 180 real-world nebulae and dark regions, sorted by name.
 

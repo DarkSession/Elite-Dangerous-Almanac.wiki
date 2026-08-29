@@ -2,7 +2,7 @@
 
 # Interface: HeatWeapon
 
-Defined in: [src/ships/heat.ts:90](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/ships/heat.ts#L90)
+Defined in: [src/ships/heat.ts:90](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/heat.ts#L90)
 
 One enabled weapon's contribution to a build's heat.
 
@@ -12,7 +12,7 @@ One enabled weapon's contribution to a build's heat.
 
 > `readonly` `optional` **distributorDraw?**: `number`
 
-Defined in: [src/ships/heat.ts:106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/ships/heat.ts#L106)
+Defined in: [src/ships/heat.ts:106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/heat.ts#L106)
 
 Weapons-capacitor draw of one discharge, in megajoules
 ([OutfittingModule.distributorDraw](../wiki/ships.Interface.OutfittingModule#distributordraw)). Defaults to `0`.
@@ -29,7 +29,7 @@ generates up to five times its thermal load.
 
 > `readonly` `optional` **heatPerSecond?**: `number`
 
-Defined in: [src/ships/heat.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/ships/heat.ts#L96)
+Defined in: [src/ships/heat.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/heat.ts#L96)
 
 Heat per second the weapon generates while firing, in thermal-load units.
 [WeaponMetrics.sustainedHeatPerSecond](../wiki/ships.Interface.WeaponMetrics#sustainedheatpersecond) is the figure to pass — it folds in

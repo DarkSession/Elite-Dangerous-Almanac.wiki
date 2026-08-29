@@ -4,7 +4,7 @@
 
 > **getPreEngineeredJournalModifiers**(`variant`): [`EngineeringModifier`](../wiki/ships.Interface.EngineeringModifier)[]
 
-Defined in: [src/ships/pre-engineered-stats.ts:151](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/ships/pre-engineered-stats.ts#L151)
+Defined in: [src/ships/pre-engineered-stats.ts:153](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/pre-engineered-stats.ts#L153)
 
 The journal-shaped fixed modifiers a pre-engineered variant reports when fitted.
 
@@ -26,7 +26,9 @@ A pre-engineered variant.
 [`EngineeringModifier`](../wiki/ships.Interface.EngineeringModifier)[]
 
 Its computable fixed modifiers in journal representation, or an empty array
-when its symbol is unknown or no fixed stat block is published.
+when its symbol is unknown or it moves no stat the catalogue carries. A `mercenary` row
+publishes no stat block, so what its baked experimental effect moves is the whole of
+what it reports — the same block `ShipLoadout.setPreEngineeredVariant` fits.
 
 ## Example
 

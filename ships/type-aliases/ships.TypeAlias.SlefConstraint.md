@@ -4,6 +4,6 @@
 
 > **SlefConstraint** = `"objectRequired"` \| `"stringRequired"` \| `"booleanRequired"` \| `"arrayRequired"` \| `"finiteNumberRequired"` \| `"nonNegativeNumberRequired"` \| `"priorityRange"` \| `"engineeringLevelRange"` \| `"unitInterval"` \| `"binaryInteger"` \| `"versionRequired"` \| `"loadoutEventRequired"` \| `"validLoadoutRequired"` \| `"uniqueSlot"`
 
-Defined in: [src/ships/slef.ts:422](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/f59adabf25926ccb9e1c8cb9ceae8edad456bea8/typescript/src/ships/slef.ts#L422)
+Defined in: [src/ships/slef.ts:422](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/39cd92ffb8c1f89a4dc04a43c523093f0cd4af98/typescript/src/ships/slef.ts#L422)
 
 Stable field-level constraint behind a rejected SLEF entry.
