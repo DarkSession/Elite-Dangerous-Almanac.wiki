@@ -4,7 +4,7 @@
 
 > **stackArmourResistance**(`bulkhead`, `reinforcements?`): `number`
 
-Defined in: [src/ships/resistances.ts:247](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/resistances.ts#L247)
+Defined in: [src/ships/resistances.ts:247](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/resistances.ts#L247)
 
 A hull stack's effective resistance to one damage type.
 

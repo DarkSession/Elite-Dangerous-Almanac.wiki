@@ -4,7 +4,7 @@
 
 > `const` **DEFAULT\_LOADOUTS**: readonly [`DefaultLoadout`](../wiki/ships.default-loadouts.Interface.DefaultLoadout)[]
 
-Defined in: [src/ships/default-loadouts.ts:57](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/default-loadouts.ts#L57)
+Defined in: [src/ships/default-loadouts.ts:57](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/default-loadouts.ts#L57)
 
 Default loadouts for all 48 player-flyable hulls, in
 [SHIPS](../wiki/ships.Variable.SHIPS) catalogue order.

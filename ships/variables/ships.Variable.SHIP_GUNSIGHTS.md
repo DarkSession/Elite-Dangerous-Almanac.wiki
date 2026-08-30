@@ -4,7 +4,7 @@
 
 > `const` **SHIP\_GUNSIGHTS**: [`ShipGunsightCatalogue`](../wiki/ships.TypeAlias.ShipGunsightCatalogue)
 
-Defined in: [src/ships/gunsights.ts:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/gunsights.ts#L73)
+Defined in: [src/ships/gunsights.ts:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/gunsights.ts#L73)
 
 Fixed-weapon gunsights for every player-flyable hull, keyed by the hull symbols used
 by [SHIPS](../wiki/ships.Variable.SHIPS).
@@ -21,5 +21,5 @@ does not import the ship or outfitting catalogues.
 import { SHIP_GUNSIGHTS } from '@elite-dangerous-almanac/core/ships/gunsights';
 
 SHIP_GUNSIGHTS.SideWinder?.length; // -> 2
-SHIP_GUNSIGHTS.SideWinder?.[0]; // -> [-2.1956754475, -1.166162014]
+SHIP_GUNSIGHTS.SideWinder?.[0]; // -> [-2.1956754, -1.166162]
 ```

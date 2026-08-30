@@ -2,7 +2,7 @@
 
 # Interface: GalacticPosition
 
-Defined in: [src/astro/galactic-position.ts:22](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/astro/galactic-position.ts#L22)
+Defined in: [src/astro/galactic-position.ts:22](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/astro/galactic-position.ts#L22)
 
 A point in the galaxy, in light-years, with Sol at the origin.
 
@@ -20,7 +20,7 @@ const position: GalacticPosition = { x: 751, y: -179, z: -91 };
 
 > `readonly` **x**: `number`
 
-Defined in: [src/astro/galactic-position.ts:24](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/astro/galactic-position.ts#L24)
+Defined in: [src/astro/galactic-position.ts:24](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/astro/galactic-position.ts#L24)
 
 Galactic X in light-years (Sol at origin).
 
@@ -30,7 +30,7 @@ Galactic X in light-years (Sol at origin).
 
 > `readonly` **y**: `number`
 
-Defined in: [src/astro/galactic-position.ts:26](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/astro/galactic-position.ts#L26)
+Defined in: [src/astro/galactic-position.ts:26](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/astro/galactic-position.ts#L26)
 
 Galactic Y in light-years (Sol at origin).
 
@@ -40,6 +40,6 @@ Galactic Y in light-years (Sol at origin).
 
 > `readonly` **z**: `number`
 
-Defined in: [src/astro/galactic-position.ts:28](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/astro/galactic-position.ts#L28)
+Defined in: [src/astro/galactic-position.ts:28](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/astro/galactic-position.ts#L28)
 
 Galactic Z in light-years (Sol at origin).

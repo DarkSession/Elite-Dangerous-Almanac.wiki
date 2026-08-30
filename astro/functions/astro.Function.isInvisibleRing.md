@@ -4,7 +4,7 @@
 
 > **isInvisibleRing**(`ring`): `boolean`
 
-Defined in: [src/astro/body-rings.ts:183](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/astro/body-rings.ts#L183)
+Defined in: [src/astro/body-rings.ts:183](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/astro/body-rings.ts#L183)
 
 Whether the game leaves a ring undrawn — present in the scan, invisible in the sky.
 

@@ -4,7 +4,7 @@
 
 > **projectGunsight**(`gunsight`, `targetRangeMetres`): readonly [`GunsightPoint`](../wiki/ships.Interface.GunsightPoint)[]
 
-Defined in: [src/ships/gunsights.ts:124](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/abc72da740b97eabc33e5ef89b14780a642729df/typescript/src/ships/gunsights.ts#L124)
+Defined in: [src/ships/gunsights.ts:124](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/gunsights.ts#L124)
 
 Project a gunsight onto a target plane at a chosen range.
 
@@ -52,5 +52,5 @@ import {
 
 const gunsight = getShipGunsight('SideWinder')!;
 projectGunsight(gunsight, 1000)[0];
-// -> { horizontalTangent: -0.0021956754475, verticalTangent: -0.001166162014 }
+// -> { horizontalTangent: -0.0021956754, verticalTangent: -0.001166162 }
 ```
