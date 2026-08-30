@@ -4,7 +4,7 @@
 
 > **NeutronStarClass** = `"millisecond-pulsar"` \| `"hyper-massive-millisecond-pulsar"` \| `"standard-pulsar"` \| `"anomalous-mass-pulsar"` \| `"slow-period-pulsar"` \| `"anomalous-mass-slow-period-pulsar"` \| `"ultra-long-period-magnetar"` \| `"ultra-long-period-pulsar"` \| `"anomalous-slow-rotator"`
 
-Defined in: [src/astro/star-physics.ts:107](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/astro/star-physics.ts#L107)
+Defined in: [src/astro/star-physics.ts:107](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/astro/star-physics.ts#L107)
 
 How a neutron star's spin classes it, in the scheme the Canonn tooling uses.
 

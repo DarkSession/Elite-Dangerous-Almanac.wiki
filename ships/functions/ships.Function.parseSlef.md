@@ -4,7 +4,7 @@
 
 > **parseSlef**(`input`): [`SlefEntry`](../wiki/ships.Interface.SlefEntry)[]
 
-Defined in: [src/ships/slef.ts:572](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/slef.ts#L572)
+Defined in: [src/ships/slef.ts:572](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/slef.ts#L572)
 
 Parse a SLEF export into its entries.
 

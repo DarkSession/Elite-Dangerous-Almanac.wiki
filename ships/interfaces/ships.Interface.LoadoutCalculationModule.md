@@ -2,7 +2,7 @@
 
 # Interface: LoadoutCalculationModule
 
-Defined in: [src/ships/loadout-calculations.ts:72](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/loadout-calculations.ts#L72)
+Defined in: [src/ships/loadout-calculations.ts:72](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/loadout-calculations.ts#L72)
 
 One fitted module reduced to the contributions aggregate calculations need.
 
@@ -12,7 +12,7 @@ One fitted module reduced to the contributions aggregate calculations need.
 
 > `readonly` `optional` **cargoCapacity?**: `number`
 
-Defined in: [src/ships/loadout-calculations.ts:76](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/loadout-calculations.ts#L76)
+Defined in: [src/ships/loadout-calculations.ts:76](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/loadout-calculations.ts#L76)
 
 Cargo tonnes; `undefined` for anything but a cargo rack.
 
@@ -22,7 +22,7 @@ Cargo tonnes; `undefined` for anything but a cargo rack.
 
 > `readonly` `optional` **fuelCapacity?**: `number`
 
-Defined in: [src/ships/loadout-calculations.ts:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/loadout-calculations.ts#L78)
+Defined in: [src/ships/loadout-calculations.ts:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/loadout-calculations.ts#L78)
 
 Fuel tonnes; `undefined` for anything but a fuel tank.
 
@@ -32,6 +32,6 @@ Fuel tonnes; `undefined` for anything but a fuel tank.
 
 > `readonly` **mass**: `number`
 
-Defined in: [src/ships/loadout-calculations.ts:74](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/loadout-calculations.ts#L74)
+Defined in: [src/ships/loadout-calculations.ts:74](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/loadout-calculations.ts#L74)
 
 Post-engineering mass in tonnes.

@@ -4,7 +4,7 @@
 
 > **getPersonalModification**(`symbol`): [`PersonalModification`](../wiki/equipment.Interface.PersonalModification) \| `null`
 
-Defined in: [src/equipment/modifications.ts:68](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/equipment/modifications.ts#L68)
+Defined in: [src/equipment/modifications.ts:68](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/equipment/modifications.ts#L68)
 
 Look up a personal-equipment modification by recipe symbol, case-insensitively.
 

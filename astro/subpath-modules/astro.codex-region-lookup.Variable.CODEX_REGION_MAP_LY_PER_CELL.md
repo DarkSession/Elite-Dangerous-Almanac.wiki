@@ -4,7 +4,7 @@
 
 > `const` **CODEX\_REGION\_MAP\_LY\_PER\_CELL**: `number` = `projection.lyPerCell`
 
-Defined in: [src/astro/codex-region-lookup.ts:126](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/astro/codex-region-lookup.ts#L126)
+Defined in: [src/astro/codex-region-lookup.ts:126](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/astro/codex-region-lookup.ts#L126)
 
 Edge length of one region-grid cell, in light-years (`4096 / 83` ≈ 49.3494).
 

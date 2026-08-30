@@ -4,7 +4,7 @@
 
 > `const` **ALL\_NEBULAE**: readonly [`Nebula`](../wiki/astro.Interface.Nebula)[]
 
-Defined in: [src/astro/nebulae-all.ts:40](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/astro/nebulae-all.ts#L40)
+Defined in: [src/astro/nebulae-all.ts:40](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/astro/nebulae-all.ts#L40)
 
 Every catalogued nebula — the concatenation of `REAL_NEBULAE`,
 `PLANETARY_NEBULAE` and `PROCGEN_NEBULAE`, in that order (each class sorted by

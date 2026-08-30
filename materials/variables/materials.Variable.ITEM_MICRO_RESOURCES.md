@@ -4,7 +4,7 @@
 
 > `const` **ITEM\_MICRO\_RESOURCES**: readonly [`MicroResource`](../wiki/materials.Interface.MicroResource)[]
 
-Defined in: [src/materials/micro-resources-item.ts:32](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/materials/micro-resources-item.ts#L32)
+Defined in: [src/materials/micro-resources-item.ts:32](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/materials/micro-resources-item.ts#L32)
 
 All 62 item micro resources, in catalogue order.
 

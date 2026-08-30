@@ -2,7 +2,7 @@
 
 # Interface: LoadoutValidation
 
-Defined in: [src/ships/loadout-validation.ts:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/loadout-validation.ts#L104)
+Defined in: [src/ships/loadout-validation.ts:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/loadout-validation.ts#L104)
 
 Summary returned by [validateLoadout](../wiki/ships.Function.validateLoadout).
 
@@ -12,7 +12,7 @@ Summary returned by [validateLoadout](../wiki/ships.Function.validateLoadout).
 
 > `readonly` **complete**: `boolean`
 
-Defined in: [src/ships/loadout-validation.ts:108](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/loadout-validation.ts#L108)
+Defined in: [src/ships/loadout-validation.ts:108](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/loadout-validation.ts#L108)
 
 Valid, with armour and every operational core mount filled.
 
@@ -22,7 +22,7 @@ Valid, with armour and every operational core mount filled.
 
 > `readonly` **issues**: readonly [`LoadoutIssue`](../wiki/ships.Interface.LoadoutIssue)[]
 
-Defined in: [src/ships/loadout-validation.ts:110](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/loadout-validation.ts#L110)
+Defined in: [src/ships/loadout-validation.ts:110](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/loadout-validation.ts#L110)
 
 All validation diagnostics.
 
@@ -32,6 +32,6 @@ All validation diagnostics.
 
 > `readonly` **valid**: `boolean`
 
-Defined in: [src/ships/loadout-validation.ts:106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/loadout-validation.ts#L106)
+Defined in: [src/ships/loadout-validation.ts:106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/loadout-validation.ts#L106)
 
 No structurally invalid slots, duplicate keys, or incompatible modules.

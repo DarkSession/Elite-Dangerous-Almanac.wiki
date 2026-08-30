@@ -2,7 +2,7 @@
 
 # Interface: LoadoutMass
 
-Defined in: [src/ships/loadout-validation.ts:176](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/loadout-validation.ts#L176)
+Defined in: [src/ships/loadout-validation.ts:176](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/loadout-validation.ts#L176)
 
 What a build weighs at each load a thruster rating is read against, in tonnes.
 
@@ -19,7 +19,7 @@ above it simply go unchecked.
 
 > `readonly` `optional` **cargo?**: `number`
 
-Defined in: [src/ships/loadout-validation.ts:190](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/loadout-validation.ts#L190)
+Defined in: [src/ships/loadout-validation.ts:190](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/loadout-validation.ts#L190)
 
 Cargo capacity, as fitted racks allow rather than as any hold currently holds.
 
@@ -29,7 +29,7 @@ Cargo capacity, as fitted racks allow rather than as any hold currently holds.
 
 > `readonly` **dry**: `number`
 
-Defined in: [src/ships/loadout-validation.ts:186](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/loadout-validation.ts#L186)
+Defined in: [src/ships/loadout-validation.ts:186](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/loadout-validation.ts#L186)
 
 Hull plus every fitted module, an empty tank and no cargo — a build's
 [unladenMass](../wiki/ships.Class.ShipLoadout#unladenmass).
@@ -46,6 +46,6 @@ are told apart here as [ThrusterLoad](../wiki/ships.TypeAlias.ThrusterLoad)'s `d
 
 > `readonly` `optional` **fuel?**: `number`
 
-Defined in: [src/ships/loadout-validation.ts:188](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/loadout-validation.ts#L188)
+Defined in: [src/ships/loadout-validation.ts:188](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/loadout-validation.ts#L188)
 
 Main-tank capacity. The reserve is not counted, as the flight model does not.

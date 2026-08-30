@@ -4,6 +4,6 @@
 
 > **PersonalFireMode** = `"automatic"` \| `"semi-automatic"` \| `"burst"`
 
-Defined in: [src/equipment/weapons.ts:25](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/equipment/weapons.ts#L25)
+Defined in: [src/equipment/weapons.ts:25](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/equipment/weapons.ts#L25)
 
 A handheld weapon firing cycle.
