@@ -2,7 +2,7 @@
 
 # Interface: StandardLoadInputs
 
-Defined in: [src/ships/build-metrics.ts:171](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/build-metrics.ts#L171)
+Defined in: [src/ships/build-metrics.ts:171](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/build-metrics.ts#L171)
 
 What a [StandardLoad](../wiki/ships.TypeAlias.StandardLoad) carries, and what the ship weighs carrying it.
 
@@ -12,7 +12,7 @@ What a [StandardLoad](../wiki/ships.TypeAlias.StandardLoad) carries, and what th
 
 > `readonly` **cargo**: `number`
 
-Defined in: [src/ships/build-metrics.ts:175](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/build-metrics.ts#L175)
+Defined in: [src/ships/build-metrics.ts:175](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/build-metrics.ts#L175)
 
 Cargo carried, in tonnes.
 
@@ -22,7 +22,7 @@ Cargo carried, in tonnes.
 
 > `readonly` **fuel**: `number`
 
-Defined in: [src/ships/build-metrics.ts:173](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/build-metrics.ts#L173)
+Defined in: [src/ships/build-metrics.ts:173](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/build-metrics.ts#L173)
 
 Main-tank fuel carried, in tonnes.
 
@@ -32,7 +32,7 @@ Main-tank fuel carried, in tonnes.
 
 > `readonly` **mass**: `number`
 
-Defined in: [src/ships/build-metrics.ts:194](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/build-metrics.ts#L194)
+Defined in: [src/ships/build-metrics.ts:194](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/build-metrics.ts#L194)
 
 What the ship weighs at this load, in tonnes:
 [unladenMass](../wiki/ships.Class.ShipLoadout#unladenmass) plus `fuel` plus

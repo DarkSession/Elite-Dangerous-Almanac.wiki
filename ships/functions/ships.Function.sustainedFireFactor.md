@@ -4,7 +4,7 @@
 
 > **sustainedFireFactor**(`weapon`): `number`
 
-Defined in: [src/ships/weapons.ts:360](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L360)
+Defined in: [src/ships/weapons.ts:360](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L360)
 
 The factor that turns a weapon's while-firing figures into sustained ones — the
 share of the time it spends shooting rather than reloading.

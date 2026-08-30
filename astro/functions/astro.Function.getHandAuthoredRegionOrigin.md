@@ -4,7 +4,7 @@
 
 > **getHandAuthoredRegionOrigin**(`name`): [`NamingRegionOrigin`](../wiki/astro.Interface.NamingRegionOrigin) \| `null`
 
-Defined in: [src/astro/naming-region-origins.ts:83](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/astro/naming-region-origins.ts#L83)
+Defined in: [src/astro/naming-region-origins.ts:83](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/astro/naming-region-origins.ts#L83)
 
 Look up a hand-authored named region's catalogued origin.
 

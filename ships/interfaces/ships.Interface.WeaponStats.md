@@ -2,7 +2,7 @@
 
 # Interface: WeaponStats
 
-Defined in: [src/ships/weapons.ts:57](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L57)
+Defined in: [src/ships/weapons.ts:57](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L57)
 
 The weapon stats a DPS calculation needs — all post-engineering.
 
@@ -19,7 +19,7 @@ behavior below; informational fields remain absent when unknown or inapplicable.
 
 > `readonly` `optional` **ammoMaximum?**: `number`
 
-Defined in: [src/ships/weapons.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L96)
+Defined in: [src/ships/weapons.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L96)
 
 Reserve rounds behind the clip. Absent means nothing limits them.
 
@@ -35,7 +35,7 @@ not how hard. It is carried here so `weaponStatsFor` hands
 
 > `readonly` `optional` **armourPiercing?**: `number`
 
-Defined in: [src/ships/weapons.ts:121](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L121)
+Defined in: [src/ships/weapons.ts:121](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L121)
 
 Armour piercing rating, against a hull's hardness. Absent means the rating is
 unknown; callers of [armourPiercingFactor](../wiki/ships.Function.armourPiercingFactor) must supply an explicit value.
@@ -46,7 +46,7 @@ unknown; callers of [armourPiercingFactor](../wiki/ships.Function.armourPiercing
 
 > `readonly` `optional` **burstInterval?**: `number`
 
-Defined in: [src/ships/weapons.ts:76](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L76)
+Defined in: [src/ships/weapons.ts:76](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L76)
 
 Seconds between shots — between *bursts* on a burst-fire weapon. Only
 [combinedRateOfFire](../wiki/ships.Function.combinedRateOfFire) uses it; the per-second figures work off
@@ -58,7 +58,7 @@ Seconds between shots — between *bursts* on a burst-fire weapon. Only
 
 > `readonly` `optional` **burstRateOfFire?**: `number`
 
-Defined in: [src/ships/weapons.ts:80](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L80)
+Defined in: [src/ships/weapons.ts:80](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L80)
 
 Shots per second within a burst. Defaults to `1`.
 
@@ -68,7 +68,7 @@ Shots per second within a burst. Defaults to `1`.
 
 > `readonly` `optional` **burstRounds?**: `number`
 
-Defined in: [src/ships/weapons.ts:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L78)
+Defined in: [src/ships/weapons.ts:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L78)
 
 Shots in one burst. Defaults to `1`.
 
@@ -78,7 +78,7 @@ Shots in one burst. Defaults to `1`.
 
 > `readonly` `optional` **chargeTime?**: `number`
 
-Defined in: [src/ships/weapons.ts:85](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L85)
+Defined in: [src/ships/weapons.ts:85](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L85)
 
 Seconds spent charging before a shot (rail guns). Absent means no charge delay is
 recorded; these calculations do not fold charge time into `rateOfFire` or DPS.
@@ -89,7 +89,7 @@ recorded; these calculations do not fold charge time into `rateOfFire` or DPS.
 
 > `readonly` `optional` **clipSize?**: `number`
 
-Defined in: [src/ships/weapons.ts:87](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L87)
+Defined in: [src/ships/weapons.ts:87](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L87)
 
 Rounds in a clip. Absent means the weapon never stops to reload.
 
@@ -99,7 +99,7 @@ Rounds in a clip. Absent means the weapon never stops to reload.
 
 > `readonly` `optional` **damage?**: `number`
 
-Defined in: [src/ships/weapons.ts:59](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L59)
+Defined in: [src/ships/weapons.ts:59](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L59)
 
 Damage per round — or per second on a continuous-fire weapon. Defaults to `0`.
 
@@ -109,7 +109,7 @@ Damage per round — or per second on a continuous-fire weapon. Defaults to `0`.
 
 > `readonly` `optional` **damageComponents?**: [`DamageComponents`](../wiki/ships.Interface.DamageComponents)
 
-Defined in: [src/ships/weapons.ts:63](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L63)
+Defined in: [src/ships/weapons.ts:63](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L63)
 
 Exact damage amounts. When present, these are authoritative for damage splits.
 
@@ -119,7 +119,7 @@ Exact damage amounts. When present, these are authoritative for damage splits.
 
 > `readonly` `optional` **damageDistribution?**: [`DamageDistribution`](../wiki/ships.Interface.DamageDistribution)
 
-Defined in: [src/ships/weapons.ts:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L61)
+Defined in: [src/ships/weapons.ts:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L61)
 
 How the damage splits by type. Defaults to all-absolute if absent.
 
@@ -129,7 +129,7 @@ How the damage splits by type. Defaults to all-absolute if absent.
 
 > `readonly` `optional` **distributorDraw?**: `number`
 
-Defined in: [src/ships/weapons.ts:100](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L100)
+Defined in: [src/ships/weapons.ts:100](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L100)
 
 Weapons-capacitor draw per shot (per second when continuous), in MW. Defaults to `0`.
 
@@ -139,7 +139,7 @@ Weapons-capacitor draw per shot (per second when continuous), in MW. Defaults to
 
 > `readonly` `optional` **falloffRange?**: `number`
 
-Defined in: [src/ships/weapons.ts:111](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L111)
+Defined in: [src/ships/weapons.ts:111](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L111)
 
 Range at which damage begins to drop off, in metres. Absent means full damage
 through `maximumRange`, then zero beyond it.
@@ -150,7 +150,7 @@ through `maximumRange`, then zero beyond it.
 
 > `readonly` `optional` **maximumRange?**: `number`
 
-Defined in: [src/ships/weapons.ts:106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L106)
+Defined in: [src/ships/weapons.ts:106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L106)
 
 Maximum range, in metres. Absent means [damageFalloff](../wiki/ships.Function.damageFalloff) imposes no range cap.
 
@@ -160,7 +160,7 @@ Maximum range, in metres. Absent means [damageFalloff](../wiki/ships.Function.da
 
 > `readonly` `optional` **powerDraw?**: `number`
 
-Defined in: [src/ships/weapons.ts:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L104)
+Defined in: [src/ships/weapons.ts:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L104)
 
 Power draw, in megawatts — echoed through to the metrics. Defaults to `0`.
 
@@ -170,7 +170,7 @@ Power draw, in megawatts — echoed through to the metrics. Defaults to `0`.
 
 > `readonly` `optional` **projectileRange?**: [`ProjectileRangeBoundaries`](../wiki/ships.Interface.ProjectileRangeBoundaries)
 
-Defined in: [src/ships/weapons.ts:116](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L116)
+Defined in: [src/ships/weapons.ts:116](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L116)
 
 Projectile boundary parameters, which are not effective distances. Absent means
 no boundary metadata is known; [damageFalloff](../wiki/ships.Function.damageFalloff) ignores it either way.
@@ -181,7 +181,7 @@ no boundary metadata is known; [damageFalloff](../wiki/ships.Function.damageFall
 
 > `readonly` `optional` **rateOfFire?**: `number`
 
-Defined in: [src/ships/weapons.ts:70](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L70)
+Defined in: [src/ships/weapons.ts:70](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L70)
 
 Shots per second, burst pattern folded in. Absent marks a **continuous-fire**
 weapon, whose per-second stats are used as they stand.
@@ -192,7 +192,7 @@ weapon, whose per-second stats are used as they stand.
 
 > `readonly` `optional` **reloadTime?**: `number`
 
-Defined in: [src/ships/weapons.ts:98](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L98)
+Defined in: [src/ships/weapons.ts:98](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L98)
 
 Seconds to reload a clip. Defaults to `0`.
 
@@ -202,7 +202,7 @@ Seconds to reload a clip. Defaults to `0`.
 
 > `readonly` `optional` **roundsPerShot?**: `number`
 
-Defined in: [src/ships/weapons.ts:65](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L65)
+Defined in: [src/ships/weapons.ts:65](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L65)
 
 Rounds fired per shot. Defaults to `1`.
 
@@ -212,6 +212,6 @@ Rounds fired per shot. Defaults to `1`.
 
 > `readonly` `optional` **thermalLoad?**: `number`
 
-Defined in: [src/ships/weapons.ts:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/weapons.ts#L102)
+Defined in: [src/ships/weapons.ts:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L102)
 
 Heat per shot (per second when continuous). Defaults to `0`.

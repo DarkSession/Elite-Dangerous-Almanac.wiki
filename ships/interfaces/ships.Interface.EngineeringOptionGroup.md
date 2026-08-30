@@ -2,7 +2,7 @@
 
 # Interface: EngineeringOptionGroup
 
-Defined in: [src/ships/engineering-options.ts:138](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/engineering-options.ts#L138)
+Defined in: [src/ships/engineering-options.ts:138](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/engineering-options.ts#L138)
 
 What one group of modules can be engineered with.
 
@@ -12,7 +12,7 @@ What one group of modules can be engineered with.
 
 > `readonly` **blueprints**: readonly `string`[]
 
-Defined in: [src/ships/engineering-options.ts:142](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/engineering-options.ts#L142)
+Defined in: [src/ships/engineering-options.ts:142](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/engineering-options.ts#L142)
 
 Blueprint ids the group accepts. Join to `BLUEPRINTS`.
 
@@ -22,7 +22,7 @@ Blueprint ids the group accepts. Join to `BLUEPRINTS`.
 
 > `readonly` **experimentals**: readonly `string`[]
 
-Defined in: [src/ships/engineering-options.ts:144](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/engineering-options.ts#L144)
+Defined in: [src/ships/engineering-options.ts:144](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/engineering-options.ts#L144)
 
 Experimental-effect ids the group accepts. Join to `EXPERIMENTAL_EFFECTS`.
 
@@ -32,6 +32,6 @@ Experimental-effect ids the group accepts. Join to `EXPERIMENTAL_EFFECTS`.
 
 > `readonly` **name**: `string`
 
-Defined in: [src/ships/engineering-options.ts:140](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/21222ea892c9e67017c1506c60a4f01e53bec7d2/typescript/src/ships/engineering-options.ts#L140)
+Defined in: [src/ships/engineering-options.ts:140](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/engineering-options.ts#L140)
 
 Display name of the module group, e.g. `"Beam Lasers"`.
