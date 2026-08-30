@@ -4,7 +4,7 @@
 
 > **getExperimentalsForModule**(`symbol`): readonly `string`[]
 
-Defined in: [src/ships/engineering-options.ts:301](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/engineering-options.ts#L301)
+Defined in: [src/ships/engineering-options.ts:301](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/engineering-options.ts#L301)
 
 Every experimental effect in a stock module's ordinary menu — its group's list, minus
 the effects that particular module is excluded from.
@@ -15,7 +15,7 @@ missile racks are short of Penetrator Munitions or FSD Interrupt. Those are appl
 here, so the result is the exact set for this module.
 
 **An empty array is the common answer, and it usually means "blueprints only".** 368
-of the 1005 grouped modules have no experimental slot; all sit in the 27 of 48 groups
+of the 1000 grouped modules have no experimental slot; all sit in the 27 of 48 groups
 that offer none — life support, sensors, the limpet controllers, the utility scanners,
 and every Guardian group, weapons and modules alike. An ungrouped module answers empty
 too; [getEngineeringGroup](../wiki/ships.Function.getEngineeringGroup) tells the two apart.

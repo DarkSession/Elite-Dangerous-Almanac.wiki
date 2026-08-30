@@ -4,7 +4,7 @@
 
 > `const` **UTILITY\_MODULES**: readonly [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule)[]
 
-Defined in: [src/ships/modules-utility.ts:39](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules-utility.ts#L39)
+Defined in: [src/ships/modules-utility.ts:39](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules-utility.ts#L39)
 
 All 35 utility-mount modules, in Frontier's registry order.
 
@@ -14,7 +14,7 @@ Every record has `category: 'utility'`, added from the file it was read from
 rather than repeated on every record. To keep the other three categories out of
 your bundle, search this array directly — `UTILITY_MODULES.find((m) =>
 m.symbol.toLowerCase() === wanted)`, lower-cased because a journal's symbols are —
-rather than with the lookups in `./modules`, which default to all 1199 modules.
+rather than with the lookups in `./modules`, which default to all 1194 modules.
 
 ## Example
 

@@ -4,7 +4,7 @@
 
 > **classifyEccentricity**(`eccentricity`): [`EccentricityClass`](../wiki/astro.TypeAlias.EccentricityClass)
 
-Defined in: [src/astro/body-orbit.ts:131](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/astro/body-orbit.ts#L131)
+Defined in: [src/astro/body-orbit.ts:131](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/astro/body-orbit.ts#L131)
 
 Which of the four descriptive bands an eccentricity falls in.
 

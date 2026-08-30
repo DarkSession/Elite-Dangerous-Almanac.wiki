@@ -2,7 +2,7 @@
 
 # Interface: BuildSlotBase
 
-Defined in: [src/ships/slots.ts:167](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/slots.ts#L167)
+Defined in: [src/ships/slots.ts:167](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/slots.ts#L167)
 
 The stable identity and size shared by every hull mount.
 
@@ -23,7 +23,7 @@ key and size.
 
 > `readonly` **key**: `string`
 
-Defined in: [src/ships/slots.ts:191](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/slots.ts#L191)
+Defined in: [src/ships/slots.ts:191](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/slots.ts#L191)
 
 Stable, journal-compatible slot key, e.g. `"PowerPlant"`, `"HugeHardpoint1"`,
 `"TinyHardpoint2"`, `"Slot01_Size6"`, `"Military01"`,
@@ -54,7 +54,7 @@ on a size-**4** mount. Such a mount carries its own `name`; see
 
 > `readonly` **size**: `number`
 
-Defined in: [src/ships/slots.ts:197](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/slots.ts#L197)
+Defined in: [src/ships/slots.ts:197](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/slots.ts#L197)
 
 Slot size (class). Core/optional/hardpoint slots are 1–8; utility and armour
 use `0` placeholders because their fit rules are not size-based, while the

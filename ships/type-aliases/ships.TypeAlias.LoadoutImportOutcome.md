@@ -4,7 +4,7 @@
 
 > **LoadoutImportOutcome** = \{ `action`: `"emptied"`; `slot`: `string`; `sourceSymbol`: `string`; \} \| \{ `action`: `"defaulted"`; `replacementSymbol`: `string`; `slot`: `string`; `sourceSymbol`: `string` \| `null`; \} \| \{ `action`: `"unresolvedEngineering"`; `blueprintSymbol`: `string`; `slot`: `string`; `sourceSymbol`: `string`; \} \| \{ `action`: `"ambiguousEngineering"`; `blueprintSymbol`: `string`; `preEngineeredVariant`: [`PreEngineeredVariant`](../wiki/ships.Interface.PreEngineeredVariant); `slot`: `string`; `sourceSymbol`: `string`; \} \| \{ `action`: `"rerolledEngineering"`; `blueprintSymbol`: `string`; `slot`: `string`; `sourceSymbol`: `string`; \}
 
-Defined in: [src/ships/loadout-import-outcome.ts:32](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/loadout-import-outcome.ts#L32)
+Defined in: [src/ships/loadout-import-outcome.ts:32](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/loadout-import-outcome.ts#L32)
 
 A change made while normalizing a journal or SLEF loadout against the catalogues.
 

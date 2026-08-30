@@ -2,7 +2,7 @@
 
 # Class: LoadoutEditError
 
-Defined in: [src/ships/ship-loadout.ts:205](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/ship-loadout.ts#L205)
+Defined in: [src/ships/ship-loadout.ts:205](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/ship-loadout.ts#L205)
 
 An editor request that the current hull or build constraints cannot accept.
 
@@ -23,7 +23,7 @@ import { getModuleBySymbol } from '@elite-dangerous-almanac/core/ships/modules';
 import { CORE_MODULES } from '@elite-dangerous-almanac/core/ships/modules-core';
 
 const build = ShipLoadout.empty('SideWinder');
-const drive = getModuleBySymbol('Int_Hyperdrive_Size8_Class5', CORE_MODULES)!;
+const drive = getModuleBySymbol('Int_Hyperdrive_Overcharge_Size8_Class5', CORE_MODULES)!;
 try {
   build.setModule('FrameShiftDrive', drive);
 } catch (error) {
@@ -41,7 +41,7 @@ try {
 
 > **new LoadoutEditError**(`message`, `code`, `params`, `constraint?`): `LoadoutEditError`
 
-Defined in: [src/ships/ship-loadout.ts:221](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/ship-loadout.ts#L221)
+Defined in: [src/ships/ship-loadout.ts:221](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/ship-loadout.ts#L221)
 
 Construct a structured loadout-edit error.
 
@@ -97,7 +97,7 @@ Defined in: node\_modules/.pnpm/typescript@5.9.3/node\_modules/typescript/lib/li
 
 > `readonly` **code**: [`LoadoutEditErrorCode`](../wiki/ships.TypeAlias.LoadoutEditErrorCode)
 
-Defined in: [src/ships/ship-loadout.ts:207](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/ship-loadout.ts#L207)
+Defined in: [src/ships/ship-loadout.ts:207](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/ship-loadout.ts#L207)
 
 Stable category for the refused edit.
 
@@ -107,7 +107,7 @@ Stable category for the refused edit.
 
 > `readonly` `optional` **constraint?**: [`ModuleFitConstraint`](../wiki/ships.TypeAlias.ModuleFitConstraint)
 
-Defined in: [src/ships/ship-loadout.ts:209](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/ship-loadout.ts#L209)
+Defined in: [src/ships/ship-loadout.ts:209](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/ship-loadout.ts#L209)
 
 More specific fitting rule for an `incompatibleModule` failure.
 
@@ -141,7 +141,7 @@ Defined in: node\_modules/.pnpm/typescript@5.9.3/node\_modules/typescript/lib/li
 
 > `readonly` **params**: [`LoadoutIssueParams`](../wiki/ships.TypeAlias.LoadoutIssueParams)
 
-Defined in: [src/ships/ship-loadout.ts:211](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/ship-loadout.ts#L211)
+Defined in: [src/ships/ship-loadout.ts:211](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/ship-loadout.ts#L211)
 
 Language-neutral values used by the English fallback message.
 

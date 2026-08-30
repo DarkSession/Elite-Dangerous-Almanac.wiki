@@ -4,7 +4,7 @@
 
 > `const` **PERMIT\_LOCKED\_REGIONS**: readonly `string`[]
 
-Defined in: [src/astro/permit-locked-regions.ts:27](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/astro/permit-locked-regions.ts#L27)
+Defined in: [src/astro/permit-locked-regions.ts:27](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/astro/permit-locked-regions.ts#L27)
 
 The 28 permit-locked regions, sorted by name.
 

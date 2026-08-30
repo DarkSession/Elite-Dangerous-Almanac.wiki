@@ -2,7 +2,7 @@
 
 # Interface: OutfittingModule
 
-Defined in: [src/ships/modules.ts:863](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L863)
+Defined in: [src/ships/modules.ts:864](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L864)
 
 One fittable outfitting module: its identity and sparse stats in one flat record.
 
@@ -32,7 +32,7 @@ getModuleBySymbol('Int_Hyperdrive_Size5_Class5')?.engineeringGroup;
 
 > `readonly` `optional` **alwaysPowered?**: `boolean`
 
-Defined in: [src/ships/modules.ts:747](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L747)
+Defined in: [src/ships/modules.ts:748](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L748)
 
 `true` when a hardpoint-mounted module draws its power continuously.
 
@@ -54,7 +54,7 @@ See [powerDraw](#powerdraw) and `./power`.
 
 > `readonly` `optional` **ammoMaximum?**: `number`
 
-Defined in: [src/ships/modules.ts:804](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L804)
+Defined in: [src/ships/modules.ts:805](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L805)
 
 Reserve rounds to reload from — the magazine is *not* counted in it, exactly as the
 journal's `AmmoInHopper` does not count it. Absent beside a [clipSize](#clipsize) means
@@ -71,7 +71,7 @@ either means the module takes no ammunition at all, as the lasers do.
 
 > `readonly` `optional` **armourPiercing?**: `number`
 
-Defined in: [src/ships/modules.ts:821](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L821)
+Defined in: [src/ships/modules.ts:822](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L822)
 
 Armour piercing rating. Damage to a hull is scaled by
 `min(1, armourPiercing / hardness)` against a hull of that [Ship.hardness](../wiki/ships.Interface.Ship#hardness).
@@ -86,7 +86,7 @@ Armour piercing rating. Damage to a hull is scaled by
 
 > `readonly` `optional` **bootTime?**: `number`
 
-Defined in: [src/ships/modules.ts:505](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L505)
+Defined in: [src/ships/modules.ts:506](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L506)
 
 Boot time from power-on, in seconds.
 
@@ -100,7 +100,7 @@ Boot time from power-on, in seconds.
 
 > `readonly` `optional` **burstInterval?**: `number`
 
-Defined in: [src/ships/modules.ts:782](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L782)
+Defined in: [src/ships/modules.ts:783](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L783)
 
 Seconds between shots — between *bursts* on a burst-fire weapon.
 
@@ -114,7 +114,7 @@ Seconds between shots — between *bursts* on a burst-fire weapon.
 
 > `readonly` `optional` **burstRateOfFire?**: `number`
 
-Defined in: [src/ships/modules.ts:786](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L786)
+Defined in: [src/ships/modules.ts:787](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L787)
 
 Shots per second *within* a burst.
 
@@ -128,7 +128,7 @@ Shots per second *within* a burst.
 
 > `readonly` `optional` **burstRounds?**: `number`
 
-Defined in: [src/ships/modules.ts:784](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L784)
+Defined in: [src/ships/modules.ts:785](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L785)
 
 Shots in one burst. Absent (or `1`) on a weapon that does not fire in bursts.
 
@@ -142,7 +142,7 @@ Shots in one burst. Absent (or `1`) on a weapon that does not fire in bursts.
 
 > `readonly` `optional` **cargoCapacity?**: `number`
 
-Defined in: [src/ships/modules.ts:612](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L612)
+Defined in: [src/ships/modules.ts:613](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L613)
 
 Cargo rack: capacity, in tonnes.
 
@@ -156,7 +156,7 @@ Cargo rack: capacity, in tonnes.
 
 > `readonly` **category**: [`ModuleCategory`](../wiki/ships.TypeAlias.ModuleCategory)
 
-Defined in: [src/ships/modules.ts:268](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L268)
+Defined in: [src/ships/modules.ts:268](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L268)
 
 Which kind of slot the module fits.
 
@@ -179,7 +179,7 @@ the resulting string.
 
 > `readonly` `optional` **causticResistance?**: `number`
 
-Defined in: [src/ships/modules.ts:647](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L647)
+Defined in: [src/ships/modules.ts:648](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L648)
 
 Caustic resistance, as a fraction (negative is a weakness).
 
@@ -193,7 +193,7 @@ Caustic resistance, as a fraction (negative is a weakness).
 
 > `readonly` `optional` **chargeTime?**: `number`
 
-Defined in: [src/ships/modules.ts:788](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L788)
+Defined in: [src/ships/modules.ts:789](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L789)
 
 Seconds spent charging before a shot (rail guns), if any.
 
@@ -207,7 +207,7 @@ Seconds spent charging before a shot (rail guns), if any.
 
 > `readonly` **class**: `number`
 
-Defined in: [src/ships/modules.ts:342](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L342)
+Defined in: [src/ships/modules.ts:342](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L342)
 
 The module size, `0`–`8` — the number in the "5A" the outfitting screen shows.
 
@@ -227,7 +227,7 @@ the source registry.
 
 > `readonly` `optional` **clipSize?**: `number`
 
-Defined in: [src/ships/modules.ts:797](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L797)
+Defined in: [src/ships/modules.ts:798](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L798)
 
 Rounds in a clip before reloading. Absent on weapons that never reload.
 
@@ -247,7 +247,7 @@ A capacity, and the largest `AmmoInClip` a journal can report for the module.
 
 > `readonly` `optional` **cost?**: `number`
 
-Defined in: [src/ships/modules.ts:474](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L474)
+Defined in: [src/ships/modules.ts:475](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L475)
 
 Standard purchase price, in credits — the base list price before any station
 discount or markup, which is what an outfitting screen quotes at 0% discount.
@@ -255,7 +255,8 @@ discount or markup, which is what an outfitting screen quotes at 0% discount.
 #### Remarks
 
 Absent on the handful of records no registry prices: the starter `*_free`
-variants, the size-8 frame shift drives, and a few internals no outfitting
+variants, the two Community Goal Corrosion Resistant Cargo Racks, and the 1B
+shield generator — records no outfitting
 registry carries a figure for — among them the two Corrosion Resistant Cargo
 Racks no station sells, which are not free. Treat `undefined` as "unknown", never
 as free — see [`data/ships/SOURCES.md`](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/main/data/ships/SOURCES.md).
@@ -270,7 +271,7 @@ as free — see [`data/ships/SOURCES.md`](https://github.com/DarkSession/Elite-D
 
 > `readonly` `optional` **damage?**: `number`
 
-Defined in: [src/ships/modules.ts:757](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L757)
+Defined in: [src/ships/modules.ts:758](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L758)
 
 Damage per round — or per second on a continuous-fire (beam) weapon.
 
@@ -284,7 +285,7 @@ Damage per round — or per second on a continuous-fire (beam) weapon.
 
 > `readonly` `optional` **damageComponents?**: [`DamageComponents`](../wiki/ships.Interface.DamageComponents)
 
-Defined in: [src/ships/modules.ts:765](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L765)
+Defined in: [src/ships/modules.ts:766](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L766)
 
 Exact damage amounts when in-game verification exposes distinct components.
 On effective fitted stats these scale with engineered total damage, and are absent
@@ -300,7 +301,7 @@ when engineering converts the weapon to a new fractional damage distribution.
 
 > `readonly` `optional` **damageDistribution?**: [`DamageDistribution`](../wiki/ships.Interface.DamageDistribution)
 
-Defined in: [src/ships/modules.ts:759](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L759)
+Defined in: [src/ships/modules.ts:760](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L760)
 
 How `damage` splits across the damage types.
 
@@ -314,7 +315,7 @@ How `damage` splits across the damage types.
 
 > `readonly` `optional` **distributorDraw?**: `number`
 
-Defined in: [src/ships/modules.ts:814](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L814)
+Defined in: [src/ships/modules.ts:815](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L815)
 
 Weapons-capacitor draw, in megawatts — per shot, or per second on a
 continuous-fire weapon. Shield generators carry it too, as the systems-capacitor
@@ -332,7 +333,7 @@ Force Block move.
 
 > `readonly` **engineeringGroup**: [`EngineeringGroupId`](../wiki/ships.TypeAlias.EngineeringGroupId) \| `null`
 
-Defined in: [src/ships/modules.ts:273](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L273)
+Defined in: [src/ships/modules.ts:273](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L273)
 
 Stable engineering-menu family, or `null` when the stock module has no ordinary
 engineering menu. See [EngineeringGroupId](../wiki/ships.TypeAlias.EngineeringGroupId).
@@ -347,7 +348,7 @@ engineering menu. See [EngineeringGroupId](../wiki/ships.TypeAlias.EngineeringGr
 
 > `readonly` `optional` **engineeringLocked?**: `boolean`
 
-Defined in: [src/ships/modules.ts:667](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L667)
+Defined in: [src/ships/modules.ts:668](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L668)
 
 Whether this particular resolved article accepts no further engineering.
 
@@ -367,7 +368,7 @@ menu and rejects both blueprints and experimental effects.
 
 > `readonly` `optional` **engineHeatRate?**: `number`
 
-Defined in: [src/ships/modules.ts:540](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L540)
+Defined in: [src/ships/modules.ts:541](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L541)
 
 Thrusters: waste heat generated per second at top speed.
 
@@ -387,7 +388,7 @@ number the ship's heat model consumes, not a temperature or a percentage.
 
 > `readonly` `optional` **enginesCapacity?**: `number`
 
-Defined in: [src/ships/modules.ts:599](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L599)
+Defined in: [src/ships/modules.ts:600](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L600)
 
 Power distributor: ENG capacitor capacity.
 
@@ -401,7 +402,7 @@ Power distributor: ENG capacitor capacity.
 
 > `readonly` `optional` **enginesRecharge?**: `number`
 
-Defined in: [src/ships/modules.ts:601](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L601)
+Defined in: [src/ships/modules.ts:602](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L602)
 
 Power distributor: maximum ENG recharge at four pips, in megajoules per second.
 
@@ -415,7 +416,7 @@ Power distributor: maximum ENG recharge at four pips, in megajoules per second.
 
 > `readonly` `optional` **entitlement?**: `string`
 
-Defined in: [src/ships/modules.ts:365](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L365)
+Defined in: [src/ships/modules.ts:365](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L365)
 
 Frontier's DLC / purchase-grant entitlement token, e.g.
 `"ELITE_HORIZONS_V_PLANETARY_LANDINGS"`. Present only on gated modules.
@@ -430,7 +431,7 @@ Frontier's DLC / purchase-grant entitlement token, e.g.
 
 > `readonly` `optional` **exclusionGroup?**: [`ModuleExclusionGroup`](../wiki/ships.TypeAlias.ModuleExclusionGroup)
 
-Defined in: [src/ships/modules.ts:447](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L447)
+Defined in: [src/ships/modules.ts:447](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L447)
 
 One-per-ship family, absent when the module has no exclusive fitting rule.
 Two fitted modules sharing this id are structurally invalid.
@@ -445,7 +446,7 @@ Two fitted modules sharing this id are structurally invalid.
 
 > `readonly` `optional` **explosiveResistance?**: `number`
 
-Defined in: [src/ships/modules.ts:645](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L645)
+Defined in: [src/ships/modules.ts:646](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L646)
 
 Explosive resistance, as a fraction (negative is a weakness).
 
@@ -459,7 +460,7 @@ Explosive resistance, as a fraction (negative is a weakness).
 
 > `readonly` `optional` **falloffRange?**: `number`
 
-Defined in: [src/ships/modules.ts:828](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L828)
+Defined in: [src/ships/modules.ts:829](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L829)
 
 Range at which damage starts to drop off, in metres.
 
@@ -473,7 +474,7 @@ Range at which damage starts to drop off, in metres.
 
 > `readonly` **familyId**: [`OutfittingFamilyId`](../wiki/ships.TypeAlias.OutfittingFamilyId)
 
-Defined in: [src/ships/modules.ts:289](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L289)
+Defined in: [src/ships/modules.ts:289](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L289)
 
 Stable outfitting family used to group an outfitting list, such as
 `'cargoRacks'`, `'shieldGenerators'` or `'beamLasers'`. See
@@ -500,7 +501,7 @@ variant stays with its base weapon's family.
 
 > `readonly` `optional` **fsdHeatRate?**: `number`
 
-Defined in: [src/ships/modules.ts:559](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L559)
+Defined in: [src/ships/modules.ts:560](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L560)
 
 Frame shift drive: waste heat generated per second while charging a jump.
 
@@ -523,7 +524,7 @@ drive of the same size.
 
 > `readonly` `optional` **fuelCapacity?**: `number`
 
-Defined in: [src/ships/modules.ts:610](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L610)
+Defined in: [src/ships/modules.ts:611](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L611)
 
 Fuel tank: capacity, in tonnes.
 
@@ -537,7 +538,7 @@ Fuel tank: capacity, in tonnes.
 
 > `readonly` `optional` **fuelMul?**: `number`
 
-Defined in: [src/ships/modules.ts:545](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L545)
+Defined in: [src/ships/modules.ts:546](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L546)
 
 FSD: rating (linear) fuel constant.
 
@@ -551,7 +552,7 @@ FSD: rating (linear) fuel constant.
 
 > `readonly` `optional` **fuelPower?**: `number`
 
-Defined in: [src/ships/modules.ts:547](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L547)
+Defined in: [src/ships/modules.ts:548](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L548)
 
 FSD: size (power) fuel constant.
 
@@ -565,7 +566,7 @@ FSD: size (power) fuel constant.
 
 > `readonly` `optional` **grantOnly?**: `true`
 
-Defined in: [src/ships/modules.ts:385](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L385)
+Defined in: [src/ships/modules.ts:385](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L385)
 
 `true` on an article that arrives granted — with a hull or with a bundle — and
 that no outfitting screen sells. Absent on every module a station offers.
@@ -596,7 +597,7 @@ also on articles that are sold and simply unpriced by every registry.
 
 > `readonly` `optional` **guardianZoneResistance?**: `boolean`
 
-Defined in: [src/ships/modules.ts:658](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L658)
+Defined in: [src/ships/modules.ts:659](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L659)
 
 Whether Anti-Guardian Zone Resistance protects this Guardian module from a
 Thargoid anti-Guardian field.
@@ -618,7 +619,7 @@ protection from a fitted module's [FittedModule.effectiveStats](../wiki/ships.In
 
 > `readonly` `optional` **guidance?**: [`ModuleGuidance`](../wiki/ships.TypeAlias.ModuleGuidance)
 
-Defined in: [src/ships/modules.ts:354](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L354)
+Defined in: [src/ships/modules.ts:354](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L354)
 
 A missile/torpedo hardpoint's guidance. Present only on the launchers that
 have one; absent on everything else.
@@ -633,7 +634,7 @@ have one; absent on everything else.
 
 > `readonly` `optional` **heatEfficiency?**: `number`
 
-Defined in: [src/ships/modules.ts:592](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L592)
+Defined in: [src/ships/modules.ts:593](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L593)
 
 Power plant: heat efficiency (lower runs cooler).
 
@@ -647,7 +648,7 @@ Power plant: heat efficiency (lower runs cooler).
 
 > `readonly` `optional` **hullBoost?**: `number`
 
-Defined in: [src/ships/modules.ts:678](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L678)
+Defined in: [src/ships/modules.ts:679](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L679)
 
 Armour: the hull hit points this bulkhead adds, as a fraction of the hull's
 [Ship.baseArmour](../wiki/ships.Interface.Ship#basearmour) on top of it — `0.8` (lightweight alloy) means
@@ -669,7 +670,7 @@ Caspian Explorer, six) options with [getBulkheadsForShip](../wiki/ships.Function
 
 > `readonly` `optional` **hullReinforcement?**: `number`
 
-Defined in: [src/ships/modules.ts:680](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L680)
+Defined in: [src/ships/modules.ts:681](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L681)
 
 Hull reinforcement package: hull hit points added.
 
@@ -683,7 +684,7 @@ Hull reinforcement package: hull hit points added.
 
 > `readonly` `optional` **integrity?**: `number`
 
-Defined in: [src/ships/modules.ts:501](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L501)
+Defined in: [src/ships/modules.ts:502](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L502)
 
 Integrity (hit points against module damage).
 
@@ -697,7 +698,7 @@ Integrity (hit points against module damage).
 
 > `readonly` `optional` **interdictorFacingLimit?**: `number`
 
-Defined in: [src/ships/modules.ts:730](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L730)
+Defined in: [src/ships/modules.ts:731](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L731)
 
 FSD interdictor: maximum target angle off boresight, in degrees.
 
@@ -711,7 +712,7 @@ FSD interdictor: maximum target angle off boresight, in degrees.
 
 > `readonly` `optional` **interdictorRange?**: `number`
 
-Defined in: [src/ships/modules.ts:735](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L735)
+Defined in: [src/ships/modules.ts:736](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L736)
 
 FSD interdictor: maximum target range, in **seconds to intercept** — the units the
 game measures a supercruise separation in, not a distance.
@@ -726,7 +727,7 @@ game measures a supercruise separation in, not a distance.
 
 > `readonly` `optional` **jitter?**: `number`
 
-Defined in: [src/ships/modules.ts:843](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L843)
+Defined in: [src/ships/modules.ts:844](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L844)
 
 Maximum aim deviation, in degrees.
 
@@ -740,7 +741,7 @@ Maximum aim deviation, in degrees.
 
 > `readonly` `optional` **jumpBoost?**: `number`
 
-Defined in: [src/ships/modules.ts:587](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L587)
+Defined in: [src/ships/modules.ts:588](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L588)
 
 Guardian FSD Booster: flat jump-range bonus, in light-years.
 
@@ -754,7 +755,7 @@ Guardian FSD Booster: flat jump-range bonus, in light-years.
 
 > `readonly` `optional` **kineticResistance?**: `number`
 
-Defined in: [src/ships/modules.ts:641](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L641)
+Defined in: [src/ships/modules.ts:642](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L642)
 
 Kinetic resistance, as a fraction (`0.4` = 40% resisted, `-0.2` = 20% weaker).
 
@@ -768,7 +769,7 @@ Kinetic resistance, as a fraction (`0.4` = 40% resisted, `-0.2` = 20% weaker).
 
 > `readonly` `optional` **limitGroup?**: `"experimentalWeapon"`
 
-Defined in: [src/ships/modules.ts:453](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L453)
+Defined in: [src/ships/modules.ts:453](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L453)
 
 Per-ship count limit this fitted module consumes, absent when it consumes none.
 Read the base allowance and current usage with `calculateModuleLimits` from
@@ -784,7 +785,7 @@ Read the base allowance and current usage with `calculateModuleLimits` from
 
 > `readonly` `optional` **limitIncrease?**: [`ModuleLimitIncrease`](../wiki/ships.Interface.ModuleLimitIncrease)
 
-Defined in: [src/ships/modules.ts:462](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L462)
+Defined in: [src/ships/modules.ts:462](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L462)
 
 Increase this fitted module grants to a per-ship count allowance.
 
@@ -804,7 +805,7 @@ state does not change structural fitting validity.
 
 > `readonly` `optional` **mass?**: `number`
 
-Defined in: [src/ships/modules.ts:499](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L499)
+Defined in: [src/ships/modules.ts:500](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L500)
 
 Mass, in tonnes.
 
@@ -818,7 +819,7 @@ Mass, in tonnes.
 
 > `readonly` `optional` **maxFuel?**: `number`
 
-Defined in: [src/ships/modules.ts:543](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L543)
+Defined in: [src/ships/modules.ts:544](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L544)
 
 FSD: maximum fuel per jump, in tonnes.
 
@@ -832,7 +833,7 @@ FSD: maximum fuel per jump, in tonnes.
 
 > `readonly` `optional` **maximumRange?**: `number`
 
-Defined in: [src/ships/modules.ts:826](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L826)
+Defined in: [src/ships/modules.ts:827](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L827)
 
 Maximum effective range, in metres. A weapon does no damage beyond it; on a
 non-scanner utility module, it is the effect's reach.
@@ -847,7 +848,7 @@ non-scanner utility module, it is the effect's reach.
 
 > `readonly` `optional` **maxMass?**: `number`
 
-Defined in: [src/ships/modules.ts:512](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L512)
+Defined in: [src/ships/modules.ts:513](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L513)
 
 Maximum mass for the performance curve, in tonnes.
 
@@ -861,7 +862,7 @@ Maximum mass for the performance curve, in tonnes.
 
 > `readonly` `optional` **maxMultiplier?**: `number`
 
-Defined in: [src/ships/modules.ts:518](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L518)
+Defined in: [src/ships/modules.ts:519](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L519)
 
 Maximum performance multiplier, reached at `minMass`.
 
@@ -875,7 +876,7 @@ Maximum performance multiplier, reached at `minMass`.
 
 > `readonly` `optional` **maxRotationMultiplier?**: `number`
 
-Defined in: [src/ships/modules.ts:530](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L530)
+Defined in: [src/ships/modules.ts:531](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L531)
 
 Thruster maximum rotation multiplier, reached at `minMass`.
 
@@ -889,7 +890,7 @@ Thruster maximum rotation multiplier, reached at `minMass`.
 
 > `readonly` `optional` **maxSpeedMultiplier?**: `number`
 
-Defined in: [src/ships/modules.ts:524](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L524)
+Defined in: [src/ships/modules.ts:525](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L525)
 
 Thruster maximum top-speed multiplier, reached at `minMass`.
 
@@ -903,7 +904,7 @@ Thruster maximum top-speed multiplier, reached at `minMass`.
 
 > `readonly` `optional` **minMass?**: `number`
 
-Defined in: [src/ships/modules.ts:510](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L510)
+Defined in: [src/ships/modules.ts:511](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L511)
 
 Minimum mass for the performance curve, in tonnes.
 
@@ -917,7 +918,7 @@ Minimum mass for the performance curve, in tonnes.
 
 > `readonly` `optional` **minMultiplier?**: `number`
 
-Defined in: [src/ships/modules.ts:516](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L516)
+Defined in: [src/ships/modules.ts:517](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L517)
 
 Minimum performance multiplier, reached at `maxMass`.
 
@@ -931,7 +932,7 @@ Minimum performance multiplier, reached at `maxMass`.
 
 > `readonly` `optional` **minRotationMultiplier?**: `number`
 
-Defined in: [src/ships/modules.ts:528](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L528)
+Defined in: [src/ships/modules.ts:529](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L529)
 
 Thruster minimum rotation multiplier, reached at `maxMass`.
 
@@ -945,7 +946,7 @@ Thruster minimum rotation multiplier, reached at `maxMass`.
 
 > `readonly` `optional` **minSpeedMultiplier?**: `number`
 
-Defined in: [src/ships/modules.ts:522](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L522)
+Defined in: [src/ships/modules.ts:523](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L523)
 
 Thruster minimum top-speed multiplier, reached at `maxMass`.
 
@@ -959,7 +960,7 @@ Thruster minimum top-speed multiplier, reached at `maxMass`.
 
 > `readonly` `optional` **moduleProtection?**: `number`
 
-Defined in: [src/ships/modules.ts:687](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L687)
+Defined in: [src/ships/modules.ts:688](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L688)
 
 Module reinforcement package: the fraction of module damage it absorbs
 (`0.3` = 30%). Protects the *modules*, not the hull.
@@ -974,7 +975,7 @@ Module reinforcement package: the fraction of module damage it absorbs
 
 > `readonly` `optional` **mount?**: [`ModuleMount`](../wiki/ships.TypeAlias.ModuleMount)
 
-Defined in: [src/ships/modules.ts:349](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L349)
+Defined in: [src/ships/modules.ts:349](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L349)
 
 How the weapon is aimed. Present only on hardpoint weapons that have a mount
 variant; absent on every other module.
@@ -989,7 +990,7 @@ variant; absent on every other module.
 
 > `readonly` **name**: `string`
 
-Defined in: [src/ships/modules.ts:333](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L333)
+Defined in: [src/ships/modules.ts:333](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L333)
 
 Stable, descriptive English name, e.g. `"Pulse Laser"`.
 
@@ -1013,7 +1014,7 @@ as the key; [getModulesByName](../wiki/ships.Function.getModulesByName) returns 
 
 > `readonly` `optional` **optMass?**: `number`
 
-Defined in: [src/ships/modules.ts:508](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L508)
+Defined in: [src/ships/modules.ts:509](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L509)
 
 Optimised mass, in tonnes — thrusters, shield generators, and FSDs.
 
@@ -1027,7 +1028,7 @@ Optimised mass, in tonnes — thrusters, shield generators, and FSDs.
 
 > `readonly` `optional` **optMultiplier?**: `number`
 
-Defined in: [src/ships/modules.ts:514](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L514)
+Defined in: [src/ships/modules.ts:515](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L515)
 
 Performance multiplier at `optMass` — thruster speed or shield strength.
 
@@ -1041,7 +1042,7 @@ Performance multiplier at `optMass` — thruster speed or shield strength.
 
 > `readonly` `optional` **optRotationMultiplier?**: `number`
 
-Defined in: [src/ships/modules.ts:526](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L526)
+Defined in: [src/ships/modules.ts:527](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L527)
 
 Thruster rotation multiplier at `optMass`, when distinct from acceleration.
 
@@ -1055,7 +1056,7 @@ Thruster rotation multiplier at `optMass`, when distinct from acceleration.
 
 > `readonly` `optional` **optSpeedMultiplier?**: `number`
 
-Defined in: [src/ships/modules.ts:520](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L520)
+Defined in: [src/ships/modules.ts:521](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L521)
 
 Thruster top-speed multiplier at `optMass`, when distinct from acceleration.
 
@@ -1069,7 +1070,7 @@ Thruster top-speed multiplier at `optMass`, when distinct from acceleration.
 
 > `readonly` `optional` **powerCapacity?**: `number`
 
-Defined in: [src/ships/modules.ts:590](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L590)
+Defined in: [src/ships/modules.ts:591](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L591)
 
 Power plant: power generated, in megawatts.
 
@@ -1083,7 +1084,7 @@ Power plant: power generated, in megawatts.
 
 > `readonly` `optional` **powerDraw?**: `number`
 
-Defined in: [src/ships/modules.ts:503](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L503)
+Defined in: [src/ships/modules.ts:504](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L504)
 
 Power draw, in megawatts.
 
@@ -1097,7 +1098,7 @@ Power draw, in megawatts.
 
 > `readonly` `optional` **probeRadius?**: `number`
 
-Defined in: [src/ships/modules.ts:725](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L725)
+Defined in: [src/ships/modules.ts:726](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L726)
 
 Detailed Surface Scanner: probe radius, as a **percentage** (`20` = the stock
 20%).
@@ -1119,7 +1120,7 @@ recipe spells it `ProbeRadius`, and both resolve here.
 
 > `readonly` `optional` **projectileRange?**: [`ProjectileRangeBoundaries`](../wiki/ships.Interface.ProjectileRangeBoundaries)
 
-Defined in: [src/ships/modules.ts:830](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L830)
+Defined in: [src/ships/modules.ts:831](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L831)
 
 Projectile boundary parameters; these are not effective distances in metres.
 
@@ -1133,7 +1134,7 @@ Projectile boundary parameters; these are not effective distances in metres.
 
 > `readonly` `optional` **rateOfFire?**: `number`
 
-Defined in: [src/ships/modules.ts:780](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L780)
+Defined in: [src/ships/modules.ts:781](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L781)
 
 Shots per second with the burst pattern folded in — the journal's `RateOfFire`.
 
@@ -1154,7 +1155,7 @@ is the delay before a shot lands, while [OutfittingModule.clipSize](#clipsize) a
 
 > `readonly` **rating**: [`ModuleRating`](../wiki/ships.TypeAlias.ModuleRating)
 
-Defined in: [src/ships/modules.ts:344](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L344)
+Defined in: [src/ships/modules.ts:344](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L344)
 
 The grade letter, `A`–`I` — the letter in the "5A" the screen shows.
 
@@ -1168,7 +1169,7 @@ The grade letter, `A`–`I` — the letter in the "5A" the screen shows.
 
 > `readonly` `optional` **refuelRate?**: `number`
 
-Defined in: [src/ships/modules.ts:608](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L608)
+Defined in: [src/ships/modules.ts:609](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L609)
 
 Fuel scoop: scoop rate, in tonnes per second.
 
@@ -1182,7 +1183,7 @@ Fuel scoop: scoop rate, in tonnes per second.
 
 > `readonly` `optional` **reloadTime?**: `number`
 
-Defined in: [src/ships/modules.ts:806](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L806)
+Defined in: [src/ships/modules.ts:807](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L807)
 
 Seconds to reload a clip.
 
@@ -1196,7 +1197,7 @@ Seconds to reload a clip.
 
 > `readonly` `optional` **restrictedToShips?**: readonly `string`[]
 
-Defined in: [src/ships/modules.ts:397](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L397)
+Defined in: [src/ships/modules.ts:397](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L397)
 
 The hull symbol(s) a module is restricted to, when it is ship-specific — e.g.
 `["Explorer_NX"]` for the Python Mk II's MkII Gravity Optimised thrusters.
@@ -1218,7 +1219,7 @@ match [Ship.symbol](../wiki/ships.Interface.Ship#symbol).
 
 > `readonly` `optional` **restrictedToSlot?**: [`SlotRestriction`](../wiki/ships.TypeAlias.SlotRestriction)
 
-Defined in: [src/ships/modules.ts:442](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L442)
+Defined in: [src/ships/modules.ts:442](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L442)
 
 The slot restriction a module **requires** — it fits only mounts carrying this
 [SlotRestriction](../wiki/ships.TypeAlias.SlotRestriction), and no unrestricted mount at all.
@@ -1276,7 +1277,7 @@ try {
 
 > `readonly` `optional` **roundsPerShot?**: `number`
 
-Defined in: [src/ships/modules.ts:770](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L770)
+Defined in: [src/ships/modules.ts:771](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L771)
 
 Rounds fired per shot, for the weapons that fire several at once (fragment
 cannons, shard cannons). Absent means one round per shot.
@@ -1291,7 +1292,7 @@ cannons, shard cannons). Absent means one round per shot.
 
 > `readonly` `optional` **scanAngle?**: `number`
 
-Defined in: [src/ships/modules.ts:712](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L712)
+Defined in: [src/ships/modules.ts:713](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L713)
 
 Scan cone half-angle, in degrees — how far off boresight a target can sit and
 still be scanned. Wide Angle raises it; Long Range and Lightweight narrow it.
@@ -1306,7 +1307,7 @@ still be scanned. Wide Angle raises it; Long Range and Lightweight narrow it.
 
 > `readonly` `optional` **scannerRange?**: `number`
 
-Defined in: [src/ships/modules.ts:707](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L707)
+Defined in: [src/ships/modules.ts:708](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L708)
 
 Scan range, in **metres**.
 
@@ -1331,7 +1332,7 @@ distance is the separate [OutfittingModule.maximumRange](#maximumrange) field.
 
 > `readonly` `optional` **scanTime?**: `number`
 
-Defined in: [src/ships/modules.ts:714](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L714)
+Defined in: [src/ships/modules.ts:715](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L715)
 
 Seconds a scan takes to complete. Utility scanners only.
 
@@ -1345,7 +1346,7 @@ Seconds a scan takes to complete. Utility scanners only.
 
 > `readonly` `optional` **shieldAddition?**: `number`
 
-Defined in: [src/ships/modules.ts:682](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L682)
+Defined in: [src/ships/modules.ts:683](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L683)
 
 Guardian shield reinforcement package: shield megajoules added.
 
@@ -1359,7 +1360,7 @@ Guardian shield reinforcement package: shield megajoules added.
 
 > `readonly` `optional` **shieldBankDuration?**: `number`
 
-Defined in: [src/ships/modules.ts:632](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L632)
+Defined in: [src/ships/modules.ts:633](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L633)
 
 Shield cell bank: seconds one cell keeps reinforcing for.
 
@@ -1373,7 +1374,7 @@ Shield cell bank: seconds one cell keeps reinforcing for.
 
 > `readonly` `optional` **shieldBankHeat?**: `number`
 
-Defined in: [src/ships/modules.ts:628](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L628)
+Defined in: [src/ships/modules.ts:629](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L629)
 
 Shield cell bank: waste heat generated by firing one cell.
 
@@ -1387,7 +1388,7 @@ Shield cell bank: waste heat generated by firing one cell.
 
 > `readonly` `optional` **shieldBankReinforcement?**: `number`
 
-Defined in: [src/ships/modules.ts:626](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L626)
+Defined in: [src/ships/modules.ts:627](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L627)
 
 Shield cell bank: shield megajoules restored per second while a cell runs.
 
@@ -1401,7 +1402,7 @@ Shield cell bank: shield megajoules restored per second while a cell runs.
 
 > `readonly` `optional` **shieldBankSpinUp?**: `number`
 
-Defined in: [src/ships/modules.ts:630](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L630)
+Defined in: [src/ships/modules.ts:631](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L631)
 
 Shield cell bank: seconds between firing a cell and the shields starting to rise.
 
@@ -1415,7 +1416,7 @@ Shield cell bank: seconds between firing a cell and the shields starting to rise
 
 > `readonly` `optional` **shieldBoost?**: `number`
 
-Defined in: [src/ships/modules.ts:619](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L619)
+Defined in: [src/ships/modules.ts:620](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L620)
 
 Shield booster: shield strength bonus, as a fraction (`0.04` = +4%).
 
@@ -1429,7 +1430,7 @@ Shield booster: shield strength bonus, as a fraction (`0.04` = +4%).
 
 > `readonly` `optional` **shieldBrokenRegenRate?**: `number`
 
-Defined in: [src/ships/modules.ts:617](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L617)
+Defined in: [src/ships/modules.ts:618](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L618)
 
 Shield generator: broken (down) regeneration rate, MJ per second.
 
@@ -1443,7 +1444,7 @@ Shield generator: broken (down) regeneration rate, MJ per second.
 
 > `readonly` `optional` **shieldRegenRate?**: `number`
 
-Defined in: [src/ships/modules.ts:615](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L615)
+Defined in: [src/ships/modules.ts:616](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L616)
 
 Shield generator: regeneration rate, MJ per second.
 
@@ -1457,7 +1458,7 @@ Shield generator: regeneration rate, MJ per second.
 
 > `readonly` `optional` **ship?**: `string`
 
-Defined in: [src/ships/modules.ts:360](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L360)
+Defined in: [src/ships/modules.ts:360](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L360)
 
 The hull an armour variant belongs to, e.g. `"Anaconda"`. Present only on the
 `core`-category armour modules, which are the one ship-specific module;
@@ -1473,7 +1474,7 @@ absent on every generic module.
 
 > `readonly` `optional` **shotSpeed?**: `number`
 
-Defined in: [src/ships/modules.ts:841](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L841)
+Defined in: [src/ships/modules.ts:842](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L842)
 
 Projectile speed, in metres per second.
 
@@ -1495,7 +1496,7 @@ is none, so Long Range and Focused simply leave their shot speed alone; see
 
 > `readonly` `optional` **slot?**: [`ModuleSlot`](../wiki/ships.TypeAlias.ModuleSlot)
 
-Defined in: [src/ships/modules.ts:320](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L320)
+Defined in: [src/ships/modules.ts:320](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L320)
 
 The one fixed mount this module fills, when it fills one: `'armour'` or one of
 the seven [CoreSlotType](../wiki/ships.TypeAlias.CoreSlotType) core functions.
@@ -1538,7 +1539,7 @@ getModuleBySymbol('Int_CargoRack_Size4_Class1')?.slot;  // -> undefined
 
 > `readonly` `optional` **supercruiseOvercharge?**: `boolean`
 
-Defined in: [src/ships/modules.ts:585](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L585)
+Defined in: [src/ships/modules.ts:586](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L586)
 
 Frame shift drive: `true` on a Supercruise Overcharge drive, the line the
 outfitting screen labels SCO.
@@ -1546,7 +1547,7 @@ outfitting screen labels SCO.
 #### Remarks
 
 A sparse capability flag on the 36 Overcharge drives and absent everywhere else,
-including on the 36 ordinary drives of the same sizes and ratings. Read it rather
+including on the 31 ordinary drives of the same sizes and ratings. Read it rather
 than matching `Int_Hyperdrive_Overcharge` on the symbol: the capability is the
 record's to state, and a pre-engineered or fitted article carries the flag
 through while its symbol is not always the one you looked up.
@@ -1576,7 +1577,7 @@ getModuleBySymbol('Int_Hyperdrive_Size5_Class5')?.supercruiseOvercharge; // -> u
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/ships/modules.ts:256](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L256)
+Defined in: [src/ships/modules.ts:256](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L256)
 
 Internal identifier, e.g. `"Hpt_PulseLaser_Fixed_Small"`. Unique — the module's key.
 
@@ -1590,7 +1591,7 @@ Internal identifier, e.g. `"Hpt_PulseLaser_Fixed_Small"`. Unique — the module'
 
 > `readonly` `optional` **systemsCapacity?**: `number`
 
-Defined in: [src/ships/modules.ts:603](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L603)
+Defined in: [src/ships/modules.ts:604](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L604)
 
 Power distributor: SYS capacitor capacity.
 
@@ -1604,7 +1605,7 @@ Power distributor: SYS capacitor capacity.
 
 > `readonly` `optional` **systemsRecharge?**: `number`
 
-Defined in: [src/ships/modules.ts:605](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L605)
+Defined in: [src/ships/modules.ts:606](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L606)
 
 Power distributor: maximum SYS recharge at four pips, in megajoules per second.
 
@@ -1618,7 +1619,7 @@ Power distributor: maximum SYS recharge at four pips, in megajoules per second.
 
 > `readonly` `optional` **thermalLoad?**: `number`
 
-Defined in: [src/ships/modules.ts:816](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L816)
+Defined in: [src/ships/modules.ts:817](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L817)
 
 Heat generated — per shot, or per second on a continuous-fire weapon.
 
@@ -1632,7 +1633,7 @@ Heat generated — per shot, or per second on a continuous-fire weapon.
 
 > `readonly` `optional` **thermalResistance?**: `number`
 
-Defined in: [src/ships/modules.ts:643](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L643)
+Defined in: [src/ships/modules.ts:644](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L644)
 
 Thermal resistance, as a fraction (negative is a weakness).
 
@@ -1646,7 +1647,7 @@ Thermal resistance, as a fraction (negative is a weakness).
 
 > `readonly` `optional` **weaponsCapacity?**: `number`
 
-Defined in: [src/ships/modules.ts:595](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L595)
+Defined in: [src/ships/modules.ts:596](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L596)
 
 Power distributor: WEP capacitor capacity.
 
@@ -1660,7 +1661,7 @@ Power distributor: WEP capacitor capacity.
 
 > `readonly` `optional` **weaponsRecharge?**: `number`
 
-Defined in: [src/ships/modules.ts:597](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ed4ad9cf47e49e1393ceb934579e04c2e43fa702/typescript/src/ships/modules.ts#L597)
+Defined in: [src/ships/modules.ts:598](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L598)
 
 Power distributor: maximum WEP recharge at four pips, in megajoules per second.
 
