@@ -2,7 +2,7 @@
 
 # Interface: FittedWeaponMetrics
 
-Defined in: [src/ships/build-metrics.ts:313](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L313)
+Defined in: [src/ships/build-metrics.ts:313](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L313)
 
 One fitted weapon and what it does, as [BuildMetrics.weaponMetrics](../wiki/ships.Class.BuildMetrics#weaponmetrics) reports it.
 
@@ -12,7 +12,7 @@ One fitted weapon and what it does, as [BuildMetrics.weaponMetrics](../wiki/ship
 
 > `readonly` **ammunition**: [`AmmunitionCapacity`](../wiki/ships.Interface.AmmunitionCapacity) \| `null`
 
-Defined in: [src/ships/build-metrics.ts:329](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L329)
+Defined in: [src/ships/build-metrics.ts:329](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L329)
 
 How many rounds it holds when fully rearmed, post-engineering — `null` for a laser,
 which carries none. A capacity, not a rearm state: see
@@ -24,7 +24,7 @@ which carries none. A capacity, not a rearm state: see
 
 > `readonly` `optional` **armourPiercing?**: `number`
 
-Defined in: [src/ships/build-metrics.ts:341](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L341)
+Defined in: [src/ships/build-metrics.ts:341](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L341)
 
 Armour-piercing rating, absent when unavailable.
 
@@ -34,7 +34,7 @@ Armour-piercing rating, absent when unavailable.
 
 > `readonly` **enabled**: `boolean`
 
-Defined in: [src/ships/build-metrics.ts:321](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L321)
+Defined in: [src/ships/build-metrics.ts:321](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L321)
 
 Whether the weapon is switched on — a disabled weapon is excluded from the totals.
 
@@ -44,7 +44,7 @@ Whether the weapon is switched on — a disabled weapon is excluded from the tot
 
 > `readonly` `optional` **falloffRange?**: `number`
 
-Defined in: [src/ships/build-metrics.ts:333](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L333)
+Defined in: [src/ships/build-metrics.ts:333](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L333)
 
 Damage-falloff start in metres, absent when the fitted weapon does not state one.
 
@@ -54,7 +54,7 @@ Damage-falloff start in metres, absent when the fitted weapon does not state one
 
 > `readonly` `optional` **maximumRange?**: `number`
 
-Defined in: [src/ships/build-metrics.ts:331](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L331)
+Defined in: [src/ships/build-metrics.ts:331](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L331)
 
 Maximum effective range in metres, absent when the fitted weapon does not state one.
 
@@ -64,7 +64,7 @@ Maximum effective range in metres, absent when the fitted weapon does not state 
 
 > `readonly` **metrics**: [`WeaponMetrics`](../wiki/ships.Interface.WeaponMetrics)
 
-Defined in: [src/ships/build-metrics.ts:323](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L323)
+Defined in: [src/ships/build-metrics.ts:323](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L323)
 
 What this weapon does per second, post-engineering.
 
@@ -74,7 +74,7 @@ What this weapon does per second, post-engineering.
 
 > `readonly` **name**: `string`
 
-Defined in: [src/ships/build-metrics.ts:319](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L319)
+Defined in: [src/ships/build-metrics.ts:319](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L319)
 
 The weapon's display name, e.g. `"Multi-Cannon"`.
 
@@ -84,7 +84,7 @@ The weapon's display name, e.g. `"Multi-Cannon"`.
 
 > `readonly` `optional` **projectileRange?**: [`ProjectileRangeBoundaries`](../wiki/ships.Interface.ProjectileRangeBoundaries)
 
-Defined in: [src/ships/build-metrics.ts:339](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L339)
+Defined in: [src/ships/build-metrics.ts:339](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L339)
 
 Exact projectile boundary metadata, absent when unavailable. These are not
 effective distances and remain separate from [maximumRange](#maximumrange) and
@@ -96,7 +96,7 @@ effective distances and remain separate from [maximumRange](#maximumrange) and
 
 > `readonly` **slot**: `string`
 
-Defined in: [src/ships/build-metrics.ts:315](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L315)
+Defined in: [src/ships/build-metrics.ts:315](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L315)
 
 The hardpoint's slot key, e.g. `"LargeHardpoint1"`.
 
@@ -106,6 +106,6 @@ The hardpoint's slot key, e.g. `"LargeHardpoint1"`.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/ships/build-metrics.ts:317](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L317)
+Defined in: [src/ships/build-metrics.ts:317](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L317)
 
 The weapon's internal symbol.

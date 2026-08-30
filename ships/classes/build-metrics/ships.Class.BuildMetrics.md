@@ -2,7 +2,7 @@
 
 # Class: BuildMetrics
 
-Defined in: [src/ships/build-metrics.ts:406](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L406)
+Defined in: [src/ships/build-metrics.ts:406](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L406)
 
 Every figure a fitted build can be asked for.
 
@@ -30,7 +30,7 @@ computes from build state — so there are no properties to confuse with them.
 
 > **armourMetrics**(): [`ArmourMetrics`](../wiki/ships.Interface.ArmourMetrics)
 
-Defined in: [src/ships/build-metrics.ts:1044](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L1044)
+Defined in: [src/ships/build-metrics.ts:1044](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L1044)
 
 The build's armour: hull hit points, the bulkhead and reinforcement each
 contribute, and the effective resistances.
@@ -60,7 +60,7 @@ hull.effectiveHitPoints.thermal; // -> thermal damage the hull can soak
 
 > **buildCost**(): [`BuildCost`](../wiki/ships.Interface.BuildCost)
 
-Defined in: [src/ships/build-metrics.ts:769](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L769)
+Defined in: [src/ships/build-metrics.ts:769](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L769)
 
 Price the whole build from the catalogues: shop credits, Merc Coin and the
 engineering materials its modifications consume.
@@ -119,7 +119,7 @@ BuildMetrics.of(build).buildCost().mercCoins; // -> 950
 
 > **buildMass**(`options?`): [`BuildMass`](../wiki/ships.Interface.BuildMass)
 
-Defined in: [src/ships/build-metrics.ts:710](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L710)
+Defined in: [src/ships/build-metrics.ts:710](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L710)
 
 Weigh the whole build: the hull, the fitted modules, and the load on top of them.
 
@@ -176,7 +176,7 @@ BuildMetrics.of(build).buildMass({ cargo: build.cargoCapacity }).total; // -> 12
 
 > **cellBanks**(): [`CellBankSummary`](../wiki/ships.Interface.CellBankSummary)
 
-Defined in: [src/ships/build-metrics.ts:1017](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L1017)
+Defined in: [src/ships/build-metrics.ts:1017](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L1017)
 
 Every fitted shield cell bank and the usable rearmed reinforcement pool.
 
@@ -206,7 +206,7 @@ metrics.cellBanks().totalRestorable; // -> MJ across every powered fitted cell
 
 > **distributorMetricsResult**(`options?`): [`CalculationResult`](../wiki/ships.TypeAlias.CalculationResult)\<[`DistributorMetrics`](../wiki/ships.Interface.DistributorMetrics)\>
 
-Defined in: [src/ships/build-metrics.ts:1165](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L1165)
+Defined in: [src/ships/build-metrics.ts:1165](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L1165)
 
 The build's distributor with a diagnostic when it is unavailable.
 
@@ -249,7 +249,7 @@ result.issues[0]?.reason; // -> 'disabled'
 
 > **frameShiftDrive**(): [`FrameShiftDriveParams`](../wiki/ships.Interface.FrameShiftDriveParams)
 
-Defined in: [src/ships/build-metrics.ts:457](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L457)
+Defined in: [src/ships/build-metrics.ts:457](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L457)
 
 The resolved frame-shift-drive constants for this build — post-engineering,
 with any Guardian FSD Booster folded into `jumpBoost`.
@@ -271,7 +271,7 @@ record is missing any of its required jump constants.
 
 > **frameShiftDriveMassFactor**(`options?`): `number`
 
-Defined in: [src/ships/build-metrics.ts:522](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L522)
+Defined in: [src/ships/build-metrics.ts:522](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L522)
 
 The fitted frame shift drive's dimensionless mass factor at a chosen load.
 
@@ -322,7 +322,7 @@ metrics.frameShiftDriveMassFactor({ fuel: 8, cargo: 32 }); // dimensionless
 
 > **fuelPerJump**(`distance`, `options?`): `number`
 
-Defined in: [src/ships/build-metrics.ts:583](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L583)
+Defined in: [src/ships/build-metrics.ts:583](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L583)
 
 The fuel a single jump of a given distance costs, in tonnes.
 
@@ -361,7 +361,7 @@ If fuel or cargo is not finite and non-negative.
 
 > **heatMetricsResult**(): [`CalculationResult`](../wiki/ships.TypeAlias.CalculationResult)\<[`HeatMetrics`](../wiki/ships.Interface.HeatMetrics)\>
 
-Defined in: [src/ships/build-metrics.ts:872](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L872)
+Defined in: [src/ships/build-metrics.ts:872](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L872)
 
 The build's heat with a diagnostic when its power plant is unavailable.
 
@@ -390,7 +390,7 @@ else result.issues[0].reason; // unavailable-state discriminator
 
 > **jumpRange**(`options?`): `number`
 
-Defined in: [src/ships/build-metrics.ts:554](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L554)
+Defined in: [src/ships/build-metrics.ts:554](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L554)
 
 The range of a single jump for a chosen fuel and cargo load, in light-years.
 
@@ -423,7 +423,7 @@ If fuel or cargo is not finite and non-negative.
 
 > **jumpRangeSummary**(): [`JumpRangeSummary`](../wiki/ships.Interface.JumpRangeSummary)
 
-Defined in: [src/ships/build-metrics.ts:663](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L663)
+Defined in: [src/ships/build-metrics.ts:663](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L663)
 
 Every jump figure at once — best, unladen, laden, and each load's total.
 
@@ -459,7 +459,7 @@ jumps.totalMax.jumps; // the best jump expressed as a total
 
 > **ladenJumpRange**(): `number`
 
-Defined in: [src/ships/build-metrics.ts:569](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L569)
+Defined in: [src/ships/build-metrics.ts:569](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L569)
 
 Single-jump range on a full tank with a full cargo hold, in light-years.
 
@@ -479,7 +479,7 @@ If the build has no usable frame shift drive.
 
 > **loadout**(): [`ShipLoadout`](../wiki/ships.Class.ShipLoadout)
 
-Defined in: [src/ships/build-metrics.ts:445](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L445)
+Defined in: [src/ships/build-metrics.ts:445](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L445)
 
 The build this view reads.
 
@@ -497,7 +497,7 @@ it.
 
 > **maxJumpRange**(): `number`
 
-Defined in: [src/ships/build-metrics.ts:540](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L540)
+Defined in: [src/ships/build-metrics.ts:540](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L540)
 
 Best single-jump range, in light-years — no cargo, and exactly one jump's fuel
 aboard (the lightest the ship jumps). This is the figure the game and EDSY label
@@ -520,7 +520,7 @@ If the build has no usable frame shift drive.
 
 > **mobilityCapacitorMetricsResult**(`options?`): [`CalculationResult`](../wiki/ships.TypeAlias.CalculationResult)\<[`MobilityCapacitorMetrics`](../wiki/ships.Interface.MobilityCapacitorMetrics)\>
 
-Defined in: [src/ships/build-metrics.ts:924](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L924)
+Defined in: [src/ships/build-metrics.ts:924](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L924)
 
 The build's ENG capacitor with a diagnostic when its thrusters or retracted power
 supply is unavailable.
@@ -563,7 +563,7 @@ result.issues[0]?.reason; // -> 'disabled'
 
 > **mobilityMetricsResult**(`options?`): [`CalculationResult`](../wiki/ships.TypeAlias.CalculationResult)\<[`MobilityMetrics`](../wiki/ships.Interface.MobilityMetrics)\>
 
-Defined in: [src/ships/build-metrics.ts:900](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L900)
+Defined in: [src/ships/build-metrics.ts:900](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L900)
 
 The build's mobility with a diagnostic when its thrusters or retracted power
 supply is unavailable.
@@ -604,7 +604,7 @@ else result.issues[0].reason; // unavailable-state discriminator
 
 > **powerBudget**(): [`PowerBudget`](../wiki/ships.Interface.PowerBudget)
 
-Defined in: [src/ships/build-metrics.ts:846](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L846)
+Defined in: [src/ships/build-metrics.ts:846](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L846)
 
 The build's power budget: what the plant makes, what the modules draw with
 hardpoints retracted and deployed, and which priority groups stay lit.
@@ -644,7 +644,7 @@ power.bands[4]?.poweredDeployed; // -> is priority group 5 still lit?
 
 > **shieldCapacitorMetricsResult**(`options?`): [`CalculationResult`](../wiki/ships.TypeAlias.CalculationResult)\<[`ShieldCapacitorMetrics`](../wiki/ships.Interface.ShieldCapacitorMetrics)\>
 
-Defined in: [src/ships/build-metrics.ts:971](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L971)
+Defined in: [src/ships/build-metrics.ts:971](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L971)
 
 The build's SYS capacitor with a diagnostic when its generator, retracted power
 supply or distributor record is unavailable.
@@ -688,7 +688,7 @@ result.issues[0]?.reason; // -> 'missing'
 
 > **shieldMetricsResult**(): [`CalculationResult`](../wiki/ships.TypeAlias.CalculationResult)\<[`ShieldMetrics`](../wiki/ships.Interface.ShieldMetrics)\>
 
-Defined in: [src/ships/build-metrics.ts:946](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L946)
+Defined in: [src/ships/build-metrics.ts:946](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L946)
 
 The build's shields with a diagnostic when its hull, generator or retracted
 power supply is unavailable.
@@ -717,7 +717,7 @@ else result.issues[0].reason; // unavailable-state discriminator
 
 > **shieldRecoveryResult**(`options?`): [`CalculationResult`](../wiki/ships.TypeAlias.CalculationResult)\<[`ShieldRecovery`](../wiki/ships.Interface.ShieldRecovery)\>
 
-Defined in: [src/ships/build-metrics.ts:996](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L996)
+Defined in: [src/ships/build-metrics.ts:996](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L996)
 
 The build's shield recovery with a diagnostic when its hull, generator or
 retracted power supply is unavailable.
@@ -759,7 +759,7 @@ else result.issues[0].reason; // unavailable-state discriminator
 
 > **standardLoadResult**(`load`): [`CalculationResult`](../wiki/ships.TypeAlias.CalculationResult)\<[`StandardLoadInputs`](../wiki/ships.Interface.StandardLoadInputs)\>
 
-Defined in: [src/ships/build-metrics.ts:639](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L639)
+Defined in: [src/ships/build-metrics.ts:639](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L639)
 
 Resolve one of the package's standard load conditions for jump and mobility views.
 
@@ -801,7 +801,7 @@ if (load.complete) metrics.mobilityCapacitorMetricsResult({ ...load.value, engin
 
 > **thrusters**(): [`ThrusterParams`](../wiki/ships.Interface.ThrusterParams) \| `null`
 
-Defined in: [src/ships/build-metrics.ts:495](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L495)
+Defined in: [src/ships/build-metrics.ts:495](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L495)
 
 The fitted thrusters' post-engineering mass curve, or `null` when the build has
 none — the thruster counterpart of [frameShiftDrive](#frameshiftdrive).
@@ -844,7 +844,7 @@ metrics.thrusters()?.maxMass; // -> 2160, past which the ship does not move at a
 
 > **totalRange**(`options?`): [`TotalRangeDetails`](../wiki/ships.Interface.TotalRangeDetails)
 
-Defined in: [src/ships/build-metrics.ts:611](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L611)
+Defined in: [src/ships/build-metrics.ts:611](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L611)
 
 Total range and jump count for a chosen fuel and cargo load.
 
@@ -888,7 +888,7 @@ metrics.totalRange({ fuel: 8, cargo: 32 }).range; // range for that partial load
 
 > **weaponMetrics**(): [`BuildWeaponMetrics`](../wiki/ships.Interface.BuildWeaponMetrics)
 
-Defined in: [src/ships/build-metrics.ts:1075](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L1075)
+Defined in: [src/ships/build-metrics.ts:1075](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L1075)
 
 The build's firepower: DPS, sustained DPS, weapons-capacitor draw, heat and power
 draw for every fitted weapon, plus the totals.
@@ -926,7 +926,7 @@ guns.weapons[0]?.ammunition?.total; // -> rounds aboard when fully rearmed
 
 > **weaponsCapacitorMetrics**(`options?`): [`WeaponsCapacitorMetrics`](../wiki/ships.Interface.WeaponsCapacitorMetrics)
 
-Defined in: [src/ships/build-metrics.ts:1129](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L1129)
+Defined in: [src/ships/build-metrics.ts:1129](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L1129)
 
 WEP-capacitor recharge and endurance while every powered weapon fires.
 
@@ -967,7 +967,7 @@ metrics.weaponsCapacitorMetrics({ weaponsPips: 2 }).timeToDrain; // seconds
 
 > `static` **of**(`build`): `BuildMetrics`
 
-Defined in: [src/ships/build-metrics.ts:434](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/build-metrics.ts#L434)
+Defined in: [src/ships/build-metrics.ts:434](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/build-metrics.ts#L434)
 
 Attach a metrics view to a build.
 

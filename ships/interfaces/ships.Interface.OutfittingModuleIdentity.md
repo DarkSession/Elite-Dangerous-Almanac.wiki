@@ -2,7 +2,7 @@
 
 # Interface: OutfittingModuleIdentity
 
-Defined in: [src/ships/modules.ts:254](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L254)
+Defined in: [src/ships/modules.ts:254](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L254)
 
 Identity, classification, fit constraints, and price for one outfitting module.
 
@@ -39,7 +39,7 @@ const identity: OutfittingModuleIdentity = {
 
 > `readonly` **category**: [`ModuleCategory`](../wiki/ships.TypeAlias.ModuleCategory)
 
-Defined in: [src/ships/modules.ts:268](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L268)
+Defined in: [src/ships/modules.ts:268](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L268)
 
 Which kind of slot the module fits.
 
@@ -58,7 +58,7 @@ the resulting string.
 
 > `readonly` **class**: `number`
 
-Defined in: [src/ships/modules.ts:342](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L342)
+Defined in: [src/ships/modules.ts:342](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L342)
 
 The module size, `0`–`8` — the number in the "5A" the outfitting screen shows.
 
@@ -74,7 +74,7 @@ the source registry.
 
 > `readonly` `optional` **cost?**: `number`
 
-Defined in: [src/ships/modules.ts:475](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L475)
+Defined in: [src/ships/modules.ts:475](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L475)
 
 Standard purchase price, in credits — the base list price before any station
 discount or markup, which is what an outfitting screen quotes at 0% discount.
@@ -94,7 +94,7 @@ as free — see [`data/ships/SOURCES.md`](https://github.com/DarkSession/Elite-D
 
 > `readonly` **engineeringGroup**: [`EngineeringGroupId`](../wiki/ships.TypeAlias.EngineeringGroupId) \| `null`
 
-Defined in: [src/ships/modules.ts:273](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L273)
+Defined in: [src/ships/modules.ts:273](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L273)
 
 Stable engineering-menu family, or `null` when the stock module has no ordinary
 engineering menu. See [EngineeringGroupId](../wiki/ships.TypeAlias.EngineeringGroupId).
@@ -105,7 +105,7 @@ engineering menu. See [EngineeringGroupId](../wiki/ships.TypeAlias.EngineeringGr
 
 > `readonly` `optional` **entitlement?**: `string`
 
-Defined in: [src/ships/modules.ts:365](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L365)
+Defined in: [src/ships/modules.ts:365](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L365)
 
 Frontier's DLC / purchase-grant entitlement token, e.g.
 `"ELITE_HORIZONS_V_PLANETARY_LANDINGS"`. Present only on gated modules.
@@ -116,7 +116,7 @@ Frontier's DLC / purchase-grant entitlement token, e.g.
 
 > `readonly` `optional` **exclusionGroup?**: [`ModuleExclusionGroup`](../wiki/ships.TypeAlias.ModuleExclusionGroup)
 
-Defined in: [src/ships/modules.ts:447](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L447)
+Defined in: [src/ships/modules.ts:447](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L447)
 
 One-per-ship family, absent when the module has no exclusive fitting rule.
 Two fitted modules sharing this id are structurally invalid.
@@ -127,7 +127,7 @@ Two fitted modules sharing this id are structurally invalid.
 
 > `readonly` **familyId**: [`OutfittingFamilyId`](../wiki/ships.TypeAlias.OutfittingFamilyId)
 
-Defined in: [src/ships/modules.ts:289](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L289)
+Defined in: [src/ships/modules.ts:289](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L289)
 
 Stable outfitting family used to group an outfitting list, such as
 `'cargoRacks'`, `'shieldGenerators'` or `'beamLasers'`. See
@@ -150,7 +150,7 @@ variant stays with its base weapon's family.
 
 > `readonly` `optional` **grantOnly?**: `true`
 
-Defined in: [src/ships/modules.ts:385](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L385)
+Defined in: [src/ships/modules.ts:385](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L385)
 
 `true` on an article that arrives granted — with a hull or with a bundle — and
 that no outfitting screen sells. Absent on every module a station offers.
@@ -177,7 +177,7 @@ also on articles that are sold and simply unpriced by every registry.
 
 > `readonly` `optional` **guidance?**: [`ModuleGuidance`](../wiki/ships.TypeAlias.ModuleGuidance)
 
-Defined in: [src/ships/modules.ts:354](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L354)
+Defined in: [src/ships/modules.ts:354](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L354)
 
 A missile/torpedo hardpoint's guidance. Present only on the launchers that
 have one; absent on everything else.
@@ -188,7 +188,7 @@ have one; absent on everything else.
 
 > `readonly` `optional` **limitGroup?**: `"experimentalWeapon"`
 
-Defined in: [src/ships/modules.ts:453](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L453)
+Defined in: [src/ships/modules.ts:453](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L453)
 
 Per-ship count limit this fitted module consumes, absent when it consumes none.
 Read the base allowance and current usage with `calculateModuleLimits` from
@@ -200,7 +200,7 @@ Read the base allowance and current usage with `calculateModuleLimits` from
 
 > `readonly` `optional` **limitIncrease?**: [`ModuleLimitIncrease`](../wiki/ships.Interface.ModuleLimitIncrease)
 
-Defined in: [src/ships/modules.ts:462](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L462)
+Defined in: [src/ships/modules.ts:462](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L462)
 
 Increase this fitted module grants to a per-ship count allowance.
 
@@ -216,7 +216,7 @@ state does not change structural fitting validity.
 
 > `readonly` `optional` **mount?**: [`ModuleMount`](../wiki/ships.TypeAlias.ModuleMount)
 
-Defined in: [src/ships/modules.ts:349](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L349)
+Defined in: [src/ships/modules.ts:349](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L349)
 
 How the weapon is aimed. Present only on hardpoint weapons that have a mount
 variant; absent on every other module.
@@ -227,7 +227,7 @@ variant; absent on every other module.
 
 > `readonly` **name**: `string`
 
-Defined in: [src/ships/modules.ts:333](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L333)
+Defined in: [src/ships/modules.ts:333](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L333)
 
 Stable, descriptive English name, e.g. `"Pulse Laser"`.
 
@@ -247,7 +247,7 @@ as the key; [getModulesByName](../wiki/ships.Function.getModulesByName) returns 
 
 > `readonly` **rating**: [`ModuleRating`](../wiki/ships.TypeAlias.ModuleRating)
 
-Defined in: [src/ships/modules.ts:344](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L344)
+Defined in: [src/ships/modules.ts:344](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L344)
 
 The grade letter, `A`–`I` — the letter in the "5A" the screen shows.
 
@@ -257,7 +257,7 @@ The grade letter, `A`–`I` — the letter in the "5A" the screen shows.
 
 > `readonly` `optional` **restrictedToShips?**: readonly `string`[]
 
-Defined in: [src/ships/modules.ts:397](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L397)
+Defined in: [src/ships/modules.ts:397](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L397)
 
 The hull symbol(s) a module is restricted to, when it is ship-specific — e.g.
 `["Explorer_NX"]` for the Python Mk II's MkII Gravity Optimised thrusters.
@@ -275,7 +275,7 @@ match [Ship.symbol](../wiki/ships.Interface.Ship#symbol).
 
 > `readonly` `optional` **restrictedToSlot?**: [`SlotRestriction`](../wiki/ships.TypeAlias.SlotRestriction)
 
-Defined in: [src/ships/modules.ts:442](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L442)
+Defined in: [src/ships/modules.ts:442](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L442)
 
 The slot restriction a module **requires** — it fits only mounts carrying this
 [SlotRestriction](../wiki/ships.TypeAlias.SlotRestriction), and no unrestricted mount at all.
@@ -329,7 +329,7 @@ try {
 
 > `readonly` `optional` **ship?**: `string`
 
-Defined in: [src/ships/modules.ts:360](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L360)
+Defined in: [src/ships/modules.ts:360](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L360)
 
 The hull an armour variant belongs to, e.g. `"Anaconda"`. Present only on the
 `core`-category armour modules, which are the one ship-specific module;
@@ -341,7 +341,7 @@ absent on every generic module.
 
 > `readonly` `optional` **slot?**: [`ModuleSlot`](../wiki/ships.TypeAlias.ModuleSlot)
 
-Defined in: [src/ships/modules.ts:320](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L320)
+Defined in: [src/ships/modules.ts:320](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L320)
 
 The one fixed mount this module fills, when it fills one: `'armour'` or one of
 the seven [CoreSlotType](../wiki/ships.TypeAlias.CoreSlotType) core functions.
@@ -380,6 +380,6 @@ getModuleBySymbol('Int_CargoRack_Size4_Class1')?.slot;  // -> undefined
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/ships/modules.ts:256](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/modules.ts#L256)
+Defined in: [src/ships/modules.ts:256](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/modules.ts#L256)
 
 Internal identifier, e.g. `"Hpt_PulseLaser_Fixed_Small"`. Unique — the module's key.

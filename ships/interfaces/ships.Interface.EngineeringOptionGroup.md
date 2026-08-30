@@ -2,7 +2,7 @@
 
 # Interface: EngineeringOptionGroup
 
-Defined in: [src/ships/engineering-options.ts:146](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/engineering-options.ts#L146)
+Defined in: [src/ships/engineering-options.ts:146](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/engineering-options.ts#L146)
 
 What one group of modules can be engineered with.
 
@@ -19,7 +19,7 @@ group by naming that family — `getOutfittingFamilyName(module.familyId, locale
 
 > `readonly` **blueprints**: readonly `string`[]
 
-Defined in: [src/ships/engineering-options.ts:148](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/engineering-options.ts#L148)
+Defined in: [src/ships/engineering-options.ts:148](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/engineering-options.ts#L148)
 
 Blueprint ids the group accepts. Join to `BLUEPRINTS`.
 
@@ -29,6 +29,6 @@ Blueprint ids the group accepts. Join to `BLUEPRINTS`.
 
 > `readonly` **experimentals**: readonly `string`[]
 
-Defined in: [src/ships/engineering-options.ts:150](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/engineering-options.ts#L150)
+Defined in: [src/ships/engineering-options.ts:150](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/engineering-options.ts#L150)
 
 Experimental-effect ids the group accepts. Join to `EXPERIMENTAL_EFFECTS`.

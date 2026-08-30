@@ -4,7 +4,7 @@
 
 > **ringSurfaceDensity**(`ring`): `number` \| `null`
 
-Defined in: [src/astro/body-rings.ts:143](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/astro/body-rings.ts#L143)
+Defined in: [src/astro/body-rings.ts:143](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/astro/body-rings.ts#L143)
 
 How thinly a ring's mass is spread over the annulus it occupies, in **megatonnes per
 square kilometre**.

@@ -2,7 +2,7 @@
 
 # Interface: WeaponTotals
 
-Defined in: [src/ships/weapons.ts:214](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/weapons.ts#L214)
+Defined in: [src/ships/weapons.ts:214](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/weapons.ts#L214)
 
 The additive firepower totals across several weapons.
 
@@ -23,7 +23,7 @@ by assigning into one.
 
 > `readonly` **damageByType**: [`DamageSplit`](../wiki/ships.Interface.DamageSplit)
 
-Defined in: [src/ships/weapons.ts:235](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/weapons.ts#L235)
+Defined in: [src/ships/weapons.ts:235](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/weapons.ts#L235)
 
 [damagePerSecond](../wiki/ships.Function.damagePerSecond) split by damage type.
 
@@ -33,7 +33,7 @@ Defined in: [src/ships/weapons.ts:235](https://github.com/DarkSession/Elite-Dang
 
 > `readonly` **damagePerSecond**: `number`
 
-Defined in: [src/ships/weapons.ts:216](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/weapons.ts#L216)
+Defined in: [src/ships/weapons.ts:216](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/weapons.ts#L216)
 
 Damage per second while firing, summed across the weapons.
 
@@ -43,7 +43,7 @@ Damage per second while firing, summed across the weapons.
 
 > `readonly` **energyPerSecond**: `number`
 
-Defined in: [src/ships/weapons.ts:220](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/weapons.ts#L220)
+Defined in: [src/ships/weapons.ts:220](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/weapons.ts#L220)
 
 Weapons-capacitor draw per second, in MW, summed across the weapons.
 
@@ -53,7 +53,7 @@ Weapons-capacitor draw per second, in MW, summed across the weapons.
 
 > `readonly` **heatPerSecond**: `number`
 
-Defined in: [src/ships/weapons.ts:224](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/weapons.ts#L224)
+Defined in: [src/ships/weapons.ts:224](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/weapons.ts#L224)
 
 Heat generated per second while firing, summed across the weapons.
 
@@ -63,7 +63,7 @@ Heat generated per second while firing, summed across the weapons.
 
 > `readonly` **powerDraw**: `number`
 
-Defined in: [src/ships/weapons.ts:233](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/weapons.ts#L233)
+Defined in: [src/ships/weapons.ts:233](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/weapons.ts#L233)
 
 Deployed power draw, in MW, summed across the weapons.
 
@@ -73,7 +73,7 @@ Deployed power draw, in MW, summed across the weapons.
 
 > `readonly` **sustainedDamageByType**: [`DamageSplit`](../wiki/ships.Interface.DamageSplit)
 
-Defined in: [src/ships/weapons.ts:237](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/weapons.ts#L237)
+Defined in: [src/ships/weapons.ts:237](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/weapons.ts#L237)
 
 [sustainedDamagePerSecond](../wiki/ships.Function.sustainedDamagePerSecond) split by damage type.
 
@@ -83,7 +83,7 @@ Defined in: [src/ships/weapons.ts:237](https://github.com/DarkSession/Elite-Dang
 
 > `readonly` **sustainedDamagePerSecond**: `number`
 
-Defined in: [src/ships/weapons.ts:218](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/weapons.ts#L218)
+Defined in: [src/ships/weapons.ts:218](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/weapons.ts#L218)
 
 Damage per second averaged over reloads, summed across the weapons.
 
@@ -93,7 +93,7 @@ Damage per second averaged over reloads, summed across the weapons.
 
 > `readonly` **sustainedEnergyPerSecond**: `number`
 
-Defined in: [src/ships/weapons.ts:222](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/weapons.ts#L222)
+Defined in: [src/ships/weapons.ts:222](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/weapons.ts#L222)
 
 Weapons-capacitor draw per second averaged over reloads, in MW.
 
@@ -103,7 +103,7 @@ Weapons-capacitor draw per second averaged over reloads, in MW.
 
 > `readonly` **sustainedHeatPerSecond**: `number`
 
-Defined in: [src/ships/weapons.ts:226](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/weapons.ts#L226)
+Defined in: [src/ships/weapons.ts:226](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/weapons.ts#L226)
 
 Heat generated per second averaged over reloads, summed across the weapons.
 
@@ -113,7 +113,7 @@ Heat generated per second averaged over reloads, summed across the weapons.
 
 > `readonly` **thermalLoad**: `number`
 
-Defined in: [src/ships/weapons.ts:231](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/weapons.ts#L231)
+Defined in: [src/ships/weapons.ts:231](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/weapons.ts#L231)
 
 Sum of the included modules' thermal-load stats: one discharge from each discrete
 weapon plus each continuous weapon's already-per-second figure.

@@ -2,7 +2,7 @@
 
 # Interface: MobilityMetrics
 
-Defined in: [src/ships/mobility.ts:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L82)
+Defined in: [src/ships/mobility.ts:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L82)
 
 Speed and rotation rates for one loaded ship.
 
@@ -18,7 +18,7 @@ by assigning into one.
 
 > `readonly` **boost**: `number`
 
-Defined in: [src/ships/mobility.ts:98](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L98)
+Defined in: [src/ships/mobility.ts:98](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L98)
 
 Boost speed at this mass, in metres per second. Boost ignores the ENG allocation.
 
@@ -28,7 +28,7 @@ Boost speed at this mass, in metres per second. Boost ignores the ENG allocation
 
 > `readonly` **loadedMass**: `number`
 
-Defined in: [src/ships/mobility.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L94)
+Defined in: [src/ships/mobility.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L94)
 
 The loaded mass these figures were calculated at, in tonnes — the
 [MobilityInput.mass](../wiki/ships.Interface.MobilityInput#mass) that went in.
@@ -47,7 +47,7 @@ move the ship at all — [massCurveMultiplier](#masscurvemultiplier) is `0` ther
 
 > `readonly` **massCurveMultiplier**: `number`
 
-Defined in: [src/ships/mobility.ts:106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L106)
+Defined in: [src/ships/mobility.ts:106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L106)
 
 The thruster mass curve's performance multiplier at this loaded mass.
 
@@ -57,7 +57,7 @@ The thruster mass curve's performance multiplier at this loaded mass.
 
 > `readonly` **pitch**: `number`
 
-Defined in: [src/ships/mobility.ts:100](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L100)
+Defined in: [src/ships/mobility.ts:100](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L100)
 
 Pitch rate at this mass and **four** ENG pips, in degrees per second.
 
@@ -67,7 +67,7 @@ Pitch rate at this mass and **four** ENG pips, in degrees per second.
 
 > `readonly` **roll**: `number`
 
-Defined in: [src/ships/mobility.ts:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L102)
+Defined in: [src/ships/mobility.ts:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L102)
 
 Roll rate at this mass and **four** ENG pips, in degrees per second.
 
@@ -77,7 +77,7 @@ Roll rate at this mass and **four** ENG pips, in degrees per second.
 
 > `readonly` **rotationMassCurveMultiplier**: `number`
 
-Defined in: [src/ships/mobility.ts:108](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L108)
+Defined in: [src/ships/mobility.ts:108](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L108)
 
 The rotation curve's multiplier; differs for enhanced-performance thrusters.
 
@@ -87,7 +87,7 @@ The rotation curve's multiplier; differs for enhanced-performance thrusters.
 
 > `readonly` **speed**: `number`
 
-Defined in: [src/ships/mobility.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L96)
+Defined in: [src/ships/mobility.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L96)
 
 Top speed at this mass and **four** ENG pips, in metres per second.
 
@@ -97,6 +97,6 @@ Top speed at this mass and **four** ENG pips, in metres per second.
 
 > `readonly` **yaw**: `number`
 
-Defined in: [src/ships/mobility.ts:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L104)
+Defined in: [src/ships/mobility.ts:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L104)
 
 Yaw rate at this mass and **four** ENG pips, in degrees per second.

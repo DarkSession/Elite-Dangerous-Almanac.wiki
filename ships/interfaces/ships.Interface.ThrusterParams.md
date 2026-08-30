@@ -2,7 +2,7 @@
 
 # Interface: ThrusterParams
 
-Defined in: [src/ships/mobility.ts:41](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L41)
+Defined in: [src/ships/mobility.ts:41](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L41)
 
 A fitted thruster's post-engineering mass curves.
 
@@ -16,7 +16,7 @@ A fitted thruster's post-engineering mass curves.
 
 > `readonly` **maxMass**: `number`
 
-Defined in: [src/ships/mobility.ts:31](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L31)
+Defined in: [src/ships/mobility.ts:31](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L31)
 
 Finite non-negative maximum loaded mass the thrusters can move, in tonnes.
 
@@ -30,7 +30,7 @@ Finite non-negative maximum loaded mass the thrusters can move, in tonnes.
 
 > `readonly` **maxMultiplier**: `number`
 
-Defined in: [src/ships/mobility.ts:37](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L37)
+Defined in: [src/ships/mobility.ts:37](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L37)
 
 Finite non-negative performance multiplier at [minMass](#minmass).
 
@@ -44,7 +44,7 @@ Finite non-negative performance multiplier at [minMass](#minmass).
 
 > `readonly` **minMass**: `number`
 
-Defined in: [src/ships/mobility.ts:27](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L27)
+Defined in: [src/ships/mobility.ts:27](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L27)
 
 Finite non-negative loaded mass at which performance reaches [maxMultiplier](#maxmultiplier), in tonnes.
 
@@ -58,7 +58,7 @@ Finite non-negative loaded mass at which performance reaches [maxMultiplier](#ma
 
 > `readonly` **minMultiplier**: `number`
 
-Defined in: [src/ships/mobility.ts:33](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L33)
+Defined in: [src/ships/mobility.ts:33](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L33)
 
 Finite non-negative performance multiplier at [maxMass](#maxmass).
 
@@ -72,7 +72,7 @@ Finite non-negative performance multiplier at [maxMass](#maxmass).
 
 > `readonly` **optMass**: `number`
 
-Defined in: [src/ships/mobility.ts:29](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L29)
+Defined in: [src/ships/mobility.ts:29](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L29)
 
 Finite non-negative loaded mass at which performance is exactly [optMultiplier](#optmultiplier), in tonnes.
 
@@ -86,7 +86,7 @@ Finite non-negative loaded mass at which performance is exactly [optMultiplier](
 
 > `readonly` **optMultiplier**: `number`
 
-Defined in: [src/ships/mobility.ts:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L35)
+Defined in: [src/ships/mobility.ts:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L35)
 
 Finite non-negative performance multiplier at [optMass](#optmass).
 
@@ -100,7 +100,7 @@ Finite non-negative performance multiplier at [optMass](#optmass).
 
 > `readonly` `optional` **rotationCurve?**: [`ThrusterCurveParams`](../wiki/ships.Interface.ThrusterCurveParams)
 
-Defined in: [src/ships/mobility.ts:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L45)
+Defined in: [src/ships/mobility.ts:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L45)
 
 Optional pitch/roll/yaw curve; enhanced-performance thrusters differ from speed.
 
@@ -110,6 +110,6 @@ Optional pitch/roll/yaw curve; enhanced-performance thrusters differ from speed.
 
 > `readonly` `optional` **speedCurve?**: [`ThrusterCurveParams`](../wiki/ships.Interface.ThrusterCurveParams)
 
-Defined in: [src/ships/mobility.ts:43](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/mobility.ts#L43)
+Defined in: [src/ships/mobility.ts:43](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/mobility.ts#L43)
 
 Optional speed/boost curve; enhanced-performance thrusters differ from handling.

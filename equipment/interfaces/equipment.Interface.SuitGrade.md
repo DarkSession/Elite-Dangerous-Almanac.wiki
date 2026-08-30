@@ -2,7 +2,7 @@
 
 # Interface: SuitGrade
 
-Defined in: [src/equipment/suits.ts:16](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/equipment/suits.ts#L16)
+Defined in: [src/equipment/suits.ts:16](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/equipment/suits.ts#L16)
 
 The stats of one suit at one equipment grade.
 
@@ -12,7 +12,7 @@ The stats of one suit at one equipment grade.
 
 > `readonly` **explosiveResistance**: `number`
 
-Defined in: [src/equipment/suits.ts:32](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/equipment/suits.ts#L32)
+Defined in: [src/equipment/suits.ts:32](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/equipment/suits.ts#L32)
 
 Explosive damage resistance as a fraction.
 
@@ -22,7 +22,7 @@ Explosive damage resistance as a fraction.
 
 > `readonly` **kineticResistance**: `number`
 
-Defined in: [src/equipment/suits.ts:26](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/equipment/suits.ts#L26)
+Defined in: [src/equipment/suits.ts:26](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/equipment/suits.ts#L26)
 
 Kinetic damage resistance as a fraction; negative values increase damage.
 
@@ -32,7 +32,7 @@ Kinetic damage resistance as a fraction; negative values increase damage.
 
 > `readonly` **modificationSlots**: `number`
 
-Defined in: [src/equipment/suits.ts:20](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/equipment/suits.ts#L20)
+Defined in: [src/equipment/suits.ts:20](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/equipment/suits.ts#L20)
 
 Permanent engineering-modification slots available, from `0` through `4`.
 
@@ -42,7 +42,7 @@ Permanent engineering-modification slots available, from `0` through `4`.
 
 > `readonly` **plasmaResistance**: `number`
 
-Defined in: [src/equipment/suits.ts:30](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/equipment/suits.ts#L30)
+Defined in: [src/equipment/suits.ts:30](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/equipment/suits.ts#L30)
 
 Plasma damage resistance as a fraction; negative values increase damage.
 
@@ -52,7 +52,7 @@ Plasma damage resistance as a fraction; negative values increase damage.
 
 > `readonly` **shieldRegeneration**: `number`
 
-Defined in: [src/equipment/suits.ts:24](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/equipment/suits.ts#L24)
+Defined in: [src/equipment/suits.ts:24](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/equipment/suits.ts#L24)
 
 Shield points regenerated per second.
 
@@ -62,7 +62,7 @@ Shield points regenerated per second.
 
 > `readonly` **shieldStrength**: `number`
 
-Defined in: [src/equipment/suits.ts:22](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/equipment/suits.ts#L22)
+Defined in: [src/equipment/suits.ts:22](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/equipment/suits.ts#L22)
 
 Base shield strength in shield points.
 
@@ -72,7 +72,7 @@ Base shield strength in shield points.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/equipment/suits.ts:18](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/equipment/suits.ts#L18)
+Defined in: [src/equipment/suits.ts:18](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/equipment/suits.ts#L18)
 
 Frontier item symbol for this exact suit and grade.
 
@@ -82,6 +82,6 @@ Frontier item symbol for this exact suit and grade.
 
 > `readonly` **thermalResistance**: `number`
 
-Defined in: [src/equipment/suits.ts:28](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/equipment/suits.ts#L28)
+Defined in: [src/equipment/suits.ts:28](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/equipment/suits.ts#L28)
 
 Thermal damage resistance as a fraction.

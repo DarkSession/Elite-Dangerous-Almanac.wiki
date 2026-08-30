@@ -2,7 +2,7 @@
 
 # Interface: OptionalSlotSpec
 
-Defined in: [src/ships/slots.ts:303](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/slots.ts#L303)
+Defined in: [src/ships/slots.ts:303](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/slots.ts#L303)
 
 One optional-internal mount in a hull's layout.
 
@@ -12,7 +12,7 @@ One optional-internal mount in a hull's layout.
 
 > `readonly` `optional` **name?**: `string`
 
-Defined in: [src/ships/slots.ts:322](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/slots.ts#L322)
+Defined in: [src/ships/slots.ts:322](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/slots.ts#L322)
 
 The mount's own journal slot key, when the numbering rules do not reproduce it
 — the Anaconda's `Slot14_Size1`, the Type-9 Heavy's `Slot00_Size8`, the
@@ -31,7 +31,7 @@ size-4 mount. That is Frontier's own text, kept verbatim.
 
 > `readonly` `optional` **restriction?**: [`OptionalRestriction`](../wiki/ships.TypeAlias.OptionalRestriction)
 
-Defined in: [src/ships/slots.ts:310](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/slots.ts#L310)
+Defined in: [src/ships/slots.ts:310](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/slots.ts#L310)
 
 A restriction, if this mount only takes one family of modules; see
 [OptionalRestriction](../wiki/ships.TypeAlias.OptionalRestriction).
@@ -42,6 +42,6 @@ A restriction, if this mount only takes one family of modules; see
 
 > `readonly` **size**: `number`
 
-Defined in: [src/ships/slots.ts:305](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/a23c4d4c7ad5888f73e07352036d2acb8948a75e/typescript/src/ships/slots.ts#L305)
+Defined in: [src/ships/slots.ts:305](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/slots.ts#L305)
 
 Slot size (class), 1–8.
