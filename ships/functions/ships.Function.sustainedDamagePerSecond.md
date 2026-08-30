@@ -4,7 +4,7 @@
 
 > **sustainedDamagePerSecond**(`weapon`): `number`
 
-Defined in: [src/ships/weapons.ts:398](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/weapons.ts#L398)
+Defined in: [src/ships/weapons.ts:398](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/weapons.ts#L398)
 
 Damage per second averaged over reloads — what a long engagement actually sees.
 

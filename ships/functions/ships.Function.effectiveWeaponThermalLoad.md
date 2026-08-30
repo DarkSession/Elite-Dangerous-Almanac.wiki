@@ -4,7 +4,7 @@
 
 > **effectiveWeaponThermalLoad**(`thermalLoad`, `distributorDraw`, `weaponsCapacity`, `capacitorLevel`): `number`
 
-Defined in: [src/ships/heat.ts:292](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/heat.ts#L292)
+Defined in: [src/ships/heat.ts:292](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/heat.ts#L292)
 
 A weapon's thermal load once the weapons capacitor's state is folded in.
 

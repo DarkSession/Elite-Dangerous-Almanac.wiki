@@ -4,7 +4,7 @@
 
 > `const` **COMPONENT\_MICRO\_RESOURCES**: readonly [`MicroResource`](../wiki/materials.Interface.MicroResource)[]
 
-Defined in: [src/materials/micro-resources-component.ts:32](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/materials/micro-resources-component.ts#L32)
+Defined in: [src/materials/micro-resources-component.ts:32](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/materials/micro-resources-component.ts#L32)
 
 All 33 component micro resources, in Frontier's registry order.
 

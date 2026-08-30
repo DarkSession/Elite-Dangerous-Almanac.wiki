@@ -351,11 +351,10 @@
 > </details>
 >
 > <details>
-> <summary>Functions (17)</summary>
+> <summary>Functions (14)</summary>
 >
 > *   [getBlueprintName](../wiki/i18n.Function.getBlueprintName)
 > *   [getCalculationIssueMessage](../wiki/i18n.Function.getCalculationIssueMessage)
-> *   [getEngineeringGroupName](../wiki/i18n.Function.getEngineeringGroupName)
 > *   [getExperimentalEffectDescription](../wiki/i18n.Function.getExperimentalEffectDescription)
 > *   [getExperimentalEffectName](../wiki/i18n.Function.getExperimentalEffectName)
 > *   [getLoadoutEditErrorMessage](../wiki/i18n.Function.getLoadoutEditErrorMessage)
@@ -366,8 +365,6 @@
 > *   [getModuleName](../wiki/i18n.Function.getModuleName)
 > *   [getOutfittingFamilyName](../wiki/i18n.Function.getOutfittingFamilyName)
 > *   [getPreEngineeredVariantName](../wiki/i18n.Function.getPreEngineeredVariantName)
-> *   [getShipManufacturer](../wiki/i18n.Function.getShipManufacturer)
-> *   [getShipName](../wiki/i18n.Function.getShipName)
 > *   [getSlefDiagnosticMessage](../wiki/i18n.Function.getSlefDiagnosticMessage)
 > *   [getSlotRestrictionLabel](../wiki/i18n.Function.getSlotRestrictionLabel)
 >

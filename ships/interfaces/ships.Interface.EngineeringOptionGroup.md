@@ -2,9 +2,16 @@
 
 # Interface: EngineeringOptionGroup
 
-Defined in: [src/ships/engineering-options.ts:138](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/engineering-options.ts#L138)
+Defined in: [src/ships/engineering-options.ts:146](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/engineering-options.ts#L146)
 
 What one group of modules can be engineered with.
+
+## Remarks
+
+A group carries no display name, because the game has no engineering-group label to
+carry: an engineering menu is headed by the module's own outfitting family. Name a
+group by naming that family — `getOutfittingFamilyName(module.familyId, locale)` in
+`i18n/module-families`.
 
 ## Properties
 
@@ -12,7 +19,7 @@ What one group of modules can be engineered with.
 
 > `readonly` **blueprints**: readonly `string`[]
 
-Defined in: [src/ships/engineering-options.ts:142](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/engineering-options.ts#L142)
+Defined in: [src/ships/engineering-options.ts:148](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/engineering-options.ts#L148)
 
 Blueprint ids the group accepts. Join to `BLUEPRINTS`.
 
@@ -22,16 +29,6 @@ Blueprint ids the group accepts. Join to `BLUEPRINTS`.
 
 > `readonly` **experimentals**: readonly `string`[]
 
-Defined in: [src/ships/engineering-options.ts:144](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/engineering-options.ts#L144)
+Defined in: [src/ships/engineering-options.ts:150](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/860c1f81e80ff26033100fb28d1cfaccfafd199a/typescript/src/ships/engineering-options.ts#L150)
 
 Experimental-effect ids the group accepts. Join to `EXPERIMENTAL_EFFECTS`.
-
-***
-
-### name
-
-> `readonly` **name**: `string`
-
-Defined in: [src/ships/engineering-options.ts:140](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f5c38728404d47f9ee9d0b99fb6c4ff29af0cb8/typescript/src/ships/engineering-options.ts#L140)
-
-Display name of the module group, e.g. `"Beam Lasers"`.
