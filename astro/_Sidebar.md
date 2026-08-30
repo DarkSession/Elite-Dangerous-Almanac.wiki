@@ -519,6 +519,7 @@
 > > - [hullValue](../wiki/ships.Class.ShipLoadout#hullvalue)
 > > - [importOutcomes](../wiki/ships.Class.ShipLoadout#importoutcomes)
 > > - [modulesValue](../wiki/ships.Class.ShipLoadout#modulesvalue)
+> > - [passengerCapacity](../wiki/ships.Class.ShipLoadout#passengercapacity)
 > > - [rebuy](../wiki/ships.Class.ShipLoadout#rebuy)
 > > - [shipIdent](../wiki/ships.Class.ShipLoadout#shipident)
 > > - [shipName](../wiki/ships.Class.ShipLoadout#shipname)
@@ -755,7 +756,7 @@
 > </details>
 >
 > <details>
-> <summary>Functions (85)</summary>
+> <summary>Functions (86)</summary>
 >
 > - [ammunitionCapacity](../wiki/ships.Function.ammunitionCapacity)
 > - [armourMetrics](../wiki/ships.Function.armourMetrics)
@@ -763,6 +764,7 @@
 > - [calculateCargoCapacity](../wiki/ships.Function.calculateCargoCapacity)
 > - [calculateFuelCapacity](../wiki/ships.Function.calculateFuelCapacity)
 > - [calculateModuleLimits](../wiki/ships.Function.calculateModuleLimits)
+> - [calculatePassengerCapacity](../wiki/ships.Function.calculatePassengerCapacity)
 > - [calculateUnladenMass](../wiki/ships.Function.calculateUnladenMass)
 > - [cellBankSummary](../wiki/ships.Function.cellBankSummary)
 > - [combinedRateOfFire](../wiki/ships.Function.combinedRateOfFire)

@@ -2,7 +2,7 @@
 
 # Interface: ApplyBlueprintOptions
 
-Defined in: [src/ships/ship-loadout.ts:270](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/ship-loadout.ts#L270)
+Defined in: [src/ships/ship-loadout.ts:271](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L271)
 
 Options for [ShipLoadout.applyBlueprint](../wiki/ships.Class.ShipLoadout#applyblueprint).
 
@@ -12,7 +12,7 @@ Options for [ShipLoadout.applyBlueprint](../wiki/ships.Class.ShipLoadout#applybl
 
 > `readonly` `optional` **experimentalEffectSymbol?**: `string`
 
-Defined in: [src/ships/ship-loadout.ts:280](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/ship-loadout.ts#L280)
+Defined in: [src/ships/ship-loadout.ts:281](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L281)
 
 The experimental (special) effect's Frontier symbol, if any.
 
@@ -22,7 +22,7 @@ The experimental (special) effect's Frontier symbol, if any.
 
 > `readonly` **grade**: `number`
 
-Defined in: [src/ships/ship-loadout.ts:272](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/ship-loadout.ts#L272)
+Defined in: [src/ships/ship-loadout.ts:273](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L273)
 
 The blueprint grade, `1`–`5`.
 
@@ -32,7 +32,7 @@ The blueprint grade, `1`–`5`.
 
 > `readonly` `optional` **quality?**: `number`
 
-Defined in: [src/ships/ship-loadout.ts:278](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/ship-loadout.ts#L278)
+Defined in: [src/ships/ship-loadout.ts:279](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L279)
 
 The engineering system's shared quality roll, `0`–`1`. Defaults to `1`
 (best roll). A legacy-engineered module's independently advanced attributes cannot be

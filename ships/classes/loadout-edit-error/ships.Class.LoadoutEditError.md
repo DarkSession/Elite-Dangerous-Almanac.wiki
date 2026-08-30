@@ -2,7 +2,7 @@
 
 # Class: LoadoutEditError
 
-Defined in: [src/ships/ship-loadout.ts:205](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/ship-loadout.ts#L205)
+Defined in: [src/ships/ship-loadout.ts:206](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L206)
 
 An editor request that the current hull or build constraints cannot accept.
 
@@ -41,7 +41,7 @@ try {
 
 > **new LoadoutEditError**(`message`, `code`, `params`, `constraint?`): `LoadoutEditError`
 
-Defined in: [src/ships/ship-loadout.ts:221](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/ship-loadout.ts#L221)
+Defined in: [src/ships/ship-loadout.ts:222](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L222)
 
 Construct a structured loadout-edit error.
 
@@ -97,7 +97,7 @@ Defined in: node\_modules/.pnpm/typescript@5.9.3/node\_modules/typescript/lib/li
 
 > `readonly` **code**: [`LoadoutEditErrorCode`](../wiki/ships.TypeAlias.LoadoutEditErrorCode)
 
-Defined in: [src/ships/ship-loadout.ts:207](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/ship-loadout.ts#L207)
+Defined in: [src/ships/ship-loadout.ts:208](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L208)
 
 Stable category for the refused edit.
 
@@ -107,7 +107,7 @@ Stable category for the refused edit.
 
 > `readonly` `optional` **constraint?**: [`ModuleFitConstraint`](../wiki/ships.TypeAlias.ModuleFitConstraint)
 
-Defined in: [src/ships/ship-loadout.ts:209](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/ship-loadout.ts#L209)
+Defined in: [src/ships/ship-loadout.ts:210](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L210)
 
 More specific fitting rule for an `incompatibleModule` failure.
 
@@ -141,7 +141,7 @@ Defined in: node\_modules/.pnpm/typescript@5.9.3/node\_modules/typescript/lib/li
 
 > `readonly` **params**: [`LoadoutIssueParams`](../wiki/ships.TypeAlias.LoadoutIssueParams)
 
-Defined in: [src/ships/ship-loadout.ts:211](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/ship-loadout.ts#L211)
+Defined in: [src/ships/ship-loadout.ts:212](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L212)
 
 Language-neutral values used by the English fallback message.
 

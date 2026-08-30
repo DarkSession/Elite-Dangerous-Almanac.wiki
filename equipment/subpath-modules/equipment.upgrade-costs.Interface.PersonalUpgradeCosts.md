@@ -2,7 +2,7 @@
 
 # Interface: PersonalUpgradeCosts
 
-Defined in: [src/equipment/upgrade-costs.ts:54](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/equipment/upgrade-costs.ts#L54)
+Defined in: [src/equipment/upgrade-costs.ts:54](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/equipment/upgrade-costs.ts#L54)
 
 The complete personal-equipment grade-upgrade cost catalogue.
 
@@ -24,7 +24,7 @@ Object.keys(costs.suits).length; // -> 3
 
 > `readonly` **suits**: `Readonly`\<`Record`\<`"utilitysuit"` \| `"tacticalsuit"` \| `"explorationsuit"`, [`PersonalUpgradeGradeCosts`](../wiki/equipment.upgrade-costs.TypeAlias.PersonalUpgradeGradeCosts)\>\>
 
-Defined in: [src/equipment/upgrade-costs.ts:56](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/equipment/upgrade-costs.ts#L56)
+Defined in: [src/equipment/upgrade-costs.ts:56](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/equipment/upgrade-costs.ts#L56)
 
 Upgradeable suits keyed by grade-independent family.
 
@@ -34,6 +34,6 @@ Upgradeable suits keyed by grade-independent family.
 
 > `readonly` **weaponGroups**: `Readonly`\<`Record`\<[`WeaponUpgradeGroup`](../wiki/equipment.TypeAlias.WeaponUpgradeGroup), [`PersonalUpgradeGradeCosts`](../wiki/equipment.upgrade-costs.TypeAlias.PersonalUpgradeGradeCosts)\>\>
 
-Defined in: [src/equipment/upgrade-costs.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/equipment/upgrade-costs.ts#L60)
+Defined in: [src/equipment/upgrade-costs.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/equipment/upgrade-costs.ts#L60)
 
 Handheld-weapon recipes shared by Karma, Takada or Manticore family.

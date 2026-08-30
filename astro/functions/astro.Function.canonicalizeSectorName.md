@@ -4,7 +4,7 @@
 
 > **canonicalizeSectorName**(`name`): `string` \| `null`
 
-Defined in: [src/astro/sector-name.ts:949](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/astro/sector-name.ts#L949)
+Defined in: [src/astro/sector-name.ts:949](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/astro/sector-name.ts#L949)
 
 Re-derive a sector name's canonical casing by round-tripping it through the
 grid, e.g. `blae eock` → `Blae Eock`. Returns `null` for non-procedural names.

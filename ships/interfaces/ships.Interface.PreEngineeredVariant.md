@@ -2,7 +2,7 @@
 
 # Interface: PreEngineeredVariant
 
-Defined in: [src/ships/pre-engineered.ts:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/pre-engineered.ts#L86)
+Defined in: [src/ships/pre-engineered.ts:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/pre-engineered.ts#L86)
 
 One pre-engineered module variant — a pairing of a stock module with the engineering
 identity it ships with, not a module in its own right.
@@ -13,7 +13,7 @@ identity it ships with, not a module in its own right.
 
 > `readonly` **acquisition**: [`PreEngineeredAcquisition`](../wiki/ships.TypeAlias.PreEngineeredAcquisition)
 
-Defined in: [src/ships/pre-engineered.ts:119](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/pre-engineered.ts#L119)
+Defined in: [src/ships/pre-engineered.ts:119](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/pre-engineered.ts#L119)
 
 Where the variant comes from.
 
@@ -23,7 +23,7 @@ Where the variant comes from.
 
 > `readonly` **blueprintSymbol**: `string`
 
-Defined in: [src/ships/pre-engineered.ts:109](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/pre-engineered.ts#L109)
+Defined in: [src/ships/pre-engineered.ts:109](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/pre-engineered.ts#L109)
 
 The Frontier id written in `Engineering.BlueprintName`, e.g. `"RailGun_LongShot"`
 or `"Decorative_Red"`.
@@ -46,7 +46,7 @@ for what the article actually carries.
 
 > `readonly` `optional` **engineeringLocked?**: `true`
 
-Defined in: [src/ships/pre-engineered.ts:129](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/pre-engineered.ts#L129)
+Defined in: [src/ships/pre-engineered.ts:129](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/pre-engineered.ts#L129)
 
 Whether the article is final and accepts no further engineering.
 
@@ -63,7 +63,7 @@ not lock further engineering.
 
 > `readonly` `optional` **experimentalEffectSymbol?**: `string`
 
-Defined in: [src/ships/pre-engineered.ts:117](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/pre-engineered.ts#L117)
+Defined in: [src/ships/pre-engineered.ts:117](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/pre-engineered.ts#L117)
 
 The experimental effect's Frontier symbol, e.g.
 `"special_feedback_cascade_cooled"`. Joins to `EXPERIMENTAL_EFFECTS`. Absent when
@@ -75,7 +75,7 @@ the variant carries none.
 
 > `readonly` **grade**: `number`
 
-Defined in: [src/ships/pre-engineered.ts:111](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/pre-engineered.ts#L111)
+Defined in: [src/ships/pre-engineered.ts:111](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/pre-engineered.ts#L111)
 
 The engineering grade already applied (1–5).
 
@@ -85,7 +85,7 @@ The engineering grade already applied (1–5).
 
 > `readonly` `optional` **mercCoinCost?**: `number`
 
-Defined in: [src/ships/pre-engineered.ts:140](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/pre-engineered.ts#L140)
+Defined in: [src/ships/pre-engineered.ts:140](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/pre-engineered.ts#L140)
 
 The shop price in Merc Coin. Present only on `mercenary` rows — the other routes
 are not bought with a currency. Merc Coin has no credit equivalent, which is why
@@ -103,7 +103,7 @@ further Merc Coin per roll, reported as `mercCoins` by
 
 > `readonly` `optional` **modifiers?**: readonly [`PreEngineeredModifier`](../wiki/ships.Interface.PreEngineeredModifier)[]
 
-Defined in: [src/ships/pre-engineered.ts:147](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/pre-engineered.ts#L147)
+Defined in: [src/ships/pre-engineered.ts:147](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/pre-engineered.ts#L147)
 
 The hand-set stat block the variant arrives with, sorted by `label`.
 
@@ -116,7 +116,7 @@ those arrive with. Present on all community-goal, tech-broker and event-reward r
 
 > `readonly` **name**: `string`
 
-Defined in: [src/ships/pre-engineered.ts:93](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/pre-engineered.ts#L93)
+Defined in: [src/ships/pre-engineered.ts:93](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/pre-engineered.ts#L93)
 
 The variant's display name. Festive rows include their colour so variants of the
 same launcher remain distinct.
@@ -127,6 +127,6 @@ same launcher remain distinct.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/ships/pre-engineered.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/49a59a9bc14f81b86bcf1415af9e65d544b609d8/typescript/src/ships/pre-engineered.ts#L88)
+Defined in: [src/ships/pre-engineered.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/pre-engineered.ts#L88)
 
 The base module's symbol, e.g. `"Hpt_Railgun_Fixed_Medium"`. Joins to the module catalogues.

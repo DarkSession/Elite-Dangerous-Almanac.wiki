@@ -349,6 +349,7 @@ singleJumpRange(1237.3, 6.8, {
 - [calculateCargoCapacity](../wiki/ships.Function.calculateCargoCapacity)
 - [calculateFuelCapacity](../wiki/ships.Function.calculateFuelCapacity)
 - [calculateModuleLimits](../wiki/ships.Function.calculateModuleLimits)
+- [calculatePassengerCapacity](../wiki/ships.Function.calculatePassengerCapacity)
 - [calculateUnladenMass](../wiki/ships.Function.calculateUnladenMass)
 - [cellBankSummary](../wiki/ships.Function.cellBankSummary)
 - [combinedRateOfFire](../wiki/ships.Function.combinedRateOfFire)
