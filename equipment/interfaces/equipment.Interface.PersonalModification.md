@@ -2,7 +2,7 @@
 
 # Interface: PersonalModification
 
-Defined in: [src/equipment/modifications.ts:24](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/equipment/modifications.ts#L24)
+Defined in: [src/equipment/modifications.ts:24](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/equipment/modifications.ts#L24)
 
 One permanent personal-equipment engineering recipe.
 
@@ -12,7 +12,7 @@ One permanent personal-equipment engineering recipe.
 
 > `readonly` **engineers**: readonly `string`[]
 
-Defined in: [src/equipment/modifications.ts:30](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/equipment/modifications.ts#L30)
+Defined in: [src/equipment/modifications.ts:30](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/equipment/modifications.ts#L30)
 
 English names of the on-foot engineers who offer the modification.
 
@@ -22,7 +22,7 @@ English names of the on-foot engineers who offer the modification.
 
 > `readonly` **name**: `string`
 
-Defined in: [src/equipment/modifications.ts:26](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/equipment/modifications.ts#L26)
+Defined in: [src/equipment/modifications.ts:26](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/equipment/modifications.ts#L26)
 
 English in-game display name.
 
@@ -32,6 +32,6 @@ English in-game display name.
 
 > `readonly` **target**: [`PersonalModificationTarget`](../wiki/equipment.TypeAlias.PersonalModificationTarget)
 
-Defined in: [src/equipment/modifications.ts:28](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/equipment/modifications.ts#L28)
+Defined in: [src/equipment/modifications.ts:28](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/equipment/modifications.ts#L28)
 
 Whether the modification fits suits or handheld weapons.

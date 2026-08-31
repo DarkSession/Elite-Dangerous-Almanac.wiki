@@ -4,7 +4,7 @@
 
 > **totalRange**(`mass`, `fuel`, `fsd`): [`TotalRangeDetails`](../wiki/ships.Interface.TotalRangeDetails)
 
-Defined in: [src/ships/jump-range.ts:256](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/jump-range.ts#L256)
+Defined in: [src/ships/jump-range.ts:256](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/jump-range.ts#L256)
 
 The total multi-jump range and jump count on one tank.
 

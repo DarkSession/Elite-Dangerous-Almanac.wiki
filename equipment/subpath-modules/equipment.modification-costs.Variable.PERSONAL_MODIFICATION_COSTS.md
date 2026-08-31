@@ -4,7 +4,7 @@
 
 > `const` **PERSONAL\_MODIFICATION\_COSTS**: `Readonly`\<`Record`\<`string`, readonly [`PersonalEngineeringIngredient`](../wiki/equipment.Interface.PersonalEngineeringIngredient)[]\>\>
 
-Defined in: [src/equipment/modification-costs.ts:30](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/equipment/modification-costs.ts#L30)
+Defined in: [src/equipment/modification-costs.ts:30](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/equipment/modification-costs.ts#L30)
 
 Every personal-modification recipe's one-application material list.
 

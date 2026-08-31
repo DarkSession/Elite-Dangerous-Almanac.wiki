@@ -4,7 +4,7 @@
 
 > **damageFalloff**(`weapon`, `metres`): `number`
 
-Defined in: [src/ships/weapons.ts:443](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/weapons.ts#L443)
+Defined in: [src/ships/weapons.ts:443](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/weapons.ts#L443)
 
 How much of a weapon's damage still lands at a given range.
 

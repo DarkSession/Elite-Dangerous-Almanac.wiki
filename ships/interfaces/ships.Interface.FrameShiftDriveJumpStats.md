@@ -2,7 +2,7 @@
 
 # Interface: FrameShiftDriveJumpStats
 
-Defined in: [src/ships/module-capabilities.ts:42](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/module-capabilities.ts#L42)
+Defined in: [src/ships/module-capabilities.ts:42](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/module-capabilities.ts#L42)
 
 Complete frame-shift-drive constants required by jump and fuel calculations.
 
@@ -12,7 +12,7 @@ Complete frame-shift-drive constants required by jump and fuel calculations.
 
 > `readonly` **fuelMul**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:48](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/module-capabilities.ts#L48)
+Defined in: [src/ships/module-capabilities.ts:48](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/module-capabilities.ts#L48)
 
 Rating-dependent linear fuel constant. Positive.
 
@@ -22,7 +22,7 @@ Rating-dependent linear fuel constant. Positive.
 
 > `readonly` **fuelPower**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/module-capabilities.ts#L50)
+Defined in: [src/ships/module-capabilities.ts:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/module-capabilities.ts#L50)
 
 Size-dependent fuel exponent. Positive.
 
@@ -32,7 +32,7 @@ Size-dependent fuel exponent. Positive.
 
 > `readonly` **maxFuel**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:46](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/module-capabilities.ts#L46)
+Defined in: [src/ships/module-capabilities.ts:46](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/module-capabilities.ts#L46)
 
 Maximum fuel consumed by one jump, in tonnes. Positive.
 
@@ -42,6 +42,6 @@ Maximum fuel consumed by one jump, in tonnes. Positive.
 
 > `readonly` **optMass**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:44](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/module-capabilities.ts#L44)
+Defined in: [src/ships/module-capabilities.ts:44](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/module-capabilities.ts#L44)
 
 Optimised mass, in tonnes. Positive for every catalogued drive.

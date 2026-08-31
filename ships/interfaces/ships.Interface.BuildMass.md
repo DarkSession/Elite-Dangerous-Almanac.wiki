@@ -2,7 +2,7 @@
 
 # Interface: BuildMass
 
-Defined in: [src/ships/build-metrics.ts:277](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/build-metrics.ts#L277)
+Defined in: [src/ships/build-metrics.ts:277](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/build-metrics.ts#L277)
 
 What an assembled build weighs, broken down the way [BuildMetrics.buildMass](../wiki/ships.Class.BuildMetrics#buildmass)
 weighs it. Every figure is in tonnes.
@@ -19,7 +19,7 @@ on top of that, so `total` is the mass the jump and mobility calculations run on
 
 > `readonly` **cargo**: `number`
 
-Defined in: [src/ships/build-metrics.ts:307](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/build-metrics.ts#L307)
+Defined in: [src/ships/build-metrics.ts:307](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/build-metrics.ts#L307)
 
 Cargo counted, in tonnes. Defaults to an empty hold.
 
@@ -29,7 +29,7 @@ Cargo counted, in tonnes. Defaults to an empty hold.
 
 > `readonly` **fuel**: `number`
 
-Defined in: [src/ships/build-metrics.ts:305](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/build-metrics.ts#L305)
+Defined in: [src/ships/build-metrics.ts:305](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/build-metrics.ts#L305)
 
 Main-tank fuel counted, in tonnes. Defaults to a full main tank.
 
@@ -39,7 +39,7 @@ Main-tank fuel counted, in tonnes. Defaults to a full main tank.
 
 > `readonly` **hull**: `number`
 
-Defined in: [src/ships/build-metrics.ts:279](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/build-metrics.ts#L279)
+Defined in: [src/ships/build-metrics.ts:279](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/build-metrics.ts#L279)
 
 Bare hull mass — the [hullMass](../wiki/ships.Interface.Ship#hullmass) of the hull being flown.
 
@@ -49,7 +49,7 @@ Bare hull mass — the [hullMass](../wiki/ships.Interface.Ship#hullmass) of the 
 
 > `readonly` **modules**: `number`
 
-Defined in: [src/ships/build-metrics.ts:291](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/build-metrics.ts#L291)
+Defined in: [src/ships/build-metrics.ts:291](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/build-metrics.ts#L291)
 
 Every fitted module's post-engineering mass, summed.
 
@@ -68,7 +68,7 @@ here.
 
 > `readonly` **total**: `number`
 
-Defined in: [src/ships/build-metrics.ts:309](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/build-metrics.ts#L309)
+Defined in: [src/ships/build-metrics.ts:309](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/build-metrics.ts#L309)
 
 `unladen + fuel + cargo`: what the ship weighs at the chosen load.
 
@@ -78,7 +78,7 @@ Defined in: [src/ships/build-metrics.ts:309](https://github.com/DarkSession/Elit
 
 > `readonly` **unladen**: `number`
 
-Defined in: [src/ships/build-metrics.ts:303](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/build-metrics.ts#L303)
+Defined in: [src/ships/build-metrics.ts:303](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/build-metrics.ts#L303)
 
 The ship with an empty tank and no cargo —
 [ShipLoadout.unladenMass](../wiki/ships.Class.ShipLoadout#unladenmass).

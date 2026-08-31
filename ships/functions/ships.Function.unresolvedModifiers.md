@@ -4,7 +4,7 @@
 
 > **unresolvedModifiers**(`variant`): `string`[]
 
-Defined in: [src/ships/pre-engineered-stats.ts:392](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/pre-engineered-stats.ts#L392)
+Defined in: [src/ships/pre-engineered-stats.ts:392](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/pre-engineered-stats.ts#L392)
 
 The labels a variant modifies that cannot be computed for its particular base module.
 

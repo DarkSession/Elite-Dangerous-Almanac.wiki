@@ -2,7 +2,7 @@
 
 # Interface: ShieldRegenerationStats
 
-Defined in: [src/ships/module-capabilities.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/module-capabilities.ts#L94)
+Defined in: [src/ships/module-capabilities.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/module-capabilities.ts#L94)
 
 Both shield regeneration rates exposed by a generator.
 
@@ -12,7 +12,7 @@ Both shield regeneration rates exposed by a generator.
 
 > `readonly` **shieldBrokenRegenRate**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:98](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/module-capabilities.ts#L98)
+Defined in: [src/ships/module-capabilities.ts:98](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/module-capabilities.ts#L98)
 
 Broken-shield regeneration rate, in megajoules per second. Non-negative.
 
@@ -22,6 +22,6 @@ Broken-shield regeneration rate, in megajoules per second. Non-negative.
 
 > `readonly` **shieldRegenRate**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/module-capabilities.ts#L96)
+Defined in: [src/ships/module-capabilities.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/module-capabilities.ts#L96)
 
 Normal regeneration rate, in megajoules per second. Non-negative.

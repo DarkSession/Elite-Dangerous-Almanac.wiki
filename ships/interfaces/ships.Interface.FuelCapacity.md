@@ -2,7 +2,7 @@
 
 # Interface: FuelCapacity
 
-Defined in: [src/ships/loadout-calculations.ts:84](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/loadout-calculations.ts#L84)
+Defined in: [src/ships/loadout-calculations.ts:84](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/loadout-calculations.ts#L84)
 
 A ship's fuel-tank capacities, in tonnes.
 
@@ -12,7 +12,7 @@ A ship's fuel-tank capacities, in tonnes.
 
 > `readonly` **main**: `number`
 
-Defined in: [src/ships/loadout-calculations.ts:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/loadout-calculations.ts#L86)
+Defined in: [src/ships/loadout-calculations.ts:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/loadout-calculations.ts#L86)
 
 Main tank capacity — the fuel jumps and supercruise draw from.
 
@@ -22,6 +22,6 @@ Main tank capacity — the fuel jumps and supercruise draw from.
 
 > `readonly` **reserve**: `number`
 
-Defined in: [src/ships/loadout-calculations.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/loadout-calculations.ts#L88)
+Defined in: [src/ships/loadout-calculations.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/loadout-calculations.ts#L88)
 
 Reserve tank capacity — the small emergency reserve.
