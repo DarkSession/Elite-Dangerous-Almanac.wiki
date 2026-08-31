@@ -4,7 +4,7 @@
 
 > **mapDamageTypes**(`value`): [`DamageTypeValues`](../wiki/ships.Interface.DamageTypeValues)
 
-Defined in: [src/ships/resistances.ts:132](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/resistances.ts#L132)
+Defined in: [src/ships/resistances.ts:132](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/resistances.ts#L132)
 
 Build a [DamageTypeValues](../wiki/ships.Interface.DamageTypeValues) by calling `value` once per damage type.
 

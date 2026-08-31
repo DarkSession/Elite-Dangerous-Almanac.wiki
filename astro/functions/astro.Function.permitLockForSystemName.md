@@ -4,7 +4,7 @@
 
 > **permitLockForSystemName**(`name`): [`PermitLock`](../wiki/astro.TypeAlias.PermitLock) \| `null`
 
-Defined in: [src/astro/permit-locks.ts:123](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/astro/permit-locks.ts#L123)
+Defined in: [src/astro/permit-locks.ts:123](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/astro/permit-locks.ts#L123)
 
 The permit lock that applies to a system name, or `null` if it is open space.
 

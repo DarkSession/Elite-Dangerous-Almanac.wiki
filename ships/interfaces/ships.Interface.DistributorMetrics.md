@@ -2,7 +2,7 @@
 
 # Interface: DistributorMetrics
 
-Defined in: [src/ships/distributor.ts:72](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/distributor.ts#L72)
+Defined in: [src/ships/distributor.ts:72](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/distributor.ts#L72)
 
 All three capacitor figures for one power distributor and pip allocation.
 
@@ -18,7 +18,7 @@ by assigning into one.
 
 > `readonly` **engines**: [`DistributorCapacitorMetrics`](../wiki/ships.Interface.DistributorCapacitorMetrics)
 
-Defined in: [src/ships/distributor.ts:76](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/distributor.ts#L76)
+Defined in: [src/ships/distributor.ts:76](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/distributor.ts#L76)
 
 ENG-capacitor capacity and recharge.
 
@@ -28,7 +28,7 @@ ENG-capacitor capacity and recharge.
 
 > `readonly` **pips**: [`DistributorPips`](../wiki/ships.Interface.DistributorPips)
 
-Defined in: [src/ships/distributor.ts:80](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/distributor.ts#L80)
+Defined in: [src/ships/distributor.ts:80](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/distributor.ts#L80)
 
 Pip allocation used to calculate the three recharge rates.
 
@@ -38,7 +38,7 @@ Pip allocation used to calculate the three recharge rates.
 
 > `readonly` **systems**: [`DistributorCapacitorMetrics`](../wiki/ships.Interface.DistributorCapacitorMetrics)
 
-Defined in: [src/ships/distributor.ts:74](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/distributor.ts#L74)
+Defined in: [src/ships/distributor.ts:74](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/distributor.ts#L74)
 
 SYS-capacitor capacity and recharge.
 
@@ -48,6 +48,6 @@ SYS-capacitor capacity and recharge.
 
 > `readonly` **weapons**: [`DistributorCapacitorMetrics`](../wiki/ships.Interface.DistributorCapacitorMetrics)
 
-Defined in: [src/ships/distributor.ts:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/distributor.ts#L78)
+Defined in: [src/ships/distributor.ts:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/distributor.ts#L78)
 
 WEP-capacitor capacity and recharge.

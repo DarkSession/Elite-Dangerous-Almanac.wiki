@@ -2,7 +2,7 @@
 
 # Interface: ExperimentalEffectUpdated
 
-Defined in: [src/ships/ship-loadout.ts:296](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L296)
+Defined in: [src/ships/ship-loadout.ts:297](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/ship-loadout.ts#L297)
 
 Successful effect-only engineering edit.
 
@@ -12,7 +12,7 @@ Successful effect-only engineering edit.
 
 > `readonly` **experimentalEffectSymbol**: `string` \| `null`
 
-Defined in: [src/ships/ship-loadout.ts:302](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L302)
+Defined in: [src/ships/ship-loadout.ts:303](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/ship-loadout.ts#L303)
 
 Effect symbol after the edit, or `null` when it was removed.
 
@@ -22,7 +22,7 @@ Effect symbol after the edit, or `null` when it was removed.
 
 > `readonly` **kind**: `"updated"`
 
-Defined in: [src/ships/ship-loadout.ts:298](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L298)
+Defined in: [src/ships/ship-loadout.ts:299](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/ship-loadout.ts#L299)
 
 Discriminator for an edit that changed the fitted module.
 
@@ -32,6 +32,6 @@ Discriminator for an edit that changed the fitted module.
 
 > `readonly` **previousExperimentalEffectSymbol**: `string` \| `null`
 
-Defined in: [src/ships/ship-loadout.ts:300](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L300)
+Defined in: [src/ships/ship-loadout.ts:301](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/ship-loadout.ts#L301)
 
 Effect symbol before the edit, or `null` when none was present.

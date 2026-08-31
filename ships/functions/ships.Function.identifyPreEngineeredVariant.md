@@ -4,7 +4,7 @@
 
 > **identifyPreEngineeredVariant**(`module`): [`PreEngineeredVariant`](../wiki/ships.Interface.PreEngineeredVariant) \| `null`
 
-Defined in: [src/ships/pre-engineered-stats.ts:282](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/pre-engineered-stats.ts#L282)
+Defined in: [src/ships/pre-engineered-stats.ts:282](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/pre-engineered-stats.ts#L282)
 
 Identify the fixed pre-engineered/reward variant described by a fitted loadout module.
 

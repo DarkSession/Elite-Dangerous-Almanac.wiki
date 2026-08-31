@@ -5,7 +5,9 @@
 The **optional internal** modules — the `internal` outfitting category:
 everything that fills an optional internal slot (cargo racks, shield generators,
 fuel scoops, refineries, passenger cabins, limpet and planetary controllers,
-hull/module reinforcement, …).
+hull/module reinforcement, …), plus the articles the registry files here that an
+optional slot does not take: the hull's own Cargo Hatch and the Guardian hybrid
+power plants and distributors, which go in a core mount.
 
 The other categories live in `./modules-core`, `./modules-hardpoint` and
 `./modules-utility`, so importing this module never bundles them.

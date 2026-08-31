@@ -4,6 +4,6 @@
 
 > **ExperimentalEffectMutationResult** = [`ExperimentalEffectUpdated`](../wiki/ships.Interface.ExperimentalEffectUpdated) \| [`ExperimentalEffectUnchanged`](../wiki/ships.Interface.ExperimentalEffectUnchanged) \| [`ExperimentalEffectUnsupported`](../wiki/ships.Interface.ExperimentalEffectUnsupported)
 
-Defined in: [src/ships/ship-loadout.ts:324](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L324)
+Defined in: [src/ships/ship-loadout.ts:325](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/ship-loadout.ts#L325)
 
 Result of [ShipLoadout.setExperimentalEffect](../wiki/ships.Class.ShipLoadout#setexperimentaleffect).

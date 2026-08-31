@@ -4,7 +4,7 @@
 
 > `const` **RARE\_COMMODITIES**: readonly [`Commodity`](../wiki/commodities.Interface.Commodity)[]
 
-Defined in: [src/commodities/commodities-rare.ts:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/commodities/commodities-rare.ts#L34)
+Defined in: [src/commodities/commodities-rare.ts:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/commodities/commodities-rare.ts#L34)
 
 All 142 rare commodities, in Frontier's registry order.
 

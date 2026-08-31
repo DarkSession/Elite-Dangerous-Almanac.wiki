@@ -2,7 +2,7 @@
 
 # Interface: SlefExportOptions
 
-Defined in: [src/ships/ship-loadout.ts:458](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L458)
+Defined in: [src/ships/ship-loadout.ts:459](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/ship-loadout.ts#L459)
 
 As [LoadoutExportOptions](../wiki/ships.Interface.LoadoutExportOptions), plus the SLEF envelope — see [ShipLoadout.toSlef](../wiki/ships.Class.ShipLoadout#toslef).
 
@@ -16,7 +16,7 @@ As [LoadoutExportOptions](../wiki/ships.Interface.LoadoutExportOptions), plus th
 
 > `readonly` `optional` **credits?**: `"retail"` \| `"source"`
 
-Defined in: [src/ships/ship-loadout.ts:454](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L454)
+Defined in: [src/ships/ship-loadout.ts:455](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/ship-loadout.ts#L455)
 
 Which credits to quote. `'retail'` — the default — prices the build from the
 catalogue: the bare hull's `hullCost`, every fitted module's list price, and a
@@ -43,7 +43,7 @@ never priced.
 
 > `readonly` `optional` **explicitPower?**: `boolean`
 
-Defined in: [src/ships/ship-loadout.ts:437](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L437)
+Defined in: [src/ships/ship-loadout.ts:438](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/ship-loadout.ts#L438)
 
 Write `On: true` / `Priority: 0` on modules that carry neither — as a journal
 always does and a build assembled here never does. Off by default, following
@@ -59,7 +59,7 @@ SLEF's "require what is necessary, do not force the rest".
 
 > `readonly` **header**: [`SlefHeader`](../wiki/ships.Interface.SlefHeader)
 
-Defined in: [src/ships/ship-loadout.ts:465](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L465)
+Defined in: [src/ships/ship-loadout.ts:466](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/ship-loadout.ts#L466)
 
 The envelope header identifying the exporting application.
 
@@ -72,7 +72,7 @@ calculation library, so callers must provide it.
 
 > `readonly` `optional` **indent?**: `number`
 
-Defined in: [src/ships/ship-loadout.ts:467](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L467)
+Defined in: [src/ships/ship-loadout.ts:468](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/ship-loadout.ts#L468)
 
 Spaces per indent for [ShipLoadout.toSlefString](../wiki/ships.Class.ShipLoadout#toslefstring). `0` (the default) is compact.
 
@@ -82,7 +82,7 @@ Spaces per indent for [ShipLoadout.toSlefString](../wiki/ships.Class.ShipLoadout
 
 > `readonly` `optional` **moduleOrder?**: `"fitted"` \| `"slots"`
 
-Defined in: [src/ships/ship-loadout.ts:431](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/ship-loadout.ts#L431)
+Defined in: [src/ships/ship-loadout.ts:432](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/ship-loadout.ts#L432)
 
 Module order. `'fitted'` — the default — keeps the order the build carries: an
 import's own `Modules[]` order, or the order modules were fitted. `'slots'`

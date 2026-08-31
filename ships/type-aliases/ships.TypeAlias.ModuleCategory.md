@@ -4,7 +4,7 @@
 
 > **ModuleCategory** = `"core"` \| `"internal"` \| `"hardpoint"` \| `"utility"`
 
-Defined in: [src/ships/modules.ts:84](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/43af850aef52f9e841fa8259e6d7cc3d65df2211/typescript/src/ships/modules.ts#L84)
+Defined in: [src/ships/modules.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6bfb9f530ceaf5a8e4c518c34e5a2057e781260f/typescript/src/ships/modules.ts#L88)
 
 Frontier's outfitting category — which kind of slot a module fits.
 
@@ -14,7 +14,11 @@ Frontier's outfitting category — which kind of slot a module fits.
   which are the same seven [CoreSlotType](../wiki/ships.TypeAlias.CoreSlotType)s plus armour. A fuel tank is a `core`
   module that also fits an optional slot.
 - `internal` — optional internals (cargo racks, shield generators, fuel scoops,
-  passenger cabins, limpet and planetary controllers, …).
+  passenger cabins, limpet and planetary controllers, …). The registry also files two
+  kinds of article here that no optional slot takes: the built-in Cargo Hatch, which
+  fits the hull's own fixed `CargoHatch` mount, and the Guardian hybrid power plants
+  and distributors, which carry a core [slot](../wiki/ships.Interface.OutfittingModule#slot) and fit
+  only that core mount.
 - `hardpoint` — the weapons and tools mounted on a hardpoint.
 - `utility` — the small utility-mount fittings (chaff, heat sinks, point defence,
   shield boosters, scanners).
