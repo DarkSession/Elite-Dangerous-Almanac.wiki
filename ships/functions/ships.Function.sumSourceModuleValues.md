@@ -4,7 +4,7 @@
 
 > **sumSourceModuleValues**(`record`): `number`
 
-Defined in: [src/ships/source-purchase.ts:177](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/source-purchase.ts#L177)
+Defined in: [src/ships/source-purchase.ts:177](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/source-purchase.ts#L177)
 
 Sum every per-slot price that the source stated.
 

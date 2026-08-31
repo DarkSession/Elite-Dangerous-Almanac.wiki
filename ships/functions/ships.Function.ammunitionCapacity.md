@@ -4,7 +4,7 @@
 
 > **ammunitionCapacity**(`stats`): [`AmmunitionCapacity`](../wiki/ships.Interface.AmmunitionCapacity) \| `null`
 
-Defined in: [src/ships/ammunition.ts:108](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/ammunition.ts#L108)
+Defined in: [src/ships/ammunition.ts:108](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/ammunition.ts#L108)
 
 What a module holds when fully rearmed.
 

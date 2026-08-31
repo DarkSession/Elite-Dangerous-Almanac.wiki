@@ -4,7 +4,7 @@
 
 > **getShipGunsight**(`shipSymbol`): [`ShipGunsight`](../wiki/ships.TypeAlias.ShipGunsight) \| `null`
 
-Defined in: [src/ships/gunsights.ts:93](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/gunsights.ts#L93)
+Defined in: [src/ships/gunsights.ts:93](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/gunsights.ts#L93)
 
 Look up a hull's gunsight by its internal symbol, case-insensitively.
 

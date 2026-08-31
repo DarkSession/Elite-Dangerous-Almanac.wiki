@@ -261,12 +261,14 @@
 *   [Overview](../wiki/equipment)
 
 > <details>
-> <summary>Interfaces (6)</summary>
+> <summary>Interfaces (8)</summary>
 >
 > *   [PersonalEngineeringIngredient](../wiki/equipment.Interface.PersonalEngineeringIngredient)
 > *   [PersonalModification](../wiki/equipment.Interface.PersonalModification)
+> *   [PersonalModifier](../wiki/equipment.Interface.PersonalModifier)
 > *   [PersonalWeapon](../wiki/equipment.Interface.PersonalWeapon)
 > *   [PersonalWeaponGrade](../wiki/equipment.Interface.PersonalWeaponGrade)
+> *   [ScopeMagnification](../wiki/equipment.Interface.ScopeMagnification)
 > *   [Suit](../wiki/equipment.Interface.Suit)
 > *   [SuitGrade](../wiki/equipment.Interface.SuitGrade)
 >
@@ -296,8 +298,9 @@
 > </details>
 >
 > <details>
-> <summary>Functions (10)</summary>
+> <summary>Functions (11)</summary>
 >
+> *   [applyPersonalModifiers](../wiki/equipment.Function.applyPersonalModifiers)
 > *   [getPersonalModification](../wiki/equipment.Function.getPersonalModification)
 > *   [getPersonalWeaponByName](../wiki/equipment.Function.getPersonalWeaponByName)
 > *   [getPersonalWeaponBySymbol](../wiki/equipment.Function.getPersonalWeaponBySymbol)

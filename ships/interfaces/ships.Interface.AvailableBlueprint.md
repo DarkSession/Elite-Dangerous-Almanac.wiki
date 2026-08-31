@@ -2,7 +2,7 @@
 
 # Interface: AvailableBlueprint
 
-Defined in: [src/ships/ship-loadout.ts:406](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/ship-loadout.ts#L406)
+Defined in: [src/ships/ship-loadout.ts:406](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/ship-loadout.ts#L406)
 
 A blueprint candidate for a module symbol, with its grades and availability route.
 
@@ -12,7 +12,7 @@ A blueprint candidate for a module symbol, with its grades and availability rout
 
 > `readonly` **blueprintSymbol**: `string`
 
-Defined in: [src/ships/ship-loadout.ts:408](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/ship-loadout.ts#L408)
+Defined in: [src/ships/ship-loadout.ts:408](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/ship-loadout.ts#L408)
 
 The blueprint's Frontier symbol, e.g. `"FSD_LongRange"`.
 
@@ -22,7 +22,7 @@ The blueprint's Frontier symbol, e.g. `"FSD_LongRange"`.
 
 > `readonly` **grades**: readonly `number`[]
 
-Defined in: [src/ships/ship-loadout.ts:410](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/ship-loadout.ts#L410)
+Defined in: [src/ships/ship-loadout.ts:410](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/ship-loadout.ts#L410)
 
 The grades the blueprint offers, ascending (e.g. `[1, 2, 3, 4, 5]`).
 
@@ -32,7 +32,7 @@ The grades the blueprint offers, ascending (e.g. `[1, 2, 3, 4, 5]`).
 
 > `readonly` **route**: `"mercenary"` \| `"ordinary"`
 
-Defined in: [src/ships/ship-loadout.ts:421](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/ship-loadout.ts#L421)
+Defined in: [src/ships/ship-loadout.ts:421](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/ship-loadout.ts#L421)
 
 Why the recipe is listed: `'ordinary'` for the stock module's engineering menu,
 or `'mercenary'` for a bespoke recipe attached to a Mercenary purchase.

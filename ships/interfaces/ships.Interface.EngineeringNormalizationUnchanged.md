@@ -2,7 +2,7 @@
 
 # Interface: EngineeringNormalizationUnchanged
 
-Defined in: [src/ships/ship-loadout.ts:347](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/ship-loadout.ts#L347)
+Defined in: [src/ships/ship-loadout.ts:347](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/ship-loadout.ts#L347)
 
 Engineering state that already needs no normalization.
 
@@ -12,6 +12,6 @@ Engineering state that already needs no normalization.
 
 > `readonly` **kind**: `"unchanged"`
 
-Defined in: [src/ships/ship-loadout.ts:349](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/ship-loadout.ts#L349)
+Defined in: [src/ships/ship-loadout.ts:349](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/ship-loadout.ts#L349)
 
 Discriminator for a no-op normalization.

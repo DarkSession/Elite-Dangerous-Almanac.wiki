@@ -4,21 +4,21 @@
 
 > `const` **PERSONAL\_MODIFICATIONS**: `Readonly`\<`Record`\<`string`, [`PersonalModification`](../wiki/equipment.Interface.PersonalModification)\>\>
 
-Defined in: [src/equipment/modifications.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/equipment/modifications.ts#L49)
+Defined in: [src/equipment/modifications.ts:70](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/equipment/modifications.ts#L70)
 
 All 31 suit and weapon engineering recipes, keyed by recipe symbol.
 
 ## Remarks
 
-There are 25 distinct display names. Greater Range, Headshot Damage and Higher
-Accuracy each have separate Kinetic, Laser and Plasma recipes because their material
-costs differ. Their keys end in `_kinetic`, `_laser` or `_plasma`; the journal omits
-that suffix, so resolve its value with `resolvePersonalModificationForWeapon` from
-`equipment/modification-journal`.
+There are 25 distinct display names. Greater Range, Headshot Damage and Improved
+Hip Fire Accuracy each have separate Kinetic, Laser and Plasma recipes because their
+material costs differ. Their keys end in `_kinetic`, `_laser` or `_plasma`; the
+journal omits that suffix, so resolve its value with
+`resolvePersonalModificationForWeapon` from `equipment/modification-journal`.
 
 ## Example
 
 ```ts
 import { PERSONAL_MODIFICATIONS } from '@elite-dangerous-almanac/core/equipment/modifications';
-PERSONAL_MODIFICATIONS['suit_nightvision']?.name; // -> 'Night Vision'
+PERSONAL_MODIFICATIONS['suit_increasedo2capacity']?.modifiers[0]?.multiplier; // -> 5
 ```

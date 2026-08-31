@@ -4,7 +4,7 @@
 
 > `const` **PLANETARY\_NEBULAE**: readonly [`Nebula`](../wiki/astro.Interface.Nebula)[]
 
-Defined in: [src/astro/nebulae-planetary.ts:36](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/astro/nebulae-planetary.ts#L36)
+Defined in: [src/astro/nebulae-planetary.ts:36](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/astro/nebulae-planetary.ts#L36)
 
 All 5489 planetary nebulae, sorted by name.
 

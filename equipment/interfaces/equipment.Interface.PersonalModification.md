@@ -2,7 +2,7 @@
 
 # Interface: PersonalModification
 
-Defined in: [src/equipment/modifications.ts:24](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/equipment/modifications.ts#L24)
+Defined in: [src/equipment/modifications.ts:25](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/equipment/modifications.ts#L25)
 
 One permanent personal-equipment engineering recipe.
 
@@ -12,9 +12,36 @@ One permanent personal-equipment engineering recipe.
 
 > `readonly` **engineers**: readonly `string`[]
 
-Defined in: [src/equipment/modifications.ts:30](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/equipment/modifications.ts#L30)
+Defined in: [src/equipment/modifications.ts:31](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/equipment/modifications.ts#L31)
 
 English names of the on-foot engineers who offer the modification.
+
+***
+
+### modifiers
+
+> `readonly` **modifiers**: readonly [`PersonalModifier`](../wiki/equipment.Interface.PersonalModifier)[]
+
+Defined in: [src/equipment/modifications.ts:51](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/equipment/modifications.ts#L51)
+
+The stat multipliers the modification applies, in the order the game applies
+them. Fold one onto a base value with `applyPersonalModifiers` from
+`equipment/engineering`.
+
+A modifier names a stat of whatever it modifies, which is usually the equipment
+the recipe is installed on. Extra Ammo Capacity is the exception a consumer has
+to know about: it is a suit modification and it multiplies a *weapon's*
+`reserveAmmo`.
+
+#### Remarks
+
+**Empty** where the recipe changes nothing this catalogue names. Night Vision,
+Scope, Stowed reloading and Combat Movement Speed have no numeric magnitude at
+all — Scope swaps the sight, and each weapon's two magnifications are on its own
+`scopeMagnification`. Faster Handling, Improved Hip Fire
+Accuracy, Stability and Improved Jump Assist do change stats, ones the personal
+stats panel does not put a number on; see
+[`data/equipment/SOURCES.md`](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/main/data/equipment/SOURCES.md).
 
 ***
 
@@ -22,7 +49,7 @@ English names of the on-foot engineers who offer the modification.
 
 > `readonly` **name**: `string`
 
-Defined in: [src/equipment/modifications.ts:26](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/equipment/modifications.ts#L26)
+Defined in: [src/equipment/modifications.ts:27](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/equipment/modifications.ts#L27)
 
 English in-game display name.
 
@@ -32,6 +59,6 @@ English in-game display name.
 
 > `readonly` **target**: [`PersonalModificationTarget`](../wiki/equipment.TypeAlias.PersonalModificationTarget)
 
-Defined in: [src/equipment/modifications.ts:28](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/equipment/modifications.ts#L28)
+Defined in: [src/equipment/modifications.ts:29](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/equipment/modifications.ts#L29)
 
 Whether the modification fits suits or handheld weapons.

@@ -14,8 +14,10 @@ lookups avoid bundling recipe ingredients.
 
 - [PersonalEngineeringIngredient](../wiki/equipment.Interface.PersonalEngineeringIngredient)
 - [PersonalModification](../wiki/equipment.Interface.PersonalModification)
+- [PersonalModifier](../wiki/equipment.Interface.PersonalModifier)
 - [PersonalWeapon](../wiki/equipment.Interface.PersonalWeapon)
 - [PersonalWeaponGrade](../wiki/equipment.Interface.PersonalWeaponGrade)
+- [ScopeMagnification](../wiki/equipment.Interface.ScopeMagnification)
 - [Suit](../wiki/equipment.Interface.Suit)
 - [SuitGrade](../wiki/equipment.Interface.SuitGrade)
 
@@ -38,6 +40,7 @@ lookups avoid bundling recipe ingredients.
 
 ## Functions
 
+- [applyPersonalModifiers](../wiki/equipment.Function.applyPersonalModifiers)
 - [getPersonalModification](../wiki/equipment.Function.getPersonalModification)
 - [getPersonalWeaponByName](../wiki/equipment.Function.getPersonalWeaponByName)
 - [getPersonalWeaponBySymbol](../wiki/equipment.Function.getPersonalWeaponBySymbol)

@@ -2,7 +2,7 @@
 
 # Interface: ShieldInput
 
-Defined in: [src/ships/shields.ts:99](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/shields.ts#L99)
+Defined in: [src/ships/shields.ts:99](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/shields.ts#L99)
 
 Everything [shieldMetrics](../wiki/ships.Function.shieldMetrics) needs about a build.
 
@@ -12,7 +12,7 @@ Everything [shieldMetrics](../wiki/ships.Function.shieldMetrics) needs about a b
 
 > `readonly` **baseShieldStrength**: `number`
 
-Defined in: [src/ships/shields.ts:106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/shields.ts#L106)
+Defined in: [src/ships/shields.ts:106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/shields.ts#L106)
 
 The hull's base shield strength, in megajoules (`Ship.baseShieldStrength`).
 
@@ -22,7 +22,7 @@ The hull's base shield strength, in megajoules (`Ship.baseShieldStrength`).
 
 > `readonly` `optional` **boosters?**: readonly [`ShieldBoosterParams`](../wiki/ships.Interface.ShieldBoosterParams)[]
 
-Defined in: [src/ships/shields.ts:110](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/shields.ts#L110)
+Defined in: [src/ships/shields.ts:110](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/shields.ts#L110)
 
 Each fitted, powered shield booster. Defaults to none.
 
@@ -32,7 +32,7 @@ Each fitted, powered shield booster. Defaults to none.
 
 > `readonly` `optional` **generator?**: [`ShieldGeneratorParams`](../wiki/ships.Interface.ShieldGeneratorParams) \| `null`
 
-Defined in: [src/ships/shields.ts:108](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/shields.ts#L108)
+Defined in: [src/ships/shields.ts:108](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/shields.ts#L108)
 
 The fitted shield generator, or `null`/absent when the build has none.
 
@@ -42,7 +42,7 @@ The fitted shield generator, or `null`/absent when the build has none.
 
 > `readonly` **hullMass**: `number`
 
-Defined in: [src/ships/shields.ts:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/shields.ts#L104)
+Defined in: [src/ships/shields.ts:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/shields.ts#L104)
 
 The **hull's** mass, in tonnes — `Ship.hullMass`, not the build's unladen mass.
 Shields scale with the hull alone, so fitted modules and cargo do not weaken them.
@@ -53,7 +53,7 @@ Shields scale with the hull alone, so fitted modules and cargo do not weaken the
 
 > `readonly` `optional` **reinforcement?**: `number`
 
-Defined in: [src/ships/shields.ts:122](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1ae5d4fd8bcfd0b69c419a2e2d9eb92d351c4ff4/typescript/src/ships/shields.ts#L122)
+Defined in: [src/ships/shields.ts:122](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/shields.ts#L122)
 
 Megajoules added flat by Guardian shield reinforcement packages
 (`OutfittingModule.shieldAddition`), summed. Defaults to `0`.
