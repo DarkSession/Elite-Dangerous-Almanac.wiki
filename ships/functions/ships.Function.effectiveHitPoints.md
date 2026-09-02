@@ -4,7 +4,7 @@
 
 > **effectiveHitPoints**(`total`, `resistances`): [`DamageTypeValues`](../wiki/ships.Interface.DamageTypeValues)
 
-Defined in: [src/ships/resistances.ts:164](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/resistances.ts#L164)
+Defined in: [src/ships/resistances.ts:164](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/resistances.ts#L164)
 
 How much raw damage of each type a pool of hit points can soak — `total / (1 −
 resistance)`.

@@ -6,7 +6,7 @@
 
 > **mobilityCapacitorMetrics**(`input`): [`MobilityCapacitorMetrics`](../wiki/ships.Interface.MobilityCapacitorMetrics)
 
-Defined in: [src/ships/mobility-capacitor.ts:89](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/mobility-capacitor.ts#L89)
+Defined in: [src/ships/mobility-capacitor.ts:89](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/mobility-capacitor.ts#L89)
 
 Calculate a loaded ship's speed and rotation rates at one ENG-pip allocation.
 
@@ -55,7 +55,7 @@ mobilityCapacitorMetrics({
 
 > **mobilityCapacitorMetrics**(`input`): [`MobilityCapacitorMetrics`](../wiki/ships.Interface.MobilityCapacitorMetrics) \| `null`
 
-Defined in: [src/ships/mobility-capacitor.ts:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/mobility-capacitor.ts#L92)
+Defined in: [src/ships/mobility-capacitor.ts:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/mobility-capacitor.ts#L92)
 
 Calculate a loaded ship's speed and rotation rates at one ENG-pip allocation.
 

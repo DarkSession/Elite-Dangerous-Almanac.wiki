@@ -2,7 +2,7 @@
 
 # Interface: DamageDistribution
 
-Defined in: [src/ships/modules.ts:159](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/modules.ts#L159)
+Defined in: [src/ships/modules.ts:159](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules.ts#L159)
 
 How a weapon's damage splits across the damage types, as fractions of one shot.
 
@@ -29,7 +29,7 @@ exceed `1`, so a distribution's values can sum past `1`.
 
 > `readonly` `optional` **absolute?**: `number`
 
-Defined in: [src/ships/modules.ts:167](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/modules.ts#L167)
+Defined in: [src/ships/modules.ts:167](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules.ts#L167)
 
 Absolute share — damage no resistance reduces — of one shot's damage, `0`–`1`.
 
@@ -39,7 +39,7 @@ Absolute share — damage no resistance reduces — of one shot's damage, `0`–
 
 > `readonly` `optional` **antiXeno?**: `number`
 
-Defined in: [src/ships/modules.ts:174](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/modules.ts#L174)
+Defined in: [src/ships/modules.ts:174](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules.ts#L174)
 
 Anti-xeno ratio: the amount effective against Thargoids divided by conventional
 damage. Non-negative and potentially greater than `1`; see the type's remarks.
@@ -50,7 +50,7 @@ damage. Non-negative and potentially greater than `1`; see the type's remarks.
 
 > `readonly` `optional` **explosive?**: `number`
 
-Defined in: [src/ships/modules.ts:165](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/modules.ts#L165)
+Defined in: [src/ships/modules.ts:165](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules.ts#L165)
 
 Explosive share of one shot's damage, `0`–`1`.
 
@@ -60,7 +60,7 @@ Explosive share of one shot's damage, `0`–`1`.
 
 > `readonly` `optional` **kinetic?**: `number`
 
-Defined in: [src/ships/modules.ts:161](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/modules.ts#L161)
+Defined in: [src/ships/modules.ts:161](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules.ts#L161)
 
 Kinetic share of one shot's damage, `0`–`1`.
 
@@ -70,7 +70,7 @@ Kinetic share of one shot's damage, `0`–`1`.
 
 > `readonly` `optional` **thermal?**: `number`
 
-Defined in: [src/ships/modules.ts:163](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/modules.ts#L163)
+Defined in: [src/ships/modules.ts:163](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules.ts#L163)
 
 Thermal share of one shot's damage, `0`–`1`.
 
@@ -80,6 +80,6 @@ Thermal share of one shot's damage, `0`–`1`.
 
 > `readonly` `optional` **unclassified?**: `number`
 
-Defined in: [src/ships/modules.ts:169](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/modules.ts#L169)
+Defined in: [src/ships/modules.ts:169](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules.ts#L169)
 
 Share unclassified by in-game verification, `0`–`1`.

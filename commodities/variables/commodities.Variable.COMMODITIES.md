@@ -4,7 +4,7 @@
 
 > `const` **COMMODITIES**: readonly [`Commodity`](../wiki/commodities.Interface.Commodity)[]
 
-Defined in: [src/commodities/commodities-standard.ts:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/commodities/commodities-standard.ts#L34)
+Defined in: [src/commodities/commodities-standard.ts:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/commodities/commodities-standard.ts#L34)
 
 All 257 standard commodities, in Frontier's registry order.
 

@@ -4,7 +4,7 @@
 
 > **getPreEngineeredVariants**(`symbol`): readonly [`PreEngineeredVariant`](../wiki/ships.Interface.PreEngineeredVariant)[]
 
-Defined in: [src/ships/pre-engineered.ts:198](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/pre-engineered.ts#L198)
+Defined in: [src/ships/pre-engineered.ts:198](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/pre-engineered.ts#L198)
 
 Every pre-engineered variant associated with a given base module symbol.
 

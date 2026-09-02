@@ -4,7 +4,7 @@
 
 > **getModuleBySymbol**(`symbol`, `modules?`): [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule) \| `null`
 
-Defined in: [src/ships/modules.ts:893](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/modules.ts#L893)
+Defined in: [src/ships/modules.ts:893](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules.ts#L893)
 
 Look up a module by its internal symbol, case-insensitively.
 

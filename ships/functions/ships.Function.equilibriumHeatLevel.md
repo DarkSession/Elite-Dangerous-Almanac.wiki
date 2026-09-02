@@ -4,7 +4,7 @@
 
 > **equilibriumHeatLevel**(`dissipation`, `thermalLoad`): `number`
 
-Defined in: [src/ships/heat.ts:263](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/ships/heat.ts#L263)
+Defined in: [src/ships/heat.ts:263](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/heat.ts#L263)
 
 The heat level a thermal load settles at.
 

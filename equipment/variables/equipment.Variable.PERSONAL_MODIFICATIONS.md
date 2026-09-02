@@ -4,7 +4,7 @@
 
 > `const` **PERSONAL\_MODIFICATIONS**: `Readonly`\<`Record`\<`string`, [`PersonalModification`](../wiki/equipment.Interface.PersonalModification)\>\>
 
-Defined in: [src/equipment/modifications.ts:70](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/equipment/modifications.ts#L70)
+Defined in: [src/equipment/modifications.ts:70](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/equipment/modifications.ts#L70)
 
 All 31 suit and weapon engineering recipes, keyed by recipe symbol.
 

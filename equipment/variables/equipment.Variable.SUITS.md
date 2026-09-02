@@ -4,7 +4,7 @@
 
 > `const` **SUITS**: readonly [`Suit`](../wiki/equipment.Interface.Suit)[]
 
-Defined in: [src/equipment/suits.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d1727b683948eb75f355e2de48dd569650fe28d1/typescript/src/equipment/suits.ts#L88)
+Defined in: [src/equipment/suits.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/equipment/suits.ts#L88)
 
 All four personal suits, including the non-upgradeable Flight Suit.
 

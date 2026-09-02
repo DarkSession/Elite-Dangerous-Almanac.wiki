@@ -354,7 +354,7 @@
 > </details>
 >
 > <details open>
-> <summary>Functions (14)</summary>
+> <summary>Functions (19)</summary>
 >
 > - [getBlueprintName](../wiki/i18n.Function.getBlueprintName)
 > - [getCalculationIssueMessage](../wiki/i18n.Function.getCalculationIssueMessage)
@@ -367,9 +367,14 @@
 > - [getMicroResourceName](../wiki/i18n.Function.getMicroResourceName)
 > - [getModuleName](../wiki/i18n.Function.getModuleName)
 > - [getOutfittingFamilyName](../wiki/i18n.Function.getOutfittingFamilyName)
+> - [getPersonalModificationDescription](../wiki/i18n.Function.getPersonalModificationDescription)
+> - [getPersonalModificationName](../wiki/i18n.Function.getPersonalModificationName)
+> - [getPersonalWeaponDescription](../wiki/i18n.Function.getPersonalWeaponDescription)
 > - [getPreEngineeredVariantName](../wiki/i18n.Function.getPreEngineeredVariantName)
 > - [getSlefDiagnosticMessage](../wiki/i18n.Function.getSlefDiagnosticMessage)
 > - [getSlotRestrictionLabel](../wiki/i18n.Function.getSlotRestrictionLabel)
+> - [getSuitDescription](../wiki/i18n.Function.getSuitDescription)
+> - [getSuitName](../wiki/i18n.Function.getSuitName)
 >
 > </details>
 
