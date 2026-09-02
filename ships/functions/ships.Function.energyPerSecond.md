@@ -4,7 +4,7 @@
 
 > **energyPerSecond**(`weapon`): `number`
 
-Defined in: [src/ships/weapons.ts:410](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/weapons.ts#L410)
+Defined in: [src/ships/weapons.ts:410](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/weapons.ts#L410)
 
 Weapons-capacitor draw per second, in megawatts.
 

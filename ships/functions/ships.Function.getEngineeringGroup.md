@@ -4,7 +4,7 @@
 
 > **getEngineeringGroup**(`symbol`): [`EngineeringGroupId`](../wiki/ships.TypeAlias.EngineeringGroupId) \| `null`
 
-Defined in: [src/ships/engineering-options.ts:214](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/engineering-options.ts#L214)
+Defined in: [src/ships/engineering-options.ts:214](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/engineering-options.ts#L214)
 
 The group id a module is engineered as, or `null` when this catalogue does not group
 it.

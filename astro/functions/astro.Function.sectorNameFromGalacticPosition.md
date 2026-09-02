@@ -4,7 +4,7 @@
 
 > **sectorNameFromGalacticPosition**(`position`): `string`
 
-Defined in: [src/astro/galaxy-grid.ts:105](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/astro/galaxy-grid.ts#L105)
+Defined in: [src/astro/galaxy-grid.ts:105](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/astro/galaxy-grid.ts#L105)
 
 The procedural sector name for a galactic position.
 

@@ -4,7 +4,7 @@
 
 > **singleJumpRange**(`mass`, `fuel`, `fsd`): `number`
 
-Defined in: [src/ships/jump-range.ts:179](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/jump-range.ts#L179)
+Defined in: [src/ships/jump-range.ts:179](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/jump-range.ts#L179)
 
 The range of a single jump, in light-years.
 

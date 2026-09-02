@@ -2,7 +2,7 @@
 
 # Interface: ShieldRecoveryInput
 
-Defined in: [src/ships/shield-recovery.ts:15](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/shield-recovery.ts#L15)
+Defined in: [src/ships/shield-recovery.ts:15](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/shield-recovery.ts#L15)
 
 Everything [shieldRecovery](../wiki/ships.Function.shieldRecovery) needs about a powered shield and SYS capacitor.
 
@@ -12,7 +12,7 @@ Everything [shieldRecovery](../wiki/ships.Function.shieldRecovery) needs about a
 
 > `readonly` **brokenRegenRate**: `number`
 
-Defined in: [src/ships/shield-recovery.ts:21](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/shield-recovery.ts#L21)
+Defined in: [src/ships/shield-recovery.ts:21](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/shield-recovery.ts#L21)
 
 Finite non-negative generator regeneration rate while the shield is broken, in MJ/s.
 
@@ -22,7 +22,7 @@ Finite non-negative generator regeneration rate while the shield is broken, in M
 
 > `readonly` **distributorDraw**: `number`
 
-Defined in: [src/ships/shield-recovery.ts:23](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/shield-recovery.ts#L23)
+Defined in: [src/ships/shield-recovery.ts:23](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/shield-recovery.ts#L23)
 
 Finite non-negative SYS-capacitor energy spent per 1 MJ regenerated.
 
@@ -32,7 +32,7 @@ Finite non-negative SYS-capacitor energy spent per 1 MJ regenerated.
 
 > `readonly` **regenRate**: `number`
 
-Defined in: [src/ships/shield-recovery.ts:19](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/shield-recovery.ts#L19)
+Defined in: [src/ships/shield-recovery.ts:19](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/shield-recovery.ts#L19)
 
 Finite non-negative generator regeneration rate while the shield is raised, in MJ/s.
 
@@ -42,7 +42,7 @@ Finite non-negative generator regeneration rate while the shield is raised, in M
 
 > `readonly` **strength**: `number`
 
-Defined in: [src/ships/shield-recovery.ts:17](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/shield-recovery.ts#L17)
+Defined in: [src/ships/shield-recovery.ts:17](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/shield-recovery.ts#L17)
 
 Finite non-negative total shield strength, including reinforcement, in megajoules.
 
@@ -52,7 +52,7 @@ Finite non-negative total shield strength, including reinforcement, in megajoule
 
 > `readonly` **systemsCapacity**: `number`
 
-Defined in: [src/ships/shield-recovery.ts:25](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/shield-recovery.ts#L25)
+Defined in: [src/ships/shield-recovery.ts:25](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/shield-recovery.ts#L25)
 
 Finite non-negative SYS capacity. Zero when no distributor is fitted.
 
@@ -62,7 +62,7 @@ Finite non-negative SYS capacity. Zero when no distributor is fitted.
 
 > `readonly` `optional` **systemsPips?**: `number`
 
-Defined in: [src/ships/shield-recovery.ts:29](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/shield-recovery.ts#L29)
+Defined in: [src/ships/shield-recovery.ts:29](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/shield-recovery.ts#L29)
 
 Finite pips assigned to SYS, in `[0, 4]`. Defaults to `4`.
 
@@ -72,6 +72,6 @@ Finite pips assigned to SYS, in `[0, 4]`. Defaults to `4`.
 
 > `readonly` **systemsRecharge**: `number`
 
-Defined in: [src/ships/shield-recovery.ts:27](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/shield-recovery.ts#L27)
+Defined in: [src/ships/shield-recovery.ts:27](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/shield-recovery.ts#L27)
 
 Finite non-negative maximum SYS recharge rate, per second.

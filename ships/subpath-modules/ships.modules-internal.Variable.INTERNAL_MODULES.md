@@ -4,7 +4,7 @@
 
 > `const` **INTERNAL\_MODULES**: readonly [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule)[]
 
-Defined in: [src/ships/modules-internal.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/modules-internal.ts#L49)
+Defined in: [src/ships/modules-internal.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/modules-internal.ts#L49)
 
 Every module in the `internal` outfitting category, in registry order.
 

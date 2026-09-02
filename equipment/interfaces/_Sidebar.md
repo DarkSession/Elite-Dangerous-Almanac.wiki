@@ -261,7 +261,7 @@
 - [Overview](../wiki/equipment)
 
 > <details open>
-> <summary>Interfaces (9)</summary>
+> <summary>Interfaces (10)</summary>
 >
 > - [PersonalEngineeringIngredient](../wiki/equipment.Interface.PersonalEngineeringIngredient)
 > - [PersonalModification](../wiki/equipment.Interface.PersonalModification)
@@ -269,6 +269,7 @@
 > - [PersonalMount](../wiki/equipment.Interface.PersonalMount)
 > - [PersonalWeapon](../wiki/equipment.Interface.PersonalWeapon)
 > - [PersonalWeaponGrade](../wiki/equipment.Interface.PersonalWeaponGrade)
+> - [ReloadTime](../wiki/equipment.Interface.ReloadTime)
 > - [ScopeMagnification](../wiki/equipment.Interface.ScopeMagnification)
 > - [Suit](../wiki/equipment.Interface.Suit)
 > - [SuitGrade](../wiki/equipment.Interface.SuitGrade)

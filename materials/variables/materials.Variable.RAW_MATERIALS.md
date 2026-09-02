@@ -4,7 +4,7 @@
 
 > `const` **RAW\_MATERIALS**: readonly [`Material`](../wiki/materials.Interface.Material)[]
 
-Defined in: [src/materials/materials-raw.ts:30](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/materials/materials-raw.ts#L30)
+Defined in: [src/materials/materials-raw.ts:30](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/materials/materials-raw.ts#L30)
 
 Every raw material, sorted by line then grade.
 

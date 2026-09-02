@@ -4,7 +4,7 @@
 
 > **ThrusterLoad** = `"dry"` \| `"unladen"` \| `"laden"`
 
-Defined in: [src/ships/loadout-validation.ts:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/loadout-validation.ts#L50)
+Defined in: [src/ships/loadout-validation.ts:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/loadout-validation.ts#L50)
 
 A load a thruster rating is read against, lightest first.
 

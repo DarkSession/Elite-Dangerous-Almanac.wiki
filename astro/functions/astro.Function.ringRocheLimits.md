@@ -4,7 +4,7 @@
 
 > **ringRocheLimits**(`ring`, `primary`): [`RocheLimits`](../wiki/astro.Interface.RocheLimits) \| `null`
 
-Defined in: [src/astro/body-rings.ts:282](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/astro/body-rings.ts#L282)
+Defined in: [src/astro/body-rings.ts:282](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/astro/body-rings.ts#L282)
 
 Roche limits around a body for material of the kind its ring is made of.
 

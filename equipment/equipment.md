@@ -18,6 +18,7 @@ lookups avoid bundling recipe ingredients.
 - [PersonalMount](../wiki/equipment.Interface.PersonalMount)
 - [PersonalWeapon](../wiki/equipment.Interface.PersonalWeapon)
 - [PersonalWeaponGrade](../wiki/equipment.Interface.PersonalWeaponGrade)
+- [ReloadTime](../wiki/equipment.Interface.ReloadTime)
 - [ScopeMagnification](../wiki/equipment.Interface.ScopeMagnification)
 - [Suit](../wiki/equipment.Interface.Suit)
 - [SuitGrade](../wiki/equipment.Interface.SuitGrade)

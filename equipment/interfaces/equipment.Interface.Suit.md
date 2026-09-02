@@ -2,7 +2,7 @@
 
 # Interface: Suit
 
-Defined in: [src/equipment/suits.ts:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/equipment/suits.ts#L73)
+Defined in: [src/equipment/suits.ts:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/equipment/suits.ts#L73)
 
 One personal suit model sold by Pioneer Supplies.
 
@@ -12,7 +12,7 @@ One personal suit model sold by Pioneer Supplies.
 
 > `readonly` **assetsCapacity**: `number`
 
-Defined in: [src/equipment/suits.ts:100](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/equipment/suits.ts#L100)
+Defined in: [src/equipment/suits.ts:100](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/equipment/suits.ts#L100)
 
 Backpack assets capacity in components.
 
@@ -22,7 +22,7 @@ Backpack assets capacity in components.
 
 > `readonly` **batteryCapacity**: `number`
 
-Defined in: [src/equipment/suits.ts:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/equipment/suits.ts#L92)
+Defined in: [src/equipment/suits.ts:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/equipment/suits.ts#L92)
 
 Battery capacity in energy units, the pool the suit's tools draw from.
 
@@ -32,7 +32,7 @@ Battery capacity in energy units, the pool the suit's tools draw from.
 
 > `readonly` **boostAcceleration**: `number`
 
-Defined in: [src/equipment/suits.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/equipment/suits.ts#L96)
+Defined in: [src/equipment/suits.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/equipment/suits.ts#L96)
 
 Jump-assist boost acceleration, the bare figure the panel shows, which has no unit.
 
@@ -42,7 +42,7 @@ Jump-assist boost acceleration, the bare figure the panel shows, which has no un
 
 > `readonly` **dataCapacity**: `number`
 
-Defined in: [src/equipment/suits.ts:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/equipment/suits.ts#L102)
+Defined in: [src/equipment/suits.ts:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/equipment/suits.ts#L102)
 
 Backpack data capacity in items.
 
@@ -52,7 +52,7 @@ Backpack data capacity in items.
 
 > `readonly` **family**: `string`
 
-Defined in: [src/equipment/suits.ts:75](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/equipment/suits.ts#L75)
+Defined in: [src/equipment/suits.ts:75](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/equipment/suits.ts#L75)
 
 Suit family without a grade suffix, e.g. `"utilitysuit"`.
 
@@ -62,7 +62,7 @@ Suit family without a grade suffix, e.g. `"utilitysuit"`.
 
 > `readonly` **footstepAudibleRange**: `number`
 
-Defined in: [src/equipment/suits.ts:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/equipment/suits.ts#L104)
+Defined in: [src/equipment/suits.ts:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/equipment/suits.ts#L104)
 
 How far footsteps carry, as a multiplier of the base audible range.
 
@@ -72,7 +72,7 @@ How far footsteps carry, as a multiplier of the base audible range.
 
 > `readonly` **goodsCapacity**: `number`
 
-Defined in: [src/equipment/suits.ts:98](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/equipment/suits.ts#L98)
+Defined in: [src/equipment/suits.ts:98](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/equipment/suits.ts#L98)
 
 Backpack goods capacity in items.
 
@@ -82,7 +82,7 @@ Backpack goods capacity in items.
 
 > `readonly` **grades**: `Readonly`\<`Partial`\<`Record`\<`` `${EquipmentGrade}` ``, [`SuitGrade`](../wiki/equipment.Interface.SuitGrade)\>\>\>
 
-Defined in: [src/equipment/suits.ts:117](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/equipment/suits.ts#L117)
+Defined in: [src/equipment/suits.ts:117](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/equipment/suits.ts#L117)
 
 Available grade records, keyed by `"1"` through `"5"`.
 
@@ -98,7 +98,7 @@ Every stat above is a property of the suit family and is the same at all five.
 
 > `readonly` **health**: `number`
 
-Defined in: [src/equipment/suits.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/equipment/suits.ts#L88)
+Defined in: [src/equipment/suits.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/equipment/suits.ts#L88)
 
 Suit health in health points, the pool the shield protects.
 
@@ -108,7 +108,7 @@ Suit health in health points, the pool the shield protects.
 
 > `readonly` **losAnalysisRange**: `number`
 
-Defined in: [src/equipment/suits.ts:106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/equipment/suits.ts#L106)
+Defined in: [src/equipment/suits.ts:106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/equipment/suits.ts#L106)
 
 Line-of-sight analysis range in metres.
 
@@ -118,7 +118,7 @@ Line-of-sight analysis range in metres.
 
 > `readonly` **losAnalysisTime**: `number`
 
-Defined in: [src/equipment/suits.ts:108](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/equipment/suits.ts#L108)
+Defined in: [src/equipment/suits.ts:108](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/equipment/suits.ts#L108)
 
 Seconds of line of sight the suit needs to complete an analysis.
 
@@ -128,7 +128,7 @@ Seconds of line of sight the suit needs to complete an analysis.
 
 > `readonly` **mass**: `number`
 
-Defined in: [src/equipment/suits.ts:90](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/equipment/suits.ts#L90)
+Defined in: [src/equipment/suits.ts:90](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/equipment/suits.ts#L90)
 
 Suit mass in kilograms.
 
@@ -138,7 +138,7 @@ Suit mass in kilograms.
 
 > `readonly` **mounts**: readonly [`PersonalMount`](../wiki/equipment.Interface.PersonalMount)[]
 
-Defined in: [src/equipment/suits.ts:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/equipment/suits.ts#L86)
+Defined in: [src/equipment/suits.ts:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/equipment/suits.ts#L86)
 
 Every weapon mount the suit carries, in the order the game lists them: the
 primary mounts by their number, then the secondary mount.
@@ -154,7 +154,7 @@ Count a kind by filtering:
 
 > `readonly` **name**: `string`
 
-Defined in: [src/equipment/suits.ts:77](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/equipment/suits.ts#L77)
+Defined in: [src/equipment/suits.ts:77](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/equipment/suits.ts#L77)
 
 English display name, e.g. `"Maverick Suit"`.
 
@@ -164,6 +164,6 @@ English display name, e.g. `"Maverick Suit"`.
 
 > `readonly` **oxygenTime**: `number`
 
-Defined in: [src/equipment/suits.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/equipment/suits.ts#L94)
+Defined in: [src/equipment/suits.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/equipment/suits.ts#L94)
 
 Emergency air, in seconds of life support.

@@ -4,7 +4,7 @@
 
 > **getExperimentalEffect**(`experimentalEffectSymbol`): [`ExperimentalEffect`](../wiki/ships.Interface.ExperimentalEffect) \| `null`
 
-Defined in: [src/ships/experimental-effects.ts:64](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/experimental-effects.ts#L64)
+Defined in: [src/ships/experimental-effects.ts:64](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/experimental-effects.ts#L64)
 
 Look up an experimental effect by its Frontier symbol, case-insensitively.
 
