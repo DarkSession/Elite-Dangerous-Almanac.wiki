@@ -4,7 +4,7 @@
 
 > `const` **BLUEPRINT\_COSTS**: `Readonly`\<`Record`\<`string`, [`BlueprintGradeCosts`](../wiki/ships.blueprint-costs.TypeAlias.BlueprintGradeCosts)\>\>
 
-Defined in: [src/ships/blueprint-costs.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/blueprint-costs.ts#L60)
+Defined in: [src/ships/blueprint-costs.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/blueprint-costs.ts#L60)
 
 Every craftable blueprint's per-roll material recipes, keyed by Frontier symbol and then grade.
 

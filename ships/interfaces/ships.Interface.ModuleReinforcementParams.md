@@ -2,7 +2,7 @@
 
 # Interface: ModuleReinforcementParams
 
-Defined in: [src/ships/armour.ts:74](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/armour.ts#L74)
+Defined in: [src/ships/armour.ts:74](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/armour.ts#L74)
 
 One fitted module reinforcement package.
 
@@ -12,7 +12,7 @@ One fitted module reinforcement package.
 
 > `readonly` `optional` **integrity?**: `number`
 
-Defined in: [src/ships/armour.ts:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/armour.ts#L78)
+Defined in: [src/ships/armour.ts:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/armour.ts#L78)
 
 The package's own integrity, which soaks module damage. Defaults to `0`.
 
@@ -22,6 +22,6 @@ The package's own integrity, which soaks module damage. Defaults to `0`.
 
 > `readonly` `optional` **moduleProtection?**: `number`
 
-Defined in: [src/ships/armour.ts:76](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/armour.ts#L76)
+Defined in: [src/ships/armour.ts:76](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/armour.ts#L76)
 
 The fraction of module damage the package absorbs (`0.3` = 30%). Defaults to `0`.

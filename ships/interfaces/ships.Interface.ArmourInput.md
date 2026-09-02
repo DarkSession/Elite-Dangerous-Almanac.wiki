@@ -2,7 +2,7 @@
 
 # Interface: ArmourInput
 
-Defined in: [src/ships/armour.ts:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/armour.ts#L82)
+Defined in: [src/ships/armour.ts:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/armour.ts#L82)
 
 Everything [armourMetrics](../wiki/ships.Function.armourMetrics) needs about a build.
 
@@ -12,7 +12,7 @@ Everything [armourMetrics](../wiki/ships.Function.armourMetrics) needs about a b
 
 > `readonly` **baseArmour**: `number`
 
-Defined in: [src/ships/armour.ts:84](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/armour.ts#L84)
+Defined in: [src/ships/armour.ts:84](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/armour.ts#L84)
 
 The hull's base armour (`Ship.baseArmour`), in hull points.
 
@@ -22,7 +22,7 @@ The hull's base armour (`Ship.baseArmour`), in hull points.
 
 > `readonly` `optional` **bulkhead?**: [`BulkheadParams`](../wiki/ships.Interface.BulkheadParams) \| `null`
 
-Defined in: [src/ships/armour.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/armour.ts#L94)
+Defined in: [src/ships/armour.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/armour.ts#L94)
 
 The fitted bulkhead — an armour module's catalogue record works as-is.
 
@@ -39,7 +39,7 @@ instead, and you should pass the hull's own armour record here to do the same.
 
 > `readonly` `optional` **moduleReinforcements?**: readonly [`ModuleReinforcementParams`](../wiki/ships.Interface.ModuleReinforcementParams)[]
 
-Defined in: [src/ships/armour.ts:98](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/armour.ts#L98)
+Defined in: [src/ships/armour.ts:98](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/armour.ts#L98)
 
 Each fitted, powered module reinforcement package. Defaults to none.
 
@@ -49,6 +49,6 @@ Each fitted, powered module reinforcement package. Defaults to none.
 
 > `readonly` `optional` **reinforcements?**: readonly [`HullReinforcementParams`](../wiki/ships.Interface.HullReinforcementParams)[]
 
-Defined in: [src/ships/armour.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/armour.ts#L96)
+Defined in: [src/ships/armour.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/ships/armour.ts#L96)
 
 Each fitted, powered hull reinforcement package. Defaults to none.

@@ -4,7 +4,7 @@
 
 > `const` **RARE\_COMMODITIES**: readonly [`Commodity`](../wiki/commodities.Interface.Commodity)[]
 
-Defined in: [src/commodities/commodities-rare.ts:33](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/commodities/commodities-rare.ts#L33)
+Defined in: [src/commodities/commodities-rare.ts:33](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/1c02123e56d2a07309757893336a1c243e6a4a19/typescript/src/commodities/commodities-rare.ts#L33)
 
 Every rare commodity, in Frontier's registry order.
 
