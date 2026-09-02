@@ -4,6 +4,6 @@
 
 > **ModuleMount** = `"Fixed"` \| `"Gimballed"` \| `"Turreted"`
 
-Defined in: [src/ships/modules.ts:91](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules.ts#L91)
+Defined in: [src/ships/modules.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/modules.ts#L94)
 
 How a hardpoint weapon is aimed. Only hardpoint modules carry a mount.

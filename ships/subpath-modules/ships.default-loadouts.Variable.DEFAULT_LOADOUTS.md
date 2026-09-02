@@ -4,9 +4,9 @@
 
 > `const` **DEFAULT\_LOADOUTS**: readonly [`DefaultLoadout`](../wiki/ships.default-loadouts.Interface.DefaultLoadout)[]
 
-Defined in: [src/ships/default-loadouts.ts:57](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/default-loadouts.ts#L57)
+Defined in: [src/ships/default-loadouts.ts:56](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/default-loadouts.ts#L56)
 
-Default loadouts for all 48 player-flyable hulls, in
+Default loadouts for every player-flyable hull, in
 [SHIPS](../wiki/ships.Variable.SHIPS) catalogue order.
 
 ## Remarks
@@ -19,7 +19,6 @@ module identities only and does not import the much larger outfitting catalogues
 ```ts
 import { DEFAULT_LOADOUTS } from '@elite-dangerous-almanac/core/ships/default-loadouts';
 
-DEFAULT_LOADOUTS.length; // -> 48
 DEFAULT_LOADOUTS[0]?.modules.find((module) => module.slot === 'FrameShiftDrive')?.symbol;
 // -> 'Int_Hyperdrive_Size2_Class1'
 ```

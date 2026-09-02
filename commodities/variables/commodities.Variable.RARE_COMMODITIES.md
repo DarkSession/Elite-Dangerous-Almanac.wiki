@@ -4,9 +4,9 @@
 
 > `const` **RARE\_COMMODITIES**: readonly [`Commodity`](../wiki/commodities.Interface.Commodity)[]
 
-Defined in: [src/commodities/commodities-rare.ts:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/commodities/commodities-rare.ts#L34)
+Defined in: [src/commodities/commodities-rare.ts:33](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/commodities/commodities-rare.ts#L33)
 
-All 142 rare commodities, in Frontier's registry order.
+Every rare commodity, in Frontier's registry order.
 
 ## Remarks
 
@@ -19,6 +19,5 @@ has no station registry to resolve it against.
 ```ts
 import { RARE_COMMODITIES } from '@elite-dangerous-almanac/core/commodities/commodities-rare';
 
-RARE_COMMODITIES.length; // -> 142
 RARE_COMMODITIES.find((c) => c.symbol === 'LavianBrandy')?.name; // -> 'Lavian Brandy'
 ```

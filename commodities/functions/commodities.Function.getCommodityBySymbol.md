@@ -4,7 +4,7 @@
 
 > **getCommodityBySymbol**(`symbol`, `commodities?`): [`Commodity`](../wiki/commodities.Interface.Commodity) \| `null`
 
-Defined in: [src/commodities/commodities.ts:144](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/commodities/commodities.ts#L144)
+Defined in: [src/commodities/commodities.ts:144](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/commodities/commodities.ts#L144)
 
 Look up a commodity by its Frontier symbol / journal id (case-insensitive).
 
@@ -23,7 +23,7 @@ market/journal reports (`"platinum"`). Leading/trailing whitespace is ignored.
 
 readonly [`Commodity`](../wiki/commodities.Interface.Commodity)[] = `ALL_COMMODITIES`
 
-Optional subset to search instead of all 399 commodities —
+Optional subset to search instead of every commodity —
 `COMMODITIES` (standard only), `RARE_COMMODITIES`, or any array you have filtered
 yourself. Omit it unless you specifically want to exclude the other registry: the
 indexed O(1) path is taken only when the argument is omitted or is `ALL_COMMODITIES`

@@ -4,7 +4,7 @@
 
 > **getMicroResourceBySymbol**(`symbol`, `microResources?`): [`MicroResource`](../wiki/materials.Interface.MicroResource) \| `null`
 
-Defined in: [src/materials/micro-resources.ts:124](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/materials/micro-resources.ts#L124)
+Defined in: [src/materials/micro-resources.ts:127](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/materials/micro-resources.ts#L127)
 
 Look up a micro resource by its Frontier symbol / journal id (case-insensitive).
 
@@ -23,8 +23,8 @@ player journal reports. Leading/trailing whitespace and case are ignored.
 
 readonly [`MicroResource`](../wiki/materials.Interface.MicroResource)[] = `ALL_MICRO_RESOURCES`
 
-Optional subset to search instead of all 226 micro
-resources — `COMPONENT_MICRO_RESOURCES`, `CONSUMABLE_MICRO_RESOURCES`,
+Optional subset to search instead of every micro
+resource — `COMPONENT_MICRO_RESOURCES`, `CONSUMABLE_MICRO_RESOURCES`,
 `DATA_MICRO_RESOURCES`, `ITEM_MICRO_RESOURCES`, or any array you have filtered
 yourself. Omit it unless you specifically want to exclude the rest: the indexed O(1)
 path is taken only when the argument is omitted or is `ALL_MICRO_RESOURCES` **by

@@ -4,16 +4,16 @@
 
 > `const` **SHIP\_GUNSIGHTS**: [`ShipGunsightCatalogue`](../wiki/ships.TypeAlias.ShipGunsightCatalogue)
 
-Defined in: [src/ships/gunsights.ts:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/gunsights.ts#L73)
+Defined in: [src/ships/gunsights.ts:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/gunsights.ts#L73)
 
 Fixed-weapon gunsights for every player-flyable hull, keyed by the hull symbols used
 by [SHIPS](../wiki/ships.Variable.SHIPS).
 
 ## Remarks
 
-The map, each hull array and every offset pair are deeply frozen. It contains 48
-hulls and 234 hardpoints. Importing this module adds only the compact offset map; it
-does not import the ship or outfitting catalogues.
+The map, each hull array and every offset pair are deeply frozen. It covers every
+hardpoint of every player-flyable hull. Importing this module adds only the compact
+offset map; it does not import the ship or outfitting catalogues.
 
 ## Example
 

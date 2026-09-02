@@ -4,20 +4,20 @@
 
 > **getExperimentalsForModule**(`symbol`): readonly `string`[]
 
-Defined in: [src/ships/engineering-options.ts:301](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/engineering-options.ts#L301)
+Defined in: [src/ships/engineering-options.ts:300](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/engineering-options.ts#L300)
 
 Every experimental effect in a stock module's ordinary menu — its group's list, minus
 the effects that particular module is excluded from.
 
-Most modules take their whole group's list, but 23 are exceptions: 13 Multi-cannons
-cannot take Phasing Sequence, six dumbfire racks cannot take Drag Munitions, and four
+Most modules take their whole group's list, but some are exceptions: most Multi-cannons
+cannot take Phasing Sequence, dumbfire racks cannot take Drag Munitions, and some
 missile racks are short of Penetrator Munitions or FSD Interrupt. Those are applied
 here, so the result is the exact set for this module.
 
-**An empty array is the common answer, and it usually means "blueprints only".** 368
-of the 1000 grouped modules have no experimental slot; all sit in the 27 of 48 groups
-that offer none — life support, sensors, the limpet controllers, the utility scanners,
-and every Guardian group, weapons and modules alike. An ungrouped module answers empty
+**An empty array is the common answer, and it usually means "blueprints only".** Whole
+groups offer no experimental effect at all — life support, sensors, the limpet
+controllers, the utility scanners, and every Guardian group, weapons and modules alike
+— so every module in them answers empty. An ungrouped module answers empty
 too; [getEngineeringGroup](../wiki/ships.Function.getEngineeringGroup) tells the two apart.
 
 ## Parameters
@@ -44,10 +44,10 @@ If `symbol` is present and not a string. A nullish
 ```ts
 import { getExperimentalsForModule } from '@elite-dangerous-almanac/core/ships/engineering-options';
 
-getExperimentalsForModule('Hpt_MultiCannon_Fixed_Medium').length; // -> 12
+getExperimentalsForModule('Hpt_MultiCannon_Fixed_Medium').includes('special_phasing_sequence'); // -> true
 
 // The small Multi-cannon is one effect short — no Phasing Sequence.
-getExperimentalsForModule('Hpt_MultiCannon_Fixed_Small').length; // -> 11
+getExperimentalsForModule('Hpt_MultiCannon_Fixed_Small').includes('special_phasing_sequence'); // -> false
 
 // The stock Abrasion Blaster has no ordinary engineering menu.
 getExperimentalsForModule('Hpt_Mining_AbrBlstr_Fixed_Small'); // -> []

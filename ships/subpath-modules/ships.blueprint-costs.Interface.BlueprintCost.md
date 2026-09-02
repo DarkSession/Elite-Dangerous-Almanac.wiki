@@ -2,7 +2,7 @@
 
 # Interface: BlueprintCost
 
-Defined in: [src/ships/blueprint-costs.ts:100](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/blueprint-costs.ts#L100)
+Defined in: [src/ships/blueprint-costs.ts:100](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/blueprint-costs.ts#L100)
 
 What one engineering step costs — the materials it consumes and the Merc Coin billed
 beside them.
@@ -10,8 +10,8 @@ beside them.
 ## Remarks
 
 Merc Coin has no credit equivalent and is not a material, so it is its own member
-rather than an entry in `materials`. Only 25 of the catalogued blueprints charge any;
-on every other recipe `mercCoins` is `0`, which is a real amount rather than a missing
+rather than an entry in `materials`. Only a minority of the catalogued blueprints charge
+any; on every other recipe `mercCoins` is `0`, which is a real amount rather than a missing
 one — a step that is catalogued at all reports both halves of its cost.
 
 ## Properties
@@ -20,7 +20,7 @@ one — a step that is catalogued at all reports both halves of its cost.
 
 > `readonly` **materials**: readonly [`EngineeringMaterial`](../wiki/ships.Interface.EngineeringMaterial)[]
 
-Defined in: [src/ships/blueprint-costs.ts:105](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/blueprint-costs.ts#L105)
+Defined in: [src/ships/blueprint-costs.ts:105](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/blueprint-costs.ts#L105)
 
 Every material the step consumes. One entry per distinct material, each `count`
 already multiplied out for however many rolls the step covers.
@@ -31,12 +31,12 @@ already multiplied out for however many rolls the step covers.
 
 > `readonly` **mercCoins**: `number`
 
-Defined in: [src/ships/blueprint-costs.ts:115](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/blueprint-costs.ts#L115)
+Defined in: [src/ships/blueprint-costs.ts:115](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/blueprint-costs.ts#L115)
 
 The Merc Coin the step bills, already weighted for however many rolls the step
 covers, exactly as the `materials` counts are.
 
-`0` either where the recipe charges no currency — 25 blueprints do and the rest do
-not — or where this particular step covers no grade that charges. It is therefore
+`0` either where the recipe charges no currency — a minority of blueprints charge
+it — or where this particular step covers no grade that charges. It is therefore
 an amount for *this* step, and reading `0` as "this blueprint never charges Merc
-Coin" is wrong on exactly the 25 that do.
+Coin" is wrong on every recipe that does.

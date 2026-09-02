@@ -4,7 +4,7 @@
 
 > **getModuleBySymbol**(`symbol`, `modules?`): [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule) \| `null`
 
-Defined in: [src/ships/modules.ts:893](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules.ts#L893)
+Defined in: [src/ships/modules.ts:896](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/modules.ts#L896)
 
 Look up a module by its internal symbol, case-insensitively.
 
@@ -22,7 +22,7 @@ form resolves too.
 
 readonly [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule)[] = `ALL_MODULES`
 
-Optional subset to search instead of all 1194 modules —
+Optional subset to search instead of every module —
 `CORE_MODULES`, `INTERNAL_MODULES`, `HARDPOINT_MODULES`, `UTILITY_MODULES`, or any
 array you have filtered yourself. Omit it unless you specifically want to exclude
 the other categories; a symbol is unique across all four.

@@ -4,9 +4,9 @@
 
 > `const` **ALL\_MICRO\_RESOURCES**: readonly [`MicroResource`](../wiki/materials.Interface.MicroResource)[]
 
-Defined in: [src/materials/micro-resources-all.ts:30](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/materials/micro-resources-all.ts#L30)
+Defined in: [src/materials/micro-resources-all.ts:30](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/materials/micro-resources-all.ts#L30)
 
-All 226 micro resources across every category — component, then consumable, then
+Every micro resource across every category — component, then consumable, then
 data, then item.
 
 ## Example
@@ -14,5 +14,5 @@ data, then item.
 ```ts
 import { ALL_MICRO_RESOURCES } from '@elite-dangerous-almanac/core/materials/micro-resources-all';
 
-ALL_MICRO_RESOURCES.length; // -> 226
+ALL_MICRO_RESOURCES.find((resource) => resource.symbol === 'graphene')?.category; // -> 'component'
 ```

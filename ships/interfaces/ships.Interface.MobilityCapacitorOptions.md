@@ -2,7 +2,7 @@
 
 # Interface: MobilityCapacitorOptions
 
-Defined in: [src/ships/build-metrics.ts:159](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/build-metrics.ts#L159)
+Defined in: [src/ships/build-metrics.ts:159](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/build-metrics.ts#L159)
 
 Optional load and ENG allocation for [BuildMetrics.mobilityCapacitorMetricsResult](../wiki/ships.Class.BuildMetrics#mobilitycapacitormetricsresult).
 
@@ -16,7 +16,7 @@ Optional load and ENG allocation for [BuildMetrics.mobilityCapacitorMetricsResul
 
 > `readonly` `optional` **cargo?**: `number`
 
-Defined in: [src/ships/build-metrics.ts:122](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/build-metrics.ts#L122)
+Defined in: [src/ships/build-metrics.ts:122](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/build-metrics.ts#L122)
 
 Finite non-negative cargo load, in tonnes. Defaults to `0` (unladen).
 
@@ -30,7 +30,7 @@ Finite non-negative cargo load, in tonnes. Defaults to `0` (unladen).
 
 > `readonly` `optional` **enginesPips?**: `number`
 
-Defined in: [src/ships/build-metrics.ts:164](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/build-metrics.ts#L164)
+Defined in: [src/ships/build-metrics.ts:164](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/build-metrics.ts#L164)
 
 Pips assigned to the engines capacitor, `0`–`4`. Defaults to `4`, which reproduces
 [BuildMetrics.mobilityMetricsResult](../wiki/ships.Class.BuildMetrics#mobilitymetricsresult) exactly.
@@ -41,7 +41,7 @@ Pips assigned to the engines capacitor, `0`–`4`. Defaults to `4`, which reprod
 
 > `readonly` `optional` **fuel?**: `number`
 
-Defined in: [src/ships/build-metrics.ts:120](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/build-metrics.ts#L120)
+Defined in: [src/ships/build-metrics.ts:120](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/build-metrics.ts#L120)
 
 Finite non-negative fuel load, in tonnes. Defaults to the full main tank.
 

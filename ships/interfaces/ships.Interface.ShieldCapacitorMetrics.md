@@ -2,7 +2,7 @@
 
 # Interface: ShieldCapacitorMetrics
 
-Defined in: [src/ships/shield-capacitor.ts:75](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/shield-capacitor.ts#L75)
+Defined in: [src/ships/shield-capacitor.ts:75](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/shield-capacitor.ts#L75)
 
 What one SYS allocation is worth to a raised shield.
 
@@ -18,7 +18,7 @@ by assigning into one.
 
 > `readonly` **capacity**: `number`
 
-Defined in: [src/ships/shield-capacitor.ts:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/shield-capacitor.ts#L79)
+Defined in: [src/ships/shield-capacitor.ts:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/shield-capacitor.ts#L79)
 
 SYS-capacitor capacity, in megajoules.
 
@@ -28,7 +28,7 @@ SYS-capacitor capacity, in megajoules.
 
 > `readonly` **effectiveHitPoints**: [`DamageTypeValues`](../wiki/ships.Interface.DamageTypeValues)
 
-Defined in: [src/ships/shield-capacitor.ts:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/shield-capacitor.ts#L102)
+Defined in: [src/ships/shield-capacitor.ts:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/shield-capacitor.ts#L102)
 
 Effective hit points against each damage type, in megajoules, behind
 [ShieldCapacitorMetrics.effectiveResistances](#effectiveresistances) — the raw damage of that type
@@ -40,7 +40,7 @@ the shield soaks at this allocation. `Infinity` where a resistance reaches 100%.
 
 > `readonly` **effectiveResistances**: [`DamageTypeValues`](../wiki/ships.Interface.DamageTypeValues)
 
-Defined in: [src/ships/shield-capacitor.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/shield-capacitor.ts#L96)
+Defined in: [src/ships/shield-capacitor.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/shield-capacitor.ts#L96)
 
 The shield's resistances with the pips folded in — the figures the game's own
 panel shows while the allocation stands.
@@ -57,7 +57,7 @@ shield's stack rather than adding to it, so these are
 
 > `readonly` **rechargeRate**: `number`
 
-Defined in: [src/ships/shield-capacitor.ts:81](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/shield-capacitor.ts#L81)
+Defined in: [src/ships/shield-capacitor.ts:81](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/shield-capacitor.ts#L81)
 
 Actual recharge rate at [systemsPips](#systemspips), in megajoules per second.
 
@@ -67,7 +67,7 @@ Actual recharge rate at [systemsPips](#systemspips), in megajoules per second.
 
 > `readonly` **systemsPips**: `number`
 
-Defined in: [src/ships/shield-capacitor.ts:77](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/shield-capacitor.ts#L77)
+Defined in: [src/ships/shield-capacitor.ts:77](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/shield-capacitor.ts#L77)
 
 Pips assigned to SYS for this result, in `[0, 4]`.
 
@@ -77,7 +77,7 @@ Pips assigned to SYS for this result, in `[0, 4]`.
 
 > `readonly` **systemsResistance**: `number`
 
-Defined in: [src/ships/shield-capacitor.ts:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/shield-capacitor.ts#L86)
+Defined in: [src/ships/shield-capacitor.ts:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/shield-capacitor.ts#L86)
 
 The resistance the pips contribute on their own, as a fraction: `0` at no pips
 rising to `0.6` at four. Unrounded, like every resistance here.

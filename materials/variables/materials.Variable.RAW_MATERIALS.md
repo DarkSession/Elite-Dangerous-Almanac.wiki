@@ -4,9 +4,9 @@
 
 > `const` **RAW\_MATERIALS**: readonly [`Material`](../wiki/materials.Interface.Material)[]
 
-Defined in: [src/materials/materials-raw.ts:31](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/materials/materials-raw.ts#L31)
+Defined in: [src/materials/materials-raw.ts:30](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/materials/materials-raw.ts#L30)
 
-All 28 raw materials, sorted by line then grade.
+Every raw material, sorted by line then grade.
 
 ## Remarks
 
@@ -17,6 +17,5 @@ Every record has `category: 'raw'`. The array and its records are frozen.
 ```ts
 import { RAW_MATERIALS } from '@elite-dangerous-almanac/core/materials/materials-raw';
 
-RAW_MATERIALS.length; // -> 28
 RAW_MATERIALS.find((m) => m.name === 'Iron')?.elementSymbol; // -> 'Fe'
 ```

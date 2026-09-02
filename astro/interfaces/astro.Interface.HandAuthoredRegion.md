@@ -2,13 +2,13 @@
 
 # Interface: HandAuthoredRegion
 
-Defined in: [src/astro/hand-authored-regions.ts:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/astro/hand-authored-regions.ts#L67)
+Defined in: [src/astro/hand-authored-regions.ts:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/astro/hand-authored-regions.ts#L67)
 
 A hand-authored named sector: its canonical name and the spheres it occupies.
 
 ## Remarks
 
-Whether the region needs a permit is not stored here — 28 of these regions are
+Whether the region needs a permit is not stored here — some of these regions are
 permit-locked, and `isPermitLockedRegionName` in `./permit-locks` is the single
 place that knows which. Pass [HandAuthoredRegion.name](#name) to it.
 
@@ -26,7 +26,7 @@ const pleiades = HAND_AUTHORED_REGIONS.find((region) => region.name === 'Pleiade
 
 > `readonly` **name**: `string`
 
-Defined in: [src/astro/hand-authored-regions.ts:69](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/astro/hand-authored-regions.ts#L69)
+Defined in: [src/astro/hand-authored-regions.ts:69](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/astro/hand-authored-regions.ts#L69)
 
 Canonically-cased region name, e.g. `Pleiades Sector`.
 
@@ -36,6 +36,6 @@ Canonically-cased region name, e.g. `Pleiades Sector`.
 
 > `readonly` **spheres**: readonly [`HandAuthoredSphere`](../wiki/astro.Interface.HandAuthoredSphere)[]
 
-Defined in: [src/astro/hand-authored-regions.ts:71](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/astro/hand-authored-regions.ts#L71)
+Defined in: [src/astro/hand-authored-regions.ts:71](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/astro/hand-authored-regions.ts#L71)
 
 The spheres whose union defines the region's volume.

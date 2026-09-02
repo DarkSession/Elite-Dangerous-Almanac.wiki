@@ -2,7 +2,7 @@
 
 # Interface: BuildCost
 
-Defined in: [src/ships/build-metrics.ts:245](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/build-metrics.ts#L245)
+Defined in: [src/ships/build-metrics.ts:245](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/build-metrics.ts#L245)
 
 What an assembled build costs to own, in all three currencies the game charges for it.
 
@@ -16,7 +16,7 @@ capture said was paid; for the latter read
 
 > `readonly` **credits**: [`BuildCredits`](../wiki/ships.Interface.BuildCredits)
 
-Defined in: [src/ships/build-metrics.ts:247](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/build-metrics.ts#L247)
+Defined in: [src/ships/build-metrics.ts:247](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/build-metrics.ts#L247)
 
 Shop credits for the hull and its fitted modules.
 
@@ -26,7 +26,7 @@ Shop credits for the hull and its fitted modules.
 
 > `readonly` **materials**: readonly [`EngineeringMaterial`](../wiki/ships.Interface.EngineeringMaterial)[]
 
-Defined in: [src/ships/build-metrics.ts:265](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/build-metrics.ts#L265)
+Defined in: [src/ships/build-metrics.ts:265](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/build-metrics.ts#L265)
 
 What the build's blueprints and experimental effects consume, one entry per distinct
 material, counts summed across modules.
@@ -44,7 +44,7 @@ modification is silently absent rather than reported the way
 
 > `readonly` **mercCoins**: `number`
 
-Defined in: [src/ships/build-metrics.ts:253](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/build-metrics.ts#L253)
+Defined in: [src/ships/build-metrics.ts:253](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/build-metrics.ts#L253)
 
 Merc Coin billed by the build: every Mercenary article's shop price plus every
 blueprint's currency cost, including ordinary engineering-menu recipes that charge it.

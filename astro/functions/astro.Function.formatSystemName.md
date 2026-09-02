@@ -4,7 +4,7 @@
 
 > **formatSystemName**(`parts`): `string`
 
-Defined in: [src/astro/system-name.ts:224](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/astro/system-name.ts#L224)
+Defined in: [src/astro/system-name.ts:224](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/astro/system-name.ts#L224)
 
 Format parts back into a system name. N1 (and its hyphen) is omitted when zero,
 matching the in-game rendering.

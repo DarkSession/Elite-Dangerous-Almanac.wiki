@@ -4,9 +4,9 @@
 
 > `const` **CONSUMABLE\_MICRO\_RESOURCES**: readonly [`MicroResource`](../wiki/materials.Interface.MicroResource)[]
 
-Defined in: [src/materials/micro-resources-consumable.ts:32](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/materials/micro-resources-consumable.ts#L32)
+Defined in: [src/materials/micro-resources-consumable.ts:32](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/materials/micro-resources-consumable.ts#L32)
 
-All 6 consumable micro resources, in Frontier's registry order.
+Every consumable micro resource, in Frontier's registry order.
 
 ## Remarks
 
@@ -17,5 +17,5 @@ Every record has `category: 'consumable'`. The array and its records are frozen.
 ```ts
 import { CONSUMABLE_MICRO_RESOURCES } from '@elite-dangerous-almanac/core/materials/micro-resources-consumable';
 
-CONSUMABLE_MICRO_RESOURCES.length; // -> 6
+CONSUMABLE_MICRO_RESOURCES.find((resource) => resource.symbol === 'healthpack')?.name; // -> 'Medkit'
 ```

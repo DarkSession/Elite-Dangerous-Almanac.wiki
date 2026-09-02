@@ -4,7 +4,7 @@
 
 > `const` **ENGINEERING\_OPTION\_GROUPS**: `Readonly`\<`Record`\<[`EngineeringGroupId`](../wiki/ships.TypeAlias.EngineeringGroupId), [`EngineeringOptionGroup`](../wiki/ships.Interface.EngineeringOptionGroup)\>\> = `DATA.groups`
 
-Defined in: [src/ships/engineering-options.ts:173](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/engineering-options.ts#L173)
+Defined in: [src/ships/engineering-options.ts:172](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/engineering-options.ts#L172)
 
 Every module group that can be engineered, keyed by a stable group id
 (e.g. `"beamLasers"`, `"powerDistributors"`).
@@ -14,6 +14,5 @@ Every module group that can be engineered, keyed by a stable group id
 ```ts
 import { ENGINEERING_OPTION_GROUPS } from '@elite-dangerous-almanac/core/ships/engineering-options';
 
-ENGINEERING_OPTION_GROUPS['beamLasers'].experimentals.length; // -> 9
-ENGINEERING_OPTION_GROUPS['beamLasers'].blueprints.length; // -> 7
+ENGINEERING_OPTION_GROUPS['beamLasers'].blueprints.includes('Weapon_Efficient'); // -> true
 ```

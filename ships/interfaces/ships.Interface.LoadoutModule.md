@@ -2,7 +2,7 @@
 
 # Interface: LoadoutModule
 
-Defined in: [src/ships/slef.ts:135](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/slef.ts#L135)
+Defined in: [src/ships/slef.ts:135](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/slef.ts#L135)
 
 One fitted module in a `Loadout` event.
 
@@ -22,7 +22,7 @@ or `FittedModule.ammunition` for a fitted one, post-engineering.
 
 > `readonly` `optional` **Engineering?**: [`BlueprintModuleEngineering`](../wiki/ships.Interface.BlueprintModuleEngineering)
 
-Defined in: [src/ships/slef.ts:155](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/slef.ts#L155)
+Defined in: [src/ships/slef.ts:155](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/slef.ts#L155)
 
 Engineering, present only when the module is modified.
 
@@ -32,7 +32,7 @@ Engineering, present only when the module is modified.
 
 > `readonly` `optional` **Health?**: `number`
 
-Defined in: [src/ships/slef.ts:145](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/slef.ts#L145)
+Defined in: [src/ships/slef.ts:145](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/slef.ts#L145)
 
 Module health, 0–1.
 
@@ -42,7 +42,7 @@ Module health, 0–1.
 
 > `readonly` **Item**: `string`
 
-Defined in: [src/ships/slef.ts:139](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/slef.ts#L139)
+Defined in: [src/ships/slef.ts:139](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/slef.ts#L139)
 
 The module's internal id, e.g. `"int_hyperdrive_size5_class5"` (lower-cased).
 
@@ -52,7 +52,7 @@ The module's internal id, e.g. `"int_hyperdrive_size5_class5"` (lower-cased).
 
 > `readonly` `optional` **On?**: `boolean`
 
-Defined in: [src/ships/slef.ts:141](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/slef.ts#L141)
+Defined in: [src/ships/slef.ts:141](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/slef.ts#L141)
 
 Whether the module is powered on. Absent means on.
 
@@ -62,7 +62,7 @@ Whether the module is powered on. Absent means on.
 
 > `readonly` `optional` **Priority?**: `number`
 
-Defined in: [src/ships/slef.ts:143](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/slef.ts#L143)
+Defined in: [src/ships/slef.ts:143](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/slef.ts#L143)
 
 The module's power-priority group (0–4).
 
@@ -72,7 +72,7 @@ The module's power-priority group (0–4).
 
 > `readonly` **Slot**: `string`
 
-Defined in: [src/ships/slef.ts:137](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/slef.ts#L137)
+Defined in: [src/ships/slef.ts:137](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/slef.ts#L137)
 
 The slot it occupies, e.g. `"FrameShiftDrive"`, `"Slot07_Size5"`.
 
@@ -82,7 +82,7 @@ The slot it occupies, e.g. `"FrameShiftDrive"`, `"Slot07_Size5"`.
 
 > `readonly` `optional` **Value?**: `number`
 
-Defined in: [src/ships/slef.ts:153](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/slef.ts#L153)
+Defined in: [src/ships/slef.ts:153](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/slef.ts#L153)
 
 What the capture says was paid for this module, in credits — net of whatever
 discount its owner had, and not the catalogue's list price. Absent where the

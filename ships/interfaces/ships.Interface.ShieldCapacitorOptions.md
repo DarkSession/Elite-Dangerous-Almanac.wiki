@@ -2,7 +2,7 @@
 
 # Interface: ShieldCapacitorOptions
 
-Defined in: [src/ships/build-metrics.ts:135](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/build-metrics.ts#L135)
+Defined in: [src/ships/build-metrics.ts:135](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/build-metrics.ts#L135)
 
 Optional SYS allocation for [BuildMetrics.shieldCapacitorMetricsResult](../wiki/ships.Class.BuildMetrics#shieldcapacitormetricsresult).
 
@@ -20,7 +20,7 @@ pip-free.
 
 > `readonly` `optional` **systemsPips?**: `number`
 
-Defined in: [src/ships/build-metrics.ts:141](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/build-metrics.ts#L141)
+Defined in: [src/ships/build-metrics.ts:141](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/build-metrics.ts#L141)
 
 Pips to the systems capacitor, `0`–`4`. Defaults to `4` — a full SYS capacitor,
 the condition the game's own panel quotes. Pass `0` for the bare shield, whose

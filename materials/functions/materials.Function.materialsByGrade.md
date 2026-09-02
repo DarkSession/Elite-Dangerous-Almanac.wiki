@@ -4,7 +4,7 @@
 
 > **materialsByGrade**(`grade`): [`Material`](../wiki/materials.Interface.Material)[]
 
-Defined in: [src/materials/materials.ts:304](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/materials/materials.ts#L304)
+Defined in: [src/materials/materials.ts:307](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/materials/materials.ts#L307)
 
 Every material of a given grade, across all three categories, in catalogue order.
 
@@ -34,6 +34,6 @@ miss, answered the way an unrecognised one is.
 import { MaterialGrade, materialsByGrade } from '@elite-dangerous-almanac/core/materials/materials';
 import { RAW_MATERIALS } from '@elite-dangerous-almanac/core/materials/materials-raw';
 
-materialsByGrade(MaterialGrade.VeryRare).length;                        // -> across every category
+materialsByGrade(MaterialGrade.VeryRare)[0]?.category;                 // -> 'manufactured'
 RAW_MATERIALS.filter((m) => m.grade === MaterialGrade.Rare).length;     // -> 7, one per raw line
 ```

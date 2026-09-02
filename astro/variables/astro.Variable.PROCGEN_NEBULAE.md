@@ -4,9 +4,9 @@
 
 > `const` **PROCGEN\_NEBULAE**: readonly [`Nebula`](../wiki/astro.Interface.Nebula)[]
 
-Defined in: [src/astro/nebulae-procgen.ts:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/astro/nebulae-procgen.ts#L35)
+Defined in: [src/astro/nebulae-procgen.ts:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/astro/nebulae-procgen.ts#L35)
 
-All 166 procedurally generated nebulae, sorted by name.
+Every procedurally generated nebula, sorted by name.
 
 ## Remarks
 
@@ -19,6 +19,6 @@ catalogued system nearby (`Agnairt TA-U d4-360`).
 ```ts
 import { PROCGEN_NEBULAE } from '@elite-dangerous-almanac/core/astro/nebulae-procgen';
 
-PROCGEN_NEBULAE.length;    // -> 166
 PROCGEN_NEBULAE[0]?.name;   // -> 'Agnairt AA-A h36'
+PROCGEN_NEBULAE[0]?.system; // -> 'Agnairt TA-U d4-360'
 ```

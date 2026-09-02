@@ -8,7 +8,7 @@ modules in one array.
 ## Remarks
 
 **This module pulls in every module catalogue** — it exists for consumers that
-really do want to search all 1194 modules (a "resolve any module id" lookup, say).
+really do want to search every module (a "resolve any module id" lookup, say).
 If you only need one category, import that catalogue's module
 (`./modules-core`, `./modules-internal`, `./modules-hardpoint`,
 `./modules-utility`) and nothing else gets bundled.

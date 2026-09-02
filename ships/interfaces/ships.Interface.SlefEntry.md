@@ -2,7 +2,7 @@
 
 # Interface: SlefEntry
 
-Defined in: [src/ships/slef.ts:199](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/slef.ts#L199)
+Defined in: [src/ships/slef.ts:199](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/slef.ts#L199)
 
 One `{ header, data }` pair in a SLEF export.
 
@@ -12,7 +12,7 @@ One `{ header, data }` pair in a SLEF export.
 
 > `readonly` **data**: [`LoadoutEvent`](../wiki/ships.Interface.LoadoutEvent)
 
-Defined in: [src/ships/slef.ts:203](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/slef.ts#L203)
+Defined in: [src/ships/slef.ts:203](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/slef.ts#L203)
 
 The fitted-ship loadout.
 
@@ -22,6 +22,6 @@ The fitted-ship loadout.
 
 > `readonly` **header**: [`SlefHeader`](../wiki/ships.Interface.SlefHeader)
 
-Defined in: [src/ships/slef.ts:201](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/slef.ts#L201)
+Defined in: [src/ships/slef.ts:201](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/slef.ts#L201)
 
 Which app produced this entry.

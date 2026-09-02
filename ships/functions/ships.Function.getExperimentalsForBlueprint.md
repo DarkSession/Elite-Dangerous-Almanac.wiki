@@ -4,7 +4,7 @@
 
 > **getExperimentalsForBlueprint**(`blueprintSymbol`): readonly `string`[]
 
-Defined in: [src/ships/engineering-options.ts:347](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/engineering-options.ts#L347)
+Defined in: [src/ships/engineering-options.ts:346](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/engineering-options.ts#L346)
 
 Every experimental effect that can be paired with a blueprint, across all the module
 groups that accept it.
@@ -13,10 +13,10 @@ Because availability is per module, this is the **union**: engineering a Rail Gu
 `Weapon_LongRange` does not offer every effect listed here, only its own group's. Use
 [getExperimentalsForModule](../wiki/ships.Function.getExperimentalsForModule) once you know the module â€” that is the exact answer.
 
-The groups name 85 of the 107 blueprints in `BLUEPRINTS`. Of the other 22, 21 are
-Operations keys of modules sold already engineered rather than offered in a menu (see
-`ships/pre-engineered`); the last is the fixed Expanded Cargo Rack reward identity.
-All 22 answer `[]` here exactly as an unknown id would, so read this function's empty answer with
+The groups do not name every id in `BLUEPRINTS`. The ones they miss are Operations keys
+of modules sold already engineered rather than offered in a menu (see
+`ships/pre-engineered`), plus the fixed Expanded Cargo Rack reward identity.
+They answer `[]` here exactly as an unknown id would, so read this function's empty answer with
 [getExperimentalsForModule](../wiki/ships.Function.getExperimentalsForModule) rather than as a claim about the recipe.
 
 Four Operations keys **are** named by a group, because they are recipes a player applies
@@ -25,7 +25,7 @@ rather than a purchase: the Merc-Coin blueprints published with a full grade 1â€
 `BurstLaser_ThermalPlasmaConversion` and
 `BeamLaser_ThermalPlasmaConversion`. Anti-Guardian Zone Resistance answers `[]`, and there
 that is the exact answer rather
-than a miss: it has no experimental slot, on any of the nine groups that offer it.
+than a miss: it has no experimental slot, on any group that offers it.
 
 ## Parameters
 

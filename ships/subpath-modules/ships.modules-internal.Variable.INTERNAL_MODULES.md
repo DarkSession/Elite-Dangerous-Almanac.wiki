@@ -4,9 +4,9 @@
 
 > `const` **INTERNAL\_MODULES**: readonly [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule)[]
 
-Defined in: [src/ships/modules-internal.ts:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules-internal.ts#L50)
+Defined in: [src/ships/modules-internal.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/modules-internal.ts#L49)
 
-All 484 modules in the `internal` outfitting category, in registry order.
+Every module in the `internal` outfitting category, in registry order.
 
 ## Remarks
 
@@ -23,13 +23,12 @@ takes rather than filtering this array by size.
 To keep the other three categories out of your bundle, search this array directly —
 `INTERNAL_MODULES.find((m) => m.symbol.toLowerCase() === wanted)`, lower-cased because
 a journal's symbols are — rather than with the lookups in `./modules`, which default
-to all 1194 modules.
+to the whole catalogue.
 
 ## Example
 
 ```ts
 import { INTERNAL_MODULES } from '@elite-dangerous-almanac/core/ships/modules-internal';
 
-INTERNAL_MODULES.length; // -> 484
-INTERNAL_MODULES.filter((m) => m.familyId === 'cargoRacks').length; // -> 16
+INTERNAL_MODULES.find((m) => m.symbol === 'Int_CargoRack_Size1_Class1')?.familyId; // -> 'cargoRacks'
 ```

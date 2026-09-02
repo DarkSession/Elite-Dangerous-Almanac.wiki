@@ -4,7 +4,7 @@
 
 > `const` **PRE\_ENGINEERED\_MODULES**: readonly [`PreEngineeredVariant`](../wiki/ships.Interface.PreEngineeredVariant)[]
 
-Defined in: [src/ships/pre-engineered.ts:169](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/pre-engineered.ts#L169)
+Defined in: [src/ships/pre-engineered.ts:168](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/pre-engineered.ts#L168)
 
 Every pre-engineered module variant, whether purchased, unlocked or awarded.
 
@@ -19,7 +19,6 @@ https://github.com/DarkSession/Elite-Dangerous-Almanac/issues/224.
 ```ts
 import { PRE_ENGINEERED_MODULES } from '@elite-dangerous-almanac/core/ships/pre-engineered';
 
-PRE_ENGINEERED_MODULES.length; // -> 76
 PRE_ENGINEERED_MODULES[0];
 // -> { symbol: 'Hpt_Mining_AbrBlstr_Fixed_Small', name: 'Abrasion Blaster',
 //      blueprintSymbol: 'AbrasionBlaster_FarReaching', grade: 1,

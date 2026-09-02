@@ -2,7 +2,7 @@
 
 # Interface: DamageComponents
 
-Defined in: [src/ships/modules.ts:194](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules.ts#L194)
+Defined in: [src/ships/modules.ts:197](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/modules.ts#L197)
 
 Exact damage amounts carried by one round, or one second of continuous fire.
 
@@ -28,7 +28,7 @@ const components: DamageComponents = { explosive: 27, antiXeno: 43 };
 
 > `readonly` `optional` **absolute?**: `number`
 
-Defined in: [src/ships/modules.ts:202](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules.ts#L202)
+Defined in: [src/ships/modules.ts:205](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/modules.ts#L205)
 
 Non-negative absolute damage, which no resistance reduces.
 
@@ -38,7 +38,7 @@ Non-negative absolute damage, which no resistance reduces.
 
 > `readonly` `optional` **antiXeno?**: `number`
 
-Defined in: [src/ships/modules.ts:204](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules.ts#L204)
+Defined in: [src/ships/modules.ts:207](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/modules.ts#L207)
 
 Non-negative damage effective against Thargoid targets, overlaid on conventional damage.
 
@@ -48,7 +48,7 @@ Non-negative damage effective against Thargoid targets, overlaid on conventional
 
 > `readonly` `optional` **explosive?**: `number`
 
-Defined in: [src/ships/modules.ts:200](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules.ts#L200)
+Defined in: [src/ships/modules.ts:203](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/modules.ts#L203)
 
 Non-negative explosive damage.
 
@@ -58,7 +58,7 @@ Non-negative explosive damage.
 
 > `readonly` `optional` **kinetic?**: `number`
 
-Defined in: [src/ships/modules.ts:196](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules.ts#L196)
+Defined in: [src/ships/modules.ts:199](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/modules.ts#L199)
 
 Non-negative kinetic damage.
 
@@ -68,7 +68,7 @@ Non-negative kinetic damage.
 
 > `readonly` `optional` **thermal?**: `number`
 
-Defined in: [src/ships/modules.ts:198](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules.ts#L198)
+Defined in: [src/ships/modules.ts:201](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/modules.ts#L201)
 
 Non-negative thermal damage.
 
@@ -78,6 +78,6 @@ Non-negative thermal damage.
 
 > `readonly` `optional` **unclassified?**: readonly `number`[]
 
-Defined in: [src/ships/modules.ts:206](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules.ts#L206)
+Defined in: [src/ships/modules.ts:209](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/modules.ts#L209)
 
 Non-negative damage amounts unclassified by in-game verification.

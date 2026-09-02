@@ -2,7 +2,7 @@
 
 # Interface: PersonalModifier
 
-Defined in: [src/equipment/engineering.ts:56](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/equipment/engineering.ts#L56)
+Defined in: [src/equipment/engineering.ts:56](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/equipment/engineering.ts#L56)
 
 One stat multiplier an engineer-applied modification puts on a suit or a handheld
 weapon.
@@ -20,7 +20,7 @@ stats it actually moves.
 
 > `readonly` **multiplier**: `number`
 
-Defined in: [src/equipment/engineering.ts:69](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/equipment/engineering.ts#L69)
+Defined in: [src/equipment/engineering.ts:69](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/equipment/engineering.ts#L69)
 
 The factor the stat is multiplied by, e.g. `1.5` for a 50% increase.
 
@@ -30,7 +30,7 @@ The factor the stat is multiplied by, e.g. `1.5` for a 50% increase.
 
 > `readonly` `optional` **roundUp?**: `boolean`
 
-Defined in: [src/equipment/engineering.ts:71](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/equipment/engineering.ts#L71)
+Defined in: [src/equipment/engineering.ts:71](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/equipment/engineering.ts#L71)
 
 Whether the game rounds the result up to a whole number, as it does a magazine.
 
@@ -40,7 +40,7 @@ Whether the game rounds the result up to a whole number, as it does a magazine.
 
 > `readonly` **stat**: `string`
 
-Defined in: [src/equipment/engineering.ts:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/equipment/engineering.ts#L67)
+Defined in: [src/equipment/engineering.ts:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/equipment/engineering.ts#L67)
 
 The stat the factor multiplies, named as the equipment catalogues name it —
 `"magazineSize"`, `"effectiveRange"`, `"batteryCapacity"`, `"goodsCapacity"`.

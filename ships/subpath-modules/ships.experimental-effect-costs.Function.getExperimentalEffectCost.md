@@ -4,7 +4,7 @@
 
 > **getExperimentalEffectCost**(`experimentalEffectSymbol`): readonly [`EngineeringMaterial`](../wiki/ships.Interface.EngineeringMaterial)[] \| `null`
 
-Defined in: [src/ships/experimental-effect-costs.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/experimental-effect-costs.ts#L60)
+Defined in: [src/ships/experimental-effect-costs.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/experimental-effect-costs.ts#L60)
 
 Look up an experimental effect's one-application material cost.
 
@@ -26,7 +26,7 @@ The frozen material list, or `null` if the effect is unknown.
 ## Remarks
 
 Materials are the whole cost: an experimental effect charges no Merc Coin, unlike the
-25 blueprints whose [getBlueprintCost](../wiki/ships.blueprint-costs.Function.getBlueprintCost)
+blueprints whose [getBlueprintCost](../wiki/ships.blueprint-costs.Function.getBlueprintCost)
 reports a non-zero `mercCoins`.
 
 ## Throws

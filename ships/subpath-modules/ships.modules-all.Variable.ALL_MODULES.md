@@ -4,7 +4,7 @@
 
 > `const` **ALL\_MODULES**: readonly [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule)[]
 
-Defined in: [src/ships/modules-all.ts:43](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules-all.ts#L43)
+Defined in: [src/ships/modules-all.ts:42](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/modules-all.ts#L42)
 
 Every outfitting module — the concatenation of `CORE_MODULES`,
 `INTERNAL_MODULES`, `HARDPOINT_MODULES` and `UTILITY_MODULES`, in that order
@@ -21,6 +21,5 @@ others out of your bundle entirely.
 ```ts
 import { ALL_MODULES } from '@elite-dangerous-almanac/core/ships/modules-all';
 
-ALL_MODULES.length;                                          // -> 1194
-ALL_MODULES.filter((m) => m.category === 'utility').length;  // -> 35
+ALL_MODULES.find((m) => m.symbol === 'Hpt_PulseLaser_Fixed_Small')?.category; // -> 'hardpoint'
 ```

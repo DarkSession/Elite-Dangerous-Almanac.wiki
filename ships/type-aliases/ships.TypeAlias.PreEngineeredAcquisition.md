@@ -4,13 +4,13 @@
 
 > **PreEngineeredAcquisition** = `"mercenary"` \| `"communityGoal"` \| `"techBroker"` \| `"eventReward"`
 
-Defined in: [src/ships/pre-engineered.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/pre-engineered.ts#L60)
+Defined in: [src/ships/pre-engineered.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/pre-engineered.ts#L60)
 
 Where a pre-engineered variant is obtained.
 
-- `mercenary` — bought from the Merc-Coin shop; always arrives at grade 1, ten of them
+- `mercenary` — bought from the Merc-Coin shop; always arrives at grade 1, some of them
   with an experimental effect already applied beside that grade-1 blueprint.
-- `communityGoal` — awarded for taking part in a community goal; mostly grade 5, 8 of
-  the 30 carrying an experimental effect.
+- `communityGoal` — awarded for taking part in a community goal; mostly grade 5, a
+  minority carrying an experimental effect.
 - `techBroker` — unlocked at a tech broker. Records the route stated by the source.
 - `eventReward` — awarded already transformed by an event; the festive articles are grade 5.

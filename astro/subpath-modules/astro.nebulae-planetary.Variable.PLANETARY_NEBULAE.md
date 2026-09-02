@@ -4,9 +4,9 @@
 
 > `const` **PLANETARY\_NEBULAE**: readonly [`Nebula`](../wiki/astro.Interface.Nebula)[]
 
-Defined in: [src/astro/nebulae-planetary.ts:36](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/astro/nebulae-planetary.ts#L36)
+Defined in: [src/astro/nebulae-planetary.ts:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/astro/nebulae-planetary.ts#L35)
 
-All 5489 planetary nebulae, sorted by name.
+Every planetary nebula, sorted by name.
 
 ## Remarks
 
@@ -19,6 +19,5 @@ where explorers have given one a community name it is appended in parentheses
 ```ts
 import { PLANETARY_NEBULAE } from '@elite-dangerous-almanac/core/astro/nebulae-planetary';
 
-PLANETARY_NEBULAE.length;  // -> 5489
 PLANETARY_NEBULAE[0]?.name; // -> 'Aemonz EQ-Y e1899'
 ```

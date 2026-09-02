@@ -8,7 +8,7 @@ nebulae in one array.
 ## Remarks
 
 **This module pulls in every nebula catalogue (~432 KiB bundled)** — it exists for
-consumers that really do want to search all 5835 records (a "nearest nebula to my
+consumers that really do want to search every record (a "nearest nebula to my
 position" tool, say). If you only need one class, import that catalogue's module
 (`./nebulae-real`, `./nebulae-planetary`, `./nebulae-procgen`) and nothing else
 gets bundled.

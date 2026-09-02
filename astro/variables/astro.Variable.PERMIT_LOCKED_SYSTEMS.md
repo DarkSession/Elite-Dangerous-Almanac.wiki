@@ -4,9 +4,9 @@
 
 > `const` **PERMIT\_LOCKED\_SYSTEMS**: readonly [`PermitLockedSystem`](../wiki/astro.Interface.PermitLockedSystem)[]
 
-Defined in: [src/astro/permit-locked-systems.ts:52](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/astro/permit-locked-systems.ts#L52)
+Defined in: [src/astro/permit-locked-systems.ts:52](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/astro/permit-locked-systems.ts#L52)
 
-The 54 individually permit-locked systems, sorted by name.
+The individually permit-locked systems, sorted by name.
 
 ## Remarks
 

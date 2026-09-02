@@ -4,7 +4,7 @@
 
 > **microResourcesInCategory**(`category`): [`MicroResource`](../wiki/materials.Interface.MicroResource)[]
 
-Defined in: [src/materials/micro-resources.ts:175](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/materials/micro-resources.ts#L175)
+Defined in: [src/materials/micro-resources.ts:178](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/materials/micro-resources.ts#L178)
 
 Every micro resource in a given category, in catalogue order.
 
@@ -33,6 +33,6 @@ If `category` is present and not a string. A nullish
 ```ts
 import { microResourcesInCategory } from '@elite-dangerous-almanac/core/materials/micro-resources';
 
-microResourcesInCategory('consumable').length; // -> 6
-microResourcesInCategory('Consumable').length; // -> 6; case is ignored
+microResourcesInCategory('consumable')[0]?.name;     // -> 'Medkit'
+microResourcesInCategory('Consumable')[0]?.name;     // -> 'Medkit'; case is ignored
 ```

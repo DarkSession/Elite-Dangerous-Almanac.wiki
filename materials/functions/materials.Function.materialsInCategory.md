@@ -4,7 +4,7 @@
 
 > **materialsInCategory**(`category`): [`Material`](../wiki/materials.Interface.Material)[]
 
-Defined in: [src/materials/materials.ts:355](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/materials/materials.ts#L355)
+Defined in: [src/materials/materials.ts:358](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/materials/materials.ts#L358)
 
 Every material in a given category, in catalogue order.
 
@@ -39,6 +39,6 @@ If `category` is present and not a string. A nullish
 ```ts
 import { materialsInCategory } from '@elite-dangerous-almanac/core/materials/materials';
 
-materialsInCategory('raw').length;          // -> 28
-materialsInCategory('Encoded').length;      // -> 47; case is ignored
+materialsInCategory('encoded')[0]?.name;         // -> 'Anomalous Bulk Scan Data'
+materialsInCategory('Encoded')[0]?.name;         // -> 'Anomalous Bulk Scan Data'; case is ignored
 ```

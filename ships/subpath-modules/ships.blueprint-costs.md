@@ -10,7 +10,7 @@ Each blueprint id maps its available grades to what one roll at that grade costs
 Use [getBlueprintGradeCost](../wiki/ships.blueprint-costs.Function.getBlueprintGradeCost) for that per-roll recipe or [getBlueprintCost](../wiki/ships.blueprint-costs.Function.getBlueprintCost)
 for the complete weighted climb to a target grade. Both answer with a
 [BlueprintCost](../wiki/ships.blueprint-costs.Interface.BlueprintCost) — the materials consumed *and* the **Merc Coin** billed beside
-them, since 25 recipes charge a currency as well. The matching stat modifiers live in
+them, since some recipes charge a currency as well. The matching stat modifiers live in
 `ships/blueprints`.
 
 Data from EDCD/coriolis-data (`modifications/blueprints.json`), with Operations and

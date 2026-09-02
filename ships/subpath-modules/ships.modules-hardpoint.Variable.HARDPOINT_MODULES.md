@@ -4,9 +4,9 @@
 
 > `const` **HARDPOINT\_MODULES**: readonly [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule)[]
 
-Defined in: [src/ships/modules-hardpoint.ts:41](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/ships/modules-hardpoint.ts#L41)
+Defined in: [src/ships/modules-hardpoint.ts:40](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/modules-hardpoint.ts#L40)
 
-All 159 hardpoint modules, in Frontier's registry order.
+Every hardpoint module, in Frontier's registry order.
 
 ## Remarks
 
@@ -14,14 +14,13 @@ Every record has `category: 'hardpoint'`, added from the file it was read from
 rather than repeated on every record. To keep the other three categories out of
 your bundle, search this array directly — `HARDPOINT_MODULES.find((m) =>
 m.symbol.toLowerCase() === wanted)`, lower-cased because a journal's symbols are —
-rather than with the lookups in `./modules`, which default to all 1194 modules.
+rather than with the lookups in `./modules`, which default to the whole catalogue.
 
 ## Example
 
 ```ts
 import { HARDPOINT_MODULES } from '@elite-dangerous-almanac/core/ships/modules-hardpoint';
 
-HARDPOINT_MODULES.length; // -> 159
-HARDPOINT_MODULES.filter((m) => m.familyId === 'beamLasers').length; // -> 12
-HARDPOINT_MODULES.filter((m) => m.mount === 'Turreted').length; // turreted variants
+HARDPOINT_MODULES.find((m) => m.symbol === 'Hpt_PulseLaser_Fixed_Small')?.mount; // -> 'Fixed'
+HARDPOINT_MODULES.find((m) => m.familyId === 'beamLasers')?.name; // -> 'Beam Laser'
 ```

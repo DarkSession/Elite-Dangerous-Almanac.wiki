@@ -4,7 +4,7 @@
 
 > **getMaterialBySymbol**(`symbol`, `materials?`): [`Material`](../wiki/materials.Interface.Material) \| `null`
 
-Defined in: [src/materials/materials.ts:218](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9493b9e0d43e38d8bc6bf258d3484340e9fed240/typescript/src/materials/materials.ts#L218)
+Defined in: [src/materials/materials.ts:221](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/materials/materials.ts#L221)
 
 Look up a material by its Frontier symbol / journal id (case-insensitive).
 
@@ -24,7 +24,7 @@ and case are ignored.
 
 readonly [`Material`](../wiki/materials.Interface.Material)[] = `ALL_MATERIALS`
 
-Optional subset to search instead of all 146 materials —
+Optional subset to search instead of every material —
 `RAW_MATERIALS`, `MANUFACTURED_MATERIALS`, `ENCODED_MATERIALS`, or any array you
 have filtered yourself. Omit it unless you specifically want to exclude the rest:
 the indexed O(1) path is taken only when the argument is omitted or is
