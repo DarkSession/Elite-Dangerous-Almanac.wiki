@@ -4,7 +4,7 @@
 
 > `const` **RING\_NOMINAL\_RADIUS\_FRACTION**: `number`
 
-Defined in: [src/astro/body-rings.ts:56](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/astro/body-rings.ts#L56)
+Defined in: [src/astro/body-rings.ts:56](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/body-rings.ts#L56)
 
 Fraction of a ring's width at which its single rotation period is taken —
 [ringDynamics](../wiki/astro.Function.ringDynamics) explains where the figure comes from.

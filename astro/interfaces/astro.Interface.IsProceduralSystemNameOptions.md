@@ -2,7 +2,7 @@
 
 # Interface: IsProceduralSystemNameOptions
 
-Defined in: [src/astro/system-name.ts:260](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/astro/system-name.ts#L260)
+Defined in: [src/astro/system-name.ts:260](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/system-name.ts#L260)
 
 Options for [isProceduralSystemName](../wiki/astro.Function.isProceduralSystemName).
 
@@ -12,7 +12,7 @@ Options for [isProceduralSystemName](../wiki/astro.Function.isProceduralSystemNa
 
 > `readonly` `optional` **strict?**: `boolean`
 
-Defined in: [src/astro/system-name.ts:266](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/astro/system-name.ts#L266)
+Defined in: [src/astro/system-name.ts:266](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/system-name.ts#L266)
 
 When `true`, also require the region to parse as a procedural sector, so
 hand-authored region names (e.g. `Pleiades Sector HR-W d1-79`) are rejected.

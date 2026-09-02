@@ -2,7 +2,7 @@
 
 # Interface: ProjectileRangeBoundaries
 
-Defined in: [src/ships/modules.ts:230](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/modules.ts#L230)
+Defined in: [src/ships/modules.ts:230](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/modules.ts#L230)
 
 In-game projectile boundary parameters that are not effective weapon ranges.
 
@@ -29,7 +29,7 @@ const boundaries: ProjectileRangeBoundaries = {
 
 > `readonly` **falloffBoundary**: `number`
 
-Defined in: [src/ships/modules.ts:234](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/modules.ts#L234)
+Defined in: [src/ships/modules.ts:234](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/modules.ts#L234)
 
 Non-negative falloff boundary parameter observed in-game.
 
@@ -39,6 +39,6 @@ Non-negative falloff boundary parameter observed in-game.
 
 > `readonly` `optional` **maximumBoundary?**: `number`
 
-Defined in: [src/ships/modules.ts:232](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/modules.ts#L232)
+Defined in: [src/ships/modules.ts:232](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/modules.ts#L232)
 
 Non-negative maximum boundary parameter observed in-game, when present.

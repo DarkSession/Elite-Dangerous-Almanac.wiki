@@ -4,6 +4,6 @@
 
 > `const` **SECTOR\_EDGE\_LY**: `1280` = `1280`
 
-Defined in: [src/astro/galaxy-grid.ts:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/astro/galaxy-grid.ts#L45)
+Defined in: [src/astro/galaxy-grid.ts:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/galaxy-grid.ts#L45)
 
 Edge length of one procedural sector cube, in light-years.

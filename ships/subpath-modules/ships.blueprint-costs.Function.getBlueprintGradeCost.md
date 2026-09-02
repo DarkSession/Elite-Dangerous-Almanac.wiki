@@ -4,7 +4,7 @@
 
 > **getBlueprintGradeCost**(`blueprintSymbol`, `grade`): [`BlueprintCost`](../wiki/ships.blueprint-costs.Interface.BlueprintCost) \| `null`
 
-Defined in: [src/ships/blueprint-costs.ts:140](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/blueprint-costs.ts#L140)
+Defined in: [src/ships/blueprint-costs.ts:140](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/blueprint-costs.ts#L140)
 
 Look up what **one roll** at one blueprint grade costs.
 

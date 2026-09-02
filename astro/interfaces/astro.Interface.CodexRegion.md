@@ -2,7 +2,7 @@
 
 # Interface: CodexRegion
 
-Defined in: [src/astro/codex-region.ts:89](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/astro/codex-region.ts#L89)
+Defined in: [src/astro/codex-region.ts:89](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/codex-region.ts#L89)
 
 A single Elite Dangerous galactic codex region.
 
@@ -27,7 +27,7 @@ const innerOrionSpur: CodexRegion | null = getCodexRegionByName('Inner Orion Spu
 
 > `readonly` **areaLy2**: `number`
 
-Defined in: [src/astro/codex-region.ts:103](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/astro/codex-region.ts#L103)
+Defined in: [src/astro/codex-region.ts:103](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/codex-region.ts#L103)
 
 Approximate footprint area on the galactic plane, in square light-years.
 
@@ -37,7 +37,7 @@ Approximate footprint area on the galactic plane, in square light-years.
 
 > `readonly` **bounds**: [`CodexRegionBounds`](../wiki/astro.Interface.CodexRegionBounds)
 
-Defined in: [src/astro/codex-region.ts:105](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/astro/codex-region.ts#L105)
+Defined in: [src/astro/codex-region.ts:105](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/codex-region.ts#L105)
 
 Axis-aligned bounds on the galactic plane, in light-years.
 
@@ -47,7 +47,7 @@ Axis-aligned bounds on the galactic plane, in light-years.
 
 > `readonly` **cellCount**: `number`
 
-Defined in: [src/astro/codex-region.ts:101](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/astro/codex-region.ts#L101)
+Defined in: [src/astro/codex-region.ts:101](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/codex-region.ts#L101)
 
 Number of grid cells the region occupies (each cell ≈49.35 ly square).
 
@@ -57,7 +57,7 @@ Number of grid cells the region occupies (each cell ≈49.35 ly square).
 
 > `readonly` **centroid**: [`GalacticPlanePosition`](../wiki/astro.Interface.GalacticPlanePosition)
 
-Defined in: [src/astro/codex-region.ts:107](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/astro/codex-region.ts#L107)
+Defined in: [src/astro/codex-region.ts:107](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/codex-region.ts#L107)
 
 Cell-weighted centroid on the galactic plane, in light-years.
 
@@ -67,7 +67,7 @@ Cell-weighted centroid on the galactic plane, in light-years.
 
 > `readonly` **grayscale**: `number`
 
-Defined in: [src/astro/codex-region.ts:99](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/astro/codex-region.ts#L99)
+Defined in: [src/astro/codex-region.ts:99](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/codex-region.ts#L99)
 
 Grayscale value this region has in the upstream `RegionMap.png`
 (`0xA8` for region 1, decreasing by 4 per id). Useful when cross-referencing
@@ -79,7 +79,7 @@ the source image.
 
 > `readonly` **id**: `number`
 
-Defined in: [src/astro/codex-region.ts:91](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/astro/codex-region.ts#L91)
+Defined in: [src/astro/codex-region.ts:91](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/codex-region.ts#L91)
 
 Region id, 1–42. Stable across releases; matches the codex region ordering.
 
@@ -89,6 +89,6 @@ Region id, 1–42. Stable across releases; matches the codex region ordering.
 
 > `readonly` **name**: `string`
 
-Defined in: [src/astro/codex-region.ts:93](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/astro/codex-region.ts#L93)
+Defined in: [src/astro/codex-region.ts:93](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/codex-region.ts#L93)
 
 Human-readable region name, e.g. `"Inner Orion Spur"`.

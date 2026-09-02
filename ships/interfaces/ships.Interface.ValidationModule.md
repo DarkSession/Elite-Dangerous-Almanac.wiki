@@ -2,7 +2,7 @@
 
 # Interface: ValidationModule
 
-Defined in: [src/ships/loadout-validation.ts:120](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/loadout-validation.ts#L120)
+Defined in: [src/ships/loadout-validation.ts:120](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/loadout-validation.ts#L120)
 
 One fitted module reduced to what structural validation needs.
 
@@ -12,7 +12,7 @@ One fitted module reduced to what structural validation needs.
 
 > `readonly` `optional` **exclusionGroup?**: [`ModuleExclusionGroup`](../wiki/ships.TypeAlias.ModuleExclusionGroup)
 
-Defined in: [src/ships/loadout-validation.ts:137](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/loadout-validation.ts#L137)
+Defined in: [src/ships/loadout-validation.ts:137](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/loadout-validation.ts#L137)
 
 One-per-ship family, when the resolved module belongs to one.
 
@@ -22,7 +22,7 @@ One-per-ship family, when the resolved module belongs to one.
 
 > `readonly` `optional` **fitConstraint?**: [`ModuleFitConstraint`](../wiki/ships.TypeAlias.ModuleFitConstraint)
 
-Defined in: [src/ships/loadout-validation.ts:130](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/loadout-validation.ts#L130)
+Defined in: [src/ships/loadout-validation.ts:130](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/loadout-validation.ts#L130)
 
 Stable reason for `fitError`, when supplied by the fitting implementation.
 
@@ -32,7 +32,7 @@ Stable reason for `fitError`, when supplied by the fitting implementation.
 
 > `readonly` **fitError**: `string` \| `null`
 
-Defined in: [src/ships/loadout-validation.ts:128](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/loadout-validation.ts#L128)
+Defined in: [src/ships/loadout-validation.ts:128](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/loadout-validation.ts#L128)
 
 Why the resolved module does not fit, or `null` when it fits.
 
@@ -42,7 +42,7 @@ Why the resolved module does not fit, or `null` when it fits.
 
 > `readonly` `optional` **fitParams?**: `Readonly`\<`Record`\<`string`, [`LoadoutIssueParam`](../wiki/ships.TypeAlias.LoadoutIssueParam)\>\>
 
-Defined in: [src/ships/loadout-validation.ts:135](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/loadout-validation.ts#L135)
+Defined in: [src/ships/loadout-validation.ts:135](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/loadout-validation.ts#L135)
 
 Dynamic values used by the fitting explanation. `slot`, `symbol` and
 `constraint` are reserved: validation always supplies their canonical values.
@@ -53,7 +53,7 @@ Dynamic values used by the fitting explanation. `slot`, `symbol` and
 
 > `readonly` `optional` **limitGroup?**: `"experimentalWeapon"`
 
-Defined in: [src/ships/loadout-validation.ts:139](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/loadout-validation.ts#L139)
+Defined in: [src/ships/loadout-validation.ts:139](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/loadout-validation.ts#L139)
 
 Per-ship count family this resolved module consumes, when any.
 
@@ -63,7 +63,7 @@ Per-ship count family this resolved module consumes, when any.
 
 > `readonly` `optional` **limitIncrease?**: [`ModuleLimitIncrease`](../wiki/ships.Interface.ModuleLimitIncrease)
 
-Defined in: [src/ships/loadout-validation.ts:141](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/loadout-validation.ts#L141)
+Defined in: [src/ships/loadout-validation.ts:141](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/loadout-validation.ts#L141)
 
 Per-ship count allowance increase this resolved module grants, when any.
 
@@ -73,7 +73,7 @@ Per-ship count allowance increase this resolved module grants, when any.
 
 > `readonly` `optional` **requiresKnownSlot?**: `boolean`
 
-Defined in: [src/ships/loadout-validation.ts:126](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/loadout-validation.ts#L126)
+Defined in: [src/ships/loadout-validation.ts:126](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/loadout-validation.ts#L126)
 
 Whether this entry must name one of the hull's outfitting slots.
 
@@ -83,7 +83,7 @@ Whether this entry must name one of the hull's outfitting slots.
 
 > `readonly` **slot**: `string`
 
-Defined in: [src/ships/loadout-validation.ts:122](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/loadout-validation.ts#L122)
+Defined in: [src/ships/loadout-validation.ts:122](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/loadout-validation.ts#L122)
 
 Slot key in the input's own spelling.
 
@@ -93,7 +93,7 @@ Slot key in the input's own spelling.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/ships/loadout-validation.ts:124](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/loadout-validation.ts#L124)
+Defined in: [src/ships/loadout-validation.ts:124](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/loadout-validation.ts#L124)
 
 Module symbol.
 
@@ -103,7 +103,7 @@ Module symbol.
 
 > `readonly` `optional` **thrusterMaxMass?**: `number`
 
-Defined in: [src/ships/loadout-validation.ts:153](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/47ba8f92118aec3279675afb875bec1115bd53ca/typescript/src/ships/loadout-validation.ts#L153)
+Defined in: [src/ships/loadout-validation.ts:153](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/loadout-validation.ts#L153)
 
 The mass this module can still move, in tonnes — a thruster's post-engineering
 `maxMass`, and the top of its mass curve.
