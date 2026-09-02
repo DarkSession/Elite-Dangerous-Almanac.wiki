@@ -4,7 +4,7 @@
 
 > **ammunitionCapacity**(`stats`): [`AmmunitionCapacity`](../wiki/ships.Interface.AmmunitionCapacity) \| `null`
 
-Defined in: [src/ships/ammunition.ts:108](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/ammunition.ts#L108)
+Defined in: [src/ships/ammunition.ts:108](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/ammunition.ts#L108)
 
 What a module holds when fully rearmed.
 
@@ -16,10 +16,10 @@ What a module holds when fully rearmed.
 
 The module's stats. A catalogue record works as-is; pass a
 post-engineering record (`FittedModule.effectiveStats`, `effectiveModule`) to get the
-capacity a build actually flies with. Fifteen blueprints move one figure or both — High
-Capacity, the chaff, heat-sink and point-defence capacity recipes among them — and three
-experimental effects move the reserve: Corrosive Shell costs a fifth of it, and Plasma
-Slug (in both its forms) empties it, because the weapon then reloads from ship fuel.
+capacity a build actually flies with. Blueprints such as High Capacity and the chaff,
+heat-sink and point-defence capacity recipes move one figure or both, and experimental
+effects move the reserve: Corrosive Shell costs a fifth of it, and Plasma Slug (in both
+its forms) empties it, because the weapon then reloads from ship fuel.
 
 ## Returns
 

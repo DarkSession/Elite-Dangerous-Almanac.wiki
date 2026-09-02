@@ -4,7 +4,7 @@
 
 > **getNebulaByName**(`name`, `nebulae`): [`Nebula`](../wiki/astro.Interface.Nebula) \| `null`
 
-Defined in: [src/astro/nebulae.ts:274](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/astro/nebulae.ts#L274)
+Defined in: [src/astro/nebulae.ts:274](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/astro/nebulae.ts#L274)
 
 Look up a nebula by name (case-insensitive).
 

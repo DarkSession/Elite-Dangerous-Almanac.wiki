@@ -4,7 +4,7 @@
 
 > `const` **SHIP\_GUNSIGHTS**: [`ShipGunsightCatalogue`](../wiki/ships.TypeAlias.ShipGunsightCatalogue)
 
-Defined in: [src/ships/gunsights.ts:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/gunsights.ts#L73)
+Defined in: [src/ships/gunsights.ts:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/gunsights.ts#L73)
 
 Fixed-weapon gunsights for every player-flyable hull, keyed by the hull symbols used
 by [SHIPS](../wiki/ships.Variable.SHIPS).

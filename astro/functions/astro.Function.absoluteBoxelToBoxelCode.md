@@ -4,7 +4,7 @@
 
 > **absoluteBoxelToBoxelCode**(`sizeClass`, `absoluteBoxel`, `origin`): `number` \| `null`
 
-Defined in: [src/astro/system-address.ts:177](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/astro/system-address.ts#L177)
+Defined in: [src/astro/system-address.ts:177](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/astro/system-address.ts#L177)
 
 Boxel code (base-26 index) of an absolute boxel relative to a region origin,
 or `null` when the boxel does not sit inside that region.

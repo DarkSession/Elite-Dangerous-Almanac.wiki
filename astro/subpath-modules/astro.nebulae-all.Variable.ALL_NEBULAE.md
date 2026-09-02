@@ -4,7 +4,7 @@
 
 > `const` **ALL\_NEBULAE**: readonly [`Nebula`](../wiki/astro.Interface.Nebula)[]
 
-Defined in: [src/astro/nebulae-all.ts:40](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/astro/nebulae-all.ts#L40)
+Defined in: [src/astro/nebulae-all.ts:38](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/astro/nebulae-all.ts#L38)
 
 Every catalogued nebula — the concatenation of `REAL_NEBULAE`,
 `PLANETARY_NEBULAE` and `PROCGEN_NEBULAE`, in that order (each class sorted by
@@ -12,9 +12,7 @@ name).
 
 ## Remarks
 
-Filter on [Nebula.type](../wiki/astro.Interface.Nebula#type) to narrow it down after the fact — though importing
-the single catalogue you need is cheaper, since it keeps the others out of your
-bundle entirely.
+Filter on [Nebula.type](../wiki/astro.Interface.Nebula#type) to narrow it down after the fact.
 
 ## Example
 

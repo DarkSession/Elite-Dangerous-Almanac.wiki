@@ -4,7 +4,7 @@
 
 > `const` **SLOT\_RESTRICTION\_LABELS**: `Readonly`\<`Record`\<[`SlotRestriction`](../wiki/ships.TypeAlias.SlotRestriction), `string`\>\>
 
-Defined in: [src/ships/slots.ts:103](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/slots.ts#L103)
+Defined in: [src/ships/slots.ts:103](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/slots.ts#L103)
 
 What each restriction accepts, as a short phrase fit for an outfitting UI.
 

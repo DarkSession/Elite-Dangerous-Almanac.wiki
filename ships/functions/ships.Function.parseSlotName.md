@@ -4,7 +4,7 @@
 
 > **parseSlotName**(`slot`): [`ParsedSlot`](../wiki/ships.Interface.ParsedSlot) \| `null`
 
-Defined in: [src/ships/slots.ts:593](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/slots.ts#L593)
+Defined in: [src/ships/slots.ts:593](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/slots.ts#L593)
 
 Classify a journal slot name — the `Slot` field of a SLEF/journal module — into a
 [ParsedSlot](../wiki/ships.Interface.ParsedSlot).
@@ -38,7 +38,7 @@ Inara writes `powerplant` and `largemininghardpoint1` — and both name the same
 mount. The returned `core` and `restriction` values keep this library's own
 camelCase spelling whatever the input looked like.
 
-**A `_SizeN` suffix is what the name says, not what the mount is.** On three hulls
+**A `_SizeN` suffix is what the name says, not what the mount is.** On some hulls
 the game's own key disagrees with the mount it names — the Keelback's
 `Slot03_Size3` is a size-4 mount, the Asp Scout's `Slot01_Size4` a size-5 one, and
 five of the Type-7 Transporter's ten are off. To size a mount, find it in the hull's

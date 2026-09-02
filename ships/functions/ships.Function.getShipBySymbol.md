@@ -4,7 +4,7 @@
 
 > **getShipBySymbol**(`symbol`): [`Ship`](../wiki/ships.Interface.Ship) \| `null`
 
-Defined in: [src/ships/ships.ts:184](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/ships.ts#L184)
+Defined in: [src/ships/ships.ts:184](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/ships.ts#L184)
 
 Look up a ship by its internal symbol, case-insensitively.
 

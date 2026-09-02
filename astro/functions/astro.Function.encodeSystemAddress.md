@@ -4,7 +4,7 @@
 
 > **encodeSystemAddress**(`parts`, `origin`): `bigint`
 
-Defined in: [src/astro/system-address.ts:353](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/astro/system-address.ts#L353)
+Defined in: [src/astro/system-address.ts:354](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/astro/system-address.ts#L354)
 
 Encode system-name parts and a resolved region origin into a system address.
 
@@ -33,8 +33,9 @@ The 64-bit system address.
 ## Throws
 
 If the mass code is outside 0–7, a letter is outside 0–25, `n1`
-is not one the boxel packer accepts, the origin has a negative coordinate, the name's boxel code or sector falls outside the
-address layout, or the sequence does not fit its size-class-dependent field.
+is not one the boxel packer accepts, the origin has a negative coordinate, the name's
+boxel code or sector falls outside the address layout, or the sequence does not fit
+its size-class-dependent field.
 
 ## Example
 

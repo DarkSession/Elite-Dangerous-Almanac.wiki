@@ -4,7 +4,7 @@
 
 > **ThrusterLoad** = `"dry"` \| `"unladen"` \| `"laden"`
 
-Defined in: [src/ships/loadout-validation.ts:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/loadout-validation.ts#L50)
+Defined in: [src/ships/loadout-validation.ts:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/loadout-validation.ts#L50)
 
 A load a thruster rating is read against, lightest first.
 
@@ -12,7 +12,7 @@ A load a thruster rating is read against, lightest first.
 
 `dry` is the fit alone — hull plus modules, an empty tank and no cargo. `unladen`
 adds a full main tank, and is the figure the game and every outfitting tool call a
-ship's unladen mass; note that [ships!ShipLoadout.unladenMass](../wiki/ships.Class.ShipLoadout#unladenmass) is the `dry`
+ship's unladen mass; [ships!ShipLoadout.unladenMass](../wiki/ships.Class.ShipLoadout#unladenmass) is the `dry`
 figure, because that is what a journal's `UnladenMass` states. `laden` adds a full
 hold on top.
 

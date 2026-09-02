@@ -4,7 +4,7 @@
 
 > **MicroResourceCategory** = `"component"` \| `"consumable"` \| `"data"` \| `"item"`
 
-Defined in: [src/materials/micro-resources.ts:76](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/materials/micro-resources.ts#L76)
+Defined in: [src/materials/micro-resources.ts:76](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/materials/micro-resources.ts#L76)
 
 Frontier's micro-resource category — which on-foot inventory a micro resource
 belongs to.

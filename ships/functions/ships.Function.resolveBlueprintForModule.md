@@ -4,7 +4,7 @@
 
 > **resolveBlueprintForModule**(`moduleSymbol`, `blueprintSymbol`): `string`
 
-Defined in: [src/ships/blueprint-journal.ts:80](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/blueprint-journal.ts#L80)
+Defined in: [src/ships/blueprint-journal.ts:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/blueprint-journal.ts#L79)
 
 The blueprint whose numbers a module actually rolls when a journal names `blueprint` on
 it — the same id back, except where the game spells two different recipes alike.
@@ -69,8 +69,7 @@ caller who never meets the collision never sees their own spelling rewritten.
 If `blueprintSymbol` is not a string, including when it is missing — this
 returns an id rather than reporting whether one is known, so there is no miss for a
 nullish one to be. A nullish `moduleSymbol` *is* a miss: an unknown module offers no
-menu,
-and `blueprintSymbol` comes back unchanged.
+menu, and `blueprintSymbol` comes back unchanged.
 
 ## Example
 

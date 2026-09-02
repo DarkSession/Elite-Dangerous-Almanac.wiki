@@ -2,7 +2,7 @@
 
 # Interface: SurfaceMaterial
 
-Defined in: [src/astro/body-scan.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/astro/body-scan.ts#L94)
+Defined in: [src/astro/body-scan.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/astro/body-scan.ts#L94)
 
 One material available at a landable body's surface, as one entry of
 [BodyProperties.Materials](../wiki/astro.Interface.BodyProperties#materials).
@@ -19,7 +19,7 @@ line uses.
 
 > `readonly` **Name**: `string`
 
-Defined in: [src/astro/body-scan.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/astro/body-scan.ts#L96)
+Defined in: [src/astro/body-scan.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/astro/body-scan.ts#L96)
 
 The material's journal symbol, lower-cased, e.g. `"iron"`, `"sulphur"`.
 
@@ -29,7 +29,7 @@ The material's journal symbol, lower-cased, e.g. `"iron"`, `"sulphur"`.
 
 > `readonly` `optional` **Name\_Localised?**: `string`
 
-Defined in: [src/astro/body-scan.ts:98](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/astro/body-scan.ts#L98)
+Defined in: [src/astro/body-scan.ts:98](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/astro/body-scan.ts#L98)
 
 The material's display name, when the game localised it into the line.
 
@@ -39,6 +39,6 @@ The material's display name, when the game localised it into the line.
 
 > `readonly` **Percent**: `number`
 
-Defined in: [src/astro/body-scan.ts:100](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/astro/body-scan.ts#L100)
+Defined in: [src/astro/body-scan.ts:100](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/astro/body-scan.ts#L100)
 
 Share of the body's surface materials, as a **percentage** out of 100.

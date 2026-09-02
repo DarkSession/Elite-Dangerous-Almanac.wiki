@@ -4,7 +4,7 @@
 
 > **getExperimentalsForBlueprint**(`blueprintSymbol`): readonly `string`[]
 
-Defined in: [src/ships/engineering-options.ts:346](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/engineering-options.ts#L346)
+Defined in: [src/ships/engineering-options.ts:344](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/engineering-options.ts#L344)
 
 Every experimental effect that can be paired with a blueprint, across all the module
 groups that accept it.
@@ -19,12 +19,11 @@ of modules sold already engineered rather than offered in a menu (see
 They answer `[]` here exactly as an unknown id would, so read this function's empty answer with
 [getExperimentalsForModule](../wiki/ships.Function.getExperimentalsForModule) rather than as a claim about the recipe.
 
-Four Operations keys **are** named by a group, because they are recipes a player applies
+Some Operations keys **are** named by a group, because they are recipes a player applies
 rather than a purchase: the Merc-Coin blueprints published with a full grade 1–5,
-`FuelScoop_Efficiency` and the three lasers' `PulseLaser_ThermalPlasmaConversion`,
-`BurstLaser_ThermalPlasmaConversion` and
-`BeamLaser_ThermalPlasmaConversion`. Anti-Guardian Zone Resistance answers `[]`, and there
-that is the exact answer rather
+`FuelScoop_Efficiency` and the lasers' `PulseLaser_ThermalPlasmaConversion`,
+`BurstLaser_ThermalPlasmaConversion` and `BeamLaser_ThermalPlasmaConversion`.
+Anti-Guardian Zone Resistance answers `[]`, and there that is the exact answer rather
 than a miss: it has no experimental slot, on any group that offers it.
 
 ## Parameters

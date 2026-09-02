@@ -2,7 +2,7 @@
 
 # Interface: WeaponDamageStats
 
-Defined in: [src/ships/module-capabilities.ts:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/module-capabilities.ts#L102)
+Defined in: [src/ships/module-capabilities.ts:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/module-capabilities.ts#L102)
 
 The concrete damage capability shared by hardpoint weapons and tools.
 
@@ -12,6 +12,6 @@ The concrete damage capability shared by hardpoint weapons and tools.
 
 > `readonly` **damage**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/module-capabilities.ts#L104)
+Defined in: [src/ships/module-capabilities.ts:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/module-capabilities.ts#L104)
 
 Damage per round, or per second for continuous-fire weapons. Non-negative.

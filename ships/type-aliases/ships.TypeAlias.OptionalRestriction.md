@@ -4,7 +4,7 @@
 
 > **OptionalRestriction** = `"military"` \| `"planetaryApproachSuite"` \| `"cargo"` \| `"limpetController"` \| `"vesselHangar"` \| `"passenger"`
 
-Defined in: [src/ships/slots.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/slots.ts#L60)
+Defined in: [src/ships/slots.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/slots.ts#L60)
 
 A restriction limiting which **optional-internal** modules a slot accepts.
 

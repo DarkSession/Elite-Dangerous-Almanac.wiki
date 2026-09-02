@@ -4,7 +4,7 @@
 
 > `const` **KG\_PER\_SOLAR\_MASS**: `1.989e+30` = `1.989e30`
 
-Defined in: [src/astro/body-physics.ts:56](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/astro/body-physics.ts#L56)
+Defined in: [src/astro/body-physics.ts:56](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/astro/body-physics.ts#L56)
 
 Kilograms in one solar mass — the unit [StellarMass](../wiki/astro.Interface.BodyProperties#stellarmass)
 is written in.

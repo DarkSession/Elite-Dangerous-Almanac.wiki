@@ -2,7 +2,7 @@
 
 # Interface: ShieldGeneratorParams
 
-Defined in: [src/ships/shields.ts:77](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/shields.ts#L77)
+Defined in: [src/ships/shields.ts:77](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/shields.ts#L77)
 
 The shield generator constants a strength calculation needs — all post-engineering.
 
@@ -32,7 +32,7 @@ plausible-looking number.
 
 > `readonly` `optional` **causticResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/resistances.ts#L94)
+Defined in: [src/ships/resistances.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/resistances.ts#L94)
 
 Caustic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
@@ -46,7 +46,7 @@ Caustic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
 > `readonly` `optional` **explosiveResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/resistances.ts#L92)
+Defined in: [src/ships/resistances.ts:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/resistances.ts#L92)
 
 Explosive resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
@@ -60,7 +60,7 @@ Explosive resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
 > `readonly` `optional` **kineticResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/resistances.ts#L88)
+Defined in: [src/ships/resistances.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/resistances.ts#L88)
 
 Kinetic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
@@ -74,7 +74,7 @@ Kinetic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
 > `readonly` `optional` **maxMass?**: `number`
 
-Defined in: [src/ships/shields.ts:83](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/shields.ts#L83)
+Defined in: [src/ships/shields.ts:83](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/shields.ts#L83)
 
 Hull mass beyond which the generator cannot raise a shield, in tonnes.
 
@@ -84,7 +84,7 @@ Hull mass beyond which the generator cannot raise a shield, in tonnes.
 
 > `readonly` `optional` **maxMultiplier?**: `number`
 
-Defined in: [src/ships/shields.ts:89](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/shields.ts#L89)
+Defined in: [src/ships/shields.ts:89](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/shields.ts#L89)
 
 Maximum strength multiplier, reached at `minMass` (the lightest hull).
 
@@ -94,7 +94,7 @@ Maximum strength multiplier, reached at `minMass` (the lightest hull).
 
 > `readonly` `optional` **minMass?**: `number`
 
-Defined in: [src/ships/shields.ts:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/shields.ts#L79)
+Defined in: [src/ships/shields.ts:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/shields.ts#L79)
 
 Hull mass at which the generator performs at `maxMultiplier`, in tonnes.
 
@@ -104,7 +104,7 @@ Hull mass at which the generator performs at `maxMultiplier`, in tonnes.
 
 > `readonly` `optional` **minMultiplier?**: `number`
 
-Defined in: [src/ships/shields.ts:85](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/shields.ts#L85)
+Defined in: [src/ships/shields.ts:85](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/shields.ts#L85)
 
 Minimum strength multiplier, reached at `maxMass` (the heaviest hull).
 
@@ -114,7 +114,7 @@ Minimum strength multiplier, reached at `maxMass` (the heaviest hull).
 
 > `readonly` `optional` **optMass?**: `number`
 
-Defined in: [src/ships/shields.ts:81](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/shields.ts#L81)
+Defined in: [src/ships/shields.ts:81](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/shields.ts#L81)
 
 Hull mass at which the generator performs to spec, in tonnes.
 
@@ -124,7 +124,7 @@ Hull mass at which the generator performs to spec, in tonnes.
 
 > `readonly` `optional` **optMultiplier?**: `number`
 
-Defined in: [src/ships/shields.ts:87](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/shields.ts#L87)
+Defined in: [src/ships/shields.ts:87](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/shields.ts#L87)
 
 Strength multiplier at `optMass`.
 
@@ -134,7 +134,7 @@ Strength multiplier at `optMass`.
 
 > `readonly` `optional` **thermalResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:90](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/resistances.ts#L90)
+Defined in: [src/ships/resistances.ts:90](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/resistances.ts#L90)
 
 Thermal resistance, as a fraction (negative is a weakness). Defaults to `0`.
 

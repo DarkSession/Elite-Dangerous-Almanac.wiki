@@ -4,7 +4,7 @@
 
 > **identifyPreEngineeredVariant**(`module`): [`PreEngineeredVariant`](../wiki/ships.Interface.PreEngineeredVariant) \| `null`
 
-Defined in: [src/ships/pre-engineered-stats.ts:282](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/pre-engineered-stats.ts#L282)
+Defined in: [src/ships/pre-engineered-stats.ts:282](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/pre-engineered-stats.ts#L282)
 
 Identify the fixed pre-engineered/reward variant described by a fitted loadout module.
 
@@ -19,7 +19,7 @@ buying the article, while their unpublished purchase modifier block cannot ident
 The module symbol and blueprint therefore identify the purchase at grade 1 and after
 upgrading it through grades 2–5. The fitted grade and experimental effect remain the
 loadout's current engineering state; the returned variant carries the original purchase
-grade, Merc Coin price and — on the ten rows sold with one — the effect the shop bakes
+grade, Merc Coin price and, on the rows sold with one, the effect the shop bakes
 in. So a capture that states a different effect, or none, still identifies the article
 it was bought as: read the capture for what is fitted now, the variant for what was
 bought.

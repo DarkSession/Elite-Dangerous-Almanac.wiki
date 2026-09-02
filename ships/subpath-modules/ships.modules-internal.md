@@ -12,7 +12,7 @@ power plants and distributors, which go in a core mount.
 The other categories live in `./modules-core`, `./modules-hardpoint` and
 `./modules-utility`, so importing this module never bundles them.
 
-Identity primarily from EDCD FDevIDs (`outfitting.csv`), with six bundle-granted
+Identity primarily from EDCD FDevIDs (`outfitting.csv`), with the bundle-granted
 Vessel Hangar variants from a public CAPI capture; stats from EDCD/coriolis-data and
 EDSY, joined on `symbol`. See [`data/ships/SOURCES.md`](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/main/data/ships/SOURCES.md).
 

@@ -4,7 +4,7 @@
 
 > `const` **INTERNAL\_MODULES**: readonly [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule)[]
 
-Defined in: [src/ships/modules-internal.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/modules-internal.ts#L49)
+Defined in: [src/ships/modules-internal.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/modules-internal.ts#L49)
 
 Every module in the `internal` outfitting category, in registry order.
 
@@ -14,7 +14,7 @@ Every record has `category: 'internal'`, added from the file it was read from
 rather than repeated on every record. **The category is the registry's filing, not a
 fitting rule**, so do not read a fit off it: `ModularCargoBayDoor` (family
 `cargoHatches`) is the hull's built-in Cargo Hatch and goes in the fixed `CargoHatch`
-mount alone; the fifteen Guardian hybrid power plants and distributors carry a core
+mount alone; the Guardian hybrid power plants and distributors carry a core
 [slot](../wiki/ships.Interface.OutfittingModule#slot) and fit only that core mount; and others
 here reserve a restricted mount or a named hull. Ask
 [ShipLoadout.modulesForSlot](../wiki/ships.Class.ShipLoadout#modulesforslot) what a mount

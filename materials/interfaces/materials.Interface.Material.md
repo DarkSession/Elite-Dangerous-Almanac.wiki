@@ -2,7 +2,7 @@
 
 # Interface: Material
 
-Defined in: [src/materials/materials.ts:168](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/materials/materials.ts#L168)
+Defined in: [src/materials/materials.ts:168](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/materials/materials.ts#L168)
 
 One engineering material and how it is classified.
 
@@ -18,7 +18,7 @@ the rarity (its [MaterialGrade](../wiki/materials.Enumeration.MaterialGrade) mem
 
 > `readonly` **category**: [`MaterialCategory`](../wiki/materials.TypeAlias.MaterialCategory)
 
-Defined in: [src/materials/materials.ts:170](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/materials/materials.ts#L170)
+Defined in: [src/materials/materials.ts:170](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/materials/materials.ts#L170)
 
 Which category this material belongs to.
 
@@ -28,7 +28,7 @@ Which category this material belongs to.
 
 > `readonly` **elementSymbol**: `string` \| `null`
 
-Defined in: [src/materials/materials.ts:186](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/materials/materials.ts#L186)
+Defined in: [src/materials/materials.ts:186](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/materials/materials.ts#L186)
 
 The chemical element symbol for a raw material, e.g. `"Fe"` for Iron.
 
@@ -43,7 +43,7 @@ encoded materials are `null`.
 
 > `readonly` **grade**: [`MaterialGrade`](../wiki/materials.Enumeration.MaterialGrade)
 
-Defined in: [src/materials/materials.ts:188](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/materials/materials.ts#L188)
+Defined in: [src/materials/materials.ts:188](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/materials/materials.ts#L188)
 
 The material grade, 1–5 (raw materials only reach 4) — this is its rarity.
 
@@ -53,7 +53,7 @@ The material grade, 1–5 (raw materials only reach 4) — this is its rarity.
 
 > `readonly` **line**: [`MaterialLine`](../wiki/materials.Enumeration.MaterialLine)
 
-Defined in: [src/materials/materials.ts:190](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/materials/materials.ts#L190)
+Defined in: [src/materials/materials.ts:190](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/materials/materials.ts#L190)
 
 The in-game line (group) this material sits in.
 
@@ -63,7 +63,7 @@ The in-game line (group) this material sits in.
 
 > `readonly` **name**: `string`
 
-Defined in: [src/materials/materials.ts:178](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/materials/materials.ts#L178)
+Defined in: [src/materials/materials.ts:178](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/materials/materials.ts#L178)
 
 Display name, e.g. `"Grid Resistors"`.
 
@@ -73,7 +73,7 @@ Display name, e.g. `"Grid Resistors"`.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/materials/materials.ts:176](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/materials/materials.ts#L176)
+Defined in: [src/materials/materials.ts:176](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/materials/materials.ts#L176)
 
 Frontier's internal symbol, e.g. `"GridResistors"` — the id the player journal
 reports (case-insensitively, so `"gridresistors"` matches). This is the same

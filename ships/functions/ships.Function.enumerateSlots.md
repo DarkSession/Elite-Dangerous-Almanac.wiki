@@ -4,7 +4,7 @@
 
 > **enumerateSlots**(`layout`): [`BuildSlot`](../wiki/ships.TypeAlias.BuildSlot)[]
 
-Defined in: [src/ships/slots.ts:483](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/slots.ts#L483)
+Defined in: [src/ships/slots.ts:483](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/slots.ts#L483)
 
 Expand a hull's [ShipSlots](../wiki/ships.Interface.ShipSlots) layout into keyed [BuildSlot](../wiki/ships.TypeAlias.BuildSlot)s, in
 outfitting-panel order: hardpoints, utility mounts, armour, the seven core
@@ -31,7 +31,7 @@ Every mount the hull offers, as [BuildSlot](../wiki/ships.TypeAlias.BuildSlot)s.
 ## Remarks
 
 Unrestricted optionals are numbered `Slot01_SizeN`, `Slot02_SizeN`, … with no gaps,
-and hardpoints `1, 2, 3` within each size class. **Ten hulls disagree**, and no
+and hardpoints `1, 2, 3` within each size class. **Some hulls disagree**, and no
 rule derives what they do instead, so a mount on one of them carries its own
 [OptionalSlotSpec.name](../wiki/ships.Interface.OptionalSlotSpec#name) / [HardpointSlotSpec.name](../wiki/ships.Interface.HardpointSlotSpec#name) and that wins:
 

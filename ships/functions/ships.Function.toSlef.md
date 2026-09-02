@@ -4,7 +4,7 @@
 
 > **toSlef**(`data`, `header`): [`Slef`](../wiki/ships.TypeAlias.Slef)
 
-Defined in: [src/ships/slef.ts:614](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/slef.ts#L614)
+Defined in: [src/ships/slef.ts:614](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/slef.ts#L614)
 
 Wrap one or more loadouts in SLEF envelopes.
 

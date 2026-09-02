@@ -2,7 +2,7 @@
 
 # Interface: MassCurveStats
 
-Defined in: [src/ships/module-capabilities.ts:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/module-capabilities.ts#L78)
+Defined in: [src/ships/module-capabilities.ts:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/module-capabilities.ts#L78)
 
 A complete three-point performance curve over hull mass.
 
@@ -12,7 +12,7 @@ A complete three-point performance curve over hull mass.
 
 > `readonly` **maxMass**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:84](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/module-capabilities.ts#L84)
+Defined in: [src/ships/module-capabilities.ts:84](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/module-capabilities.ts#L84)
 
 Maximum curve mass, in tonnes. Positive.
 
@@ -22,7 +22,7 @@ Maximum curve mass, in tonnes. Positive.
 
 > `readonly` **maxMultiplier**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:90](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/module-capabilities.ts#L90)
+Defined in: [src/ships/module-capabilities.ts:90](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/module-capabilities.ts#L90)
 
 Dimensionless maximum performance multiplier, reached at `minMass`. Positive.
 
@@ -32,7 +32,7 @@ Dimensionless maximum performance multiplier, reached at `minMass`. Positive.
 
 > `readonly` **minMass**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/module-capabilities.ts#L82)
+Defined in: [src/ships/module-capabilities.ts:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/module-capabilities.ts#L82)
 
 Minimum curve mass, in tonnes. Positive.
 
@@ -42,7 +42,7 @@ Minimum curve mass, in tonnes. Positive.
 
 > `readonly` **minMultiplier**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/module-capabilities.ts#L88)
+Defined in: [src/ships/module-capabilities.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/module-capabilities.ts#L88)
 
 Dimensionless minimum performance multiplier, reached at `maxMass`. Positive.
 
@@ -52,7 +52,7 @@ Dimensionless minimum performance multiplier, reached at `maxMass`. Positive.
 
 > `readonly` **optMass**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:80](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/module-capabilities.ts#L80)
+Defined in: [src/ships/module-capabilities.ts:80](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/module-capabilities.ts#L80)
 
 Optimised hull mass, in tonnes. Positive.
 
@@ -62,6 +62,6 @@ Optimised hull mass, in tonnes. Positive.
 
 > `readonly` **optMultiplier**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/module-capabilities.ts#L86)
+Defined in: [src/ships/module-capabilities.ts:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/module-capabilities.ts#L86)
 
 Dimensionless performance multiplier at `optMass`. Positive.

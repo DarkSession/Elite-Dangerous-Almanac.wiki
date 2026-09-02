@@ -4,7 +4,7 @@
 
 > **getBlueprintCost**(`blueprintSymbol`, `grade`, `currentGrade?`): [`BlueprintCost`](../wiki/ships.blueprint-costs.Interface.BlueprintCost) \| `null`
 
-Defined in: [src/ships/blueprint-costs.ts:212](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/d9bca68ab3ef2bbb58feb7ba32dce0ff566f2c93/typescript/src/ships/blueprint-costs.ts#L212)
+Defined in: [src/ships/blueprint-costs.ts:212](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/blueprint-costs.ts#L212)
 
 Compute the **total** cost of engineering a module up to a grade — every grade the
 module still has to climb, each rolled the number of times it takes to complete,
@@ -20,9 +20,9 @@ only what remains. Each grade `g` in `currentGrade + 1 … grade` contributes
 `currentGrade` to `grade − 1`; use [getBlueprintGradeCost](../wiki/ships.blueprint-costs.Function.getBlueprintGradeCost) for one roll.
 
 A Mercenary article is bought at grade 1 and its recipe defines grades 2–5, so pass
-`1` to price what an engineer can still add. The four ordinary-menu recipes that also
-bill Merc Coin — `FuelScoop_Efficiency` and the three `*Laser_ThermalPlasmaConversion`
-— define grades 1–5 on a stock module and climb from `0` like any other recipe.
+`1` to price what an engineer can still add. The ordinary-menu recipes that also bill
+Merc Coin, `FuelScoop_Efficiency` and the `*Laser_ThermalPlasmaConversion` recipes,
+define grades 1–5 on a stock module and climb from `0` like any other recipe.
 
 This is blueprint cost only. An experimental effect is a separate application, and it
 costs materials alone; combine its `getExperimentalEffectCost` result with
