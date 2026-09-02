@@ -2,7 +2,7 @@
 
 # Interface: BuildCredits
 
-Defined in: [src/ships/build-metrics.ts:215](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/build-metrics.ts#L215)
+Defined in: [src/ships/build-metrics.ts:215](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/build-metrics.ts#L215)
 
 Retail catalogue credits for an assembled build, as [BuildMetrics.buildCost](../wiki/ships.Class.BuildMetrics#buildcost) prices it.
 
@@ -12,7 +12,7 @@ Retail catalogue credits for an assembled build, as [BuildMetrics.buildCost](../
 
 > `readonly` **hull**: `number`
 
-Defined in: [src/ships/build-metrics.ts:226](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/build-metrics.ts#L226)
+Defined in: [src/ships/build-metrics.ts:226](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/build-metrics.ts#L226)
 
 Bare hull list price in credits.
 
@@ -22,7 +22,7 @@ Bare hull list price in credits.
 
 > `readonly` **modules**: `number`
 
-Defined in: [src/ships/build-metrics.ts:228](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/build-metrics.ts#L228)
+Defined in: [src/ships/build-metrics.ts:228](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/build-metrics.ts#L228)
 
 Sum of every priced fitted module, in credits. A lower bound when `unpriced` is non-empty.
 
@@ -32,7 +32,7 @@ Sum of every priced fitted module, in credits. A lower bound when `unpriced` is 
 
 > `readonly` **rebuy**: `number`
 
-Defined in: [src/ships/build-metrics.ts:234](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/build-metrics.ts#L234)
+Defined in: [src/ships/build-metrics.ts:234](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/build-metrics.ts#L234)
 
 Five percent of `total`, truncated to credits: what insurance bills to rebuild the
 fit at catalogue prices. For what a capture said its own rebuy was, read
@@ -44,7 +44,7 @@ fit at catalogue prices. For what a capture said its own rebuy was, read
 
 > `readonly` **total**: `number`
 
-Defined in: [src/ships/build-metrics.ts:224](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/build-metrics.ts#L224)
+Defined in: [src/ships/build-metrics.ts:224](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/build-metrics.ts#L224)
 
 Priced hull and modules together, in credits.
 
@@ -59,6 +59,6 @@ module's price to quote credits a shop would really ask.
 
 > `readonly` **unpriced**: readonly `object`[]
 
-Defined in: [src/ships/build-metrics.ts:236](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/build-metrics.ts#L236)
+Defined in: [src/ships/build-metrics.ts:236](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/build-metrics.ts#L236)
 
 Fitted modules that could not be priced from the catalogue.

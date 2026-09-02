@@ -4,7 +4,7 @@
 
 > **getSuitByName**(`name`): [`Suit`](../wiki/equipment.Interface.Suit) \| `null`
 
-Defined in: [src/equipment/suits.ts:176](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/equipment/suits.ts#L176)
+Defined in: [src/equipment/suits.ts:176](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/equipment/suits.ts#L176)
 
 Look up a suit by its display name, case-insensitively.
 

@@ -4,7 +4,7 @@
 
 > `const` **PERSONAL\_UPGRADE\_COSTS**: [`PersonalUpgradeCosts`](../wiki/equipment.upgrade-costs.Interface.PersonalUpgradeCosts)
 
-Defined in: [src/equipment/upgrade-costs.ts:77](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/equipment/upgrade-costs.ts#L77)
+Defined in: [src/equipment/upgrade-costs.ts:77](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/equipment/upgrade-costs.ts#L77)
 
 All Pioneer Supplies personal-equipment upgrade recipes.
 

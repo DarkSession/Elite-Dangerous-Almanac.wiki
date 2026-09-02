@@ -2,7 +2,7 @@
 
 # Interface: EngineeringNormalized
 
-Defined in: [src/ships/ship-loadout.ts:353](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/ship-loadout.ts#L353)
+Defined in: [src/ships/ship-loadout.ts:353](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/ship-loadout.ts#L353)
 
 Engineering state recomputed at completed quality.
 
@@ -12,7 +12,7 @@ Engineering state recomputed at completed quality.
 
 > `readonly` **kind**: `"normalized"`
 
-Defined in: [src/ships/ship-loadout.ts:355](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/ship-loadout.ts#L355)
+Defined in: [src/ships/ship-loadout.ts:355](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/ship-loadout.ts#L355)
 
 Discriminator for a successful normalization.
 
@@ -22,7 +22,7 @@ Discriminator for a successful normalization.
 
 > `readonly` **previousQuality**: `number`
 
-Defined in: [src/ships/ship-loadout.ts:361](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/ship-loadout.ts#L361)
+Defined in: [src/ships/ship-loadout.ts:361](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/ship-loadout.ts#L361)
 
 Quality reported by the fitted module before normalization, in `[0, 1]`. A block
 that stated no modifiers still reports the quality it stated, so this reads `1` for
@@ -34,6 +34,6 @@ a completed roll whose figures this call was the first to spell out.
 
 > `readonly` **quality**: `1`
 
-Defined in: [src/ships/ship-loadout.ts:363](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/ships/ship-loadout.ts#L363)
+Defined in: [src/ships/ship-loadout.ts:363](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/ship-loadout.ts#L363)
 
 Completed engineering quality. Always `1`.

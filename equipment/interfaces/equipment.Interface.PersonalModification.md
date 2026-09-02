@@ -2,7 +2,7 @@
 
 # Interface: PersonalModification
 
-Defined in: [src/equipment/modifications.ts:25](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/equipment/modifications.ts#L25)
+Defined in: [src/equipment/modifications.ts:31](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/equipment/modifications.ts#L31)
 
 One permanent personal-equipment engineering recipe.
 
@@ -12,7 +12,7 @@ One permanent personal-equipment engineering recipe.
 
 > `readonly` **engineers**: readonly `string`[]
 
-Defined in: [src/equipment/modifications.ts:31](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/equipment/modifications.ts#L31)
+Defined in: [src/equipment/modifications.ts:37](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/equipment/modifications.ts#L37)
 
 English names of the on-foot engineers who offer the modification.
 
@@ -22,16 +22,18 @@ English names of the on-foot engineers who offer the modification.
 
 > `readonly` **modifiers**: readonly [`PersonalModifier`](../wiki/equipment.Interface.PersonalModifier)[]
 
-Defined in: [src/equipment/modifications.ts:52](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/equipment/modifications.ts#L52)
+Defined in: [src/equipment/modifications.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/equipment/modifications.ts#L60)
 
 The stat multipliers the modification applies, in the order the game applies
 them. Fold one onto a base value with `applyPersonalModifiers` from
 `equipment/engineering`.
 
 A modifier names a stat of whatever it modifies, which is usually the equipment
-the recipe is installed on. Extra Ammo Capacity is the exception a consumer has
-to know about: it is a suit modification and it multiplies a *weapon's*
-`reserveAmmo`.
+the recipe is installed on. Two suit modifications move something else, and a
+consumer has to know about both: Extra Ammo Capacity multiplies a *weapon's*
+`reserveAmmo`, and Reduced Tool Battery Consumption halves a *tool's*
+`powerUsage` and the Energylink's `overloadPowerUsage` under the name
+`toolEnergyDrain`.
 
 #### Remarks
 
@@ -50,7 +52,7 @@ personal stats panel does not put a number on; see
 
 > `readonly` **name**: `string`
 
-Defined in: [src/equipment/modifications.ts:27](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/equipment/modifications.ts#L27)
+Defined in: [src/equipment/modifications.ts:33](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/equipment/modifications.ts#L33)
 
 English in-game display name.
 
@@ -60,6 +62,6 @@ English in-game display name.
 
 > `readonly` **target**: [`PersonalModificationTarget`](../wiki/equipment.TypeAlias.PersonalModificationTarget)
 
-Defined in: [src/equipment/modifications.ts:29](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/equipment/modifications.ts#L29)
+Defined in: [src/equipment/modifications.ts:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/equipment/modifications.ts#L35)
 
 Whether the modification fits suits or handheld weapons.

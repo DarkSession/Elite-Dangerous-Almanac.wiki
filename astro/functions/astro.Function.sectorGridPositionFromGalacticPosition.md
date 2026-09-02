@@ -4,7 +4,7 @@
 
 > **sectorGridPositionFromGalacticPosition**(`position`): [`SectorGridPosition`](../wiki/astro.Interface.SectorGridPosition)
 
-Defined in: [src/astro/galaxy-grid.ts:65](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/galaxy-grid.ts#L65)
+Defined in: [src/astro/galaxy-grid.ts:65](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/astro/galaxy-grid.ts#L65)
 
 The sector cube a galactic position falls in.
 

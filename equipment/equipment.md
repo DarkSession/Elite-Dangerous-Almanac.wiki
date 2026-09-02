@@ -2,8 +2,8 @@
 
 # equipment
 
-Elite Dangerous personal equipment: Odyssey suits, handheld weapons, Pioneer Supplies
-grade progression and engineer-applied modifications.
+Elite Dangerous personal equipment: Odyssey suits, handheld weapons, suit tools,
+Pioneer Supplies grade progression and engineer-applied modifications.
 
 Material shopping lists are deliberately leaf-only: import grade-upgrade costs from
 `equipment/upgrade-costs` and modification costs from
@@ -16,6 +16,7 @@ lookups avoid bundling recipe ingredients.
 - [PersonalModification](../wiki/equipment.Interface.PersonalModification)
 - [PersonalModifier](../wiki/equipment.Interface.PersonalModifier)
 - [PersonalMount](../wiki/equipment.Interface.PersonalMount)
+- [PersonalTool](../wiki/equipment.Interface.PersonalTool)
 - [PersonalWeapon](../wiki/equipment.Interface.PersonalWeapon)
 - [PersonalWeaponGrade](../wiki/equipment.Interface.PersonalWeaponGrade)
 - [ReloadTime](../wiki/equipment.Interface.ReloadTime)
@@ -38,6 +39,7 @@ lookups avoid bundling recipe ingredients.
 ## Variables
 
 - [PERSONAL\_MODIFICATIONS](../wiki/equipment.Variable.PERSONAL_MODIFICATIONS)
+- [PERSONAL\_TOOLS](../wiki/equipment.Variable.PERSONAL_TOOLS)
 - [PERSONAL\_WEAPONS](../wiki/equipment.Variable.PERSONAL_WEAPONS)
 - [SUITS](../wiki/equipment.Variable.SUITS)
 
@@ -45,6 +47,7 @@ lookups avoid bundling recipe ingredients.
 
 - [applyPersonalModifiers](../wiki/equipment.Function.applyPersonalModifiers)
 - [getPersonalModification](../wiki/equipment.Function.getPersonalModification)
+- [getPersonalToolById](../wiki/equipment.Function.getPersonalToolById)
 - [getPersonalWeaponByName](../wiki/equipment.Function.getPersonalWeaponByName)
 - [getPersonalWeaponBySymbol](../wiki/equipment.Function.getPersonalWeaponBySymbol)
 - [getPersonalWeaponGrade](../wiki/equipment.Function.getPersonalWeaponGrade)

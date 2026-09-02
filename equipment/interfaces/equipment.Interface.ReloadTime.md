@@ -2,7 +2,7 @@
 
 # Interface: ReloadTime
 
-Defined in: [src/equipment/weapons.ts:37](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/equipment/weapons.ts#L37)
+Defined in: [src/equipment/weapons.ts:37](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/equipment/weapons.ts#L37)
 
 A weapon's magazine reload time, before and after the Reload Speed modification.
 
@@ -12,7 +12,7 @@ A weapon's magazine reload time, before and after the Reload Speed modification.
 
 > `readonly` **default**: `number`
 
-Defined in: [src/equipment/weapons.ts:39](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/equipment/weapons.ts#L39)
+Defined in: [src/equipment/weapons.ts:39](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/equipment/weapons.ts#L39)
 
 Seconds to reload the weapon as it ships, e.g. `2.7` for 2.7 s.
 
@@ -22,6 +22,6 @@ Seconds to reload the weapon as it ships, e.g. `2.7` for 2.7 s.
 
 > `readonly` **upgraded**: `number`
 
-Defined in: [src/equipment/weapons.ts:41](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/equipment/weapons.ts#L41)
+Defined in: [src/equipment/weapons.ts:41](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/equipment/weapons.ts#L41)
 
 Seconds to reload with the Reload Speed modification fitted, e.g. `2.16` for 2.16 s.

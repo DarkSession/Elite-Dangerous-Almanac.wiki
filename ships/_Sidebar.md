@@ -261,12 +261,13 @@
 - [Overview](../wiki/equipment)
 
 > <details>
-> <summary>Interfaces (10)</summary>
+> <summary>Interfaces (11)</summary>
 >
 > - [PersonalEngineeringIngredient](../wiki/equipment.Interface.PersonalEngineeringIngredient)
 > - [PersonalModification](../wiki/equipment.Interface.PersonalModification)
 > - [PersonalModifier](../wiki/equipment.Interface.PersonalModifier)
 > - [PersonalMount](../wiki/equipment.Interface.PersonalMount)
+> - [PersonalTool](../wiki/equipment.Interface.PersonalTool)
 > - [PersonalWeapon](../wiki/equipment.Interface.PersonalWeapon)
 > - [PersonalWeaponGrade](../wiki/equipment.Interface.PersonalWeaponGrade)
 > - [ReloadTime](../wiki/equipment.Interface.ReloadTime)
@@ -292,19 +293,21 @@
 > </details>
 >
 > <details>
-> <summary>Variables (3)</summary>
+> <summary>Variables (4)</summary>
 >
 > - [PERSONAL\_MODIFICATIONS](../wiki/equipment.Variable.PERSONAL_MODIFICATIONS)
+> - [PERSONAL\_TOOLS](../wiki/equipment.Variable.PERSONAL_TOOLS)
 > - [PERSONAL\_WEAPONS](../wiki/equipment.Variable.PERSONAL_WEAPONS)
 > - [SUITS](../wiki/equipment.Variable.SUITS)
 >
 > </details>
 >
 > <details>
-> <summary>Functions (11)</summary>
+> <summary>Functions (12)</summary>
 >
 > - [applyPersonalModifiers](../wiki/equipment.Function.applyPersonalModifiers)
 > - [getPersonalModification](../wiki/equipment.Function.getPersonalModification)
+> - [getPersonalToolById](../wiki/equipment.Function.getPersonalToolById)
 > - [getPersonalWeaponByName](../wiki/equipment.Function.getPersonalWeaponByName)
 > - [getPersonalWeaponBySymbol](../wiki/equipment.Function.getPersonalWeaponBySymbol)
 > - [getPersonalWeaponGrade](../wiki/equipment.Function.getPersonalWeaponGrade)

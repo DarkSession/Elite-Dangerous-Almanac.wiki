@@ -2,7 +2,7 @@
 
 # Class: ProceduralSystem
 
-Defined in: [src/astro/procedural-system.ts:144](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/procedural-system.ts#L144)
+Defined in: [src/astro/procedural-system.ts:144](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/astro/procedural-system.ts#L144)
 
 An Elite Dangerous star system, identified by its procedural name and/or
 system address. Hand-named systems such as Sol are deliberately outside this type.
@@ -58,7 +58,7 @@ ProceduralSystem.fromSystemAddress(id64, { x, y, z }).name;
 
 > `readonly` **requiresRegionPermit**: `boolean`
 
-Defined in: [src/astro/procedural-system.ts:163](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/procedural-system.ts#L163)
+Defined in: [src/astro/procedural-system.ts:163](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/astro/procedural-system.ts#L163)
 
 Whether the system's **region** sits behind a permit lock (Col 70, Bleia,
 the Cone Sector, …).
@@ -76,7 +76,7 @@ Shinrarta Dezhra, Achenar, …) are not procedurally named, so they never reach 
 
 > `readonly` **usesHandAuthoredRegion**: `boolean`
 
-Defined in: [src/astro/procedural-system.ts:151](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/procedural-system.ts#L151)
+Defined in: [src/astro/procedural-system.ts:151](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/astro/procedural-system.ts#L151)
 
 Whether the name uses a hand-authored region instead of a procedural sector.
 
@@ -88,7 +88,7 @@ Whether the name uses a hand-authored region instead of a procedural sector.
 
 > **get** **massCode**(): `string`
 
-Defined in: [src/astro/procedural-system.ts:358](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/procedural-system.ts#L358)
+Defined in: [src/astro/procedural-system.ts:358](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/astro/procedural-system.ts#L358)
 
 The mass-code letter `a`–`h`.
 
@@ -104,7 +104,7 @@ The mass-code letter `a`–`h`.
 
 > **get** **modSystemAddress**(): `bigint` \| `null`
 
-Defined in: [src/astro/procedural-system.ts:421](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/procedural-system.ts#L421)
+Defined in: [src/astro/procedural-system.ts:421](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/astro/procedural-system.ts#L421)
 
 The 64-bit modulated system address, computed from the region origin, or `null`
 when the system sequence cannot fit the modulated layout.
@@ -123,7 +123,7 @@ A `null` result is explicit and has no deferred failure mode.
 
 > **get** **name**(): `string`
 
-Defined in: [src/astro/procedural-system.ts:344](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/procedural-system.ts#L344)
+Defined in: [src/astro/procedural-system.ts:344](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/astro/procedural-system.ts#L344)
 
 The canonical system name, e.g. `Synuefe EN-H d11-96`.
 
@@ -139,7 +139,7 @@ The canonical system name, e.g. `Synuefe EN-H d11-96`.
 
 > **get** **namingRegionName**(): `string`
 
-Defined in: [src/astro/procedural-system.ts:353](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/procedural-system.ts#L353)
+Defined in: [src/astro/procedural-system.ts:353](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/astro/procedural-system.ts#L353)
 
 The region (sector) name — a procedural sector (`Synuefe`) or, when the
 system is inside a hand-authored region, that region's name
@@ -157,7 +157,7 @@ system is inside a hand-authored region, that region's name
 
 > **get** **parts**(): [`SystemNameParts`](../wiki/astro.Interface.SystemNameParts)
 
-Defined in: [src/astro/procedural-system.ts:400](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/procedural-system.ts#L400)
+Defined in: [src/astro/procedural-system.ts:400](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/astro/procedural-system.ts#L400)
 
 A shallow copy of the parsed name parts.
 
@@ -188,7 +188,7 @@ ProceduralSystem.fromName('Synuefe EN-H d11-96')!.parts;
 
 > **get** **position**(): [`GalacticPosition`](../wiki/astro.Interface.GalacticPosition) \| `null`
 
-Defined in: [src/astro/procedural-system.ts:380](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/procedural-system.ts#L380)
+Defined in: [src/astro/procedural-system.ts:380](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/astro/procedural-system.ts#L380)
 
 Galactic position (light-years, Sol at origin), if known.
 
@@ -216,7 +216,7 @@ A copy of the position, or `null` when none is known (`null`, not
 
 > **get** **sequence**(): `number`
 
-Defined in: [src/astro/procedural-system.ts:363](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/procedural-system.ts#L363)
+Defined in: [src/astro/procedural-system.ts:363](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/astro/procedural-system.ts#L363)
 
 The system's sequence number (`N2`).
 
@@ -232,7 +232,7 @@ The system's sequence number (`N2`).
 
 > **get** **systemAddress**(): `bigint`
 
-Defined in: [src/astro/procedural-system.ts:411](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/procedural-system.ts#L411)
+Defined in: [src/astro/procedural-system.ts:411](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/astro/procedural-system.ts#L411)
 
 The validated 64-bit system address.
 
@@ -251,7 +251,7 @@ getter has no deferred failure mode.
 
 > `static` **fromModSystemAddress**(`id64`, `position?`): `ProceduralSystem`
 
-Defined in: [src/astro/procedural-system.ts:295](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/procedural-system.ts#L295)
+Defined in: [src/astro/procedural-system.ts:295](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/astro/procedural-system.ts#L295)
 
 Build a system from its 64-bit modulated system address.
 
@@ -306,7 +306,7 @@ normal.systemAddress; // normal-layout id64
 
 > `static` **fromName**(`name`): `ProceduralSystem` \| `null`
 
-Defined in: [src/astro/procedural-system.ts:209](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/procedural-system.ts#L209)
+Defined in: [src/astro/procedural-system.ts:209](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/astro/procedural-system.ts#L209)
 
 Build a system from a procedural name.
 
@@ -358,7 +358,7 @@ ProceduralSystem.fromName('Sol');                     // -> null (hand-named sys
 
 > `static` **fromSystemAddress**(`id64`, `position?`): `ProceduralSystem`
 
-Defined in: [src/astro/procedural-system.ts:263](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/40b790df6d92478cd14b11d841a667b66544e10f/typescript/src/astro/procedural-system.ts#L263)
+Defined in: [src/astro/procedural-system.ts:263](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/astro/procedural-system.ts#L263)
 
 Build a system from its 64-bit system address.
 
