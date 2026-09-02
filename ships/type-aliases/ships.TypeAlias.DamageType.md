@@ -4,7 +4,7 @@
 
 > **DamageType** = keyof [`DamageTypeValues`](../wiki/ships.Interface.DamageTypeValues)
 
-Defined in: [src/ships/resistances.ts:106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/resistances.ts#L106)
+Defined in: [src/ships/resistances.ts:106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/resistances.ts#L106)
 
 One of the four damage types a [DamageTypeValues](../wiki/ships.Interface.DamageTypeValues) carries a figure for.
 

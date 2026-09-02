@@ -2,7 +2,7 @@
 
 # Interface: ArmourMetrics
 
-Defined in: [src/ships/armour.ts:109](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/armour.ts#L109)
+Defined in: [src/ships/armour.ts:109](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/armour.ts#L109)
 
 A build's armour: hit points, where they come from, and what the hull resists.
 
@@ -18,7 +18,7 @@ by assigning into one.
 
 > `readonly` **bulkheads**: `number`
 
-Defined in: [src/ships/armour.ts:113](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/armour.ts#L113)
+Defined in: [src/ships/armour.ts:113](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/armour.ts#L113)
 
 What the bulkhead alone gives — `baseArmour × (1 + hullBoost)`.
 
@@ -28,7 +28,7 @@ What the bulkhead alone gives — `baseArmour × (1 + hullBoost)`.
 
 > `readonly` **effectiveHitPoints**: [`DamageTypeValues`](../wiki/ships.Interface.DamageTypeValues)
 
-Defined in: [src/ships/armour.ts:132](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/armour.ts#L132)
+Defined in: [src/ships/armour.ts:132](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/armour.ts#L132)
 
 Effective hit points against each damage type — `hitPoints / (1 − resistance)`,
 the raw damage of that type the hull can soak. `Infinity` where a resistance
@@ -40,7 +40,7 @@ reaches 100%.
 
 > `readonly` **hitPoints**: `number`
 
-Defined in: [src/ships/armour.ts:111](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/armour.ts#L111)
+Defined in: [src/ships/armour.ts:111](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/armour.ts#L111)
 
 Total hull hit points.
 
@@ -50,7 +50,7 @@ Total hull hit points.
 
 > `readonly` **moduleArmour**: `number`
 
-Defined in: [src/ships/armour.ts:134](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/armour.ts#L134)
+Defined in: [src/ships/armour.ts:134](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/armour.ts#L134)
 
 Hit points the module reinforcement packages add to the modules themselves.
 
@@ -60,7 +60,7 @@ Hit points the module reinforcement packages add to the modules themselves.
 
 > `readonly` **moduleProtection**: `number`
 
-Defined in: [src/ships/armour.ts:139](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/armour.ts#L139)
+Defined in: [src/ships/armour.ts:139](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/armour.ts#L139)
 
 The fraction of module damage the module reinforcement packages absorb, stacked
 multiplicatively (`0.3` = 30%). `0` with none fitted.
@@ -71,7 +71,7 @@ multiplicatively (`0.3` = 30%). `0` with none fitted.
 
 > `readonly` **reinforcement**: `number`
 
-Defined in: [src/ships/armour.ts:115](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/armour.ts#L115)
+Defined in: [src/ships/armour.ts:115](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/armour.ts#L115)
 
 What the hull reinforcement packages add.
 
@@ -81,7 +81,7 @@ What the hull reinforcement packages add.
 
 > `readonly` **resistances**: [`DamageTypeValues`](../wiki/ships.Interface.DamageTypeValues)
 
-Defined in: [src/ships/armour.ts:126](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/armour.ts#L126)
+Defined in: [src/ships/armour.ts:126](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/armour.ts#L126)
 
 Effective resistances, bulkhead and reinforcement stacked with diminishing returns.
 

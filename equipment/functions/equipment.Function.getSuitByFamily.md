@@ -4,7 +4,7 @@
 
 > **getSuitByFamily**(`family`): [`Suit`](../wiki/equipment.Interface.Suit) \| `null`
 
-Defined in: [src/equipment/suits.ts:117](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/suits.ts#L117)
+Defined in: [src/equipment/suits.ts:158](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/suits.ts#L158)
 
 Look up a suit model by its grade-independent family, case-insensitively.
 

@@ -4,7 +4,7 @@
 
 > **hasWeaponDamageStats**\<`T`\>(`module`): `module is T & WeaponDamageStats`
 
-Defined in: [src/ships/module-capabilities.ts:259](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/module-capabilities.ts#L259)
+Defined in: [src/ships/module-capabilities.ts:259](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/module-capabilities.ts#L259)
 
 Test for a concrete weapon/tool damage figure.
 

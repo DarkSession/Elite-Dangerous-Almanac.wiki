@@ -4,6 +4,6 @@
 
 > **SlotKind** = `"core"` \| `"hardpoint"` \| `"utility"` \| `"optional"` \| `"armour"` \| `"cargoHatch"`
 
-Defined in: [src/ships/slots.ts:28](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/slots.ts#L28)
+Defined in: [src/ships/slots.ts:28](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/slots.ts#L28)
 
 The kind of mount a slot is.

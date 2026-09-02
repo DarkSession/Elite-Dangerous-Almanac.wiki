@@ -2,7 +2,7 @@
 
 # Interface: AmmunitionStats
 
-Defined in: [src/ships/ammunition.ts:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/ammunition.ts#L34)
+Defined in: [src/ships/ammunition.ts:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/ammunition.ts#L34)
 
 The two stats an ammunition capacity is read from.
 
@@ -17,7 +17,7 @@ post-engineering record from `FittedModule.effectiveStats` — can be passed str
 
 > `readonly` `optional` **ammoMaximum?**: `number`
 
-Defined in: [src/ships/ammunition.ts:38](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/ammunition.ts#L38)
+Defined in: [src/ships/ammunition.ts:38](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/ammunition.ts#L38)
 
 Reserve rounds behind the magazine. Absent means nothing limits them.
 
@@ -27,6 +27,6 @@ Reserve rounds behind the magazine. Absent means nothing limits them.
 
 > `readonly` `optional` **clipSize?**: `number`
 
-Defined in: [src/ships/ammunition.ts:36](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/ammunition.ts#L36)
+Defined in: [src/ships/ammunition.ts:36](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/ammunition.ts#L36)
 
 Rounds a full magazine holds. Absent on a module that never reloads.

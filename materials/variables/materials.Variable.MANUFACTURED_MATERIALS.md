@@ -4,7 +4,7 @@
 
 > `const` **MANUFACTURED\_MATERIALS**: readonly [`Material`](../wiki/materials.Interface.Material)[]
 
-Defined in: [src/materials/materials-manufactured.ts:32](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/materials/materials-manufactured.ts#L32)
+Defined in: [src/materials/materials-manufactured.ts:32](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/materials/materials-manufactured.ts#L32)
 
 All manufactured materials, sorted by line then grade.
 

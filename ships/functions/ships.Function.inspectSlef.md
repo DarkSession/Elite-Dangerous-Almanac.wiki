@@ -4,7 +4,7 @@
 
 > **inspectSlef**(`input`): [`SlefInspection`](../wiki/ships.Interface.SlefInspection)
 
-Defined in: [src/ships/slef.ts:476](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/slef.ts#L476)
+Defined in: [src/ships/slef.ts:476](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/slef.ts#L476)
 
 Inspect a potentially mixed SLEF payload without silently losing malformed entries.
 

@@ -2,7 +2,7 @@
 
 # Interface: WeaponMetrics
 
-Defined in: [src/ships/weapons.ts:159](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/weapons.ts#L159)
+Defined in: [src/ships/weapons.ts:159](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/weapons.ts#L159)
 
 What one weapon does per second, sustained and unsustained.
 
@@ -18,7 +18,7 @@ by assigning into one.
 
 > `readonly` **continuous**: `boolean`
 
-Defined in: [src/ships/weapons.ts:198](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/weapons.ts#L198)
+Defined in: [src/ships/weapons.ts:198](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/weapons.ts#L198)
 
 Whether the weapon fires continuously (a beam or mining laser).
 
@@ -28,7 +28,7 @@ Whether the weapon fires continuously (a beam or mining laser).
 
 > `readonly` **damageByType**: [`DamageSplit`](../wiki/ships.Interface.DamageSplit)
 
-Defined in: [src/ships/weapons.ts:194](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/weapons.ts#L194)
+Defined in: [src/ships/weapons.ts:194](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/weapons.ts#L194)
 
 [damagePerSecond](../wiki/ships.Function.damagePerSecond) split by damage type.
 
@@ -45,7 +45,7 @@ conversions report their resulting split.
 
 > `readonly` **damagePerSecond**: `number`
 
-Defined in: [src/ships/weapons.ts:167](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/weapons.ts#L167)
+Defined in: [src/ships/weapons.ts:167](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/weapons.ts#L167)
 
 Damage per second while firing, reloads ignored.
 
@@ -55,7 +55,7 @@ Damage per second while firing, reloads ignored.
 
 > `readonly` **damagePerShot**: `number`
 
-Defined in: [src/ships/weapons.ts:161](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/weapons.ts#L161)
+Defined in: [src/ships/weapons.ts:161](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/weapons.ts#L161)
 
 Damage of one shot — `damage × roundsPerShot`.
 
@@ -65,7 +65,7 @@ Damage of one shot — `damage × roundsPerShot`.
 
 > `readonly` **energyPerSecond**: `number`
 
-Defined in: [src/ships/weapons.ts:171](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/weapons.ts#L171)
+Defined in: [src/ships/weapons.ts:171](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/weapons.ts#L171)
 
 Weapons-capacitor draw per second, in MW, reloads ignored.
 
@@ -75,7 +75,7 @@ Weapons-capacitor draw per second, in MW, reloads ignored.
 
 > `readonly` **heatPerSecond**: `number`
 
-Defined in: [src/ships/weapons.ts:175](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/weapons.ts#L175)
+Defined in: [src/ships/weapons.ts:175](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/weapons.ts#L175)
 
 Heat per second while firing, reloads ignored.
 
@@ -85,7 +85,7 @@ Heat per second while firing, reloads ignored.
 
 > `readonly` **powerDraw**: `number`
 
-Defined in: [src/ships/weapons.ts:184](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/weapons.ts#L184)
+Defined in: [src/ships/weapons.ts:184](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/weapons.ts#L184)
 
 Power draw, in megawatts — what the weapon asks of the power plant when deployed.
 
@@ -95,7 +95,7 @@ Power draw, in megawatts — what the weapon asks of the power plant when deploy
 
 > `readonly` **rateOfFire**: `number`
 
-Defined in: [src/ships/weapons.ts:163](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/weapons.ts#L163)
+Defined in: [src/ships/weapons.ts:163](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/weapons.ts#L163)
 
 Shots per second; `1` on a continuous-fire weapon, whose stats are per second.
 
@@ -105,7 +105,7 @@ Shots per second; `1` on a continuous-fire weapon, whose stats are per second.
 
 > `readonly` **sustainedDamageByType**: [`DamageSplit`](../wiki/ships.Interface.DamageSplit)
 
-Defined in: [src/ships/weapons.ts:196](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/weapons.ts#L196)
+Defined in: [src/ships/weapons.ts:196](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/weapons.ts#L196)
 
 [sustainedDamagePerSecond](../wiki/ships.Function.sustainedDamagePerSecond) split by damage type.
 
@@ -115,7 +115,7 @@ Defined in: [src/ships/weapons.ts:196](https://github.com/DarkSession/Elite-Dang
 
 > `readonly` **sustainedDamagePerSecond**: `number`
 
-Defined in: [src/ships/weapons.ts:169](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/weapons.ts#L169)
+Defined in: [src/ships/weapons.ts:169](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/weapons.ts#L169)
 
 Damage per second averaged over reloads — the figure a long fight sees.
 
@@ -125,7 +125,7 @@ Damage per second averaged over reloads — the figure a long fight sees.
 
 > `readonly` **sustainedEnergyPerSecond**: `number`
 
-Defined in: [src/ships/weapons.ts:173](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/weapons.ts#L173)
+Defined in: [src/ships/weapons.ts:173](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/weapons.ts#L173)
 
 Weapons-capacitor draw per second, in MW, averaged over reloads.
 
@@ -135,7 +135,7 @@ Weapons-capacitor draw per second, in MW, averaged over reloads.
 
 > `readonly` **sustainedHeatPerSecond**: `number`
 
-Defined in: [src/ships/weapons.ts:177](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/weapons.ts#L177)
+Defined in: [src/ships/weapons.ts:177](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/weapons.ts#L177)
 
 Heat per second averaged over reloads.
 
@@ -145,7 +145,7 @@ Heat per second averaged over reloads.
 
 > `readonly` **sustainedRateOfFire**: `number`
 
-Defined in: [src/ships/weapons.ts:165](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/weapons.ts#L165)
+Defined in: [src/ships/weapons.ts:165](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/weapons.ts#L165)
 
 Shots per second averaged over reloads. Equals `rateOfFire` when nothing reloads.
 
@@ -155,7 +155,7 @@ Shots per second averaged over reloads. Equals `rateOfFire` when nothing reloads
 
 > `readonly` **thermalLoad**: `number`
 
-Defined in: [src/ships/weapons.ts:182](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/ships/weapons.ts#L182)
+Defined in: [src/ships/weapons.ts:182](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/ships/weapons.ts#L182)
 
 The module's thermal-load stat: per discharge for a discrete weapon, already per
 second for a continuous beam or mining laser, in the game's thermal-load units.

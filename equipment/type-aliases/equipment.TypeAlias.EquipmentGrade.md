@@ -4,6 +4,6 @@
 
 > **EquipmentGrade** = `1` \| `2` \| `3` \| `4` \| `5`
 
-Defined in: [src/equipment/suits.ts:14](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/suits.ts#L14)
+Defined in: [src/equipment/suits.ts:15](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/suits.ts#L15)
 
 A Pioneer Supplies equipment grade, from the stock grade 1 through grade 5.

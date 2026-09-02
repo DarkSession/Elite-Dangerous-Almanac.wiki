@@ -4,7 +4,7 @@
 
 > **getMicroResourceByName**(`name`, `microResources?`): [`MicroResource`](../wiki/materials.Interface.MicroResource) \| `null`
 
-Defined in: [src/materials/micro-resources.ts:153](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/materials/micro-resources.ts#L153)
+Defined in: [src/materials/micro-resources.ts:153](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/materials/micro-resources.ts#L153)
 
 Look up a micro resource by its display name (case-insensitive).
 

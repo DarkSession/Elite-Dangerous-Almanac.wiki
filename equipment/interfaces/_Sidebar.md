@@ -261,11 +261,12 @@
 - [Overview](../wiki/equipment)
 
 > <details open>
-> <summary>Interfaces (8)</summary>
+> <summary>Interfaces (9)</summary>
 >
 > - [PersonalEngineeringIngredient](../wiki/equipment.Interface.PersonalEngineeringIngredient)
 > - [PersonalModification](../wiki/equipment.Interface.PersonalModification)
 > - [PersonalModifier](../wiki/equipment.Interface.PersonalModifier)
+> - [PersonalMount](../wiki/equipment.Interface.PersonalMount)
 > - [PersonalWeapon](../wiki/equipment.Interface.PersonalWeapon)
 > - [PersonalWeaponGrade](../wiki/equipment.Interface.PersonalWeaponGrade)
 > - [ScopeMagnification](../wiki/equipment.Interface.ScopeMagnification)
@@ -275,12 +276,13 @@
 > </details>
 >
 > <details>
-> <summary>Type Aliases (8)</summary>
+> <summary>Type Aliases (9)</summary>
 >
 > - [EquipmentGrade](../wiki/equipment.TypeAlias.EquipmentGrade)
 > - [PersonalDamageType](../wiki/equipment.TypeAlias.PersonalDamageType)
 > - [PersonalFireMode](../wiki/equipment.TypeAlias.PersonalFireMode)
 > - [PersonalModificationTarget](../wiki/equipment.TypeAlias.PersonalModificationTarget)
+> - [PersonalMountKey](../wiki/equipment.TypeAlias.PersonalMountKey)
 > - [PersonalWeaponClass](../wiki/equipment.TypeAlias.PersonalWeaponClass)
 > - [PersonalWeaponEngineeringType](../wiki/equipment.TypeAlias.PersonalWeaponEngineeringType)
 > - [PersonalWeaponSlot](../wiki/equipment.TypeAlias.PersonalWeaponSlot)
@@ -354,7 +356,7 @@
 > </details>
 >
 > <details>
-> <summary>Functions (19)</summary>
+> <summary>Functions (20)</summary>
 >
 > - [getBlueprintName](../wiki/i18n.Function.getBlueprintName)
 > - [getCalculationIssueMessage](../wiki/i18n.Function.getCalculationIssueMessage)
@@ -369,6 +371,7 @@
 > - [getOutfittingFamilyName](../wiki/i18n.Function.getOutfittingFamilyName)
 > - [getPersonalModificationDescription](../wiki/i18n.Function.getPersonalModificationDescription)
 > - [getPersonalModificationName](../wiki/i18n.Function.getPersonalModificationName)
+> - [getPersonalMountName](../wiki/i18n.Function.getPersonalMountName)
 > - [getPersonalWeaponDescription](../wiki/i18n.Function.getPersonalWeaponDescription)
 > - [getPreEngineeredVariantName](../wiki/i18n.Function.getPreEngineeredVariantName)
 > - [getSlefDiagnosticMessage](../wiki/i18n.Function.getSlefDiagnosticMessage)

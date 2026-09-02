@@ -2,7 +2,7 @@
 
 # Interface: PersonalWeapon
 
-Defined in: [src/equipment/weapons.ts:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/weapons.ts#L45)
+Defined in: [src/equipment/weapons.ts:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/weapons.ts#L45)
 
 One handheld weapon sold by Pioneer Supplies.
 
@@ -12,7 +12,7 @@ One handheld weapon sold by Pioneer Supplies.
 
 > `readonly` **class**: [`PersonalWeaponClass`](../wiki/equipment.TypeAlias.PersonalWeaponClass)
 
-Defined in: [src/equipment/weapons.ts:55](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/weapons.ts#L55)
+Defined in: [src/equipment/weapons.ts:55](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/weapons.ts#L55)
 
 Weapon form factor.
 
@@ -22,7 +22,7 @@ Weapon form factor.
 
 > `readonly` **damageType**: [`PersonalDamageType`](../wiki/equipment.TypeAlias.PersonalDamageType)
 
-Defined in: [src/equipment/weapons.ts:59](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/weapons.ts#L59)
+Defined in: [src/equipment/weapons.ts:59](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/weapons.ts#L59)
 
 Base damage family.
 
@@ -32,7 +32,7 @@ Base damage family.
 
 > `readonly` **effectiveRange**: `number`
 
-Defined in: [src/equipment/weapons.ts:71](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/weapons.ts#L71)
+Defined in: [src/equipment/weapons.ts:71](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/weapons.ts#L71)
 
 Nominal effective range in metres.
 
@@ -42,7 +42,7 @@ Nominal effective range in metres.
 
 > `readonly` **engineeringType**: [`PersonalWeaponEngineeringType`](../wiki/equipment.TypeAlias.PersonalWeaponEngineeringType)
 
-Defined in: [src/equipment/weapons.ts:53](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/weapons.ts#L53)
+Defined in: [src/equipment/weapons.ts:53](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/weapons.ts#L53)
 
 Recipe suffix used when the journal omits a modification's weapon technology.
 
@@ -52,7 +52,7 @@ Recipe suffix used when the journal omits a modification's weapon technology.
 
 > `readonly` **fireMode**: [`PersonalFireMode`](../wiki/equipment.TypeAlias.PersonalFireMode)
 
-Defined in: [src/equipment/weapons.ts:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/weapons.ts#L61)
+Defined in: [src/equipment/weapons.ts:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/weapons.ts#L61)
 
 Firing cycle.
 
@@ -62,7 +62,7 @@ Firing cycle.
 
 > `readonly` **grades**: `Readonly`\<`Record`\<`` `${EquipmentGrade}` ``, [`PersonalWeaponGrade`](../wiki/equipment.Interface.PersonalWeaponGrade)\>\>
 
-Defined in: [src/equipment/weapons.ts:83](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/weapons.ts#L83)
+Defined in: [src/equipment/weapons.ts:83](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/weapons.ts#L83)
 
 Grade records keyed by `"1"` through `"5"` — every weapon carries all five,
 unlike [Suit.grades](../wiki/equipment.Interface.Suit#grades). Read one through
@@ -74,7 +74,7 @@ unlike [Suit.grades](../wiki/equipment.Interface.Suit#grades). Read one through
 
 > `readonly` **headshotMultiplier**: `number`
 
-Defined in: [src/equipment/weapons.ts:69](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/weapons.ts#L69)
+Defined in: [src/equipment/weapons.ts:69](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/weapons.ts#L69)
 
 Headshot damage multiplier (`2` means 200%).
 
@@ -84,7 +84,7 @@ Headshot damage multiplier (`2` means 200%).
 
 > `readonly` **magazineSize**: `number`
 
-Defined in: [src/equipment/weapons.ts:65](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/weapons.ts#L65)
+Defined in: [src/equipment/weapons.ts:65](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/weapons.ts#L65)
 
 Rounds loaded in one magazine.
 
@@ -94,7 +94,7 @@ Rounds loaded in one magazine.
 
 > `readonly` **name**: `string`
 
-Defined in: [src/equipment/weapons.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/weapons.ts#L49)
+Defined in: [src/equipment/weapons.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/weapons.ts#L49)
 
 English display name.
 
@@ -104,7 +104,7 @@ English display name.
 
 > `readonly` **rateOfFire**: `number`
 
-Defined in: [src/equipment/weapons.ts:63](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/weapons.ts#L63)
+Defined in: [src/equipment/weapons.ts:63](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/weapons.ts#L63)
 
 Shots per second.
 
@@ -114,7 +114,7 @@ Shots per second.
 
 > `readonly` **reserveAmmo**: `number`
 
-Defined in: [src/equipment/weapons.ts:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/weapons.ts#L67)
+Defined in: [src/equipment/weapons.ts:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/weapons.ts#L67)
 
 Spare rounds carried before suit-capacity changes.
 
@@ -124,7 +124,7 @@ Spare rounds carried before suit-capacity changes.
 
 > `readonly` **scopeMagnification**: [`ScopeMagnification`](../wiki/equipment.Interface.ScopeMagnification)
 
-Defined in: [src/equipment/weapons.ts:77](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/weapons.ts#L77)
+Defined in: [src/equipment/weapons.ts:77](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/weapons.ts#L77)
 
 Aim-down-sights magnification with the stock sight and with the one the Scope
 modification fits. Scope carries no modifier of its own: this pair is its whole
@@ -136,7 +136,7 @@ numeric effect, and it differs per weapon.
 
 > `readonly` **slot**: [`PersonalWeaponSlot`](../wiki/equipment.TypeAlias.PersonalWeaponSlot)
 
-Defined in: [src/equipment/weapons.ts:57](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/weapons.ts#L57)
+Defined in: [src/equipment/weapons.ts:57](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/weapons.ts#L57)
 
 Suit slot this weapon occupies.
 
@@ -146,7 +146,7 @@ Suit slot this weapon occupies.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/equipment/weapons.ts:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/weapons.ts#L47)
+Defined in: [src/equipment/weapons.ts:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/weapons.ts#L47)
 
 Frontier item id reported by journal loadout events.
 
@@ -156,6 +156,6 @@ Frontier item id reported by journal loadout events.
 
 > `readonly` **upgradeGroup**: [`WeaponUpgradeGroup`](../wiki/equipment.TypeAlias.WeaponUpgradeGroup)
 
-Defined in: [src/equipment/weapons.ts:51](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/weapons.ts#L51)
+Defined in: [src/equipment/weapons.ts:51](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/weapons.ts#L51)
 
 Manufacturer recipe family used for grade upgrades.

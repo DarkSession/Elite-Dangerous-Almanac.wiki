@@ -4,7 +4,7 @@
 
 > **getPersonalWeaponUpgradeCost**(`symbol`, `targetGrade`, `currentGrade?`): [`PersonalEngineeringIngredient`](../wiki/equipment.Interface.PersonalEngineeringIngredient)[] \| `null`
 
-Defined in: [src/equipment/upgrade-costs.ts:183](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/equipment/upgrade-costs.ts#L183)
+Defined in: [src/equipment/upgrade-costs.ts:183](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/equipment/upgrade-costs.ts#L183)
 
 Total the weapon upgrade steps above `currentGrade` through `targetGrade`.
 

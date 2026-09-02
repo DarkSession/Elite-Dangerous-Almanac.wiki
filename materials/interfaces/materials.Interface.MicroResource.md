@@ -2,7 +2,7 @@
 
 # Interface: MicroResource
 
-Defined in: [src/materials/micro-resources.ts:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/materials/micro-resources.ts#L86)
+Defined in: [src/materials/micro-resources.ts:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/materials/micro-resources.ts#L86)
 
 One Odyssey micro resource in Frontier's registry.
 
@@ -18,7 +18,7 @@ category), not where it is found or what it is worth. Unlike the ship-side
 
 > `readonly` **category**: [`MicroResourceCategory`](../wiki/materials.TypeAlias.MicroResourceCategory)
 
-Defined in: [src/materials/micro-resources.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/materials/micro-resources.ts#L94)
+Defined in: [src/materials/micro-resources.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/materials/micro-resources.ts#L94)
 
 Which on-foot inventory the micro resource belongs to.
 
@@ -28,7 +28,7 @@ Which on-foot inventory the micro resource belongs to.
 
 > `readonly` **name**: `string`
 
-Defined in: [src/materials/micro-resources.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/materials/micro-resources.ts#L96)
+Defined in: [src/materials/micro-resources.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/materials/micro-resources.ts#L96)
 
 Display name, e.g. `"Graphene"`.
 
@@ -38,7 +38,7 @@ Display name, e.g. `"Graphene"`.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/materials/micro-resources.ts:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b98ba3077b21ac41630df14f789b1cacda56d20f/typescript/src/materials/micro-resources.ts#L92)
+Defined in: [src/materials/micro-resources.ts:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ec0bee370c5111701cd5085042aced508288ba47/typescript/src/materials/micro-resources.ts#L92)
 
 Frontier's internal symbol, e.g. `"graphene"` — the id the player journal
 reports (case-insensitively). This is the same field, with the same meaning,
