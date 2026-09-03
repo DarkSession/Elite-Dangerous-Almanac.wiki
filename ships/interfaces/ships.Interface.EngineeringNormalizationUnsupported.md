@@ -2,7 +2,7 @@
 
 # Interface: EngineeringNormalizationUnsupported
 
-Defined in: [src/ships/ship-loadout.ts:367](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/ship-loadout.ts#L367)
+Defined in: [src/ships/ship-loadout.ts:367](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/ship-loadout.ts#L367)
 
 Engineering state that cannot be normalized losslessly.
 
@@ -12,7 +12,7 @@ Engineering state that cannot be normalized losslessly.
 
 > `readonly` **code**: [`EngineeringNormalizationCode`](../wiki/ships.TypeAlias.EngineeringNormalizationCode)
 
-Defined in: [src/ships/ship-loadout.ts:371](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/ship-loadout.ts#L371)
+Defined in: [src/ships/ship-loadout.ts:371](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/ship-loadout.ts#L371)
 
 Stable machine-readable reason for the refusal.
 
@@ -22,7 +22,7 @@ Stable machine-readable reason for the refusal.
 
 > `readonly` **kind**: `"unsupported"`
 
-Defined in: [src/ships/ship-loadout.ts:369](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/ship-loadout.ts#L369)
+Defined in: [src/ships/ship-loadout.ts:369](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/ship-loadout.ts#L369)
 
 Discriminator for a refused normalization.
 
@@ -32,6 +32,6 @@ Discriminator for a refused normalization.
 
 > `readonly` **params**: [`LoadoutIssueParams`](../wiki/ships.TypeAlias.LoadoutIssueParams)
 
-Defined in: [src/ships/ship-loadout.ts:373](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/ship-loadout.ts#L373)
+Defined in: [src/ships/ship-loadout.ts:373](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/ship-loadout.ts#L373)
 
 Language-neutral values describing the fitted engineering identity.

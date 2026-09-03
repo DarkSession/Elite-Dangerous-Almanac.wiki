@@ -4,7 +4,7 @@
 
 > **getSuitBySymbol**(`symbol`): `Readonly`\<\{ `grade`: [`EquipmentGrade`](../wiki/equipment.TypeAlias.EquipmentGrade); `suit`: [`Suit`](../wiki/equipment.Interface.Suit); \}\> \| `null`
 
-Defined in: [src/equipment/suits.ts:194](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/equipment/suits.ts#L194)
+Defined in: [src/equipment/suits.ts:194](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/equipment/suits.ts#L194)
 
 Resolve the grade-specific Frontier item symbol reported by journal suit events.
 

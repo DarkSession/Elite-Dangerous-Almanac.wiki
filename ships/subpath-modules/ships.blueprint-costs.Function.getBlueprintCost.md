@@ -4,7 +4,7 @@
 
 > **getBlueprintCost**(`blueprintSymbol`, `grade`, `currentGrade?`): [`BlueprintCost`](../wiki/ships.blueprint-costs.Interface.BlueprintCost) \| `null`
 
-Defined in: [src/ships/blueprint-costs.ts:212](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/blueprint-costs.ts#L212)
+Defined in: [src/ships/blueprint-costs.ts:212](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/blueprint-costs.ts#L212)
 
 Compute the **total** cost of engineering a module up to a grade — every grade the
 module still has to climb, each rolled the number of times it takes to complete,

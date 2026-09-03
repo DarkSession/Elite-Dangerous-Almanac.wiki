@@ -4,7 +4,7 @@
 
 > **SlotRestriction** = [`HardpointRestriction`](../wiki/ships.TypeAlias.HardpointRestriction) \| [`OptionalRestriction`](../wiki/ships.TypeAlias.OptionalRestriction)
 
-Defined in: [src/ships/slots.ts:84](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/slots.ts#L84)
+Defined in: [src/ships/slots.ts:84](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/slots.ts#L84)
 
 A restriction limiting which modules a slot accepts — every value either kind of
 restricted mount can carry.

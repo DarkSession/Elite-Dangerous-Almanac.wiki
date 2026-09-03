@@ -4,7 +4,7 @@
 
 > **getMaterialByName**(`name`, `materials?`): [`Material`](../wiki/materials.Interface.Material) \| `null`
 
-Defined in: [src/materials/materials.ts:246](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/materials/materials.ts#L246)
+Defined in: [src/materials/materials.ts:246](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/materials/materials.ts#L246)
 
 Look up a material by its display name (case-insensitive).
 

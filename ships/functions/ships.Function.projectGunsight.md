@@ -4,7 +4,7 @@
 
 > **projectGunsight**(`gunsight`, `targetRangeMetres`): readonly [`GunsightPoint`](../wiki/ships.Interface.GunsightPoint)[]
 
-Defined in: [src/ships/gunsights.ts:124](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/gunsights.ts#L124)
+Defined in: [src/ships/gunsights.ts:124](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/gunsights.ts#L124)
 
 Project a gunsight onto a target plane at a chosen range.
 

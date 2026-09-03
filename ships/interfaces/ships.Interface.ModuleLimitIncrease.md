@@ -2,7 +2,7 @@
 
 # Interface: ModuleLimitIncrease
 
-Defined in: [src/ships/modules.ts:136](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/modules.ts#L136)
+Defined in: [src/ships/modules.ts:136](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/modules.ts#L136)
 
 A fitted module's increase to one [ModuleLimitGroup](../wiki/ships.TypeAlias.ModuleLimitGroup) allowance.
 
@@ -12,7 +12,7 @@ A fitted module's increase to one [ModuleLimitGroup](../wiki/ships.TypeAlias.Mod
 
 > `readonly` **amount**: `number`
 
-Defined in: [src/ships/modules.ts:140](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/modules.ts#L140)
+Defined in: [src/ships/modules.ts:140](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/modules.ts#L140)
 
 Additional modules allowed, as a positive whole-module count (`1` or greater).
 
@@ -22,6 +22,6 @@ Additional modules allowed, as a positive whole-module count (`1` or greater).
 
 > `readonly` **group**: `"experimentalWeapon"`
 
-Defined in: [src/ships/modules.ts:138](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9296cd9ce5d02f16c295088943193a71c0d02695/typescript/src/ships/modules.ts#L138)
+Defined in: [src/ships/modules.ts:138](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/modules.ts#L138)
 
 Limit family whose allowance is increased.

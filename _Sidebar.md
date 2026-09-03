@@ -261,7 +261,7 @@
 *   [Overview](../wiki/equipment)
 
 > <details>
-> <summary>Interfaces (11)</summary>
+> <summary>Interfaces (12)</summary>
 >
 > *   [PersonalEngineeringIngredient](../wiki/equipment.Interface.PersonalEngineeringIngredient)
 > *   [PersonalModification](../wiki/equipment.Interface.PersonalModification)
@@ -270,6 +270,7 @@
 > *   [PersonalTool](../wiki/equipment.Interface.PersonalTool)
 > *   [PersonalWeapon](../wiki/equipment.Interface.PersonalWeapon)
 > *   [PersonalWeaponGrade](../wiki/equipment.Interface.PersonalWeaponGrade)
+> *   [PersonalWeaponMetrics](../wiki/equipment.Interface.PersonalWeaponMetrics)
 > *   [ReloadTime](../wiki/equipment.Interface.ReloadTime)
 > *   [ScopeMagnification](../wiki/equipment.Interface.ScopeMagnification)
 > *   [Suit](../wiki/equipment.Interface.Suit)
@@ -303,7 +304,7 @@
 > </details>
 >
 > <details>
-> <summary>Functions (12)</summary>
+> <summary>Functions (13)</summary>
 >
 > *   [applyPersonalModifiers](../wiki/equipment.Function.applyPersonalModifiers)
 > *   [getPersonalModification](../wiki/equipment.Function.getPersonalModification)
@@ -315,6 +316,7 @@
 > *   [getSuitByName](../wiki/equipment.Function.getSuitByName)
 > *   [getSuitBySymbol](../wiki/equipment.Function.getSuitBySymbol)
 > *   [getSuitGrade](../wiki/equipment.Function.getSuitGrade)
+> *   [personalWeaponMetrics](../wiki/equipment.Function.personalWeaponMetrics)
 > *   [resolvePersonalModificationForWeapon](../wiki/equipment.Function.resolvePersonalModificationForWeapon)
 > *   [sumPersonalEngineeringIngredients](../wiki/equipment.Function.sumPersonalEngineeringIngredients)
 >
