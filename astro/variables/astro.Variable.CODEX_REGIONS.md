@@ -4,7 +4,7 @@
 
 > `const` **CODEX\_REGIONS**: readonly [`CodexRegion`](../wiki/astro.Interface.CodexRegion)[]
 
-Defined in: [src/astro/codex-region.ts:125](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/astro/codex-region.ts#L125)
+Defined in: [src/astro/codex-region.ts:125](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/astro/codex-region.ts#L125)
 
 All 42 galactic regions, ordered by id (index `i` holds region id `i + 1`).
 

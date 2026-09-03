@@ -4,7 +4,7 @@
 
 > `const` **KG\_PER\_EARTH\_MASS**: `5.972e+24` = `5.972e24`
 
-Defined in: [src/astro/body-physics.ts:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/astro/body-physics.ts#L50)
+Defined in: [src/astro/body-physics.ts:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/astro/body-physics.ts#L50)
 
 Kilograms in one Earth mass — the unit [MassEM](../wiki/astro.Interface.BodyProperties#massem) is written
 in.

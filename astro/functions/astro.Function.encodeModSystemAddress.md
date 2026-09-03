@@ -4,7 +4,7 @@
 
 > **encodeModSystemAddress**(`parts`, `origin`): `bigint`
 
-Defined in: [src/astro/system-address.ts:400](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/astro/system-address.ts#L400)
+Defined in: [src/astro/system-address.ts:400](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/astro/system-address.ts#L400)
 
 Encode system-name parts and a resolved region origin into a **modulated**
 address.

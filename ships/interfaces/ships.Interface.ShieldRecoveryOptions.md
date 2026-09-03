@@ -2,7 +2,7 @@
 
 # Interface: ShieldRecoveryOptions
 
-Defined in: [src/ships/build-metrics.ts:151](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/build-metrics.ts#L151)
+Defined in: [src/ships/build-metrics.ts:151](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/build-metrics.ts#L151)
 
 Optional SYS allocation for [BuildMetrics.shieldRecoveryResult](../wiki/ships.Class.BuildMetrics#shieldrecoveryresult).
 
@@ -16,7 +16,7 @@ See [ShieldCapacitorOptions](../wiki/ships.Interface.ShieldCapacitorOptions) for
 
 > `readonly` `optional` **systemsPips?**: `number`
 
-Defined in: [src/ships/build-metrics.ts:156](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/build-metrics.ts#L156)
+Defined in: [src/ships/build-metrics.ts:156](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/build-metrics.ts#L156)
 
 Pips to the systems capacitor, `0`–`4`, which feed the recovery. Defaults to `4`
 — a full SYS capacitor, which is the condition the game reports recovery at.

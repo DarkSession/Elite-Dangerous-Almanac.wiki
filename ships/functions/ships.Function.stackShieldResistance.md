@@ -4,7 +4,7 @@
 
 > **stackShieldResistance**(`generator`, `boosters?`): `number`
 
-Defined in: [src/ships/resistances.ts:215](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/resistances.ts#L215)
+Defined in: [src/ships/resistances.ts:215](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/resistances.ts#L215)
 
 A shield stack's effective resistance to one damage type.
 

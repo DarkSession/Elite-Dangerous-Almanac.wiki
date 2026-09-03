@@ -4,7 +4,7 @@
 
 > **PersonalMountKey** = `"PrimaryWeapon1"` \| `"PrimaryWeapon2"` \| `"SecondaryWeapon"`
 
-Defined in: [src/equipment/suits.ts:26](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/equipment/suits.ts#L26)
+Defined in: [src/equipment/suits.ts:26](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/equipment/suits.ts#L26)
 
 Frontier's own `SlotName` for a suit weapon mount, exactly as the journal spells it.
 

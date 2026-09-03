@@ -2,7 +2,7 @@
 
 # Interface: RingDynamics
 
-Defined in: [src/astro/body-rings.ts:71](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/astro/body-rings.ts#L71)
+Defined in: [src/astro/body-rings.ts:71](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/astro/body-rings.ts#L71)
 
 How fast a ring turns, and how fast each of its edges is therefore moving.
 
@@ -12,7 +12,7 @@ How fast a ring turns, and how fast each of its edges is therefore moving.
 
 > `readonly` **innerVelocity**: `number`
 
-Defined in: [src/astro/body-rings.ts:77](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/astro/body-rings.ts#L77)
+Defined in: [src/astro/body-rings.ts:77](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/astro/body-rings.ts#L77)
 
 Speed of the inner edge, in m/s. The slower one, because the ring turns rigidly.
 
@@ -22,7 +22,7 @@ Speed of the inner edge, in m/s. The slower one, because the ring turns rigidly.
 
 > `readonly` **nominalRadius**: `number`
 
-Defined in: [src/astro/body-rings.ts:75](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/astro/body-rings.ts#L75)
+Defined in: [src/astro/body-rings.ts:75](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/astro/body-rings.ts#L75)
 
 The radius that period is taken at, in metres — see [ringDynamics](../wiki/astro.Function.ringDynamics).
 
@@ -32,7 +32,7 @@ The radius that period is taken at, in metres — see [ringDynamics](../wiki/ast
 
 > `readonly` **orbitalPeriod**: `number`
 
-Defined in: [src/astro/body-rings.ts:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/astro/body-rings.ts#L73)
+Defined in: [src/astro/body-rings.ts:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/astro/body-rings.ts#L73)
 
 The single period the whole ring turns in, in seconds.
 
@@ -42,6 +42,6 @@ The single period the whole ring turns in, in seconds.
 
 > `readonly` **outerVelocity**: `number`
 
-Defined in: [src/astro/body-rings.ts:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/astro/body-rings.ts#L79)
+Defined in: [src/astro/body-rings.ts:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/astro/body-rings.ts#L79)
 
 Speed of the outer edge, in m/s.

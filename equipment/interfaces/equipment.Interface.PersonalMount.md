@@ -2,7 +2,7 @@
 
 # Interface: PersonalMount
 
-Defined in: [src/equipment/suits.ts:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/equipment/suits.ts#L45)
+Defined in: [src/equipment/suits.ts:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/equipment/suits.ts#L45)
 
 One weapon mount on a suit.
 
@@ -29,7 +29,7 @@ suit.mounts.filter((mount) => mount.kind === 'primary').map((mount) => mount.key
 
 > `readonly` **key**: [`PersonalMountKey`](../wiki/equipment.TypeAlias.PersonalMountKey)
 
-Defined in: [src/equipment/suits.ts:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/equipment/suits.ts#L47)
+Defined in: [src/equipment/suits.ts:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/equipment/suits.ts#L47)
 
 Frontier journal `SlotName`, e.g. `"PrimaryWeapon1"`.
 
@@ -39,6 +39,6 @@ Frontier journal `SlotName`, e.g. `"PrimaryWeapon1"`.
 
 > `readonly` **kind**: [`PersonalWeaponSlot`](../wiki/equipment.TypeAlias.PersonalWeaponSlot)
 
-Defined in: [src/equipment/suits.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/equipment/suits.ts#L49)
+Defined in: [src/equipment/suits.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/equipment/suits.ts#L49)
 
 Which weapons the mount takes; a weapon whose `slot` equals it fits here.

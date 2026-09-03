@@ -362,10 +362,11 @@
 > </details>
 >
 > <details open>
-> <summary>Functions (21)</summary>
+> <summary>Functions (22)</summary>
 >
 > - [getBlueprintName](../wiki/i18n.Function.getBlueprintName)
 > - [getCalculationIssueMessage](../wiki/i18n.Function.getCalculationIssueMessage)
+> - [getCommodityName](../wiki/i18n.Function.getCommodityName)
 > - [getExperimentalEffectDescription](../wiki/i18n.Function.getExperimentalEffectDescription)
 > - [getExperimentalEffectName](../wiki/i18n.Function.getExperimentalEffectName)
 > - [getLoadoutEditErrorMessage](../wiki/i18n.Function.getLoadoutEditErrorMessage)

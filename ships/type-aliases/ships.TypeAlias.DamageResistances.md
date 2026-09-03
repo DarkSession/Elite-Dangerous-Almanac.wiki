@@ -4,7 +4,7 @@
 
 > **DamageResistances** = [`DamageTypeValues`](../wiki/ships.Interface.DamageTypeValues)
 
-Defined in: [src/ships/resistances.ts:68](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/resistances.ts#L68)
+Defined in: [src/ships/resistances.ts:68](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/resistances.ts#L68)
 
 The four resistances a build carries, each the **fraction** of that damage type
 removed: `0.4` is 40% resisted, and a negative value is a weakness. Values run in
