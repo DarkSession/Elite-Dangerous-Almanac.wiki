@@ -2,7 +2,7 @@
 
 # Interface: Nebula
 
-Defined in: [src/astro/nebulae.ts:66](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/astro/nebulae.ts#L66)
+Defined in: [src/astro/nebulae.ts:66](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/astro/nebulae.ts#L66)
 
 One catalogued nebula and where it sits in the galaxy.
 
@@ -23,7 +23,7 @@ to the nebula's edge.
 
 > `readonly` **name**: `string`
 
-Defined in: [src/astro/nebulae.ts:72](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/astro/nebulae.ts#L72)
+Defined in: [src/astro/nebulae.ts:72](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/astro/nebulae.ts#L72)
 
 Display name, e.g. `"Witch Head Nebula"`. For procedurally-named nebulae this
 is usually the system name, sometimes with a community name appended in
@@ -35,7 +35,7 @@ parentheses (`"Aemonz WZ-Y e6771 (Lazurite Nebula)"`).
 
 > `readonly` **regionId**: `number`
 
-Defined in: [src/astro/nebulae.ts:91](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/astro/nebulae.ts#L91)
+Defined in: [src/astro/nebulae.ts:91](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/astro/nebulae.ts#L91)
 
 Id of the galactic codex region the nebula sits in, 1–42.
 
@@ -51,7 +51,7 @@ costs ~9 KiB of region metadata rather than the ~208 KiB lookup grid
 
 > `readonly` **system**: `string`
 
-Defined in: [src/astro/nebulae.ts:74](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/astro/nebulae.ts#L74)
+Defined in: [src/astro/nebulae.ts:74](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/astro/nebulae.ts#L74)
 
 The in-game system the nebula is catalogued at, e.g. `"Witch Head Sector IR-W c1-8"`.
 
@@ -61,7 +61,7 @@ The in-game system the nebula is catalogued at, e.g. `"Witch Head Sector IR-W c1
 
 > `readonly` **type**: [`NebulaType`](../wiki/astro.TypeAlias.NebulaType)
 
-Defined in: [src/astro/nebulae.ts:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/astro/nebulae.ts#L82)
+Defined in: [src/astro/nebulae.ts:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/astro/nebulae.ts#L82)
 
 Which class of nebula this is.
 
@@ -71,7 +71,7 @@ Which class of nebula this is.
 
 > `readonly` **x**: `number`
 
-Defined in: [src/astro/nebulae.ts:76](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/astro/nebulae.ts#L76)
+Defined in: [src/astro/nebulae.ts:76](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/astro/nebulae.ts#L76)
 
 Galactic X of the catalogued system, in light-years (Sol at origin).
 
@@ -81,7 +81,7 @@ Galactic X of the catalogued system, in light-years (Sol at origin).
 
 > `readonly` **y**: `number`
 
-Defined in: [src/astro/nebulae.ts:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/astro/nebulae.ts#L78)
+Defined in: [src/astro/nebulae.ts:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/astro/nebulae.ts#L78)
 
 Galactic Y of the catalogued system, in light-years (Sol at origin).
 
@@ -91,6 +91,6 @@ Galactic Y of the catalogued system, in light-years (Sol at origin).
 
 > `readonly` **z**: `number`
 
-Defined in: [src/astro/nebulae.ts:80](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/astro/nebulae.ts#L80)
+Defined in: [src/astro/nebulae.ts:80](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/astro/nebulae.ts#L80)
 
 Galactic Z of the catalogued system, in light-years (Sol at origin).

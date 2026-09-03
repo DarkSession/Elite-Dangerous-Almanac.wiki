@@ -2,7 +2,7 @@
 
 # Interface: ShieldCapacitorInput
 
-Defined in: [src/ships/shield-capacitor.ts:48](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/shield-capacitor.ts#L48)
+Defined in: [src/ships/shield-capacitor.ts:48](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/shield-capacitor.ts#L48)
 
 Everything [shieldCapacitorMetrics](../wiki/ships.Function.shieldCapacitorMetrics) needs about one raised shield.
 
@@ -12,7 +12,7 @@ Everything [shieldCapacitorMetrics](../wiki/ships.Function.shieldCapacitorMetric
 
 > `readonly` **resistances**: [`DamageTypeValues`](../wiki/ships.Interface.DamageTypeValues)
 
-Defined in: [src/ships/shield-capacitor.ts:58](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/shield-capacitor.ts#L58)
+Defined in: [src/ships/shield-capacitor.ts:58](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/shield-capacitor.ts#L58)
 
 The shield's own stacked resistances, pip-free — every one a finite fraction.
 [ShieldMetrics.resistances](../wiki/ships.Interface.ShieldMetrics#resistances).
@@ -23,7 +23,7 @@ The shield's own stacked resistances, pip-free — every one a finite fraction.
 
 > `readonly` **strength**: `number`
 
-Defined in: [src/ships/shield-capacitor.ts:53](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/shield-capacitor.ts#L53)
+Defined in: [src/ships/shield-capacitor.ts:53](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/shield-capacitor.ts#L53)
 
 The shield's total strength, in megajoules — finite and non-negative.
 [ShieldMetrics.strength](../wiki/ships.Interface.ShieldMetrics#strength).
@@ -34,7 +34,7 @@ The shield's total strength, in megajoules — finite and non-negative.
 
 > `readonly` **systemsCapacity**: `number`
 
-Defined in: [src/ships/shield-capacitor.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/shield-capacitor.ts#L60)
+Defined in: [src/ships/shield-capacitor.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/shield-capacitor.ts#L60)
 
 SYS-capacitor capacity, in megajoules — finite and non-negative.
 
@@ -44,7 +44,7 @@ SYS-capacitor capacity, in megajoules — finite and non-negative.
 
 > `readonly` `optional` **systemsPips?**: `number`
 
-Defined in: [src/ships/shield-capacitor.ts:64](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/shield-capacitor.ts#L64)
+Defined in: [src/ships/shield-capacitor.ts:64](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/shield-capacitor.ts#L64)
 
 Pips assigned to SYS, in `[0, 4]`. Fractional pips are accepted; defaults to `4`.
 
@@ -54,6 +54,6 @@ Pips assigned to SYS, in `[0, 4]`. Fractional pips are accepted; defaults to `4`
 
 > `readonly` **systemsRecharge**: `number`
 
-Defined in: [src/ships/shield-capacitor.ts:62](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/shield-capacitor.ts#L62)
+Defined in: [src/ships/shield-capacitor.ts:62](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/shield-capacitor.ts#L62)
 
 Four-SYS-pip recharge rate, in megajoules per second — finite and non-negative.

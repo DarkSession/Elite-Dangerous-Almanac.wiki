@@ -2,7 +2,7 @@
 
 # Interface: WeaponsCapacitorMetrics
 
-Defined in: [src/ships/weapons-capacitor.ts:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/weapons-capacitor.ts#L45)
+Defined in: [src/ships/weapons-capacitor.ts:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/weapons-capacitor.ts#L45)
 
 Recharge, drain and endurance of one weapons capacitor.
 
@@ -18,7 +18,7 @@ by assigning into one.
 
 > `readonly` **capacity**: `number`
 
-Defined in: [src/ships/weapons-capacitor.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/weapons-capacitor.ts#L49)
+Defined in: [src/ships/weapons-capacitor.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/weapons-capacitor.ts#L49)
 
 WEP-capacitor capacity, in megajoules.
 
@@ -28,7 +28,7 @@ WEP-capacitor capacity, in megajoules.
 
 > `readonly` **netDrainRate**: `number`
 
-Defined in: [src/ships/weapons-capacitor.ts:55](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/weapons-capacitor.ts#L55)
+Defined in: [src/ships/weapons-capacitor.ts:55](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/weapons-capacitor.ts#L55)
 
 Capacity lost per second after recharge, floored at `0`, in megajoules per second.
 
@@ -38,7 +38,7 @@ Capacity lost per second after recharge, floored at `0`, in megajoules per secon
 
 > `readonly` **rechargeRate**: `number`
 
-Defined in: [src/ships/weapons-capacitor.ts:51](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/weapons-capacitor.ts#L51)
+Defined in: [src/ships/weapons-capacitor.ts:51](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/weapons-capacitor.ts#L51)
 
 Actual recharge rate at [weaponsPips](#weaponspips), in megajoules per second.
 
@@ -48,7 +48,7 @@ Actual recharge rate at [weaponsPips](#weaponspips), in megajoules per second.
 
 > `readonly` **sustainedEnergyPerSecond**: `number`
 
-Defined in: [src/ships/weapons-capacitor.ts:53](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/weapons-capacitor.ts#L53)
+Defined in: [src/ships/weapons-capacitor.ts:53](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/weapons-capacitor.ts#L53)
 
 Sustained draw across the firing weapons, in megajoules per second.
 
@@ -58,7 +58,7 @@ Sustained draw across the firing weapons, in megajoules per second.
 
 > `readonly` **timeToDrain**: `number`
 
-Defined in: [src/ships/weapons-capacitor.ts:57](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/weapons-capacitor.ts#L57)
+Defined in: [src/ships/weapons-capacitor.ts:57](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/weapons-capacitor.ts#L57)
 
 Seconds from full to empty, or `Infinity` when recharge keeps pace with draw.
 
@@ -68,6 +68,6 @@ Seconds from full to empty, or `Infinity` when recharge keeps pace with draw.
 
 > `readonly` **weaponsPips**: `number`
 
-Defined in: [src/ships/weapons-capacitor.ts:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/weapons-capacitor.ts#L47)
+Defined in: [src/ships/weapons-capacitor.ts:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/weapons-capacitor.ts#L47)
 
 Pips assigned to WEP for this result, in `[0, 4]`.

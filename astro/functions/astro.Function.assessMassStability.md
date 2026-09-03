@@ -4,7 +4,7 @@
 
 > **assessMassStability**(`body`): [`MassStabilityAssessment`](../wiki/astro.Interface.MassStabilityAssessment) \| `null`
 
-Defined in: [src/astro/star-physics.ts:277](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/astro/star-physics.ts#L277)
+Defined in: [src/astro/star-physics.ts:277](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/astro/star-physics.ts#L277)
 
 Whether a degenerate star's mass exceeds what its kind can hold up.
 

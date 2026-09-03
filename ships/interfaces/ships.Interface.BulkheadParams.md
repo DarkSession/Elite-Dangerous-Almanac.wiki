@@ -2,7 +2,7 @@
 
 # Interface: BulkheadParams
 
-Defined in: [src/ships/armour.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/armour.ts#L49)
+Defined in: [src/ships/armour.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/armour.ts#L49)
 
 The fitted bulkhead's contribution — read straight off its armour module record.
 
@@ -16,7 +16,7 @@ The fitted bulkhead's contribution — read straight off its armour module recor
 
 > `readonly` `optional` **causticResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/resistances.ts#L94)
+Defined in: [src/ships/resistances.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/resistances.ts#L94)
 
 Caustic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
@@ -30,7 +30,7 @@ Caustic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
 > `readonly` `optional` **explosiveResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/resistances.ts#L92)
+Defined in: [src/ships/resistances.ts:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/resistances.ts#L92)
 
 Explosive resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
@@ -44,7 +44,7 @@ Explosive resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
 > `readonly` `optional` **hullBoost?**: `number`
 
-Defined in: [src/ships/armour.ts:54](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/armour.ts#L54)
+Defined in: [src/ships/armour.ts:54](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/armour.ts#L54)
 
 Armour bonus as a fraction of the hull's base armour added on top of it: `0.8`
 (lightweight alloy) means `baseArmour × 1.8`. Defaults to `0`.
@@ -55,7 +55,7 @@ Armour bonus as a fraction of the hull's base armour added on top of it: `0.8`
 
 > `readonly` `optional` **kineticResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/resistances.ts#L88)
+Defined in: [src/ships/resistances.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/resistances.ts#L88)
 
 Kinetic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
@@ -69,7 +69,7 @@ Kinetic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
 > `readonly` `optional` **thermalResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:90](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/resistances.ts#L90)
+Defined in: [src/ships/resistances.ts:90](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/resistances.ts#L90)
 
 Thermal resistance, as a fraction (negative is a weakness). Defaults to `0`.
 

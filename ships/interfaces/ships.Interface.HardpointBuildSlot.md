@@ -2,7 +2,7 @@
 
 # Interface: HardpointBuildSlot
 
-Defined in: [src/ships/slots.ts:211](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/slots.ts#L211)
+Defined in: [src/ships/slots.ts:211](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/slots.ts#L211)
 
 A weapon hardpoint, optionally restricted to a weapon family.
 
@@ -16,7 +16,7 @@ A weapon hardpoint, optionally restricted to a weapon family.
 
 > `readonly` `optional` **core?**: `undefined`
 
-Defined in: [src/ships/slots.ts:217](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/slots.ts#L217)
+Defined in: [src/ships/slots.ts:217](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/slots.ts#L217)
 
 Hardpoints never name a core module function.
 
@@ -26,7 +26,7 @@ Hardpoints never name a core module function.
 
 > `readonly` **key**: `string`
 
-Defined in: [src/ships/slots.ts:191](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/slots.ts#L191)
+Defined in: [src/ships/slots.ts:191](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/slots.ts#L191)
 
 Stable, journal-compatible slot key, e.g. `"PowerPlant"`, `"HugeHardpoint1"`,
 `"TinyHardpoint2"`, `"Slot01_Size6"`, `"Military01"`,
@@ -61,7 +61,7 @@ on a size-**4** mount. Such a mount carries its own `name`; see
 
 > `readonly` **kind**: `"hardpoint"`
 
-Defined in: [src/ships/slots.ts:213](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/slots.ts#L213)
+Defined in: [src/ships/slots.ts:213](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/slots.ts#L213)
 
 Discriminator for a weapon hardpoint.
 
@@ -71,7 +71,7 @@ Discriminator for a weapon hardpoint.
 
 > `readonly` `optional` **restriction?**: `"mining"`
 
-Defined in: [src/ships/slots.ts:215](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/slots.ts#L215)
+Defined in: [src/ships/slots.ts:215](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/slots.ts#L215)
 
 The weapon family this hardpoint requires, when restricted.
 
@@ -81,7 +81,7 @@ The weapon family this hardpoint requires, when restricted.
 
 > `readonly` **size**: `number`
 
-Defined in: [src/ships/slots.ts:197](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/slots.ts#L197)
+Defined in: [src/ships/slots.ts:197](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/slots.ts#L197)
 
 Slot size (class). Core/optional/hardpoint slots are 1–8; utility and armour
 use `0` placeholders because their fit rules are not size-based, while the

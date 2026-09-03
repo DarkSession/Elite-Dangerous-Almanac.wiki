@@ -362,7 +362,7 @@
 > </details>
 >
 > <details>
-> <summary>Functions (20)</summary>
+> <summary>Functions (21)</summary>
 >
 > - [getBlueprintName](../wiki/i18n.Function.getBlueprintName)
 > - [getCalculationIssueMessage](../wiki/i18n.Function.getCalculationIssueMessage)
@@ -378,6 +378,7 @@
 > - [getPersonalModificationDescription](../wiki/i18n.Function.getPersonalModificationDescription)
 > - [getPersonalModificationName](../wiki/i18n.Function.getPersonalModificationName)
 > - [getPersonalMountName](../wiki/i18n.Function.getPersonalMountName)
+> - [getPersonalToolName](../wiki/i18n.Function.getPersonalToolName)
 > - [getPersonalWeaponDescription](../wiki/i18n.Function.getPersonalWeaponDescription)
 > - [getPreEngineeredVariantName](../wiki/i18n.Function.getPreEngineeredVariantName)
 > - [getSlefDiagnosticMessage](../wiki/i18n.Function.getSlefDiagnosticMessage)

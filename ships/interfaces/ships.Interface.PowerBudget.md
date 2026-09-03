@@ -2,7 +2,7 @@
 
 # Interface: PowerBudget
 
-Defined in: [src/ships/power.ts:120](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/power.ts#L120)
+Defined in: [src/ships/power.ts:120](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/power.ts#L120)
 
 What a build's power plant makes and what the build asks of it.
 
@@ -18,7 +18,7 @@ by assigning into one.
 
 > `readonly` **available**: `number`
 
-Defined in: [src/ships/power.ts:122](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/power.ts#L122)
+Defined in: [src/ships/power.ts:122](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/power.ts#L122)
 
 Power the plant generates, in megawatts, post-engineering.
 
@@ -28,7 +28,7 @@ Power the plant generates, in megawatts, post-engineering.
 
 > `readonly` **bands**: readonly [`PowerBand`](../wiki/ships.Interface.PowerBand)[]
 
-Defined in: [src/ships/power.ts:140](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/power.ts#L140)
+Defined in: [src/ships/power.ts:140](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/power.ts#L140)
 
 The five priority groups, `1` first. A group is powered when its running total —
 its own draw plus every higher-priority group's — fits in `available`.
@@ -39,7 +39,7 @@ its own draw plus every higher-priority group's — fits in `available`.
 
 > `readonly` **consumers**: readonly [`PowerConsumerResult`](../wiki/ships.Interface.PowerConsumerResult)[]
 
-Defined in: [src/ships/power.ts:146](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/power.ts#L146)
+Defined in: [src/ships/power.ts:146](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/power.ts#L146)
 
 Every supplied consumer in source order, including switched-off entries. Enabled
 entries reconcile with the band and aggregate totals. [BuildMetrics.powerBudget](../wiki/ships.Class.BuildMetrics#powerbudget)
@@ -51,7 +51,7 @@ supplies only modules with a positive draw; passive and zero-draw fittings are a
 
 > `readonly` **deployed**: `number`
 
-Defined in: [src/ships/power.ts:126](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/power.ts#L126)
+Defined in: [src/ships/power.ts:126](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/power.ts#L126)
 
 Total draw with hardpoints deployed, in megawatts — the figure that must fit.
 
@@ -61,7 +61,7 @@ Total draw with hardpoints deployed, in megawatts — the figure that must fit.
 
 > `readonly` **headroom**: `number`
 
-Defined in: [src/ships/power.ts:128](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/power.ts#L128)
+Defined in: [src/ships/power.ts:128](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/power.ts#L128)
 
 `available − deployed`, in megawatts. Negative means the build is over budget.
 
@@ -71,7 +71,7 @@ Defined in: [src/ships/power.ts:128](https://github.com/DarkSession/Elite-Danger
 
 > `readonly` **retracted**: `number`
 
-Defined in: [src/ships/power.ts:124](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/power.ts#L124)
+Defined in: [src/ships/power.ts:124](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/power.ts#L124)
 
 Total draw with hardpoints retracted, in megawatts.
 
@@ -81,7 +81,7 @@ Total draw with hardpoints retracted, in megawatts.
 
 > `readonly` **utilisation**: `number`
 
-Defined in: [src/ships/power.ts:133](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/power.ts#L133)
+Defined in: [src/ships/power.ts:133](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/power.ts#L133)
 
 `deployed / available`, as a fraction (`0.93` = 93% of the plant used).
 `Infinity` when a build draws power with no plant fitted, `0` when it draws none.
@@ -92,6 +92,6 @@ Defined in: [src/ships/power.ts:133](https://github.com/DarkSession/Elite-Danger
 
 > `readonly` **withinBudget**: `boolean`
 
-Defined in: [src/ships/power.ts:135](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/power.ts#L135)
+Defined in: [src/ships/power.ts:135](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/power.ts#L135)
 
 Whether the whole build stays powered with hardpoints deployed.

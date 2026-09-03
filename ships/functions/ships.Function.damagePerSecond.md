@@ -4,7 +4,7 @@
 
 > **damagePerSecond**(`weapon`): `number`
 
-Defined in: [src/ships/weapons.ts:386](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/weapons.ts#L386)
+Defined in: [src/ships/weapons.ts:386](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/weapons.ts#L386)
 
 Damage per second while the trigger is held, reloads ignored.
 

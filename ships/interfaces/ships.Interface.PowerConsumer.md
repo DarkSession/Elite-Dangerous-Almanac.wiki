@@ -2,7 +2,7 @@
 
 # Interface: PowerConsumer
 
-Defined in: [src/ships/power.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/power.ts#L49)
+Defined in: [src/ships/power.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/power.ts#L49)
 
 One fitted module's claim on the power plant.
 
@@ -12,7 +12,7 @@ One fitted module's claim on the power plant.
 
 > `readonly` `optional` **deployedOnly?**: `boolean`
 
-Defined in: [src/ships/power.ts:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/power.ts#L67)
+Defined in: [src/ships/power.ts:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/power.ts#L67)
 
 `true` for a module that only draws while the hardpoints are deployed — every
 weapon, and the utility fittings that are not
@@ -24,7 +24,7 @@ weapon, and the utility fittings that are not
 
 > `readonly` **draw**: `number`
 
-Defined in: [src/ships/power.ts:51](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/power.ts#L51)
+Defined in: [src/ships/power.ts:51](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/power.ts#L51)
 
 Power draw, in megawatts, post-engineering. Must be finite and non-negative.
 
@@ -34,7 +34,7 @@ Power draw, in megawatts, post-engineering. Must be finite and non-negative.
 
 > `readonly` `optional` **enabled?**: `boolean`
 
-Defined in: [src/ships/power.ts:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/power.ts#L61)
+Defined in: [src/ships/power.ts:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/power.ts#L61)
 
 Whether the module is switched on. Defaults to `true`; a module switched off draws nothing.
 
@@ -44,7 +44,7 @@ Whether the module is switched on. Defaults to `true`; a module switched off dra
 
 > `readonly` `optional` **label?**: `string`
 
-Defined in: [src/ships/power.ts:69](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/power.ts#L69)
+Defined in: [src/ships/power.ts:69](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/power.ts#L69)
 
 Optional label for the module, ignored by the maths.
 
@@ -54,7 +54,7 @@ Optional label for the module, ignored by the maths.
 
 > `readonly` `optional` **priority?**: `number`
 
-Defined in: [src/ships/power.ts:59](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/power.ts#L59)
+Defined in: [src/ships/power.ts:59](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/power.ts#L59)
 
 Priority group, `1`–`5`, as the outfitting panel numbers them. Defaults to `1`.
 
@@ -69,6 +69,6 @@ outside `1`–`5` are clamped into range.
 
 > `readonly` `optional` **symbol?**: `string`
 
-Defined in: [src/ships/power.ts:71](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/ab5c7b4137f5156b390783e5dc627d711bb8bf56/typescript/src/ships/power.ts#L71)
+Defined in: [src/ships/power.ts:71](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9bcf8bc40d02fb992133fecd9a9d4bcb80968470/typescript/src/ships/power.ts#L71)
 
 Optional module symbol retained in [PowerBudget.consumers](../wiki/ships.Interface.PowerBudget#consumers).
