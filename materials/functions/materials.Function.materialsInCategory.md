@@ -4,7 +4,7 @@
 
 > **materialsInCategory**(`category`): [`Material`](../wiki/materials.Interface.Material)[]
 
-Defined in: [src/materials/materials.ts:358](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/materials/materials.ts#L358)
+Defined in: [src/materials/materials.ts:358](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/materials/materials.ts#L358)
 
 Every material in a given category, in catalogue order.
 

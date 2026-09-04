@@ -4,6 +4,6 @@
 
 > `const` **SOLAR\_RADIUS**: `695700000` = `695_700_000`
 
-Defined in: [src/astro/star-physics.ts:44](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/astro/star-physics.ts#L44)
+Defined in: [src/astro/star-physics.ts:44](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/astro/star-physics.ts#L44)
 
 Metres in one nominal solar radius, for the magnitude relation below.

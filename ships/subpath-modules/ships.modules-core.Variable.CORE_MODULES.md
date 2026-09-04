@@ -4,7 +4,7 @@
 
 > `const` **CORE\_MODULES**: readonly [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule)[]
 
-Defined in: [src/ships/modules-core.ts:38](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/modules-core.ts#L38)
+Defined in: [src/ships/modules-core.ts:38](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/modules-core.ts#L38)
 
 Every core internal module, in Frontier's registry order.
 

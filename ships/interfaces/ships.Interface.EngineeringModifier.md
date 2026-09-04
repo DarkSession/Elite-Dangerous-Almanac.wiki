@@ -2,7 +2,7 @@
 
 # Interface: EngineeringModifier
 
-Defined in: [src/ships/slef.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/slef.ts#L60)
+Defined in: [src/ships/slef.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/slef.ts#L60)
 
 One engineering modifier — how a blueprint changed a single stat.
 
@@ -19,7 +19,7 @@ set it wrongly for some stats; decide a stat's direction yourself.
 
 > `readonly` **Label**: `string`
 
-Defined in: [src/ships/slef.ts:62](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/slef.ts#L62)
+Defined in: [src/ships/slef.ts:62](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/slef.ts#L62)
 
 The stat's journal name, e.g. `"FSDOptimalMass"`, `"Mass"`, `"PowerDraw"`.
 
@@ -29,7 +29,7 @@ The stat's journal name, e.g. `"FSDOptimalMass"`, `"Mass"`, `"PowerDraw"`.
 
 > `readonly` `optional` **LessIsGood?**: `number`
 
-Defined in: [src/ships/slef.ts:70](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/slef.ts#L70)
+Defined in: [src/ships/slef.ts:70](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/slef.ts#L70)
 
 `1` if a lower value is better — unreliable; see the remark above.
 
@@ -39,7 +39,7 @@ Defined in: [src/ships/slef.ts:70](https://github.com/DarkSession/Elite-Dangerou
 
 > `readonly` `optional` **OriginalValue?**: `number`
 
-Defined in: [src/ships/slef.ts:66](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/slef.ts#L66)
+Defined in: [src/ships/slef.ts:66](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/slef.ts#L66)
 
 The stock value before engineering, when the stat is numeric.
 
@@ -49,7 +49,7 @@ The stock value before engineering, when the stat is numeric.
 
 > `readonly` `optional` **Value?**: `number`
 
-Defined in: [src/ships/slef.ts:64](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/slef.ts#L64)
+Defined in: [src/ships/slef.ts:64](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/slef.ts#L64)
 
 The modified value, when the stat is numeric.
 
@@ -59,6 +59,6 @@ The modified value, when the stat is numeric.
 
 > `readonly` `optional` **ValueStr?**: `string`
 
-Defined in: [src/ships/slef.ts:68](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/slef.ts#L68)
+Defined in: [src/ships/slef.ts:68](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/slef.ts#L68)
 
 A string-valued modifier's value (rare; used for non-numeric stats).

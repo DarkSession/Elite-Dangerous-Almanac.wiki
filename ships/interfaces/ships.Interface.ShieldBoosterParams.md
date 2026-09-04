@@ -2,7 +2,7 @@
 
 # Interface: ShieldBoosterParams
 
-Defined in: [src/ships/shields.ts:93](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/shields.ts#L93)
+Defined in: [src/ships/shields.ts:93](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/shields.ts#L93)
 
 One fitted, powered shield booster's contribution.
 
@@ -16,7 +16,7 @@ One fitted, powered shield booster's contribution.
 
 > `readonly` `optional` **causticResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/resistances.ts#L94)
+Defined in: [src/ships/resistances.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/resistances.ts#L94)
 
 Caustic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
@@ -30,7 +30,7 @@ Caustic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
 > `readonly` `optional` **explosiveResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/resistances.ts#L92)
+Defined in: [src/ships/resistances.ts:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/resistances.ts#L92)
 
 Explosive resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
@@ -44,7 +44,7 @@ Explosive resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
 > `readonly` `optional` **kineticResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/resistances.ts#L88)
+Defined in: [src/ships/resistances.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/resistances.ts#L88)
 
 Kinetic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
@@ -58,7 +58,7 @@ Kinetic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
 > `readonly` `optional` **shieldBoost?**: `number`
 
-Defined in: [src/ships/shields.ts:95](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/shields.ts#L95)
+Defined in: [src/ships/shields.ts:95](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/shields.ts#L95)
 
 Strength bonus, as a fraction (`0.2` = +20%). Defaults to `0`.
 
@@ -68,7 +68,7 @@ Strength bonus, as a fraction (`0.2` = +20%). Defaults to `0`.
 
 > `readonly` `optional` **thermalResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:90](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/resistances.ts#L90)
+Defined in: [src/ships/resistances.ts:90](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/resistances.ts#L90)
 
 Thermal resistance, as a fraction (negative is a weakness). Defaults to `0`.
 

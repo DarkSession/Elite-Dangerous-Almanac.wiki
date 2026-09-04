@@ -4,7 +4,7 @@
 
 > **bulkDensity**(`body`): `number` \| `null`
 
-Defined in: [src/astro/body-physics.ts:133](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/astro/body-physics.ts#L133)
+Defined in: [src/astro/body-physics.ts:133](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/astro/body-physics.ts#L133)
 
 A body's mean density, in kg/m³ — its mass spread evenly through a sphere of its radius.
 

@@ -4,7 +4,7 @@
 
 > **hasFrameShiftDriveJumpStats**\<`T`\>(`module`): `module is T & FrameShiftDriveJumpStats`
 
-Defined in: [src/ships/module-capabilities.ts:130](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/module-capabilities.ts#L130)
+Defined in: [src/ships/module-capabilities.ts:130](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/module-capabilities.ts#L130)
 
 Test for complete frame-shift-drive jump constants.
 

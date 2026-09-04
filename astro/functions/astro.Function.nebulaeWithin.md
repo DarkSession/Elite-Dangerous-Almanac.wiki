@@ -4,7 +4,7 @@
 
 > **nebulaeWithin**(`coords`, `nebulae`, `radiusLy`): [`NebulaWithDistance`](../wiki/astro.Interface.NebulaWithDistance)[]
 
-Defined in: [src/astro/nebulae.ts:235](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/astro/nebulae.ts#L235)
+Defined in: [src/astro/nebulae.ts:235](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/astro/nebulae.ts#L235)
 
 Every nebula within a radius of a point, nearest first.
 

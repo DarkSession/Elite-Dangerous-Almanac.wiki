@@ -4,7 +4,7 @@
 
 > **ringDynamics**(`ring`, `primary`): [`RingDynamics`](../wiki/astro.Interface.RingDynamics) \| `null`
 
-Defined in: [src/astro/body-rings.ts:236](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/astro/body-rings.ts#L236)
+Defined in: [src/astro/body-rings.ts:236](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/astro/body-rings.ts#L236)
 
 The period a ring turns in and the speed of each of its edges.
 

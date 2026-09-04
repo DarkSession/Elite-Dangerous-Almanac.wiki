@@ -2,7 +2,7 @@
 
 # Interface: EngineeringMaterial
 
-Defined in: [src/ships/engineering.ts:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/engineering.ts#L102)
+Defined in: [src/ships/engineering.ts:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/engineering.ts#L102)
 
 One material an engineering step consumes — a blueprint grade's per-roll cost, an
 experimental effect's per-application cost, or a summed total from [sumMaterials](../wiki/ships.Function.sumMaterials).
@@ -13,7 +13,7 @@ experimental effect's per-application cost, or a summed total from [sumMaterials
 
 > `readonly` **count**: `number`
 
-Defined in: [src/ships/engineering.ts:111](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/engineering.ts#L111)
+Defined in: [src/ships/engineering.ts:111](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/engineering.ts#L111)
 
 How many of this material the step consumes.
 
@@ -23,7 +23,7 @@ How many of this material the step consumes.
 
 > `readonly` **name**: `string`
 
-Defined in: [src/ships/engineering.ts:109](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/engineering.ts#L109)
+Defined in: [src/ships/engineering.ts:109](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/engineering.ts#L109)
 
 Display name, e.g. `"Chemical Manipulators"`.
 
@@ -33,7 +33,7 @@ Display name, e.g. `"Chemical Manipulators"`.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/ships/engineering.ts:107](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/9dc264060cb1b5903a63e21de4bf67044746929c/typescript/src/ships/engineering.ts#L107)
+Defined in: [src/ships/engineering.ts:107](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/engineering.ts#L107)
 
 The material's Frontier symbol, e.g. `"ChemicalManipulators"` — the key into the
 `materials` domain (`getMaterialBySymbol`) for its own grade and category.
