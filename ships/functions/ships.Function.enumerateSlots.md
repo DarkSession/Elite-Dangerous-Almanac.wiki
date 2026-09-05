@@ -4,7 +4,7 @@
 
 > **enumerateSlots**(`layout`): [`BuildSlot`](../wiki/ships.TypeAlias.BuildSlot)[]
 
-Defined in: [src/ships/slots.ts:483](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/slots.ts#L483)
+Defined in: [src/ships/slots.ts:483](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/slots.ts#L483)
 
 Expand a hull's [ShipSlots](../wiki/ships.Interface.ShipSlots) layout into keyed [BuildSlot](../wiki/ships.TypeAlias.BuildSlot)s, in
 outfitting-panel order: hardpoints, utility mounts, armour, the seven core

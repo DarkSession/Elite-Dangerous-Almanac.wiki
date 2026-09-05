@@ -4,7 +4,7 @@
 
 > **cellBankSummary**(`banks`): [`CellBankSummary`](../wiki/ships.Interface.CellBankSummary)
 
-Defined in: [src/ships/shield-recovery.ts:197](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/shield-recovery.ts#L197)
+Defined in: [src/ships/shield-recovery.ts:197](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/shield-recovery.ts#L197)
 
 Aggregate fitted shield cell banks while retaining their individual power state.
 

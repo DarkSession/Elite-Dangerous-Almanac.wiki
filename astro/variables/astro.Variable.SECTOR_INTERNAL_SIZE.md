@@ -4,6 +4,6 @@
 
 > `const` **SECTOR\_INTERNAL\_SIZE**: `40960` = `40960`
 
-Defined in: [src/astro/system-address.ts:30](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/astro/system-address.ts#L30)
+Defined in: [src/astro/system-address.ts:30](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/astro/system-address.ts#L30)
 
 The edge of one procedural sector in internal units (1280 ly × 32 units/ly).

@@ -4,6 +4,6 @@
 
 > **ModuleRating** = `"A"` \| `"B"` \| `"C"` \| `"D"` \| `"E"` \| `"F"` \| `"G"` \| `"H"` \| `"I"`
 
-Defined in: [src/ships/modules.ts:100](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/modules.ts#L100)
+Defined in: [src/ships/modules.ts:100](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/modules.ts#L100)
 
 A module's grade letter, best (`A`) to worst; `I` is the armour placeholder.

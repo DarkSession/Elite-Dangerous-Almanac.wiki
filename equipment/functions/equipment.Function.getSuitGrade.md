@@ -4,7 +4,7 @@
 
 > **getSuitGrade**(`suit`, `grade`): [`SuitGrade`](../wiki/equipment.Interface.SuitGrade) \| `null`
 
-Defined in: [src/equipment/suits.ts:252](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/equipment/suits.ts#L252)
+Defined in: [src/equipment/suits.ts:252](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/equipment/suits.ts#L252)
 
 Read a suit's stats at one grade.
 

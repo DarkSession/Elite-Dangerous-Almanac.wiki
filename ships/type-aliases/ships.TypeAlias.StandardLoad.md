@@ -4,6 +4,6 @@
 
 > **StandardLoad** = `"maximum"` \| `"unladen"` \| `"laden"`
 
-Defined in: [src/ships/build-metrics.ts:169](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/build-metrics.ts#L169)
+Defined in: [src/ships/build-metrics.ts:169](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/build-metrics.ts#L169)
 
 A standard fuel-and-cargo condition shared by jump and mobility views.

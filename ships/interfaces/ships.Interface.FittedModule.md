@@ -2,7 +2,7 @@
 
 # Interface: FittedModule
 
-Defined in: [src/ships/fitted-module.ts:33](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/fitted-module.ts#L33)
+Defined in: [src/ships/fitted-module.ts:33](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/fitted-module.ts#L33)
 
 A point-in-time, deeply frozen view of the module fitted in one slot.
 
@@ -31,7 +31,7 @@ after.engineering;  // the applied blueprint
 
 > `readonly` **ammunition**: [`AmmunitionCapacity`](../wiki/ships.Interface.AmmunitionCapacity) \| `null`
 
-Defined in: [src/ships/fitted-module.ts:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/fitted-module.ts#L73)
+Defined in: [src/ships/fitted-module.ts:77](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/fitted-module.ts#L77)
 
 Fully rearmed ammunition capacity, or `null` for modules without ammunition.
 
@@ -41,7 +41,7 @@ Fully rearmed ammunition capacity, or `null` for modules without ammunition.
 
 > `readonly` **effectiveStats**: [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule) \| `null`
 
-Defined in: [src/ships/fitted-module.ts:71](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/fitted-module.ts#L71)
+Defined in: [src/ships/fitted-module.ts:75](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/fitted-module.ts#L75)
 
 Post-engineering module stats, or `null` when unresolved. For weapons, journal
 damage per second is resolved back to per-round damage and falloff is capped at
@@ -50,7 +50,11 @@ when a damage conversion replaces them with a fractional distribution.
 A module engineered through [ShipLoadout.applyBlueprint](../wiki/ships.Class.ShipLoadout#applyblueprint) also retains
 recipe-only burst values that its journal-shaped modifier block does not serialize.
 A festive variant fitted through [ShipLoadout.setPreEngineeredVariant](../wiki/ships.Class.ShipLoadout#setpreengineeredvariant) uses
-its fixed modifier block.
+its fixed modifier block. A thruster's or shield generator's mass curve moves as a
+whole. A recipe names the optimal mass and the optimal multiplier, and the four
+endpoints follow them. A generator's maximum mass is the exception: a lightened
+optimum leaves it where it was. So this record carries the curve the build's own
+metrics read.
 
 ***
 
@@ -58,7 +62,7 @@ its fixed modifier block.
 
 > `readonly` **engineering**: [`BlueprintModuleEngineering`](../wiki/ships.Interface.BlueprintModuleEngineering) \| `undefined`
 
-Defined in: [src/ships/fitted-module.ts:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/fitted-module.ts#L47)
+Defined in: [src/ships/fitted-module.ts:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/fitted-module.ts#L47)
 
 Applied engineering state; otherwise `undefined`.
 
@@ -68,7 +72,7 @@ Applied engineering state; otherwise `undefined`.
 
 > `readonly` **health**: `number` \| `undefined`
 
-Defined in: [src/ships/fitted-module.ts:43](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/fitted-module.ts#L43)
+Defined in: [src/ships/fitted-module.ts:43](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/fitted-module.ts#L43)
 
 Module health in `[0, 1]`, or `undefined` when unspecified.
 
@@ -78,7 +82,7 @@ Module health in `[0, 1]`, or `undefined` when unspecified.
 
 > `readonly` **on**: `boolean` \| `undefined`
 
-Defined in: [src/ships/fitted-module.ts:39](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/fitted-module.ts#L39)
+Defined in: [src/ships/fitted-module.ts:39](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/fitted-module.ts#L39)
 
 Whether the module was powered on, or `undefined` when unspecified.
 
@@ -88,7 +92,7 @@ Whether the module was powered on, or `undefined` when unspecified.
 
 > `readonly` **preEngineeredVariant**: [`PreEngineeredVariant`](../wiki/ships.Interface.PreEngineeredVariant) \| `null`
 
-Defined in: [src/ships/fitted-module.ts:75](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/fitted-module.ts#L75)
+Defined in: [src/ships/fitted-module.ts:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/fitted-module.ts#L79)
 
 Identified fixed pre-engineered variant, or `null` when not uniquely identified.
 
@@ -98,7 +102,7 @@ Identified fixed pre-engineered variant, or `null` when not uniquely identified.
 
 > `readonly` **priority**: `number` \| `undefined`
 
-Defined in: [src/ships/fitted-module.ts:41](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/fitted-module.ts#L41)
+Defined in: [src/ships/fitted-module.ts:41](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/fitted-module.ts#L41)
 
 Zero-based power-priority group, or `undefined` when unspecified.
 
@@ -108,7 +112,7 @@ Zero-based power-priority group, or `undefined` when unspecified.
 
 > `readonly` **raw**: [`LoadoutModule`](../wiki/ships.Interface.LoadoutModule)
 
-Defined in: [src/ships/fitted-module.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/fitted-module.ts#L49)
+Defined in: [src/ships/fitted-module.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/fitted-module.ts#L49)
 
 Detached, journal-shaped fitted record.
 
@@ -118,7 +122,7 @@ Detached, journal-shaped fitted record.
 
 > `readonly` **slot**: `string`
 
-Defined in: [src/ships/fitted-module.ts:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/fitted-module.ts#L35)
+Defined in: [src/ships/fitted-module.ts:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/fitted-module.ts#L35)
 
 Slot key in the build's own spelling.
 
@@ -128,7 +132,7 @@ Slot key in the build's own spelling.
 
 > `readonly` **stats**: [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule) \| `null`
 
-Defined in: [src/ships/fitted-module.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/fitted-module.ts#L60)
+Defined in: [src/ships/fitted-module.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/fitted-module.ts#L60)
 
 Snapshotted fitted-article stats before its journal modifier block is folded, or
 `null` when unresolved.
@@ -145,7 +149,7 @@ before applying the next recipe.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/ships/fitted-module.ts:37](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/fitted-module.ts#L37)
+Defined in: [src/ships/fitted-module.ts:37](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/fitted-module.ts#L37)
 
 Frontier module symbol, e.g. `"Int_Hyperdrive_Size6_Class5"`.
 
@@ -155,6 +159,6 @@ Frontier module symbol, e.g. `"Int_Hyperdrive_Size6_Class5"`.
 
 > `readonly` **value**: `number` \| `undefined`
 
-Defined in: [src/ships/fitted-module.ts:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/4f6f99f8e5ae83f15583fd3ddd565a8e134c3eec/typescript/src/ships/fitted-module.ts#L45)
+Defined in: [src/ships/fitted-module.ts:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/fitted-module.ts#L45)
 
 Captured purchase value in credits, or `undefined` when unspecified.
