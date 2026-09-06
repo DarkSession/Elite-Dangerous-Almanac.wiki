@@ -5,6 +5,12 @@
 Elite Dangerous personal equipment: Odyssey suits, handheld weapons, suit tools,
 Pioneer Supplies grade progression and engineer-applied modifications.
 
+**Reading a journal suit loadout? Start with [parseSuitLoadout](../wiki/equipment.Function.parseSuitLoadout).** It takes a
+`SuitLoadout`, `SwitchSuitLoadout` or `CreateSuitLoadout` event and answers with the
+suit, its stats at the grade it states, its modifications and the weapon at each
+mount. The lookups below are what it resolves an event against, and what an outfitting
+screen browsing the catalogues calls directly.
+
 Material shopping lists are deliberately leaf-only: import grade-upgrade costs from
 `equipment/upgrade-costs` and modification costs from
 `equipment/modification-costs`. Keeping them off this barrel lets identity and stat
@@ -12,6 +18,8 @@ lookups avoid bundling recipe ingredients.
 
 ## Interfaces
 
+- [FittedPersonalModification](../wiki/equipment.Interface.FittedPersonalModification)
+- [FittedPersonalWeapon](../wiki/equipment.Interface.FittedPersonalWeapon)
 - [PersonalEngineeringIngredient](../wiki/equipment.Interface.PersonalEngineeringIngredient)
 - [PersonalModification](../wiki/equipment.Interface.PersonalModification)
 - [PersonalModifier](../wiki/equipment.Interface.PersonalModifier)
@@ -24,6 +32,10 @@ lookups avoid bundling recipe ingredients.
 - [ScopeMagnification](../wiki/equipment.Interface.ScopeMagnification)
 - [Suit](../wiki/equipment.Interface.Suit)
 - [SuitGrade](../wiki/equipment.Interface.SuitGrade)
+- [SuitLoadout](../wiki/equipment.Interface.SuitLoadout)
+- [SuitLoadoutEvent](../wiki/equipment.Interface.SuitLoadoutEvent)
+- [SuitLoadoutImportOutcome](../wiki/equipment.Interface.SuitLoadoutImportOutcome)
+- [SuitLoadoutModuleEvent](../wiki/equipment.Interface.SuitLoadoutModuleEvent)
 
 ## Type Aliases
 
@@ -56,6 +68,7 @@ lookups avoid bundling recipe ingredients.
 - [getSuitByName](../wiki/equipment.Function.getSuitByName)
 - [getSuitBySymbol](../wiki/equipment.Function.getSuitBySymbol)
 - [getSuitGrade](../wiki/equipment.Function.getSuitGrade)
+- [parseSuitLoadout](../wiki/equipment.Function.parseSuitLoadout)
 - [personalWeaponMetrics](../wiki/equipment.Function.personalWeaponMetrics)
 - [resolvePersonalModificationForWeapon](../wiki/equipment.Function.resolvePersonalModificationForWeapon)
 - [sumPersonalEngineeringIngredients](../wiki/equipment.Function.sumPersonalEngineeringIngredients)

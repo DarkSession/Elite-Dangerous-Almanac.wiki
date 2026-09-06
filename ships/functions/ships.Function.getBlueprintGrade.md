@@ -4,7 +4,7 @@
 
 > **getBlueprintGrade**(`blueprintSymbol`, `grade`): [`BlueprintGrade`](../wiki/ships.Interface.BlueprintGrade) \| `null`
 
-Defined in: [src/ships/blueprints.ts:110](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/blueprints.ts#L110)
+Defined in: [src/ships/blueprints.ts:110](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/blueprints.ts#L110)
 
 Look up one complete grade of a blueprint, case-insensitively.
 

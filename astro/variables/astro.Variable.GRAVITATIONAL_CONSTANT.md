@@ -4,7 +4,7 @@
 
 > `const` **GRAVITATIONAL\_CONSTANT**: `6.6743e-11` = `6.6743e-11`
 
-Defined in: [src/astro/body-physics.ts:44](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/astro/body-physics.ts#L44)
+Defined in: [src/astro/body-physics.ts:44](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/astro/body-physics.ts#L44)
 
 Newton's gravitational constant, in m³ kg⁻¹ s⁻² (CODATA).
 

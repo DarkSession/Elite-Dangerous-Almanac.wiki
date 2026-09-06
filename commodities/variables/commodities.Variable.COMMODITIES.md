@@ -4,7 +4,7 @@
 
 > `const` **COMMODITIES**: readonly [`Commodity`](../wiki/commodities.Interface.Commodity)[]
 
-Defined in: [src/commodities/commodities-standard.ts:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/commodities/commodities-standard.ts#L34)
+Defined in: [src/commodities/commodities-standard.ts:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/commodities/commodities-standard.ts#L34)
 
 Every standard commodity, in Frontier's registry order.
 

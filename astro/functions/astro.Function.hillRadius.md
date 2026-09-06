@@ -4,7 +4,7 @@
 
 > **hillRadius**(`body`, `primary`): `number` \| `null`
 
-Defined in: [src/astro/body-physics.ts:261](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/astro/body-physics.ts#L261)
+Defined in: [src/astro/body-physics.ts:261](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/astro/body-physics.ts#L261)
 
 The radius of a body's Hill sphere, in metres — how far its own gravity wins against the
 body it orbits.

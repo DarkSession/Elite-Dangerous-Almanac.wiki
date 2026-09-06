@@ -2,7 +2,7 @@
 
 # Interface: OptionalBuildSlot
 
-Defined in: [src/ships/slots.ts:221](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/slots.ts#L221)
+Defined in: [src/ships/slots.ts:221](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/slots.ts#L221)
 
 An optional-internal mount, optionally restricted to a module family.
 
@@ -16,7 +16,7 @@ An optional-internal mount, optionally restricted to a module family.
 
 > `readonly` `optional` **core?**: `undefined`
 
-Defined in: [src/ships/slots.ts:227](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/slots.ts#L227)
+Defined in: [src/ships/slots.ts:227](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/slots.ts#L227)
 
 Optional internals never name a core module function.
 
@@ -26,7 +26,7 @@ Optional internals never name a core module function.
 
 > `readonly` **key**: `string`
 
-Defined in: [src/ships/slots.ts:191](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/slots.ts#L191)
+Defined in: [src/ships/slots.ts:191](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/slots.ts#L191)
 
 Stable, journal-compatible slot key, e.g. `"PowerPlant"`, `"HugeHardpoint1"`,
 `"TinyHardpoint2"`, `"Slot01_Size6"`, `"Military01"`,
@@ -61,7 +61,7 @@ on a size-**4** mount. Such a mount carries its own `name`; see
 
 > `readonly` **kind**: `"optional"`
 
-Defined in: [src/ships/slots.ts:223](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/slots.ts#L223)
+Defined in: [src/ships/slots.ts:223](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/slots.ts#L223)
 
 Discriminator for an optional-internal mount.
 
@@ -71,7 +71,7 @@ Discriminator for an optional-internal mount.
 
 > `readonly` `optional` **restriction?**: [`OptionalRestriction`](../wiki/ships.TypeAlias.OptionalRestriction)
 
-Defined in: [src/ships/slots.ts:225](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/slots.ts#L225)
+Defined in: [src/ships/slots.ts:225](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/slots.ts#L225)
 
 The module family this optional mount requires, when restricted.
 
@@ -81,7 +81,7 @@ The module family this optional mount requires, when restricted.
 
 > `readonly` **size**: `number`
 
-Defined in: [src/ships/slots.ts:197](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/slots.ts#L197)
+Defined in: [src/ships/slots.ts:197](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/slots.ts#L197)
 
 Slot size (class). Core/optional/hardpoint slots are 1–8; utility and armour
 use `0` placeholders because their fit rules are not size-based, while the

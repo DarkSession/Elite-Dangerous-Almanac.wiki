@@ -4,6 +4,6 @@
 
 > **ModuleGuidance** = `"Dumbfire"` \| `"Seeker"` \| `"Swarm"`
 
-Defined in: [src/ships/modules.ts:97](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/modules.ts#L97)
+Defined in: [src/ships/modules.ts:97](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/modules.ts#L97)
 
 A missile/torpedo hardpoint's guidance. Only some hardpoints carry one.

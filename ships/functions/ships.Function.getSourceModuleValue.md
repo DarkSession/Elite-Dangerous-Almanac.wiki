@@ -4,7 +4,7 @@
 
 > **getSourceModuleValue**(`record`, `slotKey`): [`SourceModuleValue`](../wiki/ships.Interface.SourceModuleValue) \| `null`
 
-Defined in: [src/ships/source-purchase.ts:140](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/ships/source-purchase.ts#L140)
+Defined in: [src/ships/source-purchase.ts:140](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/source-purchase.ts#L140)
 
 Find the captured purchase entry for one slot.
 

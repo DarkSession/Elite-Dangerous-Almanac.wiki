@@ -2,7 +2,7 @@
 
 # Interface: PersonalTool
 
-Defined in: [src/equipment/tools.ts:22](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/equipment/tools.ts#L22)
+Defined in: [src/equipment/tools.ts:22](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/equipment/tools.ts#L22)
 
 One tool a Commander carries on foot.
 
@@ -20,7 +20,7 @@ battery divided by a tool's per-second drain is the seconds of use it holds.
 
 > `readonly` `optional` **cloneDuration?**: `number`
 
-Defined in: [src/equipment/tools.ts:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/equipment/tools.ts#L61)
+Defined in: [src/equipment/tools.ts:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/equipment/tools.ts#L61)
 
 Profile Analyser: seconds one profile clone takes.
 
@@ -30,7 +30,7 @@ Profile Analyser: seconds one profile clone takes.
 
 > `readonly` `optional` **dischargeDuration?**: `number`
 
-Defined in: [src/equipment/tools.ts:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/equipment/tools.ts#L47)
+Defined in: [src/equipment/tools.ts:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/equipment/tools.ts#L47)
 
 Energylink: seconds one discharge lasts.
 
@@ -40,7 +40,7 @@ Energylink: seconds one discharge lasts.
 
 > `readonly` `optional` **dischargeRate?**: `number`
 
-Defined in: [src/equipment/tools.ts:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/equipment/tools.ts#L45)
+Defined in: [src/equipment/tools.ts:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/equipment/tools.ts#L45)
 
 Energylink: battery charge drawn from a target, in MW per second.
 
@@ -50,7 +50,7 @@ Energylink: battery charge drawn from a target, in MW per second.
 
 > `readonly` **id**: `string`
 
-Defined in: [src/equipment/tools.ts:31](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/equipment/tools.ts#L31)
+Defined in: [src/equipment/tools.ts:31](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/equipment/tools.ts#L31)
 
 This library's own id, e.g. `"arc-cutter"`.
 
@@ -66,7 +66,7 @@ no journal field.
 
 > `readonly` **name**: `string`
 
-Defined in: [src/equipment/tools.ts:39](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/equipment/tools.ts#L39)
+Defined in: [src/equipment/tools.ts:39](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/equipment/tools.ts#L39)
 
 English display name, e.g. `"Arc Cutter"`.
 
@@ -81,7 +81,7 @@ takes the same `id` and answers in all six stored locales.
 
 > `readonly` `optional` **overloadPowerUsage?**: `number`
 
-Defined in: [src/equipment/tools.ts:52](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/equipment/tools.ts#L52)
+Defined in: [src/equipment/tools.ts:52](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/equipment/tools.ts#L52)
 
 Energylink: battery charge one overload costs, in MW. The Reduced Tool Battery
 Consumption factor, named `toolEnergyDrain`, applies to this.
@@ -92,7 +92,7 @@ Consumption factor, named `toolEnergyDrain`, applies to this.
 
 > `readonly` `optional` **powerUsage?**: `number`
 
-Defined in: [src/equipment/tools.ts:57](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/equipment/tools.ts#L57)
+Defined in: [src/equipment/tools.ts:57](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/equipment/tools.ts#L57)
 
 Battery charge the tool draws while it works, in MW per second. The Reduced Tool
 Battery Consumption factor, named `toolEnergyDrain`, applies to this.
@@ -103,7 +103,7 @@ Battery Consumption factor, named `toolEnergyDrain`, applies to this.
 
 > `readonly` `optional` **rechargeRate?**: `number`
 
-Defined in: [src/equipment/tools.ts:43](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/equipment/tools.ts#L43)
+Defined in: [src/equipment/tools.ts:43](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/equipment/tools.ts#L43)
 
 Energylink: battery charge delivered to a target, in MW per second.
 
@@ -113,7 +113,7 @@ Energylink: battery charge delivered to a target, in MW per second.
 
 > `readonly` `optional` **scanDuration?**: `number`
 
-Defined in: [src/equipment/tools.ts:59](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/equipment/tools.ts#L59)
+Defined in: [src/equipment/tools.ts:59](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/equipment/tools.ts#L59)
 
 Profile Analyser: seconds one profile scan takes.
 
@@ -123,6 +123,6 @@ Profile Analyser: seconds one profile scan takes.
 
 > `readonly` **suitFamilies**: readonly `string`[]
 
-Defined in: [src/equipment/tools.ts:41](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/2eb584a5d7277eefab1452d550314f5721db5f55/typescript/src/equipment/tools.ts#L41)
+Defined in: [src/equipment/tools.ts:41](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/equipment/tools.ts#L41)
 
 Families of the suits that carry the tool, as [Suit.family](../wiki/equipment.Interface.Suit#family) spells them.

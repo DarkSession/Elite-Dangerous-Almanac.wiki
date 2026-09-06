@@ -261,8 +261,10 @@
 - [Overview](../wiki/equipment)
 
 > <details open>
-> <summary>Interfaces (12)</summary>
+> <summary>Interfaces (18)</summary>
 >
+> - [FittedPersonalModification](../wiki/equipment.Interface.FittedPersonalModification)
+> - [FittedPersonalWeapon](../wiki/equipment.Interface.FittedPersonalWeapon)
 > - [PersonalEngineeringIngredient](../wiki/equipment.Interface.PersonalEngineeringIngredient)
 > - [PersonalModification](../wiki/equipment.Interface.PersonalModification)
 > - [PersonalModifier](../wiki/equipment.Interface.PersonalModifier)
@@ -275,6 +277,10 @@
 > - [ScopeMagnification](../wiki/equipment.Interface.ScopeMagnification)
 > - [Suit](../wiki/equipment.Interface.Suit)
 > - [SuitGrade](../wiki/equipment.Interface.SuitGrade)
+> - [SuitLoadout](../wiki/equipment.Interface.SuitLoadout)
+> - [SuitLoadoutEvent](../wiki/equipment.Interface.SuitLoadoutEvent)
+> - [SuitLoadoutImportOutcome](../wiki/equipment.Interface.SuitLoadoutImportOutcome)
+> - [SuitLoadoutModuleEvent](../wiki/equipment.Interface.SuitLoadoutModuleEvent)
 >
 > </details>
 >
@@ -304,7 +310,7 @@
 > </details>
 >
 > <details>
-> <summary>Functions (13)</summary>
+> <summary>Functions (14)</summary>
 >
 > - [applyPersonalModifiers](../wiki/equipment.Function.applyPersonalModifiers)
 > - [getPersonalModification](../wiki/equipment.Function.getPersonalModification)
@@ -316,6 +322,7 @@
 > - [getSuitByName](../wiki/equipment.Function.getSuitByName)
 > - [getSuitBySymbol](../wiki/equipment.Function.getSuitBySymbol)
 > - [getSuitGrade](../wiki/equipment.Function.getSuitGrade)
+> - [parseSuitLoadout](../wiki/equipment.Function.parseSuitLoadout)
 > - [personalWeaponMetrics](../wiki/equipment.Function.personalWeaponMetrics)
 > - [resolvePersonalModificationForWeapon](../wiki/equipment.Function.resolvePersonalModificationForWeapon)
 > - [sumPersonalEngineeringIngredients](../wiki/equipment.Function.sumPersonalEngineeringIngredients)
