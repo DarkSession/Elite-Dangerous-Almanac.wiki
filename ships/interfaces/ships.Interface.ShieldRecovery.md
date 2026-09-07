@@ -2,7 +2,7 @@
 
 # Interface: ShieldRecovery
 
-Defined in: [src/ships/shield-recovery.ts:40](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/shield-recovery.ts#L40)
+Defined in: [src/ships/shield-recovery.ts:40](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/ships/shield-recovery.ts#L40)
 
 Time and rates for a shield to return after collapsing.
 
@@ -18,7 +18,7 @@ by assigning into one.
 
 > `readonly` **brokenRegenRate**: `number`
 
-Defined in: [src/ships/shield-recovery.ts:44](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/shield-recovery.ts#L44)
+Defined in: [src/ships/shield-recovery.ts:44](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/ships/shield-recovery.ts#L44)
 
 Megajoules per second regenerated while the shield is broken.
 
@@ -28,7 +28,7 @@ Megajoules per second regenerated while the shield is broken.
 
 > `readonly` **recoveryTime**: `number`
 
-Defined in: [src/ships/shield-recovery.ts:46](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/shield-recovery.ts#L46)
+Defined in: [src/ships/shield-recovery.ts:46](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/ships/shield-recovery.ts#L46)
 
 Seconds from collapse to the 50% threshold where the shield rises, including the 16 s delay.
 
@@ -38,7 +38,7 @@ Seconds from collapse to the 50% threshold where the shield rises, including the
 
 > `readonly` **regenRate**: `number`
 
-Defined in: [src/ships/shield-recovery.ts:42](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/shield-recovery.ts#L42)
+Defined in: [src/ships/shield-recovery.ts:42](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/ships/shield-recovery.ts#L42)
 
 Megajoules per second regenerated while the shield is raised.
 
@@ -48,6 +48,6 @@ Megajoules per second regenerated while the shield is raised.
 
 > `readonly` **regenTime**: `number`
 
-Defined in: [src/ships/shield-recovery.ts:48](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/shield-recovery.ts#L48)
+Defined in: [src/ships/shield-recovery.ts:48](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/ships/shield-recovery.ts#L48)
 
 Seconds from the 50% threshold to full strength.

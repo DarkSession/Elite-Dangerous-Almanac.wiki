@@ -4,7 +4,7 @@
 
 > **splitDamage**(`damage`, `distribution?`): [`DamageSplit`](../wiki/ships.Interface.DamageSplit)
 
-Defined in: [src/ships/weapons.ts:303](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/weapons.ts#L303)
+Defined in: [src/ships/weapons.ts:303](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/ships/weapons.ts#L303)
 
 Split a per-second (or per-shot) damage figure by damage type.
 

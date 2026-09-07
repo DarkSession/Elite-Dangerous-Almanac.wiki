@@ -2,7 +2,7 @@
 
 # Interface: SlefDiagnostic
 
-Defined in: [src/ships/slef.ts:439](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/slef.ts#L439)
+Defined in: [src/ships/slef.ts:439](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/ships/slef.ts#L439)
 
 One entry rejected by [inspectSlef](../wiki/ships.Function.inspectSlef).
 
@@ -12,7 +12,7 @@ One entry rejected by [inspectSlef](../wiki/ships.Function.inspectSlef).
 
 > `readonly` **code**: [`SlefDiagnosticCode`](../wiki/ships.TypeAlias.SlefDiagnosticCode)
 
-Defined in: [src/ships/slef.ts:443](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/slef.ts#L443)
+Defined in: [src/ships/slef.ts:443](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/ships/slef.ts#L443)
 
 Stable machine-readable category.
 
@@ -22,7 +22,7 @@ Stable machine-readable category.
 
 > `readonly` **constraint**: [`SlefConstraint`](../wiki/ships.TypeAlias.SlefConstraint)
 
-Defined in: [src/ships/slef.ts:447](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/slef.ts#L447)
+Defined in: [src/ships/slef.ts:447](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/ships/slef.ts#L447)
 
 Stable field-level constraint, suitable for localized message selection.
 
@@ -32,7 +32,7 @@ Stable field-level constraint, suitable for localized message selection.
 
 > `readonly` **index**: `number`
 
-Defined in: [src/ships/slef.ts:441](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/slef.ts#L441)
+Defined in: [src/ships/slef.ts:441](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/ships/slef.ts#L441)
 
 Zero-based entry index in the top-level array.
 
@@ -42,7 +42,7 @@ Zero-based entry index in the top-level array.
 
 > `readonly` **message**: `string`
 
-Defined in: [src/ships/slef.ts:449](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/slef.ts#L449)
+Defined in: [src/ships/slef.ts:449](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/ships/slef.ts#L449)
 
 Human-readable reason the entry was rejected.
 
@@ -52,7 +52,7 @@ Human-readable reason the entry was rejected.
 
 > `readonly` `optional` **params?**: `Readonly`\<`Record`\<`string`, `string` \| `number`\>\>
 
-Defined in: [src/ships/slef.ts:451](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/slef.ts#L451)
+Defined in: [src/ships/slef.ts:451](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/ships/slef.ts#L451)
 
 Values interpolated into `message`, for consumers composing localized text.
 
@@ -62,6 +62,6 @@ Values interpolated into `message`, for consumers composing localized text.
 
 > `readonly` **path**: `string`
 
-Defined in: [src/ships/slef.ts:445](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/ships/slef.ts#L445)
+Defined in: [src/ships/slef.ts:445](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/ships/slef.ts#L445)
 
 Property path to the rejected value, including entry and module indexes.

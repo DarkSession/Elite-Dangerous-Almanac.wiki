@@ -2,7 +2,7 @@
 
 # Interface: NamingRegionOrigin
 
-Defined in: [src/astro/naming-region-origins.ts:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/astro/naming-region-origins.ts#L47)
+Defined in: [src/astro/naming-region-origins.ts:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/astro/naming-region-origins.ts#L47)
 
 A region's origin and extent, in internal units (32 per light-year, measured
 from the galaxy corner).
@@ -25,7 +25,7 @@ const origin: NamingRegionOrigin = {
 
 > `readonly` **name**: `string`
 
-Defined in: [src/astro/naming-region-origins.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/astro/naming-region-origins.ts#L49)
+Defined in: [src/astro/naming-region-origins.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/astro/naming-region-origins.ts#L49)
 
 The region name, as catalogued.
 
@@ -35,7 +35,7 @@ The region name, as catalogued.
 
 > `readonly` **sizeX**: `number`
 
-Defined in: [src/astro/naming-region-origins.ts:57](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/astro/naming-region-origins.ts#L57)
+Defined in: [src/astro/naming-region-origins.ts:57](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/astro/naming-region-origins.ts#L57)
 
 Extent along X in internal units.
 
@@ -45,7 +45,7 @@ Extent along X in internal units.
 
 > `readonly` **sizeY**: `number`
 
-Defined in: [src/astro/naming-region-origins.ts:59](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/astro/naming-region-origins.ts#L59)
+Defined in: [src/astro/naming-region-origins.ts:59](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/astro/naming-region-origins.ts#L59)
 
 Extent along Y in internal units.
 
@@ -55,7 +55,7 @@ Extent along Y in internal units.
 
 > `readonly` **sizeZ**: `number`
 
-Defined in: [src/astro/naming-region-origins.ts:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/astro/naming-region-origins.ts#L61)
+Defined in: [src/astro/naming-region-origins.ts:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/astro/naming-region-origins.ts#L61)
 
 Extent along Z in internal units.
 
@@ -65,7 +65,7 @@ Extent along Z in internal units.
 
 > `readonly` **x0**: `number`
 
-Defined in: [src/astro/naming-region-origins.ts:51](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/astro/naming-region-origins.ts#L51)
+Defined in: [src/astro/naming-region-origins.ts:51](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/astro/naming-region-origins.ts#L51)
 
 Origin X in internal units.
 
@@ -75,7 +75,7 @@ Origin X in internal units.
 
 > `readonly` **y0**: `number`
 
-Defined in: [src/astro/naming-region-origins.ts:53](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/astro/naming-region-origins.ts#L53)
+Defined in: [src/astro/naming-region-origins.ts:53](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/astro/naming-region-origins.ts#L53)
 
 Origin Y in internal units.
 
@@ -85,6 +85,6 @@ Origin Y in internal units.
 
 > `readonly` **z0**: `number`
 
-Defined in: [src/astro/naming-region-origins.ts:55](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/astro/naming-region-origins.ts#L55)
+Defined in: [src/astro/naming-region-origins.ts:55](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/astro/naming-region-origins.ts#L55)
 
 Origin Z in internal units.

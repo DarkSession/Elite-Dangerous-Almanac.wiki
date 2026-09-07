@@ -2,7 +2,7 @@
 
 # Interface: BodyParent
 
-Defined in: [src/astro/body-scan.ts:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/astro/body-scan.ts#L34)
+Defined in: [src/astro/body-scan.ts:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/astro/body-scan.ts#L34)
 
 One step up a body's parent chain, as one entry of [BodyScanEvent.Parents](../wiki/astro.Interface.BodyScanEvent#parents).
 
@@ -30,7 +30,7 @@ Object.keys(parents[0] ?? {})[0]; // -> 'Planet'
 
 > `readonly` `optional` **Null?**: `number`
 
-Defined in: [src/astro/body-scan.ts:42](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/astro/body-scan.ts#L42)
+Defined in: [src/astro/body-scan.ts:42](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/astro/body-scan.ts#L42)
 
 `BodyID` of the barycentre this body orbits. A point, not a scannable body.
 
@@ -40,7 +40,7 @@ Defined in: [src/astro/body-scan.ts:42](https://github.com/DarkSession/Elite-Dan
 
 > `readonly` `optional` **Planet?**: `number`
 
-Defined in: [src/astro/body-scan.ts:38](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/astro/body-scan.ts#L38)
+Defined in: [src/astro/body-scan.ts:38](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/astro/body-scan.ts#L38)
 
 `BodyID` of the planet this body orbits — the body is a moon of it.
 
@@ -50,7 +50,7 @@ Defined in: [src/astro/body-scan.ts:38](https://github.com/DarkSession/Elite-Dan
 
 > `readonly` `optional` **Ring?**: `number`
 
-Defined in: [src/astro/body-scan.ts:40](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/astro/body-scan.ts#L40)
+Defined in: [src/astro/body-scan.ts:40](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/astro/body-scan.ts#L40)
 
 `BodyID` of the ring this body sits in — written for a belt cluster.
 
@@ -60,6 +60,6 @@ Defined in: [src/astro/body-scan.ts:40](https://github.com/DarkSession/Elite-Dan
 
 > `readonly` `optional` **Star?**: `number`
 
-Defined in: [src/astro/body-scan.ts:36](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/astro/body-scan.ts#L36)
+Defined in: [src/astro/body-scan.ts:36](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/astro/body-scan.ts#L36)
 
 `BodyID` of the star this body orbits.

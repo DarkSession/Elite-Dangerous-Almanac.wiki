@@ -4,7 +4,7 @@
 
 > **personalWeaponMetrics**(`weapon`, `grade`, `modifiers?`, `options?`): [`PersonalWeaponMetrics`](../wiki/equipment.Interface.PersonalWeaponMetrics) \| `null`
 
-Defined in: [src/equipment/weapons.ts:258](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/fc8504839240b5e479d22aa005ea8a14f2ecb80f/typescript/src/equipment/weapons.ts#L258)
+Defined in: [src/equipment/weapons.ts:258](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6fe37e1df16e3f1cb9427f4bc2f6f74d4f1c45f2/typescript/src/equipment/weapons.ts#L258)
 
 Everything the on-foot damage arithmetic gives you for one weapon: damage per trigger
 pull, per second, and per second once reloads are counted.
