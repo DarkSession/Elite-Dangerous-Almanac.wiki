@@ -1,0 +1,75 @@
+[@elite-dangerous-almanac/core](../wiki/modules) / [ships](../wiki/ships) / DamageSplit
+
+# Interface: DamageSplit
+
+Defined in: [src/ships/weapons.ts:133](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/weapons.ts#L133)
+
+Damage split across the established, unclassified and anti-xeno types, in the same
+unit as the figure it splits (for example, damage per second when splitting DPS).
+
+## Remarks
+
+Frozen — nested records and lists included — so a result can be held, cached and
+shared without a defensive copy. Derive a changed figure with a spread rather than
+by assigning into one.
+
+## Properties
+
+### absolute
+
+> `readonly` **absolute**: `number`
+
+Defined in: [src/ships/weapons.ts:141](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/weapons.ts#L141)
+
+Absolute share — the part no resistance reduces.
+
+***
+
+### antiXeno
+
+> `readonly` **antiXeno**: `number`
+
+Defined in: [src/ships/weapons.ts:148](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/weapons.ts#L148)
+
+The part effective against Thargoids. Overlays conventional damage rather than
+partitioning it, so it is not part of the conventional total.
+
+***
+
+### explosive
+
+> `readonly` **explosive**: `number`
+
+Defined in: [src/ships/weapons.ts:139](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/weapons.ts#L139)
+
+Explosive share.
+
+***
+
+### kinetic
+
+> `readonly` **kinetic**: `number`
+
+Defined in: [src/ships/weapons.ts:135](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/weapons.ts#L135)
+
+Kinetic share.
+
+***
+
+### thermal
+
+> `readonly` **thermal**: `number`
+
+Defined in: [src/ships/weapons.ts:137](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/weapons.ts#L137)
+
+Thermal share.
+
+***
+
+### unclassified?
+
+> `readonly` `optional` **unclassified?**: `number`
+
+Defined in: [src/ships/weapons.ts:143](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/weapons.ts#L143)
+
+Damage unclassified by in-game verification. Absent when zero.

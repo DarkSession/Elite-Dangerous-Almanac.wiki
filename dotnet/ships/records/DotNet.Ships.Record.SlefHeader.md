@@ -1,0 +1,57 @@
+[EliteDangerousAlmanac](../wiki/DotNet.API) / [Ships](../wiki/DotNet.Ships) / SlefHeader
+
+# Record: SlefHeader
+
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:13](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L13)
+
+The SLEF envelope header, which says which application produced an export.
+
+## Constructors
+
+### new SlefHeader()
+
+> **new SlefHeader**(`AppName`, `AppVersion`)
+
+#### Parameters
+
+##### AppName
+
+`string`
+
+The exporting application's name, such as `EDSY`.
+
+##### AppVersion
+
+`string`
+
+The exporting application's version. The specification calls for a string and some applications write a number instead, so a numeric version reads back as its decimal text.
+
+## Properties
+
+### AppCustomProperties
+
+> **AppCustomProperties**: `IReadOnlyDictionary<string, JsonElement>?`
+
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:23](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L23)
+
+Application-specific extra fields, kept as written so an export carries them back.
+
+### AppName
+
+> **AppName**: `string`
+
+The exporting application's name, such as `EDSY`.
+
+### AppUrl
+
+> **AppUrl**: `string?`
+
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:19](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L19)
+
+A link back to the build in the exporting application, when one is stated.
+
+### AppVersion
+
+> **AppVersion**: `string`
+
+The exporting application's version. The specification calls for a string and some applications write a number instead, so a numeric version reads back as its decimal text.

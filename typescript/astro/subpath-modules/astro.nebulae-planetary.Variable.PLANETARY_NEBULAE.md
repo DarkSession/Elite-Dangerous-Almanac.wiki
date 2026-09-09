@@ -1,0 +1,23 @@
+[@elite-dangerous-almanac/core](../wiki/modules) / [astro/nebulae-planetary](../wiki/astro.nebulae-planetary) / PLANETARY\_NEBULAE
+
+# Variable: PLANETARY\_NEBULAE
+
+> `const` **PLANETARY\_NEBULAE**: readonly [`Nebula`](../wiki/astro.Interface.Nebula)[]
+
+Defined in: [src/astro/nebulae-planetary.ts:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/astro/nebulae-planetary.ts#L35)
+
+Every planetary nebula, sorted by name.
+
+## Remarks
+
+Every record has `type: 'planetary'`. `name` is normally identical to `system`;
+where explorers have given one a community name it is appended in parentheses
+(`"Aemonz WZ-Y e6771 (Lazurite Nebula)"`).
+
+## Example
+
+```ts
+import { PLANETARY_NEBULAE } from '@elite-dangerous-almanac/core/astro/nebulae-planetary';
+
+PLANETARY_NEBULAE[0]?.name; // -> 'Aemonz EQ-Y e1899'
+```

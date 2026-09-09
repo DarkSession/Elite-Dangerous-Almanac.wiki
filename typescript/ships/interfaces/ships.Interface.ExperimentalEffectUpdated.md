@@ -1,0 +1,37 @@
+[@elite-dangerous-almanac/core](../wiki/modules) / [ships](../wiki/ships) / ExperimentalEffectUpdated
+
+# Interface: ExperimentalEffectUpdated
+
+Defined in: [src/ships/ship-loadout.ts:297](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/ship-loadout.ts#L297)
+
+Successful effect-only engineering edit.
+
+## Properties
+
+### experimentalEffectSymbol
+
+> `readonly` **experimentalEffectSymbol**: `string` \| `null`
+
+Defined in: [src/ships/ship-loadout.ts:303](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/ship-loadout.ts#L303)
+
+Effect symbol after the edit, or `null` when it was removed.
+
+***
+
+### kind
+
+> `readonly` **kind**: `"updated"`
+
+Defined in: [src/ships/ship-loadout.ts:299](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/ship-loadout.ts#L299)
+
+Discriminator for an edit that changed the fitted module.
+
+***
+
+### previousExperimentalEffectSymbol
+
+> `readonly` **previousExperimentalEffectSymbol**: `string` \| `null`
+
+Defined in: [src/ships/ship-loadout.ts:301](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/ship-loadout.ts#L301)
+
+Effect symbol before the edit, or `null` when none was present.

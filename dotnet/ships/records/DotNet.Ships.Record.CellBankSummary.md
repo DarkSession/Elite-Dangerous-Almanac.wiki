@@ -1,0 +1,53 @@
+[EliteDangerousAlmanac](../wiki/DotNet.API) / [Ships](../wiki/DotNet.Ships) / CellBankSummary
+
+# Record: CellBankSummary
+
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs:84](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs#L84)
+
+Every fitted shield cell bank, and the pool the powered ones make between them.
+
+## Constructors
+
+### new CellBankSummary()
+
+> **new CellBankSummary**(`Banks`, `TotalRestorable`, `TotalCells`)
+
+#### Parameters
+
+##### Banks
+
+`IReadOnlyList<`[`CellBankMetrics`](../wiki/DotNet.Ships.Record.CellBankMetrics)`>`
+
+The fitted banks in slot order.
+
+##### TotalRestorable
+
+`double`
+
+The megajoules restorable across every powered bank and cell.
+
+##### TotalCells
+
+`double`
+
+The cells aboard across every powered bank.
+
+## Properties
+
+### Banks
+
+> **Banks**: `IReadOnlyList<`[`CellBankMetrics`](../wiki/DotNet.Ships.Record.CellBankMetrics)`>`
+
+The fitted banks in slot order.
+
+### TotalCells
+
+> **TotalCells**: `double`
+
+The cells aboard across every powered bank.
+
+### TotalRestorable
+
+> **TotalRestorable**: `double`
+
+The megajoules restorable across every powered bank and cell.

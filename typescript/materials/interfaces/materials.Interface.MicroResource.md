@@ -1,0 +1,45 @@
+[@elite-dangerous-almanac/core](../wiki/modules) / [materials](../wiki/materials) / MicroResource
+
+# Interface: MicroResource
+
+Defined in: [src/materials/micro-resources.ts:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/materials/micro-resources.ts#L86)
+
+One Odyssey micro resource in Frontier's registry.
+
+## Remarks
+
+A pure registry record — it tells you what a micro resource *is* (symbol, name,
+category), not where it is found or what it is worth. Unlike the ship-side
+[Material](../wiki/materials.Interface.Material), a micro resource has no grade or line.
+
+## Properties
+
+### category
+
+> `readonly` **category**: [`MicroResourceCategory`](../wiki/materials.TypeAlias.MicroResourceCategory)
+
+Defined in: [src/materials/micro-resources.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/materials/micro-resources.ts#L94)
+
+Which on-foot inventory the micro resource belongs to.
+
+***
+
+### name
+
+> `readonly` **name**: `string`
+
+Defined in: [src/materials/micro-resources.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/materials/micro-resources.ts#L96)
+
+Display name, e.g. `"Graphene"`.
+
+***
+
+### symbol
+
+> `readonly` **symbol**: `string`
+
+Defined in: [src/materials/micro-resources.ts:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/materials/micro-resources.ts#L92)
+
+Frontier's internal symbol, e.g. `"graphene"` — the id the player journal
+reports (case-insensitively). This is the same field, with the same meaning,
+as `symbol` on a ship, module or material.

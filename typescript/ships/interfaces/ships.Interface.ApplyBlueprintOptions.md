@@ -1,0 +1,39 @@
+[@elite-dangerous-almanac/core](../wiki/modules) / [ships](../wiki/ships) / ApplyBlueprintOptions
+
+# Interface: ApplyBlueprintOptions
+
+Defined in: [src/ships/ship-loadout.ts:272](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/ship-loadout.ts#L272)
+
+Options for [ShipLoadout.applyBlueprint](../wiki/ships.Class.ShipLoadout#applyblueprint).
+
+## Properties
+
+### experimentalEffectSymbol?
+
+> `readonly` `optional` **experimentalEffectSymbol?**: `string`
+
+Defined in: [src/ships/ship-loadout.ts:282](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/ship-loadout.ts#L282)
+
+The experimental (special) effect's Frontier symbol, if any.
+
+***
+
+### grade
+
+> `readonly` **grade**: `number`
+
+Defined in: [src/ships/ship-loadout.ts:274](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/ship-loadout.ts#L274)
+
+The blueprint grade, `1`–`5`.
+
+***
+
+### quality?
+
+> `readonly` `optional` **quality?**: `number`
+
+Defined in: [src/ships/ship-loadout.ts:280](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/ship-loadout.ts#L280)
+
+The engineering system's shared quality roll, `0`–`1`. Defaults to `1`
+(best roll). A legacy-engineered module's independently advanced attributes cannot be
+reconstructed from its single reported quality; import its stated modifiers instead.
