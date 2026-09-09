@@ -4,7 +4,7 @@
 
 > `const` **TOV\_LIMIT\_SOLAR\_MASSES**: `2.17` = `2.17`
 
-Defined in: [src/astro/star-physics.ts:65](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/astro/star-physics.ts#L65)
+Defined in: [src/astro/star-physics.ts:65](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/astro/star-physics.ts#L65)
 
 The Tolman–Oppenheimer–Volkoff limit, in solar masses — the theoretical ceiling on a
 neutron star, as constrained by the GW170817 neutron-star merger.

@@ -4,7 +4,7 @@
 
 > `const` **ENGINEERING\_OPTION\_GROUPS**: `Readonly`\<`Record`\<[`EngineeringGroupId`](../wiki/ships.TypeAlias.EngineeringGroupId), [`EngineeringOptionGroup`](../wiki/ships.Interface.EngineeringOptionGroup)\>\> = `DATA.groups`
 
-Defined in: [src/ships/engineering-options.ts:169](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/engineering-options.ts#L169)
+Defined in: [src/ships/engineering-options.ts:169](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/engineering-options.ts#L169)
 
 Every module group that can be engineered, keyed by a stable group id
 (e.g. `"beamLasers"`, `"powerDistributors"`).

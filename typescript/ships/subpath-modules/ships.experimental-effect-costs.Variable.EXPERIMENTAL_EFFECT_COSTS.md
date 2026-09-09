@@ -4,7 +4,7 @@
 
 > `const` **EXPERIMENTAL\_EFFECT\_COSTS**: `Readonly`\<`Record`\<`string`, readonly [`EngineeringMaterial`](../wiki/ships.Interface.EngineeringMaterial)[]\>\>
 
-Defined in: [src/ships/experimental-effect-costs.ts:36](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/experimental-effect-costs.ts#L36)
+Defined in: [src/ships/experimental-effect-costs.ts:36](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/experimental-effect-costs.ts#L36)
 
 Every experimental effect's one-application material list, keyed by Frontier symbol.
 

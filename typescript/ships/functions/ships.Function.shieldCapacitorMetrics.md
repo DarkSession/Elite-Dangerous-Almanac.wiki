@@ -4,7 +4,7 @@
 
 > **shieldCapacitorMetrics**(`input`): [`ShieldCapacitorMetrics`](../wiki/ships.Interface.ShieldCapacitorMetrics)
 
-Defined in: [src/ships/shield-capacitor.ts:144](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/shield-capacitor.ts#L144)
+Defined in: [src/ships/shield-capacitor.ts:144](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/shield-capacitor.ts#L144)
 
 Calculate what a SYS-pip allocation gives a raised shield.
 

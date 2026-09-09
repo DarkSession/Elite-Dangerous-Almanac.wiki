@@ -2,7 +2,7 @@
 
 # Enumeration: PermitLockKind
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:9](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L9)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:9](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L9)
 
 Why a system asks for a permit.
 
@@ -12,7 +12,7 @@ Why a system asks for a permit.
 
 > **System**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:12](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L12)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:12](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L12)
 
 The system itself is on the list.
 
@@ -20,6 +20,6 @@ The system itself is on the list.
 
 > **Region**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:15](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L15)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:15](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L15)
 
 The system lies inside a region that is on the list.

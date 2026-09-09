@@ -2,7 +2,7 @@
 
 # Class: MaterialCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L34)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L34)
 
 The engineering-material catalogues and the lookups that search them.
 
@@ -22,7 +22,7 @@ The data originates from EDCD FDevIDs, with Thargoid materials absent from that 
 
 > `static` **All**: `IReadOnlyList<`[`Material`](../wiki/DotNet.Materials.Record.Material)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L73)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L73)
 
 Every material across every category: raw, then manufactured, then encoded.
 
@@ -30,7 +30,7 @@ Every material across every category: raw, then manufactured, then encoded.
 
 > `static` **Encoded**: `IReadOnlyList<`[`Material`](../wiki/DotNet.Materials.Record.Material)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:68](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L68)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:68](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L68)
 
 Every encoded material, in six lines of five grades.
 
@@ -42,7 +42,7 @@ Every record has [`MaterialCategory.Encoded`](../wiki/DotNet.Materials.Enumerati
 
 > `static` **Manufactured**: `IReadOnlyList<`[`Material`](../wiki/DotNet.Materials.Record.Material)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:64](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L64)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:64](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L64)
 
 Every manufactured material, in ten lines of five grades.
 
@@ -54,7 +54,7 @@ Every record has [`MaterialCategory.Manufactured`](../wiki/DotNet.Materials.Enum
 
 > `static` **Raw**: `IReadOnlyList<`[`Material`](../wiki/DotNet.Materials.Record.Material)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L60)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L60)
 
 Every raw material — the chemical elements, in seven lines of four grades.
 
@@ -68,7 +68,7 @@ Every record has [`MaterialCategory.Raw`](../wiki/DotNet.Materials.Enumeration.M
 
 > `static` **ByGrade**(`grade`): `IReadOnlyList<`[`Material`](../wiki/DotNet.Materials.Record.Material)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:127](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L127)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:127](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L127)
 
 Every material of one grade, across all three categories.
 
@@ -90,7 +90,7 @@ The matches, in catalogue order.
 
 > `static` **FindByElementSymbol**(`elementSymbol`, `materials?`): [`Material`](../wiki/DotNet.Materials.Record.Material)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:119](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L119)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:119](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L119)
 
 Finds a raw material by its chemical element symbol.
 
@@ -118,7 +118,7 @@ The material, or `null`. Only raw materials carry an element symbol, so a manufa
 
 > `static` **FindByName**(`name`, `materials?`): [`Material`](../wiki/DotNet.Materials.Record.Material)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L104)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L104)
 
 Finds a material by its display name.
 
@@ -146,7 +146,7 @@ The material, or `null` when no material has that name.
 
 > `static` **FindBySymbol**(`symbol`, `materials?`): [`Material`](../wiki/DotNet.Materials.Record.Material)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L92)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L92)
 
 Finds a material by its Frontier symbol, the id the player journal reports.
 
@@ -180,7 +180,7 @@ MaterialCatalogue.FindBySymbol("temperedalloys")?.Name; // "Tempered Alloys"
 
 > `static` **InCategory**(`category`): `IReadOnlyList<`[`Material`](../wiki/DotNet.Materials.Record.Material)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:166](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L166)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:166](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L166)
 
 Every material in one category, in catalogue order.
 
@@ -202,7 +202,7 @@ The category's own catalogue.
 
 > `static` **InCategory**(`category`): `IReadOnlyList<`[`Material`](../wiki/DotNet.Materials.Record.Material)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:181](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L181)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:181](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L181)
 
 Every material in one category, named as the data files spell it.
 
@@ -228,7 +228,7 @@ The same answer as the [`MaterialCategory`](../wiki/DotNet.Materials.Enumeration
 
 > `static` **InLine**(`line`): `IReadOnlyList<`[`Material`](../wiki/DotNet.Materials.Record.Material)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:141](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L141)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:141](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L141)
 
 Every material in one line, in catalogue order.
 
@@ -250,7 +250,7 @@ The matches, in catalogue order.
 
 > `static` **InLine**(`line`): `IReadOnlyList<`[`Material`](../wiki/DotNet.Materials.Record.Material)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:160](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L160)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs:160](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCatalogue.cs#L160)
 
 Every material in one line, named as the game spells it.
 

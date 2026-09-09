@@ -2,7 +2,7 @@
 
 # Class: CommodityCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs:29](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs#L29)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs:29](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs#L29)
 
 The market-commodity registries and the lookups that search them.
 
@@ -20,7 +20,7 @@ The data originates from EDCD FDevIDs, from player-journal observations and from
 
 > `static` **All**: `IReadOnlyList<`[`Commodity`](../wiki/DotNet.Commodities.Record.Commodity)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs:58](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs#L58)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs:58](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs#L58)
 
 Every commodity: the standard registry, then the rare registry.
 
@@ -28,7 +28,7 @@ Every commodity: the standard registry, then the rare registry.
 
 > `static` **Rare**: `IReadOnlyList<`[`Commodity`](../wiki/DotNet.Commodities.Record.Commodity)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs:55](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs#L55)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs:55](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs#L55)
 
 Every rare commodity. Every record has [`Commodity.Rare`](../wiki/DotNet.Commodities.Record.Commodity#rare-1) set to `true`.
 
@@ -36,7 +36,7 @@ Every rare commodity. Every record has [`Commodity.Rare`](../wiki/DotNet.Commodi
 
 > `static` **Standard**: `IReadOnlyList<`[`Commodity`](../wiki/DotNet.Commodities.Record.Commodity)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs#L49)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs#L49)
 
 Every standard commodity, in Frontier's registry order. Every record has [`Commodity.Rare`](../wiki/DotNet.Commodities.Record.Commodity#rare-1) set to `false`.
 
@@ -46,7 +46,7 @@ Every standard commodity, in Frontier's registry order. Every record has [`Commo
 
 > `static` **FindByName**(`name`, `commodities?`): [`Commodity`](../wiki/DotNet.Commodities.Record.Commodity)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs:85](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs#L85)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs:85](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs#L85)
 
 Finds a commodity by its display name.
 
@@ -74,7 +74,7 @@ The commodity, or `null` when none has that name.
 
 > `static` **FindBySymbol**(`symbol`, `commodities?`): [`Commodity`](../wiki/DotNet.Commodities.Record.Commodity)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs#L73)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs#L73)
 
 Finds a commodity by its Frontier symbol, the id the market and the player journal report.
 
@@ -102,7 +102,7 @@ The commodity, or `null` when none has that symbol.
 
 > `static` **InCategory**(`category`): `IReadOnlyList<`[`Commodity`](../wiki/DotNet.Commodities.Record.Commodity)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs:93](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs#L93)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs:93](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs#L93)
 
 Every commodity in one market group, standard and rare, in registry order.
 
@@ -124,7 +124,7 @@ The matches, in catalogue order.
 
 > `static` **InCategory**(`category`): `IReadOnlyList<`[`Commodity`](../wiki/DotNet.Commodities.Record.Commodity)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs:112](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs#L112)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs:112](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCatalogue.cs#L112)
 
 Every commodity in one market group, named as the game spells it.
 

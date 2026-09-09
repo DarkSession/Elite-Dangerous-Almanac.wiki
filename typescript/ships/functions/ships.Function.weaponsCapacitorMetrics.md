@@ -4,7 +4,7 @@
 
 > **weaponsCapacitorMetrics**(`input`): [`WeaponsCapacitorMetrics`](../wiki/ships.Interface.WeaponsCapacitorMetrics)
 
-Defined in: [src/ships/weapons-capacitor.ts:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/weapons-capacitor.ts#L82)
+Defined in: [src/ships/weapons-capacitor.ts:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/weapons-capacitor.ts#L82)
 
 Calculate WEP recharge and time to drain while a weapon load fires continuously.
 

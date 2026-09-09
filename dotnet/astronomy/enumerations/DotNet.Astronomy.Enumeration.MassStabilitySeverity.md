@@ -2,7 +2,7 @@
 
 # Enumeration: MassStabilitySeverity
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:20](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L20)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:20](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L20)
 
 How far past a mass limit a star sits.
 
@@ -12,7 +12,7 @@ How far past a mass limit a star sits.
 
 > **Warning**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:23](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L23)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:23](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L23)
 
 The star is past a limit theory expects it to keep to.
 
@@ -20,6 +20,6 @@ The star is past a limit theory expects it to keep to.
 
 > **Danger**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:26](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L26)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:26](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L26)
 
 The star is past a limit no such star should reach.

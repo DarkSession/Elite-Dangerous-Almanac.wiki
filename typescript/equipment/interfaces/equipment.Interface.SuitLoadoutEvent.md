@@ -2,7 +2,7 @@
 
 # Interface: SuitLoadoutEvent
 
-Defined in: [src/equipment/suit-loadout.ts:80](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L80)
+Defined in: [src/equipment/suit-loadout.ts:80](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L80)
 
 A journal `SuitLoadout`, `SwitchSuitLoadout` or `CreateSuitLoadout` event.
 
@@ -18,7 +18,7 @@ A journal `SuitLoadout`, `SwitchSuitLoadout` or `CreateSuitLoadout` event.
 
 > `readonly` `optional` **event?**: `string`
 
-Defined in: [src/equipment/suit-loadout.ts:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L82)
+Defined in: [src/equipment/suit-loadout.ts:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L82)
 
 The journal event name. Accepted on input, and not part of the loadout.
 
@@ -28,7 +28,7 @@ The journal event name. Accepted on input, and not part of the loadout.
 
 > `readonly` `optional` **LoadoutID?**: `number`
 
-Defined in: [src/equipment/suit-loadout.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L94)
+Defined in: [src/equipment/suit-loadout.ts:94](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L94)
 
 The saved loadout's id.
 
@@ -38,7 +38,7 @@ The saved loadout's id.
 
 > `readonly` `optional` **LoadoutName?**: `string`
 
-Defined in: [src/equipment/suit-loadout.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L96)
+Defined in: [src/equipment/suit-loadout.ts:96](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L96)
 
 The player-given loadout name, e.g. `"Double Trouble"`.
 
@@ -48,7 +48,7 @@ The player-given loadout name, e.g. `"Double Trouble"`.
 
 > `readonly` `optional` **Modules?**: readonly [`SuitLoadoutModuleEvent`](../wiki/equipment.Interface.SuitLoadoutModuleEvent)[]
 
-Defined in: [src/equipment/suit-loadout.ts:98](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L98)
+Defined in: [src/equipment/suit-loadout.ts:98](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L98)
 
 The weapon at each occupied mount.
 
@@ -58,7 +58,7 @@ The weapon at each occupied mount.
 
 > `readonly` `optional` **SuitID?**: `number`
 
-Defined in: [src/equipment/suit-loadout.ts:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L86)
+Defined in: [src/equipment/suit-loadout.ts:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L86)
 
 The owned suit instance's id.
 
@@ -68,7 +68,7 @@ The owned suit instance's id.
 
 > `readonly` `optional` **SuitMods?**: readonly `string`[]
 
-Defined in: [src/equipment/suit-loadout.ts:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L92)
+Defined in: [src/equipment/suit-loadout.ts:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L92)
 
 Each permanent modification on the suit, in the game's own spelling.
 
@@ -78,7 +78,7 @@ Each permanent modification on the suit, in the game's own spelling.
 
 > `readonly` **SuitName**: `string`
 
-Defined in: [src/equipment/suit-loadout.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L88)
+Defined in: [src/equipment/suit-loadout.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L88)
 
 The suit's grade-specific Frontier symbol, e.g. `"tacticalsuit_class5"`.
 
@@ -88,7 +88,7 @@ The suit's grade-specific Frontier symbol, e.g. `"tacticalsuit_class5"`.
 
 > `readonly` `optional` **SuitName\_Localised?**: `string`
 
-Defined in: [src/equipment/suit-loadout.ts:90](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L90)
+Defined in: [src/equipment/suit-loadout.ts:90](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L90)
 
 The suit's display name, when the event states one.
 
@@ -98,6 +98,6 @@ The suit's display name, when the event states one.
 
 > `readonly` `optional` **timestamp?**: `string`
 
-Defined in: [src/equipment/suit-loadout.ts:84](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L84)
+Defined in: [src/equipment/suit-loadout.ts:84](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L84)
 
 When the game wrote the line.

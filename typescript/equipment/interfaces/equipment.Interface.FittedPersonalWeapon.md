@@ -2,7 +2,7 @@
 
 # Interface: FittedPersonalWeapon
 
-Defined in: [src/equipment/suit-loadout.ts:122](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L122)
+Defined in: [src/equipment/suit-loadout.ts:122](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L122)
 
 One weapon an event puts on a suit mount, resolved against the weapon catalogue.
 
@@ -12,7 +12,7 @@ One weapon an event puts on a suit mount, resolved against the weapon catalogue.
 
 > `readonly` **grade**: [`EquipmentGrade`](../wiki/equipment.TypeAlias.EquipmentGrade)
 
-Defined in: [src/equipment/suit-loadout.ts:130](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L130)
+Defined in: [src/equipment/suit-loadout.ts:130](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L130)
 
 The weapon's grade, from the event's `Class`.
 
@@ -22,7 +22,7 @@ The weapon's grade, from the event's `Class`.
 
 > `readonly` **metrics**: [`PersonalWeaponMetrics`](../wiki/equipment.Interface.PersonalWeaponMetrics)
 
-Defined in: [src/equipment/suit-loadout.ts:153](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L153)
+Defined in: [src/equipment/suit-loadout.ts:153](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L153)
 
 What the weapon does per second at this grade, with [modifiers](#modifiers) folded in.
 
@@ -32,7 +32,7 @@ What the weapon does per second at this grade, with [modifiers](#modifiers) fold
 
 > `readonly` **modifications**: readonly [`FittedPersonalModification`](../wiki/equipment.Interface.FittedPersonalModification)[]
 
-Defined in: [src/equipment/suit-loadout.ts:136](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L136)
+Defined in: [src/equipment/suit-loadout.ts:136](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L136)
 
 Each modification the catalogues resolved, in the order the event lists them.
 Anything the event stated and this leaves out is in
@@ -44,7 +44,7 @@ Anything the event stated and this leaves out is in
 
 > `readonly` **modifiers**: readonly [`PersonalModifier`](../wiki/equipment.Interface.PersonalModifier)[]
 
-Defined in: [src/equipment/suit-loadout.ts:147](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L147)
+Defined in: [src/equipment/suit-loadout.ts:147](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L147)
 
 Every modifier that acts on this weapon, ready for `applyPersonalModifiers`.
 
@@ -62,7 +62,7 @@ it: adding [SuitLoadout.modifiers](../wiki/equipment.Interface.SuitLoadout#modif
 
 > `readonly` **moduleId**: `number` \| `null`
 
-Defined in: [src/equipment/suit-loadout.ts:126](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L126)
+Defined in: [src/equipment/suit-loadout.ts:126](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L126)
 
 The owned weapon instance's id, or `null` when the event states none.
 
@@ -72,7 +72,7 @@ The owned weapon instance's id, or `null` when the event states none.
 
 > `readonly` **mount**: [`PersonalMountKey`](../wiki/equipment.TypeAlias.PersonalMountKey)
 
-Defined in: [src/equipment/suit-loadout.ts:124](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L124)
+Defined in: [src/equipment/suit-loadout.ts:124](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L124)
 
 The mount, in the catalogue's spelling, whatever spelling the event used.
 
@@ -82,7 +82,7 @@ The mount, in the catalogue's spelling, whatever spelling the event used.
 
 > `readonly` **reloadSpeed**: `boolean`
 
-Defined in: [src/equipment/suit-loadout.ts:149](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L149)
+Defined in: [src/equipment/suit-loadout.ts:149](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L149)
 
 Whether Reload Speed is fitted, which selects `weapon.reloadTime.upgraded`.
 
@@ -92,7 +92,7 @@ Whether Reload Speed is fitted, which selects `weapon.reloadTime.upgraded`.
 
 > `readonly` **scope**: `boolean`
 
-Defined in: [src/equipment/suit-loadout.ts:151](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L151)
+Defined in: [src/equipment/suit-loadout.ts:151](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L151)
 
 Whether Scope is fitted, which selects `weapon.scopeMagnification.upgraded`.
 
@@ -102,6 +102,6 @@ Whether Scope is fitted, which selects `weapon.scopeMagnification.upgraded`.
 
 > `readonly` **weapon**: [`PersonalWeapon`](../wiki/equipment.Interface.PersonalWeapon)
 
-Defined in: [src/equipment/suit-loadout.ts:128](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/equipment/suit-loadout.ts#L128)
+Defined in: [src/equipment/suit-loadout.ts:128](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/suit-loadout.ts#L128)
 
 The weapon.

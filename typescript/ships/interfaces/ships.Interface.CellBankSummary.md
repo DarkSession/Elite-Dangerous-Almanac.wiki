@@ -2,7 +2,7 @@
 
 # Interface: CellBankSummary
 
-Defined in: [src/ships/shield-recovery.ts:99](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/shield-recovery.ts#L99)
+Defined in: [src/ships/shield-recovery.ts:99](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/shield-recovery.ts#L99)
 
 Every fitted shield cell bank and the combined pool available from powered banks.
 
@@ -18,7 +18,7 @@ by assigning into one.
 
 > `readonly` **banks**: readonly [`CellBankMetrics`](../wiki/ships.Interface.CellBankMetrics)[]
 
-Defined in: [src/ships/shield-recovery.ts:101](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/shield-recovery.ts#L101)
+Defined in: [src/ships/shield-recovery.ts:101](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/shield-recovery.ts#L101)
 
 Fitted banks in slot order.
 
@@ -28,7 +28,7 @@ Fitted banks in slot order.
 
 > `readonly` **totalCells**: `number`
 
-Defined in: [src/ships/shield-recovery.ts:105](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/shield-recovery.ts#L105)
+Defined in: [src/ships/shield-recovery.ts:105](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/shield-recovery.ts#L105)
 
 Cells aboard across every powered bank.
 
@@ -38,6 +38,6 @@ Cells aboard across every powered bank.
 
 > `readonly` **totalRestorable**: `number`
 
-Defined in: [src/ships/shield-recovery.ts:103](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/shield-recovery.ts#L103)
+Defined in: [src/ships/shield-recovery.ts:103](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/shield-recovery.ts#L103)
 
 Megajoules restorable across every powered bank and cell.

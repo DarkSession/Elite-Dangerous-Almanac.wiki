@@ -2,7 +2,7 @@
 
 # Class: CodexRegions
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs#L60)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs#L60)
 
 The 42 codex regions the galaxy is divided into.
 
@@ -20,7 +20,7 @@ The numbers and the names come from the EliteDangerousRegionMap project. See `AT
 
 > `static` **All**: `IReadOnlyList<`[`CodexRegion`](../wiki/DotNet.Astronomy.Record.CodexRegion)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs:71](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs#L71)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs:71](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs#L71)
 
 Every codex region, in the order of their numbers.
 
@@ -30,7 +30,7 @@ Every codex region, in the order of their numbers.
 
 > `static` **Find**(`id`): [`CodexRegion`](../wiki/DotNet.Astronomy.Record.CodexRegion)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs#L79)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs#L79)
 
 Finds a region by its number.
 
@@ -52,7 +52,7 @@ The region, or `null` for zero, which means outside the mapped grid, and for any
 
 > `static` **FindByName**(`name`): [`CodexRegion`](../wiki/DotNet.Astronomy.Record.CodexRegion)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs:85](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs#L85)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs:85](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs#L85)
 
 Finds a region by its name.
 

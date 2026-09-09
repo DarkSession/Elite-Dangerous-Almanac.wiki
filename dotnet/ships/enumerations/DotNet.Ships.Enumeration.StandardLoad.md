@@ -2,7 +2,7 @@
 
 # Enumeration: StandardLoad
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:18](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L18)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:18](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L18)
 
 One of the three loads a build's figures are usually quoted at.
 
@@ -12,7 +12,7 @@ One of the three loads a build's figures are usually quoted at.
 
 > **Maximum**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:21](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L21)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:21](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L21)
 
 One jump's fuel and no cargo, which is the lightest the ship jumps.
 
@@ -20,7 +20,7 @@ One jump's fuel and no cargo, which is the lightest the ship jumps.
 
 > **Unladen**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:24](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L24)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:24](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L24)
 
 A full main tank and no cargo.
 
@@ -28,6 +28,6 @@ A full main tank and no cargo.
 
 > **Laden**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:27](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L27)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:27](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L27)
 
 A full main tank and a full hold.

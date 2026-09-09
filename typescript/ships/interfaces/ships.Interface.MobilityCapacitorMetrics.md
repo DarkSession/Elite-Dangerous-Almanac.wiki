@@ -2,7 +2,7 @@
 
 # Interface: MobilityCapacitorMetrics
 
-Defined in: [src/ships/mobility-capacitor.ts:48](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/mobility-capacitor.ts#L48)
+Defined in: [src/ships/mobility-capacitor.ts:48](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/mobility-capacitor.ts#L48)
 
 Speed and rotation rates at one ENG-pip allocation.
 
@@ -18,7 +18,7 @@ by assigning into one.
 
 > `readonly` **enginesPips**: `number`
 
-Defined in: [src/ships/mobility-capacitor.ts:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/mobility-capacitor.ts#L50)
+Defined in: [src/ships/mobility-capacitor.ts:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/mobility-capacitor.ts#L50)
 
 Pips assigned to ENG for this result, in `[0, 4]`.
 
@@ -28,7 +28,7 @@ Pips assigned to ENG for this result, in `[0, 4]`.
 
 > `readonly` **pitch**: `number`
 
-Defined in: [src/ships/mobility-capacitor.ts:54](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/mobility-capacitor.ts#L54)
+Defined in: [src/ships/mobility-capacitor.ts:54](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/mobility-capacitor.ts#L54)
 
 Pitch rate at this mass and allocation, in degrees per second.
 
@@ -38,7 +38,7 @@ Pitch rate at this mass and allocation, in degrees per second.
 
 > `readonly` **roll**: `number`
 
-Defined in: [src/ships/mobility-capacitor.ts:56](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/mobility-capacitor.ts#L56)
+Defined in: [src/ships/mobility-capacitor.ts:56](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/mobility-capacitor.ts#L56)
 
 Roll rate at this mass and allocation, in degrees per second.
 
@@ -48,7 +48,7 @@ Roll rate at this mass and allocation, in degrees per second.
 
 > `readonly` **speed**: `number`
 
-Defined in: [src/ships/mobility-capacitor.ts:52](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/mobility-capacitor.ts#L52)
+Defined in: [src/ships/mobility-capacitor.ts:52](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/mobility-capacitor.ts#L52)
 
 Top speed at this mass and allocation, in metres per second.
 
@@ -58,6 +58,6 @@ Top speed at this mass and allocation, in metres per second.
 
 > `readonly` **yaw**: `number`
 
-Defined in: [src/ships/mobility-capacitor.ts:58](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/c2d863da8a319942ea28ae6c77e02b3e2cfe35b2/typescript/src/ships/mobility-capacitor.ts#L58)
+Defined in: [src/ships/mobility-capacitor.ts:58](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/mobility-capacitor.ts#L58)
 
 Yaw rate at this mass and allocation, in degrees per second.
