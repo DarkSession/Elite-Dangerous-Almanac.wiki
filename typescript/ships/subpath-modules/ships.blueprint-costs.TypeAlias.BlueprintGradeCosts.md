@@ -4,7 +4,7 @@
 
 > **BlueprintGradeCosts** = `Readonly`\<`Record`\<`string`, readonly [`EngineeringMaterial`](../wiki/ships.Interface.EngineeringMaterial)[]\>\>
 
-Defined in: [src/ships/blueprint-costs.ts:41](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/blueprint-costs.ts#L41)
+Defined in: [src/ships/blueprint-costs.ts:41](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/ships/blueprint-costs.ts#L41)
 
 Material recipes for one blueprint, keyed by grade (`"1"`–`"5"`). Each list is the
 cost of one roll at that grade.

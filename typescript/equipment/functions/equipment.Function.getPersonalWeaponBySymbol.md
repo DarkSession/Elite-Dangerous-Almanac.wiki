@@ -4,7 +4,7 @@
 
 > **getPersonalWeaponBySymbol**(`symbol`): [`PersonalWeapon`](../wiki/equipment.Interface.PersonalWeapon) \| `null`
 
-Defined in: [src/equipment/weapons.ts:149](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/equipment/weapons.ts#L149)
+Defined in: [src/equipment/weapons.ts:149](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/equipment/weapons.ts#L149)
 
 Look up a handheld weapon by its Frontier journal symbol, case-insensitively.
 

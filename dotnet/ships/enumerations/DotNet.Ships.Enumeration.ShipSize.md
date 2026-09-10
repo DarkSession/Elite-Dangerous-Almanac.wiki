@@ -2,7 +2,7 @@
 
 # Enumeration: ShipSize
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:6](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L6)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:6](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L6)
 
 The landing-pad size class a hull requires.
 
@@ -12,7 +12,7 @@ The landing-pad size class a hull requires.
 
 > **Small**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:9](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L9)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:9](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L9)
 
 A small pad.
 
@@ -20,7 +20,7 @@ A small pad.
 
 > **Medium**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:12](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L12)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:12](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L12)
 
 A medium pad.
 
@@ -28,6 +28,6 @@ A medium pad.
 
 > **Large**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:15](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L15)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:15](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L15)
 
 A large pad.

@@ -4,7 +4,7 @@
 
 > **getMaterialBySymbol**(`symbol`, `materials?`): [`Material`](../wiki/materials.Interface.Material) \| `null`
 
-Defined in: [src/materials/materials.ts:221](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/materials/materials.ts#L221)
+Defined in: [src/materials/materials.ts:221](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/materials/materials.ts#L221)
 
 Look up a material by its Frontier symbol / journal id (case-insensitive).
 

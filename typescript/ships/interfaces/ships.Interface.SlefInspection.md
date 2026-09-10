@@ -2,7 +2,7 @@
 
 # Interface: SlefInspection
 
-Defined in: [src/ships/slef.ts:455](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/slef.ts#L455)
+Defined in: [src/ships/slef.ts:455](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/ships/slef.ts#L455)
 
 Tolerant SLEF inspection result.
 
@@ -12,7 +12,7 @@ Tolerant SLEF inspection result.
 
 > `readonly` **diagnostics**: readonly [`SlefDiagnostic`](../wiki/ships.Interface.SlefDiagnostic)[]
 
-Defined in: [src/ships/slef.ts:459](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/slef.ts#L459)
+Defined in: [src/ships/slef.ts:459](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/ships/slef.ts#L459)
 
 Rejected entries, retaining their input order.
 
@@ -22,6 +22,6 @@ Rejected entries, retaining their input order.
 
 > `readonly` **entries**: readonly [`SlefEntry`](../wiki/ships.Interface.SlefEntry)[]
 
-Defined in: [src/ships/slef.ts:457](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/slef.ts#L457)
+Defined in: [src/ships/slef.ts:457](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/ships/slef.ts#L457)
 
 Valid entries, retaining their input order.

@@ -2,7 +2,7 @@
 
 # Record: FittedWeaponMetrics
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:131](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L131)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:131](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L131)
 
 One fitted weapon and what it does.
 
@@ -62,7 +62,7 @@ What it holds when fully rearmed, post-engineering, or `null` for a laser, which
 
 > **ArmourPiercing**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:152](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L152)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:152](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L152)
 
 The armour-piercing rating, where it is known.
 
@@ -76,7 +76,7 @@ Whether the weapon is switched on. A switched-off one joins no total.
 
 > **FalloffRange**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:143](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L143)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:143](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L143)
 
 Where the damage starts to fall off, in metres, where the weapon states it.
 
@@ -84,7 +84,7 @@ Where the damage starts to fall off, in metres, where the weapon states it.
 
 > **MaximumRange**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:140](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L140)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:140](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L140)
 
 The effective range in metres, where the fitted weapon states one.
 
@@ -104,7 +104,7 @@ The weapon's display name.
 
 > **ProjectileRange**: [`ProjectileRangeBoundaries`](../wiki/DotNet.Ships.Record.ProjectileRangeBoundaries)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:149](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L149)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:149](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L149)
 
 The exact projectile boundaries, where they are known. These are not effective distances, and stay separate from the range and the falloff.
 

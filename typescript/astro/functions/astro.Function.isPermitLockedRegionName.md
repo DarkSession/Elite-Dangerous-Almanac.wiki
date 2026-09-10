@@ -4,7 +4,7 @@
 
 > **isPermitLockedRegionName**(`name`): `boolean`
 
-Defined in: [src/astro/permit-locked-regions.ts:46](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/astro/permit-locked-regions.ts#L46)
+Defined in: [src/astro/permit-locked-regions.ts:46](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/astro/permit-locked-regions.ts#L46)
 
 Whether a region is permit-locked, by its exact name.
 

@@ -4,7 +4,7 @@
 
 > **sectorGridPositionFromName**(`name`): [`SectorGridPosition`](../wiki/astro.Interface.SectorGridPosition) \| `null`
 
-Defined in: [src/astro/sector-name.ts:900](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/astro/sector-name.ts#L900)
+Defined in: [src/astro/sector-name.ts:900](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/astro/sector-name.ts#L900)
 
 The grid position a procedural sector name maps to, or `null` if the name is
 not a valid procedural sector name.

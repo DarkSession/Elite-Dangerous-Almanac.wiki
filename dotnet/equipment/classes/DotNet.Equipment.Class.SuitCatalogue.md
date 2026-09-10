@@ -2,7 +2,7 @@
 
 # Class: SuitCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs:21](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs#L21)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs:21](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs#L21)
 
 The personal-suit catalogue and the lookups that search it.
 
@@ -18,7 +18,7 @@ The catalogue loads from its shared data file on first use. Every record is immu
 
 > `static` **All**: `IReadOnlyList<`[`Suit`](../wiki/DotNet.Equipment.Record.Suit)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs#L34)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs#L34)
 
 Every personal suit, including the Flight Suit no upgrade reaches.
 
@@ -28,7 +28,7 @@ Every personal suit, including the Flight Suit no upgrade reaches.
 
 > `static` **FindByFamily**(`family`): [`Suit`](../wiki/DotNet.Equipment.Record.Suit)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs:40](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs#L40)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs:40](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs#L40)
 
 Finds a suit by its grade-independent family.
 
@@ -54,7 +54,7 @@ Case and surrounding whitespace are ignored. An absent family is a miss.
 
 > `static` **FindByName**(`name`): [`Suit`](../wiki/DotNet.Equipment.Record.Suit)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs#L47)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs#L47)
 
 Finds a suit by its display name.
 
@@ -80,7 +80,7 @@ Case and surrounding whitespace are ignored. An absent name is a miss.
 
 > `static` **FindBySymbol**(`symbol`): [`SuitIdentity`](../wiki/DotNet.Equipment.Record.SuitIdentity)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs:57](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs#L57)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs:57](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs#L57)
 
 Resolves the grade-specific item symbol a journal suit event reports.
 
@@ -106,7 +106,7 @@ Case and surrounding whitespace are ignored. An absent symbol is a miss.
 
 > `static` **Grade**(`suit`, `grade`): [`SuitGrade`](../wiki/DotNet.Equipment.Record.SuitGrade)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs:66](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs#L66)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs:66](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Equipment/SuitCatalogue.cs#L66)
 
 Reads one suit's stats at one grade.
 

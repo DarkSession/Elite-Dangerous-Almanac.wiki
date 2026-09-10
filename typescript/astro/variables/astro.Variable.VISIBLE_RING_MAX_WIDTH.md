@@ -4,7 +4,7 @@
 
 > `const` **VISIBLE\_RING\_MAX\_WIDTH**: `1000000000` = `1e9`
 
-Defined in: [src/astro/body-rings.ts:68](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/astro/body-rings.ts#L68)
+Defined in: [src/astro/body-rings.ts:68](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/astro/body-rings.ts#L68)
 
 Width, in metres, below which a ring is drawn whatever its density — see
 [isInvisibleRing](../wiki/astro.Function.isInvisibleRing).

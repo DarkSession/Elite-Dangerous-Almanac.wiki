@@ -370,10 +370,11 @@
 > </details>
 >
 > <details open>
-> <summary>Functions (22)</summary>
+> <summary>Functions (23)</summary>
 >
 > - [getBlueprintName](../wiki/i18n.Function.getBlueprintName)
 > - [getCalculationIssueMessage](../wiki/i18n.Function.getCalculationIssueMessage)
+> - [getCodexRegionName](../wiki/i18n.Function.getCodexRegionName)
 > - [getCommodityName](../wiki/i18n.Function.getCommodityName)
 > - [getExperimentalEffectDescription](../wiki/i18n.Function.getExperimentalEffectDescription)
 > - [getExperimentalEffectName](../wiki/i18n.Function.getExperimentalEffectName)

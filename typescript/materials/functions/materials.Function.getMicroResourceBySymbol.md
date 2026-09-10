@@ -4,7 +4,7 @@
 
 > **getMicroResourceBySymbol**(`symbol`, `microResources?`): [`MicroResource`](../wiki/materials.Interface.MicroResource) \| `null`
 
-Defined in: [src/materials/micro-resources.ts:127](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/materials/micro-resources.ts#L127)
+Defined in: [src/materials/micro-resources.ts:127](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/materials/micro-resources.ts#L127)
 
 Look up a micro resource by its Frontier symbol / journal id (case-insensitive).
 

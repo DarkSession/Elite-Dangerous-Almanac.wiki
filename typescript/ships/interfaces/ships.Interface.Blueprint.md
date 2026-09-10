@@ -2,7 +2,7 @@
 
 # Interface: Blueprint
 
-Defined in: [src/ships/engineering.ts:174](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/engineering.ts#L174)
+Defined in: [src/ships/engineering.ts:174](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/ships/engineering.ts#L174)
 
 One engineering blueprint — its in-game display name and its per-grade data.
 
@@ -20,7 +20,7 @@ journal id shared by two recipes is resolved against the fitted module by
 
 > `readonly` **grades**: [`BlueprintGrades`](../wiki/ships.TypeAlias.BlueprintGrades)
 
-Defined in: [src/ships/engineering.ts:178](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/engineering.ts#L178)
+Defined in: [src/ships/engineering.ts:178](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/ships/engineering.ts#L178)
 
 The blueprint's grades, keyed by grade number as a string (`"1"`–`"5"`).
 
@@ -30,6 +30,6 @@ The blueprint's grades, keyed by grade number as a string (`"1"`–`"5"`).
 
 > `readonly` **name**: `string`
 
-Defined in: [src/ships/engineering.ts:176](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/typescript/src/ships/engineering.ts#L176)
+Defined in: [src/ships/engineering.ts:176](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/ships/engineering.ts#L176)
 
 The in-game display name, e.g. `"Increased range"`, `"Fuel Scoop — Scoop rate enhanced"`.

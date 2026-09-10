@@ -2,7 +2,7 @@
 
 # Record: PowerConsumer
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:13](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L13)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:13](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L13)
 
 One fitted module's claim on the power plant.
 
@@ -30,7 +30,7 @@ The power draw, in megawatts, post-engineering. It must be finite and zero or mo
 
 > **DeployedOnly**: `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:28](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L28)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:28](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L28)
 
 Whether the module draws only while the hardpoints are deployed. This is true for every weapon, and for the utility fittings that are not always powered.
 
@@ -44,7 +44,7 @@ The power draw, in megawatts, post-engineering. It must be finite and zero or mo
 
 > **Enabled**: `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:22](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L22)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:22](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L22)
 
 Whether the module is switched on. A module switched off draws nothing.
 
@@ -52,7 +52,7 @@ Whether the module is switched on. A module switched off draws nothing.
 
 > **Label**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:31](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L31)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:31](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L31)
 
 An optional label for the module, which the arithmetic ignores.
 
@@ -60,7 +60,7 @@ An optional label for the module, which the arithmetic ignores.
 
 > **Priority**: `int?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:19](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L19)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:19](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L19)
 
 The priority group, from one through five, as the outfitting panel numbers them. A value outside that range is clamped into it, and an absent one means group one.
 
@@ -68,6 +68,6 @@ The priority group, from one through five, as the outfitting panel numbers them.
 
 > **Symbol**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L34)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L34)
 
 An optional module symbol, carried through to the result.

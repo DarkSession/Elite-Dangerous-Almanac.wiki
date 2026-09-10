@@ -2,7 +2,7 @@
 
 # Class: PersonalUpgradeCosts
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs:19](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs#L19)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs:19](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs#L19)
 
 What climbing a suit or a weapon up its grade ladder costs.
 
@@ -18,7 +18,7 @@ The stock article is grade one, so a ladder states the four steps that reach gra
 
 > `static` **Suit**(`family`, `targetGrade`, `currentGrade?`): `IReadOnlyList<`[`PersonalEngineeringIngredient`](../wiki/DotNet.Equipment.Record.PersonalEngineeringIngredient)`>?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs:56](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs#L56)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs:56](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs#L56)
 
 What climbing a suit from one grade to another costs altogether.
 
@@ -58,7 +58,7 @@ Either grade is not one through five.
 
 > `static` **SuitStep**(`family`, `targetGrade`): `IReadOnlyList<`[`PersonalEngineeringIngredient`](../wiki/DotNet.Equipment.Record.PersonalEngineeringIngredient)`>?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs#L34)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs#L34)
 
 What one step of a suit's ladder costs.
 
@@ -92,7 +92,7 @@ The target grade is not a whole number from two through five.
 
 > `static` **Weapon**(`symbol`, `targetGrade`, `currentGrade?`): `IReadOnlyList<`[`PersonalEngineeringIngredient`](../wiki/DotNet.Equipment.Record.PersonalEngineeringIngredient)`>?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs:99](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs#L99)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs:99](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs#L99)
 
 What climbing a weapon from one grade to another costs altogether.
 
@@ -132,7 +132,7 @@ Either grade is not one through five.
 
 > `static` **WeaponStep**(`symbol`, `targetGrade`): `IReadOnlyList<`[`PersonalEngineeringIngredient`](../wiki/DotNet.Equipment.Record.PersonalEngineeringIngredient)`>?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs#L78)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalUpgradeCosts.cs#L78)
 
 What one step of a weapon's ladder costs.
 

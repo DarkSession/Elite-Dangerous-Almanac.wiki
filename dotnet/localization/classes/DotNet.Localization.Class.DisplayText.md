@@ -2,7 +2,7 @@
 
 # Class: DisplayText
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:29](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L29)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:30](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L30)
 
 Source-backed display names and descriptions for the outfitting, personal-equipment, engineering, material and market catalogues.
 
@@ -24,7 +24,7 @@ A mount label, a slot name and a diagnostic message are English prose written he
 
 > `static` **BlueprintName**(`blueprintSymbol`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:109](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L109)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:113](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L113)
 
 Reads an engineering blueprint's display name.
 
@@ -52,7 +52,7 @@ The name, or `null` for a miss.
 
 > `static` **CalculationIssueMessage**(`issue`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs:121](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs#L121)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs:121](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs#L121)
 
 Reads a calculation finding's message.
 
@@ -82,11 +82,45 @@ The message, or `null` for a tag that is not English.
 
 The finding is absent.
 
+### CodexRegionName()
+
+> `static` **CodexRegionName**(`regionId`, `locale`): `string?`
+
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:163](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L163)
+
+Reads a galactic codex region's display name.
+
+#### Parameters
+
+##### regionId
+
+`int`
+
+The region identifier, 1 to 42, as `Astronomy.CodexRegion.Id` carries it. Region 0 means "outside the mapped region grid" and has no name.
+
+##### locale
+
+`string?`
+
+A BCP 47 tag, such as `de` or `de-DE`.
+
+#### Returns
+
+`string?`
+
+The name, or `null` where the identifier is outside 1 to 42 or the catalogue carries no such language.
+
+#### Remarks
+
+The catalogue is keyed by the region identifier, not by the English name, because the identifier is the region's stable identity and the name is the value being translated.
+
+Every stored language is complete, so a language it carries always answers. The game leaves many regions untranslated in some languages, and spells Izanami, Temple, Mare Somnia, Xibalba and Tenebrae alike in all six. Those source values are stored verbatim rather than read as a missing translation.
+
 ### CommodityName()
 
 > `static` **CommodityName**(`symbol`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:133](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L133)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:137](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L137)
 
 Reads a market commodity's display name.
 
@@ -114,7 +148,7 @@ The name, or `null` for a miss.
 
 > `static` **ExperimentalEffectDescription**(`effectSymbol`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:126](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L126)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:130](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L130)
 
 Reads an experimental effect's description.
 
@@ -142,7 +176,7 @@ The game's own display prose, or `null` for a miss. No other catalogue publishes
 
 > `static` **ExperimentalEffectName**(`effectSymbol`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:116](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L116)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:120](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L120)
 
 Reads an experimental effect's display name.
 
@@ -170,7 +204,7 @@ The name, or `null` for a miss.
 
 > `static` **LoadoutEditErrorMessage**(`error`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs:143](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs#L143)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs:143](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs#L143)
 
 Reads a refused edit's message.
 
@@ -204,7 +238,7 @@ The refusal is absent.
 
 > `static` **LoadoutIssueMessage**(`issue`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs:110](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs#L110)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs:110](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs#L110)
 
 Reads a validation finding's message.
 
@@ -238,7 +272,7 @@ The finding is absent.
 
 > `static` **LoadoutSlotName**(`slot`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs:87](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs#L87)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs:87](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs#L87)
 
 Reads a ship mount's label.
 
@@ -272,7 +306,7 @@ The mount is absent.
 
 > `static` **MaterialName**(`symbol`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:140](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L140)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:173](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L173)
 
 Reads an engineering material's display name.
 
@@ -300,7 +334,7 @@ The name, or `null` for a miss.
 
 > `static` **MicroResourceName**(`symbol`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:147](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L147)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:180](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L180)
 
 Reads an Odyssey micro-resource's display name.
 
@@ -328,7 +362,7 @@ The name, or `null` for a miss.
 
 > `static` **ModuleName**(`symbol`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L88)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L92)
 
 Reads an outfitting module's display name.
 
@@ -360,7 +394,7 @@ Every stored language is complete for this catalogue, so a language it carries a
 
 > `static` **OutfittingFamilyName**(`familyId`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L102)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L106)
 
 Reads an outfitting family's display name.
 
@@ -392,7 +426,7 @@ This catalogue is the sparsest one: a family the game does not name separately i
 
 > `static` **PersonalModificationDescription**(`modificationSymbol`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:192](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L192)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:225](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L225)
 
 Reads a personal modification's description.
 
@@ -420,7 +454,7 @@ The game's own display prose, or `null` for a miss.
 
 > `static` **PersonalModificationName**(`modificationSymbol`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:185](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L185)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:218](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L218)
 
 Reads a personal modification's display name.
 
@@ -448,7 +482,7 @@ The name, or `null` for a miss.
 
 > `static` **PersonalMountName**(`mount`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs:74](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs#L74)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs:74](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs#L74)
 
 Reads a suit weapon mount's label.
 
@@ -482,7 +516,7 @@ The mount is absent.
 
 > `static` **PersonalToolName**(`id`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:171](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L171)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:204](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L204)
 
 Reads a suit tool's display name.
 
@@ -510,7 +544,7 @@ The name, or `null` for a miss.
 
 > `static` **PersonalWeaponDescription**(`symbol`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:178](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L178)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:211](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L211)
 
 Reads a personal weapon's description.
 
@@ -538,7 +572,7 @@ The game's own display prose, or `null` for a miss.
 
 > `static` **PreEngineeredVariantName**(`variant`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs:51](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs#L51)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs:51](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs#L51)
 
 Reads a pre-engineered variant's display name.
 
@@ -576,7 +610,7 @@ The variant is absent.
 
 > `static` **SlefDiagnosticMessage**(`diagnostic`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs:132](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs#L132)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs:132](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs#L132)
 
 Reads an import diagnostic's message.
 
@@ -610,7 +644,7 @@ The diagnostic is absent.
 
 > `static` **SlotRestrictionLabel**(`restriction`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs:100](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs#L100)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs:100](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.Diagnostics.cs#L100)
 
 Reads the label for what a restricted mount takes.
 
@@ -638,7 +672,7 @@ The label, or `null` for a tag that is not English, or a restriction this packag
 
 > `static` **SuitDescription**(`suit`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:164](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L164)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:197](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L197)
 
 Reads a personal suit's description.
 
@@ -666,7 +700,7 @@ The game's own display prose, or `null` for a miss.
 
 > `static` **SuitName**(`suit`, `locale`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:157](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L157)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs:190](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Localization/DisplayText.cs#L190)
 
 Reads a personal suit's display name.
 

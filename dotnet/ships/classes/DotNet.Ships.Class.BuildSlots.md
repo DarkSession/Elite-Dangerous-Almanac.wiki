@@ -2,7 +2,7 @@
 
 # Class: BuildSlots
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlots.cs:25](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlots.cs#L25)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlots.cs:25](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlots.cs#L25)
 
 The slot model for a ship build: it expands a hull's layout into keyed mounts, and it reads a journal slot name back into the same shape.
 
@@ -18,7 +18,7 @@ This class holds no data. [`Enumerate`](../wiki/DotNet.Ships.Class.BuildSlots#en
 
 > `static` **Enumerate**(`layout`): `IReadOnlyList<`[`BuildSlot`](../wiki/DotNet.Ships.Record.BuildSlot)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlots.cs:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlots.cs#L102)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlots.cs:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlots.cs#L102)
 
 Expands a hull's layout into keyed mounts, in outfitting-panel order: hardpoints, utility mounts, armour, the seven core internals, the optional internals, then the cargo hatch.
 
@@ -52,7 +52,7 @@ A restricted optional takes a name numbered within its own restriction and consu
 
 > `static` **ParseName**(`slot`): [`ParsedSlot`](../wiki/DotNet.Ships.Record.ParsedSlot)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlots.cs:201](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlots.cs#L201)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlots.cs:201](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlots.cs#L201)
 
 Reads a journal slot name into a classification.
 

@@ -2,7 +2,7 @@
 
 # Record: CodexRegion
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs:36](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/5f8688953701cab881780a8e9b82a34e98ec98fd/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs#L36)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs:41](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs#L41)
 
 One of the galaxy's codex regions.
 
@@ -28,7 +28,7 @@ The region's number, one through 42.
 
 `string`
 
-The region name, such as `Inner Orion Spur`.
+The region name in English, such as `Inner Orion Spur`. For a player's own language, pass `Id` to `Localization.DisplayText.CodexRegionName`, which reads a separate catalogue.
 
 ##### Grayscale
 
@@ -102,4 +102,4 @@ The region's number, one through 42.
 
 > **Name**: `string`
 
-The region name, such as `Inner Orion Spur`.
+The region name in English, such as `Inner Orion Spur`. For a player's own language, pass `Id` to `Localization.DisplayText.CodexRegionName`, which reads a separate catalogue.
