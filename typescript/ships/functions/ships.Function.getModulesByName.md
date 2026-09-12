@@ -4,7 +4,7 @@
 
 > **getModulesByName**(`name`, `modules?`): [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule)[]
 
-Defined in: [src/ships/modules.ts:922](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/ships/modules.ts#L922)
+Defined in: [src/ships/modules.ts:922](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/modules.ts#L922)
 
 Every module with a given display name, in catalogue order.
 

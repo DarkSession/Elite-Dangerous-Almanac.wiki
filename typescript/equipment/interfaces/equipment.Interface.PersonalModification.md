@@ -2,7 +2,7 @@
 
 # Interface: PersonalModification
 
-Defined in: [src/equipment/modifications.ts:31](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/equipment/modifications.ts#L31)
+Defined in: [src/equipment/modifications.ts:31](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/equipment/modifications.ts#L31)
 
 One permanent personal-equipment engineering recipe.
 
@@ -12,7 +12,7 @@ One permanent personal-equipment engineering recipe.
 
 > `readonly` **engineers**: readonly `string`[]
 
-Defined in: [src/equipment/modifications.ts:37](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/equipment/modifications.ts#L37)
+Defined in: [src/equipment/modifications.ts:37](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/equipment/modifications.ts#L37)
 
 English names of the on-foot engineers who offer the modification.
 
@@ -22,7 +22,7 @@ English names of the on-foot engineers who offer the modification.
 
 > `readonly` **modifiers**: readonly [`PersonalModifier`](../wiki/equipment.Interface.PersonalModifier)[]
 
-Defined in: [src/equipment/modifications.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/equipment/modifications.ts#L60)
+Defined in: [src/equipment/modifications.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/equipment/modifications.ts#L60)
 
 The stat multipliers the modification applies, in the order the game applies
 them. Fold one onto a base value with `applyPersonalModifiers` from
@@ -52,7 +52,7 @@ personal stats panel does not put a number on; see
 
 > `readonly` **name**: `string`
 
-Defined in: [src/equipment/modifications.ts:33](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/equipment/modifications.ts#L33)
+Defined in: [src/equipment/modifications.ts:33](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/equipment/modifications.ts#L33)
 
 English in-game display name.
 
@@ -62,6 +62,6 @@ English in-game display name.
 
 > `readonly` **target**: [`PersonalModificationTarget`](../wiki/equipment.TypeAlias.PersonalModificationTarget)
 
-Defined in: [src/equipment/modifications.ts:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/equipment/modifications.ts#L35)
+Defined in: [src/equipment/modifications.ts:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/equipment/modifications.ts#L35)
 
 Whether the modification fits suits or handheld weapons.

@@ -2,7 +2,7 @@
 
 # Class: MobilityCapacitor
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/MobilityCapacitor.cs:36](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/MobilityCapacitor.cs#L36)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/MobilityCapacitor.cs:36](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/MobilityCapacitor.cs#L36)
 
 The ENG capacitor: speed and handling at a chosen ENG-pip allocation.
 
@@ -20,7 +20,7 @@ Reference implementations: EDCD/Coriolis and EDSY. The algorithm is ported as fa
 
 > `static` **Metrics**(`input`, `enginesPips?`): [`MobilityCapacitorMetrics`](../wiki/DotNet.Ships.Record.MobilityCapacitorMetrics)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/MobilityCapacitor.cs:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/MobilityCapacitor.cs#L61)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/MobilityCapacitor.cs:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/MobilityCapacitor.cs#L61)
 
 Calculates a loaded ship's speed and rotation rates at one ENG-pip allocation.
 

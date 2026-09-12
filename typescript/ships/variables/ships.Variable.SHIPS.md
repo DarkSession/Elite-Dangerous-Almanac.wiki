@@ -4,7 +4,7 @@
 
 > `const` **SHIPS**: readonly [`Ship`](../wiki/ships.Interface.Ship)[]
 
-Defined in: [src/ships/ships.ts:160](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/ships/ships.ts#L160)
+Defined in: [src/ships/ships.ts:160](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/ships.ts#L160)
 
 Every player-flyable ship hull, in Frontier's shipyard order — roughly the order the
 hulls were introduced, beginning with the Sidewinder.

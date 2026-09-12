@@ -2,7 +2,7 @@
 
 # Record: LoadoutCalculationModule
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:162](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L162)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:162](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L162)
 
 One fitted module reduced to the contributions an aggregate needs.
 
@@ -26,7 +26,7 @@ The post-engineering mass, in tonnes.
 
 > **CabinCapacity**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:168](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L168)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:168](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L168)
 
 The berths, on a passenger cabin and nothing else.
 
@@ -34,7 +34,7 @@ The berths, on a passenger cabin and nothing else.
 
 > **CargoCapacity**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:165](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L165)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:165](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L165)
 
 The cargo tonnes, on a cargo rack and nothing else.
 
@@ -42,7 +42,7 @@ The cargo tonnes, on a cargo rack and nothing else.
 
 > **FuelCapacity**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:171](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L171)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:171](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L171)
 
 The fuel tonnes, on a fuel tank and nothing else.
 

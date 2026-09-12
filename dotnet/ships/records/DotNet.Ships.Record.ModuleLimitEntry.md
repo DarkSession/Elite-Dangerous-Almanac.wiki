@@ -2,7 +2,7 @@
 
 # Record: ModuleLimitEntry
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs:11](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs#L11)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs:11](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs#L11)
 
 The limit facts one fitted module carries.
 
@@ -50,7 +50,7 @@ The allowance increase this module grants, if any.
 
 > `static` **FromModule**(`module`): [`ModuleLimitEntry`](../wiki/DotNet.Ships.Record.ModuleLimitEntry)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs:19](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs#L19)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs:19](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs#L19)
 
 Reads the limit facts off a catalogue or fitted module.
 

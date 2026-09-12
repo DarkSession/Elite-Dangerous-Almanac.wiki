@@ -4,7 +4,7 @@
 
 > `const` **CONSUMABLE\_MICRO\_RESOURCES**: readonly [`MicroResource`](../wiki/materials.Interface.MicroResource)[]
 
-Defined in: [src/materials/micro-resources-consumable.ts:32](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/materials/micro-resources-consumable.ts#L32)
+Defined in: [src/materials/micro-resources-consumable.ts:32](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/materials/micro-resources-consumable.ts#L32)
 
 Every consumable micro resource, in Frontier's registry order.
 

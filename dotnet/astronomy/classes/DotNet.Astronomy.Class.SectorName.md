@@ -2,7 +2,7 @@
 
 # Class: SectorName
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs:38](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs#L38)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs:38](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs#L38)
 
 The names the game gives the sectors it does not name by hand.
 
@@ -20,7 +20,7 @@ The algorithm is the EDTS reference one. See `ATTRIBUTIONS.md` for credit and li
 
 > `static` **Canonicalize**(`name`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs#L104)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs#L104)
 
 Writes a procedural sector name in its own casing.
 
@@ -42,7 +42,7 @@ The name as the game writes it, such as `Blae Eock` for `blae eock`, or `null` w
 
 > `static` **FromGridPosition**(`position`): `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs#L50)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs#L50)
 
 Reads the procedural name of one sector.
 
@@ -74,7 +74,7 @@ An axis is outside zero through 127, or the generator gives that place no name.
 
 > `static` **ToGridPosition**(`name`): [`SectorGridPosition`](../wiki/DotNet.Astronomy.Record.SectorGridPosition)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs#L73)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs#L73)
 
 Reads the grid position one procedural sector name states.
 

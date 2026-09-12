@@ -2,7 +2,7 @@
 
 # Interface: PersonalWeaponMetrics
 
-Defined in: [src/equipment/weapons.ts:201](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/equipment/weapons.ts#L201)
+Defined in: [src/equipment/weapons.ts:201](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/equipment/weapons.ts#L201)
 
 What one handheld weapon does per second at a grade, sustained and unsustained.
 
@@ -16,7 +16,7 @@ Frozen, so a result can be held and shared without a defensive copy.
 
 > `readonly` **damagePerSecond**: `number`
 
-Defined in: [src/equipment/weapons.ts:211](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/equipment/weapons.ts#L211)
+Defined in: [src/equipment/weapons.ts:211](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/equipment/weapons.ts#L211)
 
 Damage per second while firing, reloads ignored.
 
@@ -26,7 +26,7 @@ Damage per second while firing, reloads ignored.
 
 > `readonly` **damagePerShot**: `number`
 
-Defined in: [src/equipment/weapons.ts:203](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/equipment/weapons.ts#L203)
+Defined in: [src/equipment/weapons.ts:203](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/equipment/weapons.ts#L203)
 
 Damage of one trigger pull — every projectile of every round in it.
 
@@ -36,7 +36,7 @@ Damage of one trigger pull — every projectile of every round in it.
 
 > `readonly` **headshotDamagePerShot**: `number`
 
-Defined in: [src/equipment/weapons.ts:205](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/equipment/weapons.ts#L205)
+Defined in: [src/equipment/weapons.ts:205](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/equipment/weapons.ts#L205)
 
 [PersonalWeaponMetrics.damagePerShot](#damagepershot) with every projectile hitting the head.
 
@@ -46,7 +46,7 @@ Defined in: [src/equipment/weapons.ts:205](https://github.com/DarkSession/Elite-
 
 > `readonly` **rateOfFire**: `number`
 
-Defined in: [src/equipment/weapons.ts:207](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/equipment/weapons.ts#L207)
+Defined in: [src/equipment/weapons.ts:207](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/equipment/weapons.ts#L207)
 
 Trigger pulls per second.
 
@@ -56,7 +56,7 @@ Trigger pulls per second.
 
 > `readonly` **sustainedDamagePerSecond**: `number`
 
-Defined in: [src/equipment/weapons.ts:213](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/equipment/weapons.ts#L213)
+Defined in: [src/equipment/weapons.ts:213](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/equipment/weapons.ts#L213)
 
 Damage per second averaged over reloads — the figure a long fight sees.
 
@@ -66,6 +66,6 @@ Damage per second averaged over reloads — the figure a long fight sees.
 
 > `readonly` **sustainedRateOfFire**: `number`
 
-Defined in: [src/equipment/weapons.ts:209](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/equipment/weapons.ts#L209)
+Defined in: [src/equipment/weapons.ts:209](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/equipment/weapons.ts#L209)
 
 Trigger pulls per second averaged over reloads.

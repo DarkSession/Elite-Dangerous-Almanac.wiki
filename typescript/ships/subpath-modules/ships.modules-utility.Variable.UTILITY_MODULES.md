@@ -4,7 +4,7 @@
 
 > `const` **UTILITY\_MODULES**: readonly [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule)[]
 
-Defined in: [src/ships/modules-utility.ts:38](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/ships/modules-utility.ts#L38)
+Defined in: [src/ships/modules-utility.ts:38](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/modules-utility.ts#L38)
 
 Every utility-mount module, in Frontier's registry order.
 

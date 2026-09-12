@@ -2,7 +2,7 @@
 
 # Interface: BlueprintFeature
 
-Defined in: [src/ships/engineering.ts:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/ships/engineering.ts#L67)
+Defined in: [src/ships/engineering.ts:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/engineering.ts#L67)
 
 One stat a blueprint grade modifies, bounded by the quality roll.
 
@@ -12,7 +12,7 @@ One stat a blueprint grade modifies, bounded by the quality roll.
 
 > `readonly` **label**: `string`
 
-Defined in: [src/ships/engineering.ts:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/ships/engineering.ts#L79)
+Defined in: [src/ships/engineering.ts:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/engineering.ts#L79)
 
 The Modifier Label the stat is known by, e.g. `"FSDOptimalMass"`, `"Mass"`.
 
@@ -31,7 +31,7 @@ change, where a journal reports the resulting `"RateOfFire"` instead. See
 
 > `readonly` **max**: `number`
 
-Defined in: [src/ships/engineering.ts:85](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/ships/engineering.ts#L85)
+Defined in: [src/ships/engineering.ts:85](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/engineering.ts#L85)
 
 Modifier value at quality `1` (the best roll).
 
@@ -41,7 +41,7 @@ Modifier value at quality `1` (the best roll).
 
 > `readonly` **method**: [`ModifierMethod`](../wiki/ships.TypeAlias.ModifierMethod)
 
-Defined in: [src/ships/engineering.ts:81](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/ships/engineering.ts#L81)
+Defined in: [src/ships/engineering.ts:81](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/engineering.ts#L81)
 
 How the value applies.
 
@@ -51,6 +51,6 @@ How the value applies.
 
 > `readonly` **min**: `number`
 
-Defined in: [src/ships/engineering.ts:83](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/ships/engineering.ts#L83)
+Defined in: [src/ships/engineering.ts:83](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/engineering.ts#L83)
 
 Modifier value at quality `0` (the worst roll).

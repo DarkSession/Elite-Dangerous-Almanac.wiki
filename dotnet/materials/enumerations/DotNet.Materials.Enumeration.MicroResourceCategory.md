@@ -2,7 +2,7 @@
 
 # Enumeration: MicroResourceCategory
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs:6](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs#L6)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs:6](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs#L6)
 
 Which on-foot inventory an Odyssey micro resource belongs to.
 
@@ -12,7 +12,7 @@ Which on-foot inventory an Odyssey micro resource belongs to.
 
 > **Component**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs:9](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs#L9)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs:9](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs#L9)
 
 The manufactured parts spent upgrading suits and hand weapons.
 
@@ -20,7 +20,7 @@ The manufactured parts spent upgrading suits and hand weapons.
 
 > **Consumable**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs:12](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs#L12)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs:12](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs#L12)
 
 The deployable field tools: medkits, energy cells, grenades, E-Breach.
 
@@ -28,7 +28,7 @@ The deployable field tools: medkits, energy cells, grenades, E-Breach.
 
 > **Data**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs:15](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs#L15)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs:15](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs#L15)
 
 The intel and files downloaded, stolen or traded on foot.
 
@@ -36,6 +36,6 @@ The intel and files downloaded, stolen or traded on foot.
 
 > **Item**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs:18](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs#L18)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs:18](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs#L18)
 
 The physical goods collected and traded on foot.

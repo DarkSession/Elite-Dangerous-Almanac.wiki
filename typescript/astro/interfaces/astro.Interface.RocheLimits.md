@@ -2,7 +2,7 @@
 
 # Interface: RocheLimits
 
-Defined in: [src/astro/body-physics.ts:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/astro/body-physics.ts#L67)
+Defined in: [src/astro/body-physics.ts:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/astro/body-physics.ts#L67)
 
 The two Roche limits for one pair of bodies, in metres from the primary's centre.
 
@@ -19,7 +19,7 @@ larger and the truth for a real body sits between them.
 
 > `readonly` **fluid**: `number`
 
-Defined in: [src/astro/body-physics.ts:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/astro/body-physics.ts#L78)
+Defined in: [src/astro/body-physics.ts:78](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/astro/body-physics.ts#L78)
 
 Fluid-body limit, in metres — `2.456 · R · (ρ_primary / ρ_satellite)^(1/3)`. The
 generous figure, for a satellite held together by gravity alone.
@@ -30,7 +30,7 @@ generous figure, for a satellite held together by gravity alone.
 
 > `readonly` **rigid**: `number`
 
-Defined in: [src/astro/body-physics.ts:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/astro/body-physics.ts#L73)
+Defined in: [src/astro/body-physics.ts:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/astro/body-physics.ts#L73)
 
 Rigid-body limit, in metres — `1.26 · R · (ρ_primary / ρ_satellite)^(1/3)`. The
 conservative figure: a solid body can survive closer than this only on its own

@@ -4,7 +4,7 @@
 
 > **microResourcesInCategory**(`category`): [`MicroResource`](../wiki/materials.Interface.MicroResource)[]
 
-Defined in: [src/materials/micro-resources.ts:178](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/typescript/src/materials/micro-resources.ts#L178)
+Defined in: [src/materials/micro-resources.ts:178](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/materials/micro-resources.ts#L178)
 
 Every micro resource in a given category, in catalogue order.
 

@@ -2,7 +2,7 @@
 
 # Record: GalacticPosition
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/GalacticPosition.cs:11](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Astronomy/GalacticPosition.cs#L11)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/GalacticPosition.cs:11](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Astronomy/GalacticPosition.cs#L11)
 
 A point in the galaxy, in light years, with Sol at the origin.
 

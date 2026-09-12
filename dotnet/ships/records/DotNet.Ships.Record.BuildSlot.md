@@ -2,7 +2,7 @@
 
 # Record: BuildSlot
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs:28](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/6c0cf030c1a2d20b6473b99ebdfb44b383e8613d/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs#L28)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs:28](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs#L28)
 
 One mount on a hull — its stable key, its kind and its size.
 
