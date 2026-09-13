@@ -2,7 +2,7 @@
 
 # Class: GameLocales
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:51](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L51)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:51](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L51)
 
 Reads a [`GameLocale`](../wiki/DotNet.Localization.Enumeration.GameLocale) from the tag an application holds.
 
@@ -12,7 +12,7 @@ Reads a [`GameLocale`](../wiki/DotNet.Localization.Enumeration.GameLocale) from 
 
 > `static` **TryParse**(`tag`, `locale`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L73)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L73)
 
 Reads the language one BCP 47 tag selects.
 

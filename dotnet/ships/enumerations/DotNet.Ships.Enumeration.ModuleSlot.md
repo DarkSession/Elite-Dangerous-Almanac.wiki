@@ -2,7 +2,7 @@
 
 # Enumeration: ModuleSlot
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:121](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L121)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:121](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L121)
 
 The fixed mount a module is built for.
 
@@ -20,7 +20,7 @@ The first seven members share their numeric values with [`CoreSlotType`](../wiki
 
 > **PowerPlant** = `CoreSlotType.PowerPlant`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:124](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L124)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:124](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L124)
 
 The power plant.
 
@@ -28,7 +28,7 @@ The power plant.
 
 > **Thrusters** = `CoreSlotType.Thrusters`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:127](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L127)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:127](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L127)
 
 The thrusters.
 
@@ -36,7 +36,7 @@ The thrusters.
 
 > **FrameShiftDrive** = `CoreSlotType.FrameShiftDrive`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:130](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L130)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:130](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L130)
 
 The frame shift drive.
 
@@ -44,7 +44,7 @@ The frame shift drive.
 
 > **LifeSupport** = `CoreSlotType.LifeSupport`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:133](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L133)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:133](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L133)
 
 Life support.
 
@@ -52,7 +52,7 @@ Life support.
 
 > **PowerDistributor** = `CoreSlotType.PowerDistributor`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:136](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L136)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:136](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L136)
 
 The power distributor.
 
@@ -60,7 +60,7 @@ The power distributor.
 
 > **Sensors** = `CoreSlotType.Sensors`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:139](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L139)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:139](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L139)
 
 The sensors.
 
@@ -68,7 +68,7 @@ The sensors.
 
 > **FuelTank** = `CoreSlotType.FuelTank`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:142](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L142)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:142](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L142)
 
 The main fuel tank.
 
@@ -76,6 +76,6 @@ The main fuel tank.
 
 > **Armour** = `100`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:147](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L147)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:147](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L147)
 
 The hull's armour mount, which takes the bulkheads made for that one hull.

@@ -4,7 +4,7 @@
 
 > **resolveBlueprintForModule**(`moduleSymbol`, `blueprintSymbol`): `string`
 
-Defined in: [src/ships/blueprint-journal.ts:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/blueprint-journal.ts#L79)
+Defined in: [src/ships/blueprint-journal.ts:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/blueprint-journal.ts#L79)
 
 The blueprint whose numbers a module actually rolls when a journal names `blueprint` on
 it — the same id back, except where the game spells two different recipes alike.

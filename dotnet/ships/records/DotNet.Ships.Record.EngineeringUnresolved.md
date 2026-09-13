@@ -2,7 +2,7 @@
 
 # Record: EngineeringUnresolved
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutImportOutcome.cs:71](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutImportOutcome.cs#L71)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutImportOutcome.cs:71](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutImportOutcome.cs#L71)
 
 The source stated engineering with no modifiers, and what it named could not be rolled, so the module keeps the figures of an unengineered one.
 

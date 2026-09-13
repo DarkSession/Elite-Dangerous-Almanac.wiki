@@ -2,7 +2,7 @@
 
 # Interface: BlueprintGrade
 
-Defined in: [src/ships/engineering.ts:115](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/engineering.ts#L115)
+Defined in: [src/ships/engineering.ts:115](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/engineering.ts#L115)
 
 One grade of a blueprint — the modifiers it applies to a module.
 
@@ -12,7 +12,7 @@ One grade of a blueprint — the modifiers it applies to a module.
 
 > `readonly` `optional` **damageDistribution?**: [`DamageDistribution`](../wiki/ships.Interface.DamageDistribution)
 
-Defined in: [src/ships/engineering.ts:123](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/engineering.ts#L123)
+Defined in: [src/ships/engineering.ts:123](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/engineering.ts#L123)
 
 Fixed damage-type split produced at this grade, when the blueprint converts a
 weapon's damage. Shares are fractions (`0.155` = 15.5%); absent types deal no
@@ -24,6 +24,6 @@ damage after conversion.
 
 > `readonly` **features**: readonly [`BlueprintFeature`](../wiki/ships.Interface.BlueprintFeature)[]
 
-Defined in: [src/ships/engineering.ts:117](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/engineering.ts#L117)
+Defined in: [src/ships/engineering.ts:117](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/engineering.ts#L117)
 
 The stat modifiers this grade applies (feed to [computeModifiers](../wiki/ships.Function.computeModifiers)).

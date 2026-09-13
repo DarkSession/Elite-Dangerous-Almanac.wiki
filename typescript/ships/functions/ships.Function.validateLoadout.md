@@ -4,7 +4,7 @@
 
 > **validateLoadout**(`input`): [`LoadoutValidation`](../wiki/ships.Interface.LoadoutValidation)
 
-Defined in: [src/ships/loadout-validation.ts:310](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/loadout-validation.ts#L310)
+Defined in: [src/ships/loadout-validation.ts:310](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/loadout-validation.ts#L310)
 
 Validate a resolved fitted build without importing any catalogue.
 

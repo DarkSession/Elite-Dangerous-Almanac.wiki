@@ -2,7 +2,7 @@
 
 # Interface: SectorGridPosition
 
-Defined in: [src/astro/sector-name.ts:42](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/astro/sector-name.ts#L42)
+Defined in: [src/astro/sector-name.ts:42](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/astro/sector-name.ts#L42)
 
 Integer position of a sector on the galaxy's sector grid.
 
@@ -24,7 +24,7 @@ const sector: SectorGridPosition = { sectorX: 39, sectorY: 31, sectorZ: 18 };
 
 > `readonly` **sectorX**: `number`
 
-Defined in: [src/astro/sector-name.ts:44](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/astro/sector-name.ts#L44)
+Defined in: [src/astro/sector-name.ts:44](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/astro/sector-name.ts#L44)
 
 Sector index along the galactic X axis (0–127).
 
@@ -34,7 +34,7 @@ Sector index along the galactic X axis (0–127).
 
 > `readonly` **sectorY**: `number`
 
-Defined in: [src/astro/sector-name.ts:46](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/astro/sector-name.ts#L46)
+Defined in: [src/astro/sector-name.ts:46](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/astro/sector-name.ts#L46)
 
 Sector index along the galactic Y axis (0–63 for addressable systems).
 
@@ -44,6 +44,6 @@ Sector index along the galactic Y axis (0–63 for addressable systems).
 
 > `readonly` **sectorZ**: `number`
 
-Defined in: [src/astro/sector-name.ts:48](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/astro/sector-name.ts#L48)
+Defined in: [src/astro/sector-name.ts:48](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/astro/sector-name.ts#L48)
 
 Sector index along the galactic Z axis (0–127).

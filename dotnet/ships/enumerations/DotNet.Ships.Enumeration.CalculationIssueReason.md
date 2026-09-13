@@ -2,7 +2,7 @@
 
 # Enumeration: CalculationIssueReason
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:41](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L41)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:41](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L41)
 
 Why a build metric could not produce a value.
 
@@ -12,7 +12,7 @@ Why a build metric could not produce a value.
 
 > **Missing**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:44](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L44)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:44](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L44)
 
 The module is not fitted at all.
 
@@ -20,7 +20,7 @@ The module is not fitted at all.
 
 > **Unresolved**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L47)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L47)
 
 A fitted module or a figure it needs is absent from the supplied data.
 
@@ -28,7 +28,7 @@ A fitted module or a figure it needs is absent from the supplied data.
 
 > **Disabled**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L50)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L50)
 
 The module is switched off.
 
@@ -36,7 +36,7 @@ The module is switched off.
 
 > **Shed**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:53](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L53)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:53](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L53)
 
 The priority budget sheds the module.
 
@@ -44,6 +44,6 @@ The priority budget sheds the module.
 
 > **Invalid**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:56](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L56)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:56](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L56)
 
 The value is known and not physical.

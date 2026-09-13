@@ -2,7 +2,7 @@
 
 # Enumeration: EngineeringEditKind
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:158](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L158)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:158](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L158)
 
 What an engineering edit did.
 
@@ -12,7 +12,7 @@ What an engineering edit did.
 
 > **Updated**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:161](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L161)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:161](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L161)
 
 The edit changed the fitted module.
 
@@ -20,7 +20,7 @@ The edit changed the fitted module.
 
 > **Unchanged**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:164](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L164)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:164](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L164)
 
 The build already held what the edit asked for.
 
@@ -28,6 +28,6 @@ The build already held what the edit asked for.
 
 > **Unsupported**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:167](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L167)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:167](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L167)
 
 The edit cannot be made without losing what the build states.

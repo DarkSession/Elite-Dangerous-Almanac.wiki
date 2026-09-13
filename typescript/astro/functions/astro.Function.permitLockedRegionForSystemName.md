@@ -4,7 +4,7 @@
 
 > **permitLockedRegionForSystemName**(`systemName`): `string` \| `null`
 
-Defined in: [src/astro/permit-locked-regions.ts:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/astro/permit-locked-regions.ts#L67)
+Defined in: [src/astro/permit-locked-regions.ts:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/astro/permit-locked-regions.ts#L67)
 
 Find the permit-locked region prefix applying to a system name.
 

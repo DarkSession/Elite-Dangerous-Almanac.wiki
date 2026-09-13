@@ -2,7 +2,7 @@
 
 # Record: BodyComposition
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:58](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L58)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:58](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L58)
 
 What a body is made of, by share.
 

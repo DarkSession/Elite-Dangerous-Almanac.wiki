@@ -4,7 +4,7 @@
 
 > `const` **PERSONAL\_WEAPONS**: readonly [`PersonalWeapon`](../wiki/equipment.Interface.PersonalWeapon)[]
 
-Defined in: [src/equipment/weapons.ts:128](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/equipment/weapons.ts#L128)
+Defined in: [src/equipment/weapons.ts:128](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/equipment/weapons.ts#L128)
 
 Every handheld weapon, in catalogue order.
 

@@ -2,7 +2,7 @@
 
 # Interface: SlefStringifyOptions
 
-Defined in: [src/ships/slef.ts:584](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/slef.ts#L584)
+Defined in: [src/ships/slef.ts:584](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/slef.ts#L584)
 
 Options for [stringifySlef](../wiki/ships.Function.stringifySlef).
 
@@ -12,7 +12,7 @@ Options for [stringifySlef](../wiki/ships.Function.stringifySlef).
 
 > `readonly` `optional` **indent?**: `number`
 
-Defined in: [src/ships/slef.ts:589](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/slef.ts#L589)
+Defined in: [src/ships/slef.ts:589](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/slef.ts#L589)
 
 Spaces per indent level. `0` — the default — emits compact JSON, which is what
 the clipboard-and-paste exchange these exports travel by wants.

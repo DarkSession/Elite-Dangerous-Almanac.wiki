@@ -4,7 +4,7 @@
 
 > **toSystemAddress**(`address`): `bigint`
 
-Defined in: [src/astro/system-address-input.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/astro/system-address-input.ts#L88)
+Defined in: [src/astro/system-address-input.ts:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/astro/system-address-input.ts#L88)
 
 Convert a supported address representation to a `bigint`, or throw.
 

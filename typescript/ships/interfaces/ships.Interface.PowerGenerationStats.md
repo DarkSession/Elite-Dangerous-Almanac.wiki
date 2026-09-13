@@ -2,7 +2,7 @@
 
 # Interface: PowerGenerationStats
 
-Defined in: [src/ships/module-capabilities.ts:54](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/module-capabilities.ts#L54)
+Defined in: [src/ships/module-capabilities.ts:54](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/module-capabilities.ts#L54)
 
 Complete power-plant output and heat-efficiency capability.
 
@@ -12,7 +12,7 @@ Complete power-plant output and heat-efficiency capability.
 
 > `readonly` **heatEfficiency**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:58](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/module-capabilities.ts#L58)
+Defined in: [src/ships/module-capabilities.ts:58](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/module-capabilities.ts#L58)
 
 Dimensionless heat-efficiency factor; positive, and lower runs cooler.
 
@@ -22,6 +22,6 @@ Dimensionless heat-efficiency factor; positive, and lower runs cooler.
 
 > `readonly` **powerCapacity**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:56](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/b109b30aecbc40b708eafa608d2606e565c6f6ef/typescript/src/ships/module-capabilities.ts#L56)
+Defined in: [src/ships/module-capabilities.ts:56](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/module-capabilities.ts#L56)
 
 Power generated, in megawatts. Non-negative.
