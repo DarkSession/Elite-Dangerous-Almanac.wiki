@@ -2,7 +2,7 @@
 
 # Interface: SuitLoadoutImportOutcome
 
-Defined in: [src/equipment/suit-loadout.ts:166](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/equipment/suit-loadout.ts#L166)
+Defined in: [src/equipment/suit-loadout.ts:166](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/equipment/suit-loadout.ts#L166)
 
 Something an event states that the import could not use.
 
@@ -20,7 +20,7 @@ event is refused too, and [parseSuitLoadout](../wiki/equipment.Function.parseSui
 
 > `readonly` **action**: `"unknownWeapon"` \| `"unknownMount"` \| `"refusedMount"` \| `"unknownGrade"` \| `"unknownModification"` \| `"refusedModification"`
 
-Defined in: [src/equipment/suit-loadout.ts:180](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/equipment/suit-loadout.ts#L180)
+Defined in: [src/equipment/suit-loadout.ts:180](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/equipment/suit-loadout.ts#L180)
 
 Why the entry is left out:
 
@@ -40,7 +40,7 @@ Why the entry is left out:
 
 > `readonly` **mount**: `string` \| `null`
 
-Defined in: [src/equipment/suit-loadout.ts:191](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/equipment/suit-loadout.ts#L191)
+Defined in: [src/equipment/suit-loadout.ts:191](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/equipment/suit-loadout.ts#L191)
 
 The mount the event named, in its own spelling, or `null` for a modification on
 the suit itself.
@@ -51,6 +51,6 @@ the suit itself.
 
 > `readonly` **sourceSymbol**: `string`
 
-Defined in: [src/equipment/suit-loadout.ts:193](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/equipment/suit-loadout.ts#L193)
+Defined in: [src/equipment/suit-loadout.ts:193](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/equipment/suit-loadout.ts#L193)
 
 The weapon or recipe symbol the event stated.

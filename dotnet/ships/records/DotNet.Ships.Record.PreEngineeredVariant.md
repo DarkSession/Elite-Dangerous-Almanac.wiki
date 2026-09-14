@@ -2,7 +2,7 @@
 
 # Record: PreEngineeredVariant
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L82)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L82)
 
 One pre-engineered module variant: a pairing of a stock module with the engineering identity it ships with, rather than a module in its own right.
 
@@ -10,7 +10,7 @@ One pre-engineered module variant: a pairing of a stock module with the engineer
 
 ### new PreEngineeredVariant()
 
-> **new PreEngineeredVariant**(`Symbol`, `Name`, `BlueprintSymbol`, `Grade`, `Acquisition`, `ExperimentalEffectSymbol?`, `EngineeringLocked?`, `MercCoinCost?`, `Modifiers?`)
+> **new PreEngineeredVariant**(`Symbol`, `Name`, `BlueprintSymbol`, `Grade`, `Acquisition`, `ExperimentalEffectSymbol?`, `EngineeringLocked?`, `MercCoinCost?`, `DamageDistribution?`, `Modifiers?`)
 
 #### Parameters
 
@@ -62,11 +62,17 @@ The experimental effect the article arrives with, which joins to [`ExperimentalE
 
 The shop price in Merc Coin, present on a Mercenary row alone: the other routes are not bought with a currency. It is the purchase alone, and engineering the article above the grade it is sold at costs further Merc Coin per roll.
 
+##### DamageDistribution
+
+[`DamageDistribution`](../wiki/DotNet.Ships.Record.DamageDistribution)`?` = `null`
+
+The fixed damage-type shares the variant arrives with.
+
 ##### Modifiers
 
 `IReadOnlyList<`[`PreEngineeredModifier`](../wiki/DotNet.Ships.Record.PreEngineeredModifier)`>?` = `null`
 
-The hand-set stat block the variant arrives with, sorted by label. It is absent on every Mercenary row, because no registry publishes the grade-1 pre-engineering those arrive with, and present on every community-goal, tech-broker and event-reward row.
+The hand-set stat block the variant arrives with, sorted by label. Every catalogued variant carries this block.
 
 ## Properties
 
@@ -81,6 +87,12 @@ Where the variant comes from.
 > **BlueprintSymbol**: `string`
 
 The identifier the game writes in a loadout event's blueprint field. Most join to [`BlueprintCatalogue`](../wiki/DotNet.Ships.Class.BlueprintCatalogue). A festive decorative identifier does not, because it names a fixed reward article rather than a recipe a player can apply. On any reward variant the identifier names the article rather than reproducing it: alongside its blueprint and effect, a reward carries hand-set modifiers no blueprint grants, so rolling that recipe to that grade does not arrive at the same module.
+
+### DamageDistribution
+
+> **DamageDistribution**: [`DamageDistribution`](../wiki/DotNet.Ships.Record.DamageDistribution)`?`
+
+The fixed damage-type shares the variant arrives with.
 
 ### EngineeringLocked
 
@@ -110,7 +122,7 @@ The shop price in Merc Coin, present on a Mercenary row alone: the other routes 
 
 > **Modifiers**: `IReadOnlyList<`[`PreEngineeredModifier`](../wiki/DotNet.Ships.Record.PreEngineeredModifier)`>?`
 
-The hand-set stat block the variant arrives with, sorted by label. It is absent on every Mercenary row, because no registry publishes the grade-1 pre-engineering those arrive with, and present on every community-goal, tech-broker and event-reward row.
+The hand-set stat block the variant arrives with, sorted by label. Every catalogued variant carries this block.
 
 ### Name
 

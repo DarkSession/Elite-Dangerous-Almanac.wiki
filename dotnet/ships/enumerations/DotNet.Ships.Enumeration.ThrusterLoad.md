@@ -2,7 +2,7 @@
 
 # Enumeration: ThrusterLoad
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:58](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L58)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:58](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L58)
 
 A load a thruster rating is read against, lightest first.
 
@@ -16,7 +16,7 @@ A ship cannot undock without fuel, so failing dry or unladen is an error. Failin
 
 > **Dry**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L61)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L61)
 
 The fit alone: hull and modules, an empty tank and no cargo.
 
@@ -24,7 +24,7 @@ The fit alone: hull and modules, an empty tank and no cargo.
 
 > **Unladen**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:64](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L64)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:64](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L64)
 
 The fit with a full main tank, which is what an outfitting tool calls unladen.
 
@@ -32,6 +32,6 @@ The fit with a full main tank, which is what an outfitting tool calls unladen.
 
 > **Laden**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L67)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L67)
 
 The fit with a full tank and a full hold.

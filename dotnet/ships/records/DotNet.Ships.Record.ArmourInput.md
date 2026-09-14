@@ -2,7 +2,7 @@
 
 # Record: ArmourInput
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs:42](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs#L42)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs:42](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs#L42)
 
 Everything an armour calculation needs about a build.
 

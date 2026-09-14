@@ -2,7 +2,7 @@
 
 # Record: Ship
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:89](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L89)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:89](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L89)
 
 One ship hull: its identity, its stats and its slot layout in one record.
 
@@ -376,7 +376,7 @@ Yaw rate at four ENG pips, in degrees per second.
 
 > **Slots**(): [`ShipSlots`](../wiki/DotNet.Ships.Record.ShipSlots)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:126](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L126)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:126](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L126)
 
 This hull's slot layout on its own, ready to enumerate.
 

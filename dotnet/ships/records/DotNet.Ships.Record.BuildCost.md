@@ -2,7 +2,7 @@
 
 # Record: BuildCost
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L92)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:92](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L92)
 
 What a build costs to own, in all three currencies the game charges for it.
 

@@ -4,7 +4,7 @@
 
 > **canonicalizeSystemName**(`name`): `string` \| `null`
 
-Defined in: [src/astro/system-name.ts:246](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/astro/system-name.ts#L246)
+Defined in: [src/astro/system-name.ts:246](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/astro/system-name.ts#L246)
 
 Fix the casing of a system name. Procedural regions are round-tripped through
 the grid; catalogued hand-authored regions are looked up case-insensitively.

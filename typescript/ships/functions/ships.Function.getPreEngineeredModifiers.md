@@ -4,7 +4,7 @@
 
 > **getPreEngineeredModifiers**(`variant`): [`EngineeringModifier`](../wiki/ships.Interface.EngineeringModifier)[]
 
-Defined in: [src/ships/pre-engineered-stats.ts:99](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/pre-engineered-stats.ts#L99)
+Defined in: [src/ships/pre-engineered-stats.ts:98](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/pre-engineered-stats.ts#L98)
 
 The primitive fixed modifiers a pre-engineered variant applies to its base module.
 
@@ -28,8 +28,7 @@ A pre-engineered variant.
 [`EngineeringModifier`](../wiki/ships.Interface.EngineeringModifier)[]
 
 One modifier per computable label, or an empty array when the variant carries
-neither a stat block nor a baked effect that moves a stat (a `mercenary` row carries no
-stat block, so only its baked effect contributes) or its symbol is unknown.
+neither a stat block nor a baked effect that moves a stat, or its symbol is unknown.
 
 ## Example
 

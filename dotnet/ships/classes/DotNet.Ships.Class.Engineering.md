@@ -2,7 +2,7 @@
 
 # Class: Engineering
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:153](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L153)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:153](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L153)
 
 The engineering calculator: data-free arithmetic that turns a blueprint grade, a quality roll and an optional experimental effect into stat modifiers.
 
@@ -22,7 +22,7 @@ The catalogues live in [`BlueprintCatalogue`](../wiki/DotNet.Ships.Class.Bluepri
 
 > `static` **ComputeModifiers**(`baseStats`, `grade`, `quality?`, `experimental?`): `IReadOnlyList<`[`EngineeringModifier`](../wiki/DotNet.Ships.Record.EngineeringModifier)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:187](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L187)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:187](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L187)
 
 Computes the stat modifiers a blueprint grade and an effect produce.
 
@@ -72,7 +72,7 @@ One modifier per modified label.
 
 > `static` **ComputeModifiers**(`baseStats`, `features`, `quality?`, `experimental?`): `IReadOnlyList<`[`EngineeringModifier`](../wiki/DotNet.Ships.Record.EngineeringModifier)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:212](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L212)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:212](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L212)
 
 Computes the stat modifiers a feature list and a contribution list produce.
 
@@ -122,7 +122,7 @@ One modifier per modified label.
 
 > `static` **SumMaterials**(`lists`): `IReadOnlyList<`[`EngineeringMaterial`](../wiki/DotNet.Ships.Record.EngineeringMaterial)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:383](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L383)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:383](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L383)
 
 Combines several material lists into one, summing the shared counts.
 

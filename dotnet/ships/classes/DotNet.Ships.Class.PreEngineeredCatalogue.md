@@ -2,7 +2,7 @@
 
 # Class: PreEngineeredCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:116](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L116)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:118](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L118)
 
 The pre-engineered module catalogue: the outfitting rows bought or received already modified, each paired with the base module it fits as and the engineering identity baked in.
 
@@ -12,7 +12,7 @@ A pre-engineered module has no symbol of its own. The game sells an ordinary mod
 
 One base module can appear more than once, because the medium Seeker Missile Rack is sold or awarded in several flavours. Look variants up with [`VariantsFor`](../wiki/DotNet.Ships.Class.PreEngineeredCatalogue#variantsfor) rather than assuming there is one.
 
-A Mercenary article is bought at grade 1 and its bespoke recipe starts at grade 2; price the remaining upgrade with [`BlueprintCosts.FindClimbCost`](../wiki/DotNet.Ships.Class.BlueprintCosts#findclimbcost). A community-goal or tech-broker article instead names a fixed reward, and its blueprint identifier grants no recipe to the stock module.
+A Mercenary article is bought at grade 1. A measured bespoke recipe starts at grade 2. Price the remaining upgrade with [`BlueprintCosts.FindClimbCost`](../wiki/DotNet.Ships.Class.BlueprintCosts#findclimbcost). It returns `null` when numeric grades and costs are not measured. A community-goal or tech-broker article instead names a fixed reward, and its blueprint identifier grants no recipe to the stock module.
 
 ## Properties
 
@@ -20,7 +20,7 @@ A Mercenary article is bought at grade 1 and its bespoke recipe starts at grade 
 
 > `static` **All**: `IReadOnlyList<`[`PreEngineeredVariant`](../wiki/DotNet.Ships.Record.PreEngineeredVariant)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:125](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L125)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:127](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L127)
 
 Every pre-engineered module variant, whether purchased, unlocked or awarded.
 
@@ -34,7 +34,7 @@ It omits the pre-engineered Guardian module rewards whose variant details have n
 
 > `static` **IsPreEngineered**(`symbol`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:142](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L142)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:144](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L144)
 
 Whether a module has at least one known pre-engineered form.
 
@@ -56,7 +56,7 @@ A module symbol. Whitespace and case are ignored.
 
 > `static` **VariantsFor**(`symbol`): `IReadOnlyList<`[`PreEngineeredVariant`](../wiki/DotNet.Ships.Record.PreEngineeredVariant)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:136](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L136)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:138](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L138)
 
 Every pre-engineered variant of one base module.
 

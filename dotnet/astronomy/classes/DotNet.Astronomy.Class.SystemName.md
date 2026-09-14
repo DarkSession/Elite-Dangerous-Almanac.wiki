@@ -2,7 +2,7 @@
 
 # Class: SystemName
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L50)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L50)
 
 The written form of a procedural system name.
 
@@ -18,7 +18,7 @@ This class reads and writes the text alone. [`SystemAddress`](../wiki/DotNet.Ast
 
 > `static` **Canonicalize**(`name`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:201](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L201)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:201](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L201)
 
 Writes a system name in the game's own casing.
 
@@ -44,7 +44,7 @@ A procedural region is re-cased by reading it through the grid, and a region the
 
 > `static` **Format**(`parts`): `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:167](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L167)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:167](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L167)
 
 Writes parts back out as a system name.
 
@@ -80,7 +80,7 @@ A letter is outside zero through 25, or the size class is outside zero through s
 
 > `static` **IsProcedural**(`name`, `requireProceduralRegion?`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:223](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L223)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:223](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L223)
 
 Reads whether a name is a well-formed procedural system name.
 
@@ -108,7 +108,7 @@ Whether the region must itself be a procedural sector. Where it is `true`, a sys
 
 > `static` **Parse**(`name`): [`SystemNameParts`](../wiki/DotNet.Astronomy.Record.SystemNameParts)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:99](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L99)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:99](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L99)
 
 Reads a procedural system name into its parts.
 
@@ -134,7 +134,7 @@ A region name carries digits of its own, as `Col 285 Sector` does, so the readin
 
 > `static` **ToBoxelCode**(`l1`, `l2`, `l3`, `n1`): `int`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:68](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L68)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:68](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L68)
 
 Packs a boxel's letters and index into one base-26 code.
 
@@ -180,7 +180,7 @@ A letter is outside zero through 25, or the number is too large to pack exactly.
 
 > `static` **ToBoxelLetters**(`boxelCode`): [`BoxelLetters`](../wiki/DotNet.Astronomy.Record.BoxelLetters)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:77](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L77)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:77](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L77)
 
 Takes the letters and the index back out of one boxel code.
 

@@ -2,7 +2,7 @@
 
 # Record: OrbitExtents
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs:11](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs#L11)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs:11](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs#L11)
 
 How near and how far one orbit takes a body.
 

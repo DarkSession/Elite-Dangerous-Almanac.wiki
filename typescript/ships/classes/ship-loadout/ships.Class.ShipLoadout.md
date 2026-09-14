@@ -2,7 +2,7 @@
 
 # Class: ShipLoadout
 
-Defined in: [src/ships/ship-loadout.ts:545](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L545)
+Defined in: [src/ships/ship-loadout.ts:545](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L545)
 
 A fitted ship — read a SLEF export, or assemble a hull from scratch.
 
@@ -83,7 +83,7 @@ metrics.armourMetrics().hitPoints; // -> 307.8
 
 > **get** **cargoCapacity**(): `number`
 
-Defined in: [src/ships/ship-loadout.ts:994](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L994)
+Defined in: [src/ships/ship-loadout.ts:994](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L994)
 
 Cargo capacity, in tonnes — a capture's `CargoCapacity` on the same terms as
 [unladenMass](#unladenmass), otherwise the sum of the fitted racks.
@@ -100,7 +100,7 @@ Cargo capacity, in tonnes — a capture's `CargoCapacity` on the same terms as
 
 > **get** **fuelCapacity**(): [`FuelCapacity`](../wiki/ships.Interface.FuelCapacity)
 
-Defined in: [src/ships/ship-loadout.ts:978](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L978)
+Defined in: [src/ships/ship-loadout.ts:978](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L978)
 
 Fuel-tank capacities, in tonnes — a capture's `FuelCapacity` on the same terms as
 [unladenMass](#unladenmass), otherwise the fitted tanks plus the hull's own reserve.
@@ -117,7 +117,7 @@ Fuel-tank capacities, in tonnes — a capture's `FuelCapacity` on the same terms
 
 > **get** **hullValue**(): `number` \| `null`
 
-Defined in: [src/ships/ship-loadout.ts:1048](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1048)
+Defined in: [src/ships/ship-loadout.ts:1048](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L1048)
 
 Hull cost in credits represented by the build, or `null` if unknown.
 
@@ -139,7 +139,7 @@ edit changes — read [sourcePurchase](#sourcepurchase).
 
 > **get** **importOutcomes**(): readonly [`LoadoutImportOutcome`](../wiki/ships.TypeAlias.LoadoutImportOutcome)[]
 
-Defined in: [src/ships/ship-loadout.ts:1135](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1135)
+Defined in: [src/ships/ship-loadout.ts:1135](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L1135)
 
 What the import made of this build: the changes it applied, in source order,
 followed by the mounts stocked from the hull defaults because the source named
@@ -179,7 +179,7 @@ needed no normalization and read every stated recipe unambiguously.
 
 > **get** **modulesValue**(): `number` \| `null`
 
-Defined in: [src/ships/ship-loadout.ts:1059](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1059)
+Defined in: [src/ships/ship-loadout.ts:1059](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L1059)
 
 Fitted-modules cost in credits represented by the build, or `null` if
 unknown — including after an edit or import normalization discarded an import's
@@ -199,7 +199,7 @@ keeps the captured figure and [BuildMetrics.buildCost](../wiki/ships.Class.Build
 
 > **get** **passengerCapacity**(): `number`
 
-Defined in: [src/ships/ship-loadout.ts:1026](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1026)
+Defined in: [src/ships/ship-loadout.ts:1026](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L1026)
 
 Passenger capacity, in berths — the sum of the fitted cabins' `cabinCapacity`, and
 `0` for a build carrying no cabin.
@@ -242,7 +242,7 @@ ShipLoadout.default('BelugaLiner').passengerCapacity; // -> 44
 
 > **get** **rebuy**(): `number` \| `null`
 
-Defined in: [src/ships/ship-loadout.ts:1069](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1069)
+Defined in: [src/ships/ship-loadout.ts:1069](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L1069)
 
 Insurance rebuy cost in credits represented by the build, or `null` if
 unknown. Discarded by an edit or by import normalization for the same reason as
@@ -261,7 +261,7 @@ unknown. Discarded by an edit or by import normalization for the same reason as
 
 > **get** **shipIdent**(): `string` \| `null`
 
-Defined in: [src/ships/ship-loadout.ts:949](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L949)
+Defined in: [src/ships/ship-loadout.ts:949](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L949)
 
 The player-given ID plate, or `null` if the build has none.
 
@@ -277,7 +277,7 @@ The player-given ID plate, or `null` if the build has none.
 
 > **get** **shipName**(): `string` \| `null`
 
-Defined in: [src/ships/ship-loadout.ts:944](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L944)
+Defined in: [src/ships/ship-loadout.ts:944](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L944)
 
 The player-given ship name, or `null` if the build has none.
 
@@ -293,7 +293,7 @@ The player-given ship name, or `null` if the build has none.
 
 > **get** **shipSymbol**(): `string`
 
-Defined in: [src/ships/ship-loadout.ts:939](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L939)
+Defined in: [src/ships/ship-loadout.ts:939](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L939)
 
 The hull's internal id, e.g. `"explorer_nx"`.
 
@@ -309,7 +309,7 @@ The hull's internal id, e.g. `"explorer_nx"`.
 
 > **get** **sourcePurchase**(): [`SourcePurchaseRecord`](../wiki/ships.Interface.SourcePurchaseRecord) \| `null`
 
-Defined in: [src/ships/ship-loadout.ts:1106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1106)
+Defined in: [src/ships/ship-loadout.ts:1106](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L1106)
 
 What the capture this build came from said was **paid** for it — a read-only
 [SourcePurchaseRecord](../wiki/ships.Interface.SourcePurchaseRecord), or `null` for a build assembled here or imported
@@ -357,7 +357,7 @@ paid.modulesValue;                  // -> 192625195, the captured figure
 
 > **get** **unladenMass**(): `number`
 
-Defined in: [src/ships/ship-loadout.ts:962](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L962)
+Defined in: [src/ships/ship-loadout.ts:962](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L962)
 
 Hull + modules mass with an empty tank and no cargo, in tonnes.
 
@@ -378,7 +378,7 @@ report that the figure is the normalized fit's rather than the capture's.
 
 > **applyBlueprint**(`slotKey`, `blueprintSymbol`, `options`): `this`
 
-Defined in: [src/ships/ship-loadout.ts:1775](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1775)
+Defined in: [src/ships/ship-loadout.ts:1783](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L1783)
 
 Engineer the module in a slot — apply a blueprint (with a grade and quality) and
 an optional experimental effect, computing the resulting stat modifiers.
@@ -391,6 +391,8 @@ labels a journal writes, and module-specific aliases use the journal spelling to
 (`MaximumRange`, `Range`); recipe-only values a journal serializes no label for
 stay available through [FittedModule.effectiveStats](../wiki/ships.Interface.FittedModule#effectivestats), which is what keeps
 burst and reload-cycle calculations faithful.
+A Mercenary hardpoint keeps the experimental state it is sold with when its grade
+changes. The caller cannot add, remove or replace that effect.
 
 **Which recipe an id names can depend on the module.** The game writes
 `Sensor_LongRange` for both a sensor suite's modification and a utility scanner's,
@@ -420,7 +422,8 @@ The blueprint recipe's Frontier symbol, e.g. `"FSD_LongRange"`.
 
 [ApplyBlueprintOptions](../wiki/ships.Interface.ApplyBlueprintOptions): `grade` (1–5), optional `quality`
 (0–1, default 1), and optional `experimental` effect symbol. A nullish
-`experimental` means no effect, the same as leaving it out. Each is read once,
+`experimental` means no effect, the same as leaving it out. A Mercenary hardpoint
+instead retains its fixed state when this option is absent. Each value is read once,
 before anything is checked, so an accessor cannot answer the check and the use
 differently.
 
@@ -441,8 +444,8 @@ If `slotKey` or `blueprintSymbol` is not a string, `options` is not an
 object, or `options.experimentalEffectSymbol` carries a value that is not a string — a nullish
 one is no effect, not a wrong type. Also if the fitted module has no stats to
 engineer, is final and accepts no further engineering, is not offered the blueprint
-by its own menu, is not offered the experimental effect by it, or the id names a
-fixed event-reward identity rather than a craftable recipe — use
+by its own menu, is not offered the experimental effect by it, tries to change a
+Mercenary hardpoint's fixed effect, or names a fixed event-reward identity — use
 [setPreEngineeredVariant](#setpreengineeredvariant) for those. Finally, if the catalogue does not carry
 every base stat the recipe modifies: incomplete engineering is rejected rather than
 stored as a partial journal modifier block.
@@ -473,7 +476,7 @@ BuildMetrics.of(build).maxJumpRange(); // uses the engineered optimal mass
 
 > **availableBlueprints**(`slotKey`): readonly [`AvailableBlueprint`](../wiki/ships.Interface.AvailableBlueprint)[]
 
-Defined in: [src/ships/ship-loadout.ts:1343](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1343)
+Defined in: [src/ships/ship-loadout.ts:1343](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L1343)
 
 Return the computable blueprint candidates for a fitted module symbol.
 
@@ -517,7 +520,7 @@ build.availableBlueprints('FrameShiftDrive').map(({ blueprintSymbol }) => bluepr
 
 > **availableExperimentalEffects**(`slotKey`): readonly `string`[]
 
-Defined in: [src/ships/ship-loadout.ts:1367](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1367)
+Defined in: [src/ships/ship-loadout.ts:1368](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L1368)
 
 Return the computable experimental effects offered to a fitted module.
 
@@ -534,7 +537,8 @@ Slot key, matched case-insensitively.
 readonly `string`[]
 
 Frozen Frontier effect ids in engineering-menu order, or an empty array
-when the slot is empty, unresolved, final, or has no experimental menu.
+when the slot is empty, unresolved, final, has no experimental menu, or holds a
+Mercenary hardpoint with a fixed experimental state.
 
 #### Throws
 
@@ -557,7 +561,7 @@ build.availableExperimentalEffects('FrameShiftDrive');
 
 > **clearEngineering**(`slotKey`): `this`
 
-Defined in: [src/ships/ship-loadout.ts:2480](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L2480)
+Defined in: [src/ships/ship-loadout.ts:2506](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L2506)
 
 Strip engineering from a slot's module,
 restoring its base stats.
@@ -593,7 +597,7 @@ Its [FittedModule.preEngineeredVariant](../wiki/ships.Interface.FittedModule#pre
 
 > **completeEngineeringGrade**(`slotKey`): [`EngineeringNormalizationResult`](../wiki/ships.TypeAlias.EngineeringNormalizationResult)
 
-Defined in: [src/ships/ship-loadout.ts:2198](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L2198)
+Defined in: [src/ships/ship-loadout.ts:2230](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L2230)
 
 Recompute the fitted module's current engineering identity at quality `1`.
 
@@ -652,7 +656,7 @@ imported.fittedModuleAt('FrameShiftDrive')?.engineering?.Quality; // -> 1
 
 > **fittedModuleAt**(`slotKey`): [`FittedModule`](../wiki/ships.Interface.FittedModule) \| `null`
 
-Defined in: [src/ships/ship-loadout.ts:1277](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1277)
+Defined in: [src/ships/ship-loadout.ts:1277](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L1277)
 
 A deeply frozen, point-in-time view of the module in a slot.
 
@@ -680,7 +684,7 @@ If `slotKey` is not a string.
 
 > **fittedModules**(): readonly [`FittedModule`](../wiki/ships.Interface.FittedModule)[]
 
-Defined in: [src/ships/ship-loadout.ts:1313](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1313)
+Defined in: [src/ships/ship-loadout.ts:1313](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L1313)
 
 Every fitted module as a deeply frozen point-in-time view.
 
@@ -707,7 +711,7 @@ build.fittedModules().map((module) => `${module.slot}: ${module.symbol}`);
 
 > **modulesForSlot**(`slotKey`): [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule)[]
 
-Defined in: [src/ships/ship-loadout.ts:1403](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1403)
+Defined in: [src/ships/ship-loadout.ts:1408](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L1408)
 
 The modules that fit a given slot — its size, kind and any restriction all
 satisfied, with candidates that would worsen a one-per-ship or module-count limit
@@ -763,7 +767,7 @@ ShipLoadout.empty('Anaconda').modulesForSlot('FrameShiftDrive');
 
 > **removeModule**(`slotKey`): `this`
 
-Defined in: [src/ships/ship-loadout.ts:1671](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1671)
+Defined in: [src/ships/ship-loadout.ts:1676](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L1676)
 
 Empty a slot.
 
@@ -799,7 +803,7 @@ emptied.
 
 > **repairFixedMount**(`slotKey`): [`FixedMountRepairResult`](../wiki/ships.TypeAlias.FixedMountRepairResult)
 
-Defined in: [src/ships/ship-loadout.ts:1448](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1448)
+Defined in: [src/ships/ship-loadout.ts:1453](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L1453)
 
 Refit a fixed mount from this hull's stock loadout.
 
@@ -848,23 +852,17 @@ imported.repairFixedMount('CargoHatch').status; // -> 'unchanged'
 
 > **setExperimentalEffect**(`slotKey`, `experimental`): [`ExperimentalEffectMutationResult`](../wiki/ships.TypeAlias.ExperimentalEffectMutationResult)
 
-Defined in: [src/ships/ship-loadout.ts:1980](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1980)
+Defined in: [src/ships/ship-loadout.ts:2005](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L2005)
 
 Add, replace or remove only the fitted module's experimental effect.
 
-Ordinary and Mercenary engineering is recomputed at its current blueprint, grade
-and quality. A fixed reward instead retains its hand-authored modifiers and
+Ordinary engineering is recomputed at its current blueprint, grade and quality.
+A fixed reward instead retains its hand-authored modifiers and
 purchase identity while the requested effect is composed with them. Refused edits
 leave the build unchanged and return stable structured data.
 
-A Mercenary article is recomputed rather than composed, and that limits what can be
-done to the effect some of those rows are sold carrying. At its purchase grade there
-is no recipe to recompute from — the bespoke recipe starts at grade 2 — so every
-edit is refused with `unsupportedEngineering`. Once engineered to grade 2 or above
-an edit recomputes normally, but only to an effect the module's own menu offers:
-the Merc Mining Laser's Incendiary Rounds is not one, so re-stating it is refused
-with `unsupportedExperimentalEffect`. Both refusals are lossless like any other, and
-the baked effect stays where it is.
+A Mercenary hardpoint keeps the experimental state it is sold with. An effect cannot
+be added, removed or replaced at any grade. Re-stating the same state is a no-op.
 
 #### Parameters
 
@@ -907,7 +905,7 @@ build.setExperimentalEffect('FrameShiftDrive', null);
 
 > **setModule**(`slotKey`, `module`): `this`
 
-Defined in: [src/ships/ship-loadout.ts:1552](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1552)
+Defined in: [src/ships/ship-loadout.ts:1557](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L1557)
 
 Fit a module into a slot, replacing whatever is there.
 
@@ -984,7 +982,7 @@ build.setModule('FrameShiftDrive', fsd).setModule('Slot01_Size7', tank);
 
 > **setModuleEnabled**(`slotKey`, `on`): `this`
 
-Defined in: [src/ships/ship-loadout.ts:2519](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L2519)
+Defined in: [src/ships/ship-loadout.ts:2545](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L2545)
 
 Switch a fitted module on or off.
 
@@ -1033,7 +1031,7 @@ build.setModuleEnabled('TinyHardpoint6', false); // an unpowered heat sink
 
 > **setModulePriority**(`slotKey`, `priority`): `this`
 
-Defined in: [src/ships/ship-loadout.ts:2535](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L2535)
+Defined in: [src/ships/ship-loadout.ts:2561](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L2561)
 
 Set a fitted module's power-priority group.
 
@@ -1073,7 +1071,7 @@ If `slotKey` is not a string.
 
 > **setPreEngineeredVariant**(`slotKey`, `variant`): `this`
 
-Defined in: [src/ships/ship-loadout.ts:2402](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L2402)
+Defined in: [src/ships/ship-loadout.ts:2432](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L2432)
 
 Fit a pre-engineered variant into a slot, replacing whatever is there.
 
@@ -1085,10 +1083,10 @@ The block states exactly what the article moves, so it always agrees with
 [getPreEngineeredJournalModifiers](../wiki/ships.Function.getPreEngineeredJournalModifiers) for the same variant, and the module's
 [effectiveStats](../wiki/ships.Interface.FittedModule#effectivestats) resolve to the figures it
 states — including a rate of fire, which no recipe names and both the block and the
-stats derive from the article's firing cycle. A Mercenary variant
-publishes no fixed stat block of its own, so it keeps the stock catalogue stats
-apart from its baked experimental effect, and states that effect's modifiers and
-no others. An article that moves no stat at all carries no `Modifiers` key, rather
+stats derive from the article's firing cycle. A Mercenary variant uses its observed
+fixed stat block when one is available. Otherwise, it keeps the stock catalogue
+stats apart from its baked experimental effect and states only that effect's
+modifiers. An article that moves no stat at all carries no `Modifiers` key, rather
 than an empty array claiming it changes none.
 
 #### Parameters
@@ -1145,7 +1143,7 @@ build.fittedModuleAt('MediumHardpoint1')?.effectiveStats?.damage; // -> 0.34
 
 > **slots**(`kind?`): readonly [`LoadoutSlot`](../wiki/ships.TypeAlias.LoadoutSlot)[]
 
-Defined in: [src/ships/ship-loadout.ts:1237](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1237)
+Defined in: [src/ships/ship-loadout.ts:1237](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L1237)
 
 Frozen point-in-time views of the hull's mounts in outfitting-panel order.
 
@@ -1179,7 +1177,7 @@ emptyHardpoints.every((slot) => slot.module === null); // true
 
 > **toLoadoutEvent**(`options?`): [`LoadoutEvent`](../wiki/ships.Interface.LoadoutEvent)
 
-Defined in: [src/ships/ship-loadout.ts:2593](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L2593)
+Defined in: [src/ships/ship-loadout.ts:2619](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L2619)
 
 This build as a journal `Loadout` event — the `data` half of a SLEF entry.
 
@@ -1229,7 +1227,7 @@ build.toLoadoutEvent({ credits: 'source' }).HullValue; // what the capture paid
 
 > **toSlef**(`options`): [`Slef`](../wiki/ships.TypeAlias.Slef)
 
-Defined in: [src/ships/ship-loadout.ts:2637](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L2637)
+Defined in: [src/ships/ship-loadout.ts:2663](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L2663)
 
 This build as a one-entry SLEF export.
 
@@ -1255,7 +1253,7 @@ name from `./slef`.
 
 > **toSlefString**(`options`): `string`
 
-Defined in: [src/ships/ship-loadout.ts:2654](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L2654)
+Defined in: [src/ships/ship-loadout.ts:2680](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L2680)
 
 This build as SLEF JSON — ready to write to a file or put on the clipboard.
 
@@ -1287,7 +1285,7 @@ build.toSlefString({ header: { appName: 'MyApp', appVersion: '1.0.0' } });
 
 > **validation**(): [`LoadoutValidation`](../wiki/ships.Interface.LoadoutValidation)
 
-Defined in: [src/ships/ship-loadout.ts:1170](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L1170)
+Defined in: [src/ships/ship-loadout.ts:1170](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L1170)
 
 Structural validity and operational completeness of this build.
 
@@ -1330,7 +1328,7 @@ calculation reads it.
 
 > `static` **default**(`shipSymbol`): `ShipLoadout`
 
-Defined in: [src/ships/ship-loadout.ts:916](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L916)
+Defined in: [src/ships/ship-loadout.ts:916](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L916)
 
 Start a new build with the modules supplied on a stock ship.
 
@@ -1378,7 +1376,7 @@ stock.fittedModuleAt('FrameShiftDrive')?.symbol;
 
 > `static` **empty**(`shipSymbol`): `ShipLoadout`
 
-Defined in: [src/ships/ship-loadout.ts:865](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L865)
+Defined in: [src/ships/ship-loadout.ts:865](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L865)
 
 Start a new build for a hull with only its stock core modules fitted.
 
@@ -1419,7 +1417,7 @@ ShipLoadout.empty('Sidewinder').slots('hardpoint').length; // -> 2
 
 > `static` **fromLoadout**(`event`): `ShipLoadout`
 
-Defined in: [src/ships/ship-loadout.ts:709](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L709)
+Defined in: [src/ships/ship-loadout.ts:709](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L709)
 
 Build from a bare journal `Loadout` event (the `data` half of a SLEF entry).
 
@@ -1523,7 +1521,7 @@ which reports all of them.
 
 > `static` **fromSlef**(`input`, `index?`): `ShipLoadout`
 
-Defined in: [src/ships/ship-loadout.ts:609](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/ship-loadout.ts#L609)
+Defined in: [src/ships/ship-loadout.ts:609](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L609)
 
 Build from a SLEF export.
 

@@ -2,7 +2,7 @@
 
 # Class: BlueprintCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs:37](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs#L37)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs:37](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs#L37)
 
 The blueprint mechanics catalogue: every engineering blueprint's per-grade stat modifiers, keyed by the blueprint's Frontier symbol as a journal loadout event carries it.
 
@@ -10,7 +10,7 @@ The blueprint mechanics catalogue: every engineering blueprint's per-grade stat 
 
 Three keys collide, because the game writes one identifier for two recipes that roll different numbers. `Scanner_LongRange` and `Scanner_WideAngle` are the utility scanners' recipes, which the game writes as `Sensor_LongRange` and `Sensor_WideAngle`, the identifiers it also writes for the sensor suites' own recipes of the same name. `MC_Overcharged` is the multi-cannon Overcharged, which cuts the clip where the `Weapon_Overcharged` every other weapon menu lists leaves it alone. [`BlueprintJournal`](../wiki/DotNet.Ships.Class.BlueprintJournal) settles a journal identifier against the fitted module.
 
-Further keys are the Operations identifiers: recipes a module is sold carrying, and the four Operations recipes a player rolls at an engineer. No journal spelling has been observed for those, which is a gap in the evidence rather than a claim that the game writes none.
+Further keys are the Operations identifiers: recipes a module is sold carrying, and the Operations recipes a player rolls at an engineer. No journal spelling has been observed for those, which is a gap in the evidence rather than a claim that the game writes none.
 
 Every recipe is keyed once. Anti-Guardian Zone Resistance is `GuardianModule_Sturdy`, the identifier the game writes on Guardian weapons as well as on Guardian modules.
 
@@ -22,7 +22,7 @@ Material shopping lists live in [`BlueprintCosts`](../wiki/DotNet.Ships.Class.Bl
 
 > `static` **All**: `IReadOnlyDictionary<string, `[`Blueprint`](../wiki/DotNet.Ships.Record.Blueprint)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs:42](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs#L42)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs:42](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs#L42)
 
 Every blueprint, keyed by Frontier symbol. Lookups ignore case.
 
@@ -32,7 +32,7 @@ Every blueprint, keyed by Frontier symbol. Lookups ignore case.
 
 > `static` **Find**(`blueprintSymbol`): [`Blueprint`](../wiki/DotNet.Ships.Record.Blueprint)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs:55](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs#L55)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs:55](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs#L55)
 
 Finds a blueprint by its Frontier symbol.
 
@@ -54,7 +54,7 @@ The blueprint, or `null` when this catalogue stores none under that identifier. 
 
 > `static` **FindGrade**(`blueprintSymbol`, `grade`): [`BlueprintGrade`](../wiki/DotNet.Ships.Record.BlueprintGrade)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs:68](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs#L68)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs:68](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs#L68)
 
 Finds one complete grade of a blueprint.
 

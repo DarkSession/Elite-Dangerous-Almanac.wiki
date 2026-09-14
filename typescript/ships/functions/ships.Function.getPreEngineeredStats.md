@@ -4,7 +4,7 @@
 
 > **getPreEngineeredStats**(`variant`): [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule) \| `null`
 
-Defined in: [src/ships/pre-engineered-stats.ts:440](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/pre-engineered-stats.ts#L440)
+Defined in: [src/ships/pre-engineered-stats.ts:436](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/pre-engineered-stats.ts#L436)
 
 A pre-engineered variant resolved into a module record you can fit.
 
@@ -17,10 +17,8 @@ that restriction.
 Exact damage components scale with an engineered `damage` value so their proportions
 and the anti-xeno overlay remain coherent with the resolved scalar.
 
-A variant with no stat block (every `mercenary` row) resolves to a copy of the base
-record with only its baked experimental effect applied, which is the honest answer —
-the effect is published, the grade-1 pre-engineering those arrive with is not, so the
-catalogue does not guess at it.
+A caller-supplied variant with no stat block resolves to a copy of the base record with only
+its baked experimental effect applied.
 
 `rateOfFire` follows a moved firing cycle even though no recipe names it: an article
 whose burst interval, burst size or within-burst rate moves — by its own stat block or

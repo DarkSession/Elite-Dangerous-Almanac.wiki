@@ -4,7 +4,7 @@
 
 > **resolveNamingRegionOrigin**(`name`): [`NamingRegionOrigin`](../wiki/astro.Interface.NamingRegionOrigin) \| `null`
 
-Defined in: [src/astro/naming-region-origins.ts:108](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/astro/naming-region-origins.ts#L108)
+Defined in: [src/astro/naming-region-origins.ts:108](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/astro/naming-region-origins.ts#L108)
 
 Resolve a region name to its origin.
 

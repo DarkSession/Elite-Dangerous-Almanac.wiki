@@ -2,7 +2,7 @@
 
 # Class: Weapons
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:241](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L241)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:241](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L241)
 
 Damage per second, capacitor draw per second, heat per second, and how the damage splits by type.
 
@@ -20,7 +20,7 @@ Reference implementation: EDCD/Coriolis, `src/app/shipyard/Module.js`, cross-che
 
 > `static` **ArmourPiercingFactor**(`armourPiercing`, `hardness`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:429](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L429)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:429](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L429)
 
 How much of a weapon's damage a hull's hardness lets through.
 
@@ -58,7 +58,7 @@ An argument is not a finite number of zero or more.
 
 > `static` **CombinedRateOfFire**(`weapon`): `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:290](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L290)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:290](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L290)
 
 The combined rate of fire a weapon's firing cycle implies, which is the journal's own rate rebuilt from its parts.
 
@@ -92,7 +92,7 @@ The cycle is rebuilt the way the game builds it, a float stored after every oper
 
 > `static` **DamageFalloff**(`weapon`, `metres`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:397](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L397)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:397](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L397)
 
 How much of a weapon's damage still lands at a given range.
 
@@ -130,7 +130,7 @@ The projectile boundary parameters are deliberately ignored: this is attenuation
 
 > `static` **DamagePerSecond**(`weapon`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:344](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L344)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:344](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L344)
 
 The damage per second while the trigger is held, reloads ignored.
 
@@ -158,7 +158,7 @@ The damage per second. A continuous-fire weapon reports its damage unchanged, be
 
 > `static` **EnergyPerSecond**(`weapon`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:366](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L366)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:366](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L366)
 
 The weapons-capacitor draw per second, in megawatts.
 
@@ -186,7 +186,7 @@ The capacitor draw per second, reloads ignored. For firing endurance, use [`Weap
 
 > `static` **HeatPerSecond**(`weapon`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:377](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L377)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:377](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L377)
 
 The heat generated per second.
 
@@ -214,7 +214,7 @@ The heat per second, reloads ignored.
 
 > `static` **Metrics**(`weapon`): [`WeaponMetrics`](../wiki/DotNet.Ships.Record.WeaponMetrics)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:445](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L445)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:445](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L445)
 
 Everything an outfitting screen shows about one weapon: the damage per second, the sustained damage per second, the capacitor and heat cost of firing it, and the damage split by type.
 
@@ -242,7 +242,7 @@ The weapon's metrics.
 
 > `static` **SplitDamage**(`damage`, `distribution`): [`DamageSplit`](../wiki/DotNet.Ships.Record.DamageSplit)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:253](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L253)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:253](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L253)
 
 Splits a per-second or per-shot damage figure by damage type.
 
@@ -270,7 +270,7 @@ The share of the damage in each type. The anti-xeno share overlays conventional 
 
 > `static` **Sum**(`metrics`): [`WeaponTotals`](../wiki/DotNet.Ships.Record.WeaponTotals)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:478](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L478)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:478](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L478)
 
 Adds several weapons' metrics together, for a build's total firepower.
 
@@ -298,7 +298,7 @@ The additive totals. An empty list answers no firepower at all.
 
 > `static` **SustainedDamagePerSecond**(`weapon`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:355](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L355)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:355](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L355)
 
 The damage per second averaged over reloads, which a long engagement sees.
 
@@ -326,7 +326,7 @@ The sustained damage per second.
 
 > `static` **SustainedFireFactor**(`weapon`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:318](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L318)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:318](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L318)
 
 The factor that turns a weapon's while-firing figures into sustained ones: the share of the time it spends shooting rather than reloading.
 

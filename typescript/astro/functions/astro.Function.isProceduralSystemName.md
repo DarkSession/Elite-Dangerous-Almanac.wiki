@@ -4,7 +4,7 @@
 
 > **isProceduralSystemName**(`name`, `options?`): `boolean`
 
-Defined in: [src/astro/system-name.ts:289](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/astro/system-name.ts#L289)
+Defined in: [src/astro/system-name.ts:289](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/astro/system-name.ts#L289)
 
 Whether a string is a well-formed procedural system name.
 

@@ -2,7 +2,7 @@
 
 # Interface: JumpRangeSummary
 
-Defined in: [src/ships/build-metrics.ts:360](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/build-metrics.ts#L360)
+Defined in: [src/ships/build-metrics.ts:360](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/build-metrics.ts#L360)
 
 A build's jump ranges at the loads that matter. The three single-jump values and
 each total result's `range` are in light-years.
@@ -13,7 +13,7 @@ each total result's `range` are in light-years.
 
 > `readonly` **laden**: `number`
 
-Defined in: [src/ships/build-metrics.ts:369](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/build-metrics.ts#L369)
+Defined in: [src/ships/build-metrics.ts:369](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/build-metrics.ts#L369)
 
 Single jump on a full tank with a full hold.
 
@@ -23,7 +23,7 @@ Single jump on a full tank with a full hold.
 
 > `readonly` **max**: `number`
 
-Defined in: [src/ships/build-metrics.ts:365](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/build-metrics.ts#L365)
+Defined in: [src/ships/build-metrics.ts:365](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/build-metrics.ts#L365)
 
 Best single jump: no cargo, and only one jump's fuel aboard — the figure the game
 and EDSY label "maximum jump range".
@@ -34,7 +34,7 @@ and EDSY label "maximum jump range".
 
 > `readonly` **totalLaden**: [`TotalRangeDetails`](../wiki/ships.Interface.TotalRangeDetails)
 
-Defined in: [src/ships/build-metrics.ts:375](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/build-metrics.ts#L375)
+Defined in: [src/ships/build-metrics.ts:375](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/build-metrics.ts#L375)
 
 Summed range and jump count on one full tank, full hold.
 
@@ -44,7 +44,7 @@ Summed range and jump count on one full tank, full hold.
 
 > `readonly` **totalMax**: [`TotalRangeDetails`](../wiki/ships.Interface.TotalRangeDetails)
 
-Defined in: [src/ships/build-metrics.ts:371](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/build-metrics.ts#L371)
+Defined in: [src/ships/build-metrics.ts:371](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/build-metrics.ts#L371)
 
 Summed range and jump count on one jump's fuel, empty hold.
 
@@ -54,7 +54,7 @@ Summed range and jump count on one jump's fuel, empty hold.
 
 > `readonly` **totalUnladen**: [`TotalRangeDetails`](../wiki/ships.Interface.TotalRangeDetails)
 
-Defined in: [src/ships/build-metrics.ts:373](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/build-metrics.ts#L373)
+Defined in: [src/ships/build-metrics.ts:373](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/build-metrics.ts#L373)
 
 Summed range and jump count on one full tank, empty hold.
 
@@ -64,6 +64,6 @@ Summed range and jump count on one full tank, empty hold.
 
 > `readonly` **unladen**: `number`
 
-Defined in: [src/ships/build-metrics.ts:367](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/build-metrics.ts#L367)
+Defined in: [src/ships/build-metrics.ts:367](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/build-metrics.ts#L367)
 
 Single jump on a full tank with an empty hold.

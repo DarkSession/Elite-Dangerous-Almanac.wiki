@@ -2,7 +2,7 @@
 
 # Interface: PowerDistributorStats
 
-Defined in: [src/ships/module-capabilities.ts:62](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/module-capabilities.ts#L62)
+Defined in: [src/ships/module-capabilities.ts:62](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/module-capabilities.ts#L62)
 
 All three power-distributor capacitor capacities and recharge rates.
 
@@ -12,7 +12,7 @@ All three power-distributor capacitor capacities and recharge rates.
 
 > `readonly` **enginesCapacity**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:68](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/module-capabilities.ts#L68)
+Defined in: [src/ships/module-capabilities.ts:68](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/module-capabilities.ts#L68)
 
 ENG capacitor capacity, in megajoules. Non-negative.
 
@@ -22,7 +22,7 @@ ENG capacitor capacity, in megajoules. Non-negative.
 
 > `readonly` **enginesRecharge**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:70](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/module-capabilities.ts#L70)
+Defined in: [src/ships/module-capabilities.ts:70](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/module-capabilities.ts#L70)
 
 Maximum ENG recharge at four pips, in megajoules per second. Non-negative.
 
@@ -32,7 +32,7 @@ Maximum ENG recharge at four pips, in megajoules per second. Non-negative.
 
 > `readonly` **systemsCapacity**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:72](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/module-capabilities.ts#L72)
+Defined in: [src/ships/module-capabilities.ts:72](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/module-capabilities.ts#L72)
 
 SYS capacitor capacity, in megajoules. Non-negative.
 
@@ -42,7 +42,7 @@ SYS capacitor capacity, in megajoules. Non-negative.
 
 > `readonly` **systemsRecharge**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:74](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/module-capabilities.ts#L74)
+Defined in: [src/ships/module-capabilities.ts:74](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/module-capabilities.ts#L74)
 
 Maximum SYS recharge at four pips, in megajoules per second. Non-negative.
 
@@ -52,7 +52,7 @@ Maximum SYS recharge at four pips, in megajoules per second. Non-negative.
 
 > `readonly` **weaponsCapacity**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:64](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/module-capabilities.ts#L64)
+Defined in: [src/ships/module-capabilities.ts:64](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/module-capabilities.ts#L64)
 
 WEP capacitor capacity, in megajoules. Non-negative.
 
@@ -62,6 +62,6 @@ WEP capacitor capacity, in megajoules. Non-negative.
 
 > `readonly` **weaponsRecharge**: `number`
 
-Defined in: [src/ships/module-capabilities.ts:66](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/902a5c03a6268e789d9747e1eadc6bdb76e0aeff/typescript/src/ships/module-capabilities.ts#L66)
+Defined in: [src/ships/module-capabilities.ts:66](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/module-capabilities.ts#L66)
 
 Maximum WEP recharge at four pips, in megajoules per second. Non-negative.
