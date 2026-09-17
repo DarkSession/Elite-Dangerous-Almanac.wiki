@@ -2,7 +2,7 @@
 
 # Interface: LoadoutExportOptions
 
-Defined in: [src/ships/ship-loadout.ts:425](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L425)
+Defined in: [src/ships/ship-loadout.ts:425](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/typescript/src/ships/ship-loadout.ts#L425)
 
 How to shape a build on the way out — see [ShipLoadout.toLoadoutEvent](../wiki/ships.Class.ShipLoadout#toloadoutevent).
 
@@ -16,7 +16,7 @@ How to shape a build on the way out — see [ShipLoadout.toLoadoutEvent](../wiki
 
 > `readonly` `optional` **credits?**: `"retail"` \| `"source"`
 
-Defined in: [src/ships/ship-loadout.ts:455](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L455)
+Defined in: [src/ships/ship-loadout.ts:455](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/typescript/src/ships/ship-loadout.ts#L455)
 
 Which credits to quote. `'retail'` — the default — prices the build from the
 catalogue: the bare hull's `hullCost`, every fitted module's list price, and a
@@ -39,7 +39,7 @@ never priced.
 
 > `readonly` `optional` **explicitPower?**: `boolean`
 
-Defined in: [src/ships/ship-loadout.ts:438](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L438)
+Defined in: [src/ships/ship-loadout.ts:438](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/typescript/src/ships/ship-loadout.ts#L438)
 
 Write `On: true` / `Priority: 0` on modules that carry neither — as a journal
 always does and a build assembled here never does. Off by default, following
@@ -51,7 +51,7 @@ SLEF's "require what is necessary, do not force the rest".
 
 > `readonly` `optional` **moduleOrder?**: `"fitted"` \| `"slots"`
 
-Defined in: [src/ships/ship-loadout.ts:432](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/ship-loadout.ts#L432)
+Defined in: [src/ships/ship-loadout.ts:432](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/typescript/src/ships/ship-loadout.ts#L432)
 
 Module order. `'fitted'` — the default — keeps the order the build carries: an
 import's own `Modules[]` order, or the order modules were fitted. `'slots'`

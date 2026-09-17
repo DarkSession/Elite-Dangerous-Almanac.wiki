@@ -2,7 +2,7 @@
 
 # Record: BlueprintFeature
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:33](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L33)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:33](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L33)
 
 One stat a blueprint grade modifies, bounded by the quality roll.
 

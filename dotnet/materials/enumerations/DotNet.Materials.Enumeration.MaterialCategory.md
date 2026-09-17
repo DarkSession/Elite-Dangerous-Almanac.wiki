@@ -2,7 +2,7 @@
 
 # Enumeration: MaterialCategory
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs:6](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs#L6)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs:6](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs#L6)
 
 Which of the three engineering-material categories a material belongs to.
 
@@ -12,7 +12,7 @@ Which of the three engineering-material categories a material belongs to.
 
 > **Raw**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs:9](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs#L9)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs:9](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs#L9)
 
 The chemical elements a Commander mines or collects from a surface.
 
@@ -20,7 +20,7 @@ The chemical elements a Commander mines or collects from a surface.
 
 > **Manufactured**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs:12](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs#L12)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs:12](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs#L12)
 
 The parts salvaged from ships and installations.
 
@@ -28,6 +28,6 @@ The parts salvaged from ships and installations.
 
 > **Encoded**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs:15](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs#L15)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs:15](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs#L15)
 
 The data scanned from ships, wakes, beacons and installations.

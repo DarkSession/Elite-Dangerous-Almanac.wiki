@@ -4,7 +4,7 @@
 
 > **getPersonalWeaponByName**(`name`): [`PersonalWeapon`](../wiki/equipment.Interface.PersonalWeapon) \| `null`
 
-Defined in: [src/equipment/weapons.ts:167](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/equipment/weapons.ts#L167)
+Defined in: [src/equipment/weapons.ts:167](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/typescript/src/equipment/weapons.ts#L167)
 
 Look up a handheld weapon by display name, case-insensitively.
 

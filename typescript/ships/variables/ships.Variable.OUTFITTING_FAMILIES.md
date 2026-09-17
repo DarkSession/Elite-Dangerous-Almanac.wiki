@@ -4,7 +4,7 @@
 
 > `const` **OUTFITTING\_FAMILIES**: `Readonly`\<`Record`\<[`OutfittingFamilyId`](../wiki/ships.TypeAlias.OutfittingFamilyId), `string`\>\>
 
-Defined in: [src/ships/module-families.ts:129](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/ships/module-families.ts#L129)
+Defined in: [src/ships/module-families.ts:129](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/typescript/src/ships/module-families.ts#L129)
 
 Every outfitting family's canonical English display name, keyed by id.
 

@@ -2,7 +2,7 @@
 
 # Class: NamingRegionOrigins
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs:44](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs#L44)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs:44](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs#L44)
 
 Where the game's naming regions start.
 
@@ -18,7 +18,7 @@ The catalogue loads from its shared data file on first use, and every record is 
 
 > `static` **HandAuthored**: `IReadOnlyList<`[`NamingRegionOrigin`](../wiki/DotNet.Astronomy.Record.NamingRegionOrigin)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs:53](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs#L53)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs:53](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs#L53)
 
 Every region the game names by hand.
 
@@ -28,7 +28,7 @@ Every region the game names by hand.
 
 > `static` **FindHandAuthored**(`name`): [`NamingRegionOrigin`](../wiki/DotNet.Astronomy.Record.NamingRegionOrigin)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs#L61)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs#L61)
 
 Finds where one region the game names by hand starts.
 
@@ -50,7 +50,7 @@ The catalogued record, or `null` where no such region is catalogued. An absent n
 
 > `static` **Resolve**(`name`): [`NamingRegionOrigin`](../wiki/DotNet.Astronomy.Record.NamingRegionOrigin)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs:70](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs#L70)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs:70](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs#L70)
 
 Reads where one region starts, whether the game names it or the grid does.
 

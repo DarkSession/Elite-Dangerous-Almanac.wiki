@@ -2,13 +2,15 @@
 
 # Record: DamageDistribution
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:187](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L187)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:194](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L194)
 
 How a weapon's damage splits across the damage types, as fractions of one shot.
 
 ## Remarks
 
-The conventional shares — kinetic, thermal, explosive, absolute and any unclassified share — partition the damage and sum to 1; a type a weapon does not deal is absent rather than zero. Kinetic, thermal and explosive damage meet the defender's resistance of the same name. No shield or hull resistance reduces absolute damage, and in-game verification does not establish the type or the mitigation of unclassified damage.
+The conventional shares — kinetic, thermal, explosive, caustic, absolute and any unclassified share — partition the damage and sum to 1; a type a weapon does not deal is absent rather than zero. Kinetic, thermal, explosive and caustic damage meet the defender's resistance of the same name. No shield or hull resistance reduces absolute damage, and in-game verification does not establish the type or the mitigation of unclassified damage.
+
+A weapon the game gives the **Plasma** damage type carries its share under the absolute one, as the Mk II Plasma Shock Accelerator does. Plasma is a type of its own and not a second name for absolute damage, but no defensive module resists either one, so the two are indistinguishable to a damage calculation and one share states the weapon's effect exactly.
 
 The anti-xeno share is different: it overlays the conventional split instead of partitioning it, flagging the portion that is effective against Thargoid targets. It is expressed relative to conventional damage and can exceed 1, so the values can sum past 1.
 
@@ -16,7 +18,7 @@ The anti-xeno share is different: it overlays the conventional split instead of 
 
 ### new DamageDistribution()
 
-> **new DamageDistribution**(`Kinetic?`, `Thermal?`, `Explosive?`, `Absolute?`, `Unclassified?`, `AntiXeno?`)
+> **new DamageDistribution**(`Kinetic?`, `Thermal?`, `Explosive?`, `Caustic?`, `Absolute?`, `Unclassified?`, `AntiXeno?`)
 
 #### Parameters
 
@@ -37,6 +39,12 @@ Thermal share of one shot's damage.
 `double?` = `null`
 
 Explosive share of one shot's damage.
+
+##### Caustic
+
+`double?` = `null`
+
+Caustic share of one shot's damage.
 
 ##### Absolute
 
@@ -69,6 +77,12 @@ Absolute share — damage no resistance reduces.
 > **AntiXeno**: `double?`
 
 Anti-xeno ratio: the amount effective against Thargoids divided by conventional damage.
+
+### Caustic
+
+> **Caustic**: `double?`
+
+Caustic share of one shot's damage.
 
 ### Explosive
 

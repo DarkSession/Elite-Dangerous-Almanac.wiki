@@ -2,7 +2,7 @@
 
 # Interface: SpinOrbitResonance
 
-Defined in: [src/astro/body-orbit.ts:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/astro/body-orbit.ts#L61)
+Defined in: [src/astro/body-orbit.ts:61](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/typescript/src/astro/body-orbit.ts#L61)
 
 A spin-orbit resonance as the small whole-number ratio it is.
 
@@ -12,7 +12,7 @@ A spin-orbit resonance as the small whole-number ratio it is.
 
 > `readonly` **orbits**: `number`
 
-Defined in: [src/astro/body-orbit.ts:65](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/astro/body-orbit.ts#L65)
+Defined in: [src/astro/body-orbit.ts:65](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/typescript/src/astro/body-orbit.ts#L65)
 
 Orbits it makes in the same time — the `2` of a 3:2 resonance.
 
@@ -22,6 +22,6 @@ Orbits it makes in the same time — the `2` of a 3:2 resonance.
 
 > `readonly` **rotations**: `number`
 
-Defined in: [src/astro/body-orbit.ts:63](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/typescript/src/astro/body-orbit.ts#L63)
+Defined in: [src/astro/body-orbit.ts:63](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/typescript/src/astro/body-orbit.ts#L63)
 
 Rotations the body makes — the `3` of a 3:2 resonance.

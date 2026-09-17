@@ -2,7 +2,7 @@
 
 # Record: OutfittingModule
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs:115](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs#L115)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs:117](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs#L117)
 
 One fittable outfitting module: its identity and its sparse stats.
 
@@ -162,7 +162,7 @@ Projectile boundary parameters, which are not effective distances.
 
 `bool` = `false`
 
-`true` on a Supercruise Overcharge drive, the line an outfitting screen labels SCO. The two lines share every jump constant this library models, so the flag changes no calculation here; it is what an outfitting list filters and labels on.
+`true` on a Supercruise Overcharge drive, the line an outfitting screen labels SCO. The two lines share every jump constant this library models, so the flag changes no jump calculation; it is what an outfitting list filters and labels on, and it is what makes a drive unfittable below its own size — an SCO drive takes the mount of its own class and no larger one, where an ordinary drive may be underfitted.
 
 ##### GuardianZoneResistance
 
@@ -338,7 +338,7 @@ The sparse performance and capability stats this module carries.
 
 > **SupercruiseOvercharge**: `bool`
 
-`true` on a Supercruise Overcharge drive, the line an outfitting screen labels SCO. The two lines share every jump constant this library models, so the flag changes no calculation here; it is what an outfitting list filters and labels on.
+`true` on a Supercruise Overcharge drive, the line an outfitting screen labels SCO. The two lines share every jump constant this library models, so the flag changes no jump calculation; it is what an outfitting list filters and labels on, and it is what makes a drive unfittable below its own size — an SCO drive takes the mount of its own class and no larger one, where an ordinary drive may be underfitted.
 
 ### Symbol
 

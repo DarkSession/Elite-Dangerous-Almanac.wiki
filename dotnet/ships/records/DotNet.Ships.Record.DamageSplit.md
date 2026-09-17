@@ -2,7 +2,7 @@
 
 # Record: DamageSplit
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:142](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/362210e98b334cd7575d0734301c66c8bd2d17bd/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L142)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:143](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L143)
 
 Damage split across the established, unclassified and anti-xeno types, in the same unit as the figure it splits.
 
@@ -10,7 +10,7 @@ Damage split across the established, unclassified and anti-xeno types, in the sa
 
 ### new DamageSplit()
 
-> **new DamageSplit**(`Kinetic?`, `Thermal?`, `Explosive?`, `Absolute?`, `AntiXeno?`, `Unclassified?`)
+> **new DamageSplit**(`Kinetic?`, `Thermal?`, `Explosive?`, `Caustic?`, `Absolute?`, `AntiXeno?`, `Unclassified?`)
 
 #### Parameters
 
@@ -31,6 +31,12 @@ The thermal share.
 `double` = `0`
 
 The explosive share.
+
+##### Caustic
+
+`double` = `0`
+
+The caustic share.
 
 ##### Absolute
 
@@ -63,6 +69,12 @@ The absolute share, which no resistance reduces.
 > **AntiXeno**: `double`
 
 The part effective against Thargoids. It overlays conventional damage rather than partitioning it, so it is not part of the conventional total.
+
+### Caustic
+
+> **Caustic**: `double`
+
+The caustic share.
 
 ### Explosive
 
