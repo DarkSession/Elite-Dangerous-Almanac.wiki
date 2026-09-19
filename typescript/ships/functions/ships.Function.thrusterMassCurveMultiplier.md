@@ -4,7 +4,7 @@
 
 > **thrusterMassCurveMultiplier**(`mass`, `thrusters`): `number`
 
-Defined in: [src/ships/mobility.ts:130](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/typescript/src/ships/mobility.ts#L130)
+Defined in: [src/ships/mobility.ts:130](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/mobility.ts#L130)
 
 Resolve a thruster's performance multiplier at a loaded mass.
 

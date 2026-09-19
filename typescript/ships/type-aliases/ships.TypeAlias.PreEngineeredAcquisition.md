@@ -4,7 +4,7 @@
 
 > **PreEngineeredAcquisition** = `"mercenary"` \| `"communityGoal"` \| `"techBroker"` \| `"eventReward"`
 
-Defined in: [src/ships/pre-engineered.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/typescript/src/ships/pre-engineered.ts#L60)
+Defined in: [src/ships/pre-engineered.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/pre-engineered.ts#L60)
 
 Where a pre-engineered variant is obtained.
 

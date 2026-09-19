@@ -2,7 +2,7 @@
 
 # Record: DistributorMetrics
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs:55](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs#L55)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs:55](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs#L55)
 
 All three capacitor figures for one power distributor and pip allocation.
 

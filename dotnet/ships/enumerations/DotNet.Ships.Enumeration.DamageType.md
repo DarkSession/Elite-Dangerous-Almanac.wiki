@@ -2,7 +2,7 @@
 
 # Enumeration: DamageType
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:14](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L14)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:14](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L14)
 
 One of the four damage types a build carries a resistance to.
 
@@ -16,7 +16,7 @@ This is the defensive set: what a shield or a hull resists. Absolute damage is a
 
 > **Kinetic**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:17](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L17)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:17](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L17)
 
 Kinetic damage.
 
@@ -24,7 +24,7 @@ Kinetic damage.
 
 > **Thermal**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:20](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L20)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:20](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L20)
 
 Thermal damage.
 
@@ -32,7 +32,7 @@ Thermal damage.
 
 > **Explosive**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:23](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L23)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:23](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L23)
 
 Explosive damage.
 
@@ -40,6 +40,6 @@ Explosive damage.
 
 > **Caustic**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:26](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L26)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:26](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L26)
 
 Caustic damage.

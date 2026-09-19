@@ -2,7 +2,7 @@
 
 # Class: LoadoutValidator
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:297](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L297)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:297](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L297)
 
 Structural validation for a fitted build.
 
@@ -16,7 +16,7 @@ Every rule but one reads the structure alone, so this loads no catalogue. The ex
 
 > `static` **Validate**(`input`): [`LoadoutValidation`](../wiki/DotNet.Ships.Record.LoadoutValidation)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:316](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L316)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:316](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L316)
 
 Validates a resolved fitted build.
 

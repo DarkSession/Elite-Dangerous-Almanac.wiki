@@ -2,7 +2,7 @@
 
 # Record: GunsightPoint
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs:20](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs#L20)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs:20](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs#L20)
 
 A projected fixed-weapon point, relative to the cockpit's forward direction.
 

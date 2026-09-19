@@ -2,7 +2,7 @@
 
 # Interface: TotalRangeDetails
 
-Defined in: [src/ships/jump-range.ts:58](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/typescript/src/ships/jump-range.ts#L58)
+Defined in: [src/ships/jump-range.ts:58](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/jump-range.ts#L58)
 
 A multi-jump tank-range result and the number of jumps that produce it.
 
@@ -18,7 +18,7 @@ by assigning into one.
 
 > `readonly` **jumps**: `number`
 
-Defined in: [src/ships/jump-range.ts:62](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/typescript/src/ships/jump-range.ts#L62)
+Defined in: [src/ships/jump-range.ts:62](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/jump-range.ts#L62)
 
 Jumps made before the available fuel is exhausted.
 
@@ -28,6 +28,6 @@ Jumps made before the available fuel is exhausted.
 
 > `readonly` **range**: `number`
 
-Defined in: [src/ships/jump-range.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/typescript/src/ships/jump-range.ts#L60)
+Defined in: [src/ships/jump-range.ts:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/jump-range.ts#L60)
 
 Sum of the successive jumps as the tank drains, in light-years.

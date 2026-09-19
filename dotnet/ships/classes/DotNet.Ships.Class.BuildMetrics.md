@@ -2,7 +2,7 @@
 
 # Class: BuildMetrics
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:195](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L195)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:195](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L195)
 
 Every figure a fitted build can be asked for.
 
@@ -20,7 +20,7 @@ Every member is a method, because each one computes from the build state rather 
 
 > **Loadout**: [`ShipLoadout`](../wiki/DotNet.Ships.Class.ShipLoadout)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:212](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L212)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:212](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L212)
 
 The build this view reads.
 
@@ -30,7 +30,7 @@ The build this view reads.
 
 > **ArmourMetrics**(): [`ArmourMetrics`](../wiki/DotNet.Ships.Record.ArmourMetrics)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:175](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L175)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:175](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L175)
 
 The build's armour.
 
@@ -44,7 +44,7 @@ The hull points, what the bulkhead and each reinforcement contribute, and the ef
 
 > **BuildCost**(): [`BuildCost`](../wiki/DotNet.Ships.Record.BuildCost)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:426](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L426)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:426](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L426)
 
 Prices the whole build from the catalogues.
 
@@ -62,7 +62,7 @@ No modification is charged twice. A Mercenary article arrives at the grade it wa
 
 > **BuildMass**(`load?`): [`BuildMass`](../wiki/DotNet.Ships.Record.BuildMass)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:400](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L400)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:400](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L400)
 
 Weighs the hull, the fitted modules and the load on top of them.
 
@@ -94,7 +94,7 @@ The fuel or the cargo is not a finite figure of zero or more.
 
 > **CellBanks**(): [`CellBankSummary`](../wiki/DotNet.Ships.Record.CellBankSummary)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:164](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L164)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:164](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L164)
 
 Every fitted shield cell bank and the pool a rearmed set of them restores.
 
@@ -108,7 +108,7 @@ The banks in the hull's mount order, and the totals. Every fitted bank is listed
 
 > **DistributorMetricsResult**(`pips?`): [`CalculationResult`](../wiki/DotNet.Ships.Class.CalculationResult-1)`<`[`DistributorMetrics`](../wiki/DotNet.Ships.Record.DistributorMetrics)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:255](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L255)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:255](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L255)
 
 The build's power distributor at one allocation.
 
@@ -136,7 +136,7 @@ An allocation is outside zero through four.
 
 > **FrameShiftDrive**(): [`FrameShiftDriveParams`](../wiki/DotNet.Ships.Record.FrameShiftDriveParams)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:220](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L220)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:220](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L220)
 
 The fitted drive's constants, post-engineering.
 
@@ -156,7 +156,7 @@ The build has no frame shift drive, or the fitted drive states none of the const
 
 > **FrameShiftDriveMassFactor**(`load?`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:251](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L251)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:251](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L251)
 
 The drive's dimensionless mass factor at one load.
 
@@ -192,7 +192,7 @@ The fuel or the cargo is not a finite figure of zero or more.
 
 > **FuelPerJump**(`distance`, `load?`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:294](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L294)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:294](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L294)
 
 The fuel one jump of a stated distance costs.
 
@@ -230,7 +230,7 @@ The fuel or the cargo is not a finite figure of zero or more.
 
 > **HeatMetricsResult**(): [`CalculationResult`](../wiki/DotNet.Ships.Class.CalculationResult-1)`<`[`HeatMetrics`](../wiki/DotNet.Ships.Record.HeatMetrics)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L47)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L47)
 
 The build's heat.
 
@@ -244,7 +244,7 @@ The heat figures, or the state of the fitted power plant that stopped them: miss
 
 > **JumpRangeAt**(`load?`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:274](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L274)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:274](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L274)
 
 The range of one jump at a chosen load.
 
@@ -276,7 +276,7 @@ The fuel or the cargo is not a finite figure of zero or more.
 
 > **JumpRangeSummary**(): [`JumpRangeSummary`](../wiki/DotNet.Ships.Record.JumpRangeSummary)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:375](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L375)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:375](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L375)
 
 Every jump figure at once: the best, the unladen, the laden, and each total.
 
@@ -300,7 +300,7 @@ The build has no usable frame shift drive, so no standard load can be weighed.
 
 > **LadenJumpRange**(): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:284](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L284)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:284](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L284)
 
 The range of one jump on a full tank with a full hold.
 
@@ -320,7 +320,7 @@ The build has no usable frame shift drive.
 
 > **MaxJumpRange**(): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:261](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L261)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:261](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L261)
 
 The best single jump: no cargo, and one jump's fuel aboard.
 
@@ -340,7 +340,7 @@ The build has no usable frame shift drive.
 
 > **MobilityCapacitorMetricsResult**(`load?`, `enginesPips?`): [`CalculationResult`](../wiki/DotNet.Ships.Class.CalculationResult-1)`<`[`MobilityCapacitorMetrics`](../wiki/DotNet.Ships.Record.MobilityCapacitorMetrics)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L86)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L86)
 
 The build's engines capacitor at one load and one allocation.
 
@@ -374,7 +374,7 @@ The fuel or the cargo is not a finite figure of zero or more, or the allocation 
 
 > **MobilityMetricsResult**(`load?`): [`CalculationResult`](../wiki/DotNet.Ships.Class.CalculationResult-1)`<`[`MobilityMetrics`](../wiki/DotNet.Ships.Record.MobilityMetrics)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:64](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L64)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:64](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L64)
 
 The build's speed and handling at one load.
 
@@ -402,7 +402,7 @@ The fuel or the cargo is not a finite figure of zero or more.
 
 > `static` **Of**(`build`): [`BuildMetrics`](../wiki/DotNet.Ships.Class.BuildMetrics)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:208](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L208)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:208](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L208)
 
 Attaches a metrics view to a build.
 
@@ -430,7 +430,7 @@ The view.
 
 > **PowerBudget**(): [`PowerBudget`](../wiki/DotNet.Ships.Record.PowerBudget)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:25](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L25)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:25](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L25)
 
 The build's power budget.
 
@@ -454,7 +454,7 @@ A power capacity or a module draw is negative or not a finite figure.
 
 > **ShieldCapacitorMetricsResult**(`systemsPips?`): [`CalculationResult`](../wiki/DotNet.Ships.Class.CalculationResult-1)`<`[`ShieldCapacitorMetrics`](../wiki/DotNet.Ships.Record.ShieldCapacitorMetrics)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:123](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L123)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:123](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L123)
 
 The build's systems capacitor and the resistance it buys.
 
@@ -482,7 +482,7 @@ The allocation is outside zero through four.
 
 > **ShieldMetricsResult**(): [`CalculationResult`](../wiki/DotNet.Ships.Class.CalculationResult-1)`<`[`ShieldMetrics`](../wiki/DotNet.Ships.Record.ShieldMetrics)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:101](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L101)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:101](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L101)
 
 The build's bare shields, which take no pips.
 
@@ -496,7 +496,7 @@ The shield figures, or the input or fitted-module state that stopped them.
 
 > **ShieldRecoveryResult**(`systemsPips?`): [`CalculationResult`](../wiki/DotNet.Ships.Class.CalculationResult-1)`<`[`ShieldRecoveryMetrics`](../wiki/DotNet.Ships.Record.ShieldRecoveryMetrics)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:146](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L146)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:146](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L146)
 
 The time the build's collapsed shield takes to come back.
 
@@ -524,7 +524,7 @@ The allocation is outside zero through four.
 
 > **StandardLoadResult**(`load`): [`CalculationResult`](../wiki/DotNet.Ships.Class.CalculationResult-1)`<`[`StandardLoadFigures`](../wiki/DotNet.Ships.Record.StandardLoadFigures)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:323](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L323)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:323](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L323)
 
 Resolves one of the standard loads the jump and the mobility views quote.
 
@@ -546,7 +546,7 @@ The fuel and the cargo carried, and what the ship weighs carrying them, all in t
 
 > **Thrusters**(): [`ThrusterParams`](../wiki/DotNet.Ships.Record.ThrusterParams)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:233](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L233)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:233](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L233)
 
 The fitted thrusters' post-engineering mass curve.
 
@@ -564,7 +564,7 @@ This is the fitted article's own curve, so a switched-off or a shed thruster sti
 
 > **TotalRange**(`load?`): [`TotalRangeDetails`](../wiki/DotNet.Ships.Record.TotalRangeDetails)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:309](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L309)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:309](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L309)
 
 The summed range and the jumps a chosen load produces.
 
@@ -596,7 +596,7 @@ The fuel or the cargo is not a finite figure of zero or more, or the fuel would 
 
 > **WeaponMetrics**(): [`BuildWeaponMetrics`](../wiki/DotNet.Ships.Record.BuildWeaponMetrics)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:184](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L184)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:184](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L184)
 
 The build's firepower.
 
@@ -610,7 +610,7 @@ Every fitted weapon with its own figures, and the totals across the enabled ones
 
 > **WeaponsCapacitorMetrics**(`weaponsPips?`): [`WeaponsCapacitorMetrics`](../wiki/DotNet.Ships.Record.WeaponsCapacitorMetrics)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:234](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L234)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs:234](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.Systems.cs#L234)
 
 The weapons capacitor while every powered weapon fires.
 

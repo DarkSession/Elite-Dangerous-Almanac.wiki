@@ -2,7 +2,7 @@
 
 # Record: PowerBand
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L67)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L67)
 
 One priority group's share of the power budget.
 

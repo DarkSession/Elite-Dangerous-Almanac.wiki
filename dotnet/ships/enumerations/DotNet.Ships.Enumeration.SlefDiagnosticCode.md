@@ -2,7 +2,7 @@
 
 # Enumeration: SlefDiagnosticCode
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs:6](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs#L6)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs:6](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs#L6)
 
 Why a SLEF entry was rejected.
 
@@ -12,7 +12,7 @@ Why a SLEF entry was rejected.
 
 > **InvalidHeader**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs:9](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs#L9)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs:9](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs#L9)
 
 The envelope header does not match the header shape.
 
@@ -20,7 +20,7 @@ The envelope header does not match the header shape.
 
 > **InvalidLoadout**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs:12](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs#L12)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs:12](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs#L12)
 
 The entry is not a `Loadout` event, or one of its own fields is wrong.
 
@@ -28,7 +28,7 @@ The entry is not a `Loadout` event, or one of its own fields is wrong.
 
 > **InvalidModule**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs:15](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs#L15)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs:15](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs#L15)
 
 One fitted module does not match the module shape.
 
@@ -36,7 +36,7 @@ One fitted module does not match the module shape.
 
 > **InvalidEngineering**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs:18](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs#L18)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs:18](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs#L18)
 
 One engineering block or one of its modifiers does not match its shape.
 
@@ -44,6 +44,6 @@ One engineering block or one of its modifiers does not match its shape.
 
 > **DuplicateSlot**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs:21](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs#L21)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs:21](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs#L21)
 
 Two fitted modules name the same mount.

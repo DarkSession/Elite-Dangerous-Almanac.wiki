@@ -2,7 +2,7 @@
 
 # Record: EngineeringRerolled
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutImportOutcome.cs:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutImportOutcome.cs#L104)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutImportOutcome.cs:104](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutImportOutcome.cs#L104)
 
 The source stated modifiers that move no stat this module has, and named no catalogued article, so the recipe stated beside them was rolled in their place.
 

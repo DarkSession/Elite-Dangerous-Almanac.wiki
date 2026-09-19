@@ -2,7 +2,7 @@
 
 # Interface: DefaultLoadoutModule
 
-Defined in: [src/ships/default-loadouts.ts:21](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/typescript/src/ships/default-loadouts.ts#L21)
+Defined in: [src/ships/default-loadouts.ts:21](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/default-loadouts.ts#L21)
 
 One module fitted to a stock ship.
 
@@ -12,7 +12,7 @@ One module fitted to a stock ship.
 
 > `readonly` **slot**: `string`
 
-Defined in: [src/ships/default-loadouts.ts:23](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/typescript/src/ships/default-loadouts.ts#L23)
+Defined in: [src/ships/default-loadouts.ts:23](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/default-loadouts.ts#L23)
 
 Journal-compatible mount key, e.g. `"FrameShiftDrive"` or `"Slot01_Size2"`.
 
@@ -22,6 +22,6 @@ Journal-compatible mount key, e.g. `"FrameShiftDrive"` or `"Slot01_Size2"`.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/ships/default-loadouts.ts:25](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/0cb30388979723d5ff34b5c3d9d09b797ee6423e/typescript/src/ships/default-loadouts.ts#L25)
+Defined in: [src/ships/default-loadouts.ts:25](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/default-loadouts.ts#L25)
 
 Frontier module symbol, e.g. `"Int_Hyperdrive_Size2_Class1"`.
