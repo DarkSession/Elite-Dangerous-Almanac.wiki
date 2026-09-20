@@ -2,7 +2,7 @@
 
 # Class: WeaponsCapacitor
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/WeaponsCapacitor.cs:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/WeaponsCapacitor.cs#L52)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/WeaponsCapacitor.cs:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/WeaponsCapacitor.cs#L52)
 
 The weapons capacitor's recharge and endurance at a chosen WEP-pip allocation.
 
@@ -18,7 +18,7 @@ Reference implementation: EDCD/Coriolis, `src/app/shipyard/Calculations.js`. The
 
 > `static` **Metrics**(`input`, `weaponsPips?`): [`WeaponsCapacitorMetrics`](../wiki/DotNet.Ships.Record.WeaponsCapacitorMetrics)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/WeaponsCapacitor.cs:73](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/WeaponsCapacitor.cs#L73)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/WeaponsCapacitor.cs:73](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/WeaponsCapacitor.cs#L73)
 
 Calculates the WEP recharge and the time to drain while a weapon load fires continuously.
 

@@ -4,7 +4,7 @@
 
 > **getShipSlots**(`symbol`): [`ShipSlots`](../wiki/ships.Interface.ShipSlots) \| `null`
 
-Defined in: [src/ships/ships.ts:239](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/ships.ts#L239)
+Defined in: [src/ships/ships.ts:239](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/ships.ts#L239)
 
 A hull's slot layout as a self-contained [ShipSlots](../wiki/ships.Interface.ShipSlots), ready to feed
 [enumerateSlots](../wiki/ships.Function.enumerateSlots).

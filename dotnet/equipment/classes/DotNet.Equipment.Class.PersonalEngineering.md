@@ -2,7 +2,7 @@
 
 # Class: PersonalEngineering
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalEngineering.cs:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalEngineering.cs#L39)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalEngineering.cs:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalEngineering.cs#L39)
 
 The arithmetic Odyssey engineering does to a suit or a weapon.
 
@@ -18,7 +18,7 @@ Every result is rounded to six decimal places, which is what keeps a chain of mu
 
 > `static` **ApplyModifiers**(`stat`, `baseValue`, `modifiers`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalEngineering.cs:83](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalEngineering.cs#L83)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalEngineering.cs:83](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalEngineering.cs#L83)
 
 Applies every recipe that names one stat to that stat's base figure.
 
@@ -62,7 +62,7 @@ The base figure is not finite.
 
 > `static` **SumIngredients**(`recipes`): `IReadOnlyList<`[`PersonalEngineeringIngredient`](../wiki/DotNet.Equipment.Record.PersonalEngineeringIngredient)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalEngineering.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalEngineering.cs#L48)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalEngineering.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalEngineering.cs#L48)
 
 Adds recipes together, keeping one entry per material.
 

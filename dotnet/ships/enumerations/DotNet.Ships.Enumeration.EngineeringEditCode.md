@@ -2,7 +2,7 @@
 
 # Enumeration: EngineeringEditCode
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:127](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L127)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:127](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L127)
 
 Why an engineering edit cannot be made without losing what the build states.
 
@@ -12,7 +12,7 @@ Why an engineering edit cannot be made without losing what the build states.
 
 > **EmptySlot**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:130](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L130)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:130](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L130)
 
 The mount holds no module.
 
@@ -20,7 +20,7 @@ The mount holds no module.
 
 > **NotEngineered**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:133](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L133)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:133](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L133)
 
 The fitted module states no engineering.
 
@@ -28,7 +28,7 @@ The fitted module states no engineering.
 
 > **UnknownExperimentalEffect**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:136](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L136)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:136](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L136)
 
 No catalogue carries the named experimental effect.
 
@@ -36,7 +36,7 @@ No catalogue carries the named experimental effect.
 
 > **UnsupportedExperimentalEffect**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:139](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L139)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:139](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L139)
 
 The module's own menu does not offer the named experimental effect.
 
@@ -44,7 +44,7 @@ The module's own menu does not offer the named experimental effect.
 
 > **FinalArticle**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:142](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L142)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:142](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L142)
 
 The fitted article is final and accepts no further engineering.
 
@@ -52,7 +52,7 @@ The fitted article is final and accepts no further engineering.
 
 > **UnsupportedEngineering**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:145](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L145)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:145](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L145)
 
 The stated recipe cannot be rolled on this module.
 
@@ -60,7 +60,7 @@ The stated recipe cannot be rolled on this module.
 
 > **UnidentifiedPreEngineeredVariant**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:148](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L148)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:148](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L148)
 
 The fitted article answers to no one catalogue variant.
 
@@ -68,7 +68,7 @@ The fitted article answers to no one catalogue variant.
 
 > **UnresolvedModifiers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:151](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L151)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:151](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L151)
 
 The fixed article states a stat the catalogues carry no base for.
 
@@ -76,6 +76,6 @@ The fixed article states a stat the catalogues carry no base for.
 
 > **InvalidQuality**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:154](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L154)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:154](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L154)
 
 The stated quality is not a roll between zero and one.

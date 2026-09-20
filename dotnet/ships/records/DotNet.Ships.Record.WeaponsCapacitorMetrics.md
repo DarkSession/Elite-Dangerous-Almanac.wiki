@@ -2,7 +2,7 @@
 
 # Record: WeaponsCapacitorMetrics
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/WeaponsCapacitor.cs:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/WeaponsCapacitor.cs#L32)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/WeaponsCapacitor.cs:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/WeaponsCapacitor.cs#L32)
 
 The recharge, the drain and the endurance of one weapons capacitor.
 

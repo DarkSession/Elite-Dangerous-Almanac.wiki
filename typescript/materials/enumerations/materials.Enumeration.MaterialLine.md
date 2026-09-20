@@ -2,7 +2,7 @@
 
 # Enumeration: MaterialLine
 
-Defined in: [src/materials/materials.ts:107](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L107)
+Defined in: [src/materials/materials.ts:107](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L107)
 
 The in-game line (group) a material belongs to.
 
@@ -20,7 +20,7 @@ and [MaterialLine.Thargoid](#thargoid).
 
 > **Alloys**: `"Alloys"`
 
-Defined in: [src/materials/materials.ts:141](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L141)
+Defined in: [src/materials/materials.ts:141](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L141)
 
 Manufactured line, grades 1–5 (salvaged alloys → proto light alloys).
 
@@ -30,7 +30,7 @@ Manufactured line, grades 1–5 (salvaged alloys → proto light alloys).
 
 > **Capacitors**: `"Capacitors"`
 
-Defined in: [src/materials/materials.ts:133](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L133)
+Defined in: [src/materials/materials.ts:133](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L133)
 
 Manufactured line, grades 1–5 (grid resistors → military supercapacitors).
 
@@ -40,7 +40,7 @@ Manufactured line, grades 1–5 (grid resistors → military supercapacitors).
 
 > **Carbon**: `"Carbon"`
 
-Defined in: [src/materials/materials.ts:109](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L109)
+Defined in: [src/materials/materials.ts:109](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L109)
 
 Raw element family, grades 1–4: Carbon, Vanadium, Niobium, Yttrium.
 
@@ -50,7 +50,7 @@ Raw element family, grades 1–4: Carbon, Vanadium, Niobium, Yttrium.
 
 > **Chemical**: `"Chemical"`
 
-Defined in: [src/materials/materials.ts:123](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L123)
+Defined in: [src/materials/materials.ts:123](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L123)
 
 Manufactured line, grades 1–5 (Chemical Storage Units → Chemical Manipulators).
 
@@ -60,7 +60,7 @@ Manufactured line, grades 1–5 (Chemical Storage Units → Chemical Manipulator
 
 > **Composite**: `"Composite"`
 
-Defined in: [src/materials/materials.ts:137](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L137)
+Defined in: [src/materials/materials.ts:137](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L137)
 
 Manufactured line, grades 1–5 (compact composites → core dynamics composites).
 
@@ -70,7 +70,7 @@ Manufactured line, grades 1–5 (compact composites → core dynamics composites
 
 > **Conductive**: `"Conductive"`
 
-Defined in: [src/materials/materials.ts:129](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L129)
+Defined in: [src/materials/materials.ts:129](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L129)
 
 Manufactured line, grades 1–5 (conductive components → polymers).
 
@@ -80,7 +80,7 @@ Manufactured line, grades 1–5 (conductive components → polymers).
 
 > **Crystals**: `"Crystals"`
 
-Defined in: [src/materials/materials.ts:139](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L139)
+Defined in: [src/materials/materials.ts:139](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L139)
 
 Manufactured line, grades 1–5 (crystal shards → exquisite focus crystals).
 
@@ -90,7 +90,7 @@ Manufactured line, grades 1–5 (crystal shards → exquisite focus crystals).
 
 > **DataArchives**: `"Data Archives"`
 
-Defined in: [src/materials/materials.ts:151](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L151)
+Defined in: [src/materials/materials.ts:151](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L151)
 
 Encoded line, grades 1–5 (atypical encoded data → classified scan databanks).
 
@@ -100,7 +100,7 @@ Encoded line, grades 1–5 (atypical encoded data → classified scan databanks)
 
 > **EmissionData**: `"Emission Data"`
 
-Defined in: [src/materials/materials.ts:143](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L143)
+Defined in: [src/materials/materials.ts:143](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L143)
 
 Encoded line, grades 1–5 (exceptional scrambled emission data → abnormal compact emissions).
 
@@ -110,7 +110,7 @@ Encoded line, grades 1–5 (exceptional scrambled emission data → abnormal com
 
 > **EncodedFirmware**: `"Encoded Firmware"`
 
-Defined in: [src/materials/materials.ts:153](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L153)
+Defined in: [src/materials/materials.ts:153](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L153)
 
 Encoded line, grades 1–5 (specialised legacy firmware → modified embedded firmware).
 
@@ -120,7 +120,7 @@ Encoded line, grades 1–5 (specialised legacy firmware → modified embedded fi
 
 > **EncryptionFiles**: `"Encryption Files"`
 
-Defined in: [src/materials/materials.ts:149](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L149)
+Defined in: [src/materials/materials.ts:149](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L149)
 
 Encoded line, grades 1–5 (unusual encrypted files → adaptive encryptors capture).
 
@@ -130,7 +130,7 @@ Encoded line, grades 1–5 (unusual encrypted files → adaptive encryptors capt
 
 > **Guardian**: `"Guardian"`
 
-Defined in: [src/materials/materials.ts:155](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L155)
+Defined in: [src/materials/materials.ts:155](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L155)
 
 Guardian technology materials, filed outside the standard lines.
 
@@ -140,7 +140,7 @@ Guardian technology materials, filed outside the standard lines.
 
 > **Heat**: `"Heat"`
 
-Defined in: [src/materials/materials.ts:127](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L127)
+Defined in: [src/materials/materials.ts:127](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L127)
 
 Manufactured line, grades 1–5 (heat conduction wiring → exchangers).
 
@@ -150,7 +150,7 @@ Manufactured line, grades 1–5 (heat conduction wiring → exchangers).
 
 > **Iron**: `"Iron"`
 
-Defined in: [src/materials/materials.ts:115](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L115)
+Defined in: [src/materials/materials.ts:115](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L115)
 
 Raw element family, grades 1–4, starting at Iron.
 
@@ -160,7 +160,7 @@ Raw element family, grades 1–4, starting at Iron.
 
 > **Lead**: `"Lead"`
 
-Defined in: [src/materials/materials.ts:121](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L121)
+Defined in: [src/materials/materials.ts:121](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L121)
 
 Raw element family, grades 1–4, starting at Lead.
 
@@ -170,7 +170,7 @@ Raw element family, grades 1–4, starting at Lead.
 
 > **MechanicalComponents**: `"Mechanical Components"`
 
-Defined in: [src/materials/materials.ts:131](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L131)
+Defined in: [src/materials/materials.ts:131](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L131)
 
 Manufactured line, grades 1–5 (mechanical scrap → equipment).
 
@@ -180,7 +180,7 @@ Manufactured line, grades 1–5 (mechanical scrap → equipment).
 
 > **Nickel**: `"Nickel"`
 
-Defined in: [src/materials/materials.ts:117](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L117)
+Defined in: [src/materials/materials.ts:117](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L117)
 
 Raw element family, grades 1–4, starting at Nickel.
 
@@ -190,7 +190,7 @@ Raw element family, grades 1–4, starting at Nickel.
 
 > **Phosphorus**: `"Phosphorus"`
 
-Defined in: [src/materials/materials.ts:111](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L111)
+Defined in: [src/materials/materials.ts:111](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L111)
 
 Raw element family, grades 1–4, starting at Phosphorus.
 
@@ -200,7 +200,7 @@ Raw element family, grades 1–4, starting at Phosphorus.
 
 > **Rhenium**: `"Rhenium"`
 
-Defined in: [src/materials/materials.ts:119](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L119)
+Defined in: [src/materials/materials.ts:119](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L119)
 
 Raw element family, grades 1–4, starting at Rhenium.
 
@@ -210,7 +210,7 @@ Raw element family, grades 1–4, starting at Rhenium.
 
 > **ShieldData**: `"Shield Data"`
 
-Defined in: [src/materials/materials.ts:147](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L147)
+Defined in: [src/materials/materials.ts:147](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L147)
 
 Encoded line, grades 1–5 (distorted shield cycle recordings → inconsistent shield soak analysis).
 
@@ -220,7 +220,7 @@ Encoded line, grades 1–5 (distorted shield cycle recordings → inconsistent s
 
 > **Shielding**: `"Shielding"`
 
-Defined in: [src/materials/materials.ts:135](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L135)
+Defined in: [src/materials/materials.ts:135](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L135)
 
 Manufactured line, grades 1–5 (worn shield emitters → imperial shielding).
 
@@ -230,7 +230,7 @@ Manufactured line, grades 1–5 (worn shield emitters → imperial shielding).
 
 > **Sulphur**: `"Sulphur"`
 
-Defined in: [src/materials/materials.ts:113](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L113)
+Defined in: [src/materials/materials.ts:113](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L113)
 
 Raw element family, grades 1–4, starting at Sulphur.
 
@@ -240,7 +240,7 @@ Raw element family, grades 1–4, starting at Sulphur.
 
 > **Thargoid**: `"Thargoid"`
 
-Defined in: [src/materials/materials.ts:157](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L157)
+Defined in: [src/materials/materials.ts:157](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L157)
 
 Thargoid materials (including the caustic/Titan set), outside the standard lines.
 
@@ -250,7 +250,7 @@ Thargoid materials (including the caustic/Titan set), outside the standard lines
 
 > **Thermic**: `"Thermic"`
 
-Defined in: [src/materials/materials.ts:125](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L125)
+Defined in: [src/materials/materials.ts:125](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L125)
 
 Manufactured line, grades 1–5 (Thermic alloys and processors).
 
@@ -260,6 +260,6 @@ Manufactured line, grades 1–5 (Thermic alloys and processors).
 
 > **WakeScans**: `"Wake Scans"`
 
-Defined in: [src/materials/materials.ts:145](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/materials/materials.ts#L145)
+Defined in: [src/materials/materials.ts:145](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/materials/materials.ts#L145)
 
 Encoded line, grades 1–5 (atypical disrupted wake echoes → datamined wake exceptions).

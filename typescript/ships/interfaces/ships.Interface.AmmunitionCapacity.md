@@ -2,7 +2,7 @@
 
 # Interface: AmmunitionCapacity
 
-Defined in: [src/ships/ammunition.ts:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/ammunition.ts#L42)
+Defined in: [src/ships/ammunition.ts:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/ammunition.ts#L42)
 
 What a module holds when fully rearmed, as [ammunitionCapacity](../wiki/ships.Function.ammunitionCapacity) reports it.
 
@@ -12,7 +12,7 @@ What a module holds when fully rearmed, as [ammunitionCapacity](../wiki/ships.Fu
 
 > `readonly` **clipSize**: `number`
 
-Defined in: [src/ships/ammunition.ts:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/ammunition.ts#L52)
+Defined in: [src/ships/ammunition.ts:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/ammunition.ts#L52)
 
 Rounds a full magazine holds — the catalogue's `clipSize`, and the largest
 `AmmoInClip` a journal can report for this module.
@@ -29,7 +29,7 @@ into, and reports `{ clipSize: 0, hopper: 3600 }`.
 
 > `readonly` **hopper**: `number`
 
-Defined in: [src/ships/ammunition.ts:59](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/ammunition.ts#L59)
+Defined in: [src/ships/ammunition.ts:59](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/ammunition.ts#L59)
 
 Reserve rounds behind the magazine — the catalogue's `ammoMaximum`, and the largest
 `AmmoInHopper` a journal can report. It does **not** include the magazine, exactly
@@ -42,7 +42,7 @@ as the journal's own field does not. `Infinity` when nothing limits it (see
 
 > `readonly` **total**: `number`
 
-Defined in: [src/ships/ammunition.ts:61](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/ammunition.ts#L61)
+Defined in: [src/ships/ammunition.ts:61](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/ammunition.ts#L61)
 
 Rounds carried when fully rearmed — `clipSize + hopper`. `Infinity` when [unlimited](#unlimited).
 
@@ -52,7 +52,7 @@ Rounds carried when fully rearmed — `clipSize + hopper`. `Infinity` when [unli
 
 > `readonly` **unlimited**: `boolean`
 
-Defined in: [src/ships/ammunition.ts:73](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/ammunition.ts#L73)
+Defined in: [src/ships/ammunition.ts:73](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/ammunition.ts#L73)
 
 Whether the reserve is unlimited — the record states a magazine but no reserve to
 refill it from, which in the catalogues is the mining Abrasion Blaster (both the

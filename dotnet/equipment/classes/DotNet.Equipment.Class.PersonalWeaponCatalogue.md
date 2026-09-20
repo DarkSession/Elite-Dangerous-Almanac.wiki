@@ -2,7 +2,7 @@
 
 # Class: PersonalWeaponCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs#L21)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs#L21)
 
 The personal-weapon catalogue, its lookups, and what a weapon deals.
 
@@ -18,7 +18,7 @@ The catalogue loads from its shared data file on first use. Every record is immu
 
 > `static` **All**: `IReadOnlyList<`[`PersonalWeapon`](../wiki/DotNet.Equipment.Record.PersonalWeapon)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs#L32)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs#L32)
 
 Every personal weapon Pioneer Supplies sells.
 
@@ -28,7 +28,7 @@ Every personal weapon Pioneer Supplies sells.
 
 > `static` **FindByName**(`name`): [`PersonalWeapon`](../wiki/DotNet.Equipment.Record.PersonalWeapon)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs#L45)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs#L45)
 
 Finds a weapon by its display name.
 
@@ -54,7 +54,7 @@ Case and surrounding whitespace are ignored. An absent name is a miss.
 
 > `static` **FindBySymbol**(`symbol`): [`PersonalWeapon`](../wiki/DotNet.Equipment.Record.PersonalWeapon)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs#L38)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs#L38)
 
 Finds a weapon by its item symbol.
 
@@ -80,7 +80,7 @@ Case and surrounding whitespace are ignored. An absent symbol is a miss.
 
 > `static` **Grade**(`weapon`, `grade`): [`PersonalWeaponGrade`](../wiki/DotNet.Equipment.Record.PersonalWeaponGrade)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs#L54)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs#L54)
 
 Reads one weapon's stats at one grade.
 
@@ -118,7 +118,7 @@ The grade is not one through five.
 
 > `static` **Metrics**(`weapon`, `grade`, `modifiers?`, `reloadSpeed?`): [`PersonalWeaponMetrics`](../wiki/DotNet.Equipment.Record.PersonalWeaponMetrics)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs#L82)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeaponCatalogue.cs#L82)
 
 Computes what one weapon deals at one grade.
 

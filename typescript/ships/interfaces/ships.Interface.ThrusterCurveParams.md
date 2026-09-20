@@ -2,7 +2,7 @@
 
 # Interface: ThrusterCurveParams
 
-Defined in: [src/ships/mobility.ts:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/mobility.ts#L25)
+Defined in: [src/ships/mobility.ts:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/mobility.ts#L25)
 
 One post-engineering thruster performance curve.
 
@@ -21,7 +21,7 @@ constant curve.
 
 > `readonly` **maxMass**: `number`
 
-Defined in: [src/ships/mobility.ts:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/mobility.ts#L31)
+Defined in: [src/ships/mobility.ts:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/mobility.ts#L31)
 
 Finite non-negative maximum loaded mass the thrusters can move, in tonnes.
 
@@ -31,7 +31,7 @@ Finite non-negative maximum loaded mass the thrusters can move, in tonnes.
 
 > `readonly` **maxMultiplier**: `number`
 
-Defined in: [src/ships/mobility.ts:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/mobility.ts#L37)
+Defined in: [src/ships/mobility.ts:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/mobility.ts#L37)
 
 Finite non-negative performance multiplier at [minMass](../wiki/ships.Interface.ThrusterParams#minmass).
 
@@ -41,7 +41,7 @@ Finite non-negative performance multiplier at [minMass](../wiki/ships.Interface.
 
 > `readonly` **minMass**: `number`
 
-Defined in: [src/ships/mobility.ts:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/mobility.ts#L27)
+Defined in: [src/ships/mobility.ts:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/mobility.ts#L27)
 
 Finite non-negative loaded mass at which performance reaches [maxMultiplier](../wiki/ships.Interface.ThrusterParams#maxmultiplier), in tonnes.
 
@@ -51,7 +51,7 @@ Finite non-negative loaded mass at which performance reaches [maxMultiplier](../
 
 > `readonly` **minMultiplier**: `number`
 
-Defined in: [src/ships/mobility.ts:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/mobility.ts#L33)
+Defined in: [src/ships/mobility.ts:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/mobility.ts#L33)
 
 Finite non-negative performance multiplier at [maxMass](../wiki/ships.Interface.ThrusterParams#maxmass).
 
@@ -61,7 +61,7 @@ Finite non-negative performance multiplier at [maxMass](../wiki/ships.Interface.
 
 > `readonly` **optMass**: `number`
 
-Defined in: [src/ships/mobility.ts:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/mobility.ts#L29)
+Defined in: [src/ships/mobility.ts:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/mobility.ts#L29)
 
 Finite non-negative loaded mass at which performance is exactly [optMultiplier](../wiki/ships.Interface.ThrusterParams#optmultiplier), in tonnes.
 
@@ -71,6 +71,6 @@ Finite non-negative loaded mass at which performance is exactly [optMultiplier](
 
 > `readonly` **optMultiplier**: `number`
 
-Defined in: [src/ships/mobility.ts:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/mobility.ts#L35)
+Defined in: [src/ships/mobility.ts:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/mobility.ts#L35)
 
 Finite non-negative performance multiplier at [optMass](../wiki/ships.Interface.ThrusterParams#optmass).

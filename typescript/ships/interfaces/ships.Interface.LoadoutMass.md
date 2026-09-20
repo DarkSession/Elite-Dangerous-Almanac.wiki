@@ -2,7 +2,7 @@
 
 # Interface: LoadoutMass
 
-Defined in: [src/ships/loadout-validation.ts:183](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/loadout-validation.ts#L183)
+Defined in: [src/ships/loadout-validation.ts:183](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/loadout-validation.ts#L183)
 
 What a build weighs at each load a thruster rating is read against, in tonnes.
 
@@ -19,7 +19,7 @@ above it simply go unchecked.
 
 > `readonly` `optional` **cargo?**: `number`
 
-Defined in: [src/ships/loadout-validation.ts:197](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/loadout-validation.ts#L197)
+Defined in: [src/ships/loadout-validation.ts:197](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/loadout-validation.ts#L197)
 
 Cargo capacity, as fitted racks allow rather than as any hold currently holds.
 
@@ -29,7 +29,7 @@ Cargo capacity, as fitted racks allow rather than as any hold currently holds.
 
 > `readonly` **dry**: `number`
 
-Defined in: [src/ships/loadout-validation.ts:193](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/loadout-validation.ts#L193)
+Defined in: [src/ships/loadout-validation.ts:193](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/loadout-validation.ts#L193)
 
 Hull plus every fitted module, an empty tank and no cargo — a build's
 [unladenMass](../wiki/ships.Class.ShipLoadout#unladenmass).
@@ -46,6 +46,6 @@ are told apart here as [ThrusterLoad](../wiki/ships.TypeAlias.ThrusterLoad)'s `d
 
 > `readonly` `optional` **fuel?**: `number`
 
-Defined in: [src/ships/loadout-validation.ts:195](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/loadout-validation.ts#L195)
+Defined in: [src/ships/loadout-validation.ts:195](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/loadout-validation.ts#L195)
 
 Main-tank capacity. The reserve is not counted, as the flight model does not.

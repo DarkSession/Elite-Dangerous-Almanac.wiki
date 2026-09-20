@@ -2,7 +2,7 @@
 
 # Record: SlefHeader
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:13](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L13)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:13](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L13)
 
 The SLEF envelope header, which says which application produced an export.
 
@@ -32,7 +32,7 @@ The exporting application's version. The specification calls for a string and so
 
 > **AppCustomProperties**: `IReadOnlyDictionary<string, JsonElement>?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:23](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L23)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:23](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L23)
 
 Application-specific extra fields, kept as written so an export carries them back.
 
@@ -46,7 +46,7 @@ The exporting application's name, such as `EDSY`.
 
 > **AppUrl**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L19)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L19)
 
 A link back to the build in the exporting application, when one is stated.
 

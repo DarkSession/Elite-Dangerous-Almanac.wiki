@@ -2,7 +2,7 @@
 
 # Record: ShieldGeneratorParams
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L29)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L29)
 
 The shield generator constants a strength calculation needs, all post-engineering.
 
@@ -100,7 +100,7 @@ The strength multiplier at the optimal mass.
 
 > **Resistances**: [`DamageTypeValues`](../wiki/DotNet.Ships.Record.DamageTypeValues)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L38)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L38)
 
 The generator's own resistances, each a fraction. A negative figure is a weakness.
 
@@ -110,7 +110,7 @@ The generator's own resistances, each a fraction. A negative figure is a weaknes
 
 > `static` **FromStats**(`stats`): [`ShieldGeneratorParams`](../wiki/DotNet.Ships.Record.ShieldGeneratorParams)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L44)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L44)
 
 Reads a generator's curve and resistances off a module's stats.
 

@@ -2,7 +2,7 @@
 
 # Class: ModuleLimits
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs#L47)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs#L47)
 
 The per-ship module-count limits.
 
@@ -16,7 +16,7 @@ The base allowances and the fitted increases reproduce EDSY's own model. See `AT
 
 > `static` **ShipLimits**: `IReadOnlyDictionary<`[`ModuleLimitGroup`](../wiki/DotNet.Ships.Enumeration.ModuleLimitGroup)`, int>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs#L60)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs#L60)
 
 The modules allowed in each per-ship limit family, before any fitted increase.
 
@@ -30,7 +30,7 @@ Every figure is a whole-module count above zero. A fitted increase raises this b
 
 > `static` **Calculate**(`modules`): `IReadOnlyList<`[`ModuleLimitUsage`](../wiki/DotNet.Ships.Record.ModuleLimitUsage)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs#L69)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/ModuleLimits.cs#L69)
 
 Resolves every per-ship allowance for one fitted module list.
 

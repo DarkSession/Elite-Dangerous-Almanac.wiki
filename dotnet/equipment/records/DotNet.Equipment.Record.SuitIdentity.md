@@ -2,7 +2,7 @@
 
 # Record: SuitIdentity
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs:114](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs#L114)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs:114](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs#L114)
 
 A suit and the grade one item symbol names.
 

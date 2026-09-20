@@ -4,7 +4,7 @@
 
 > **getBlueprintCosts**(`blueprintSymbol`): `Readonly`\<`Record`\<`string`, readonly [`EngineeringMaterial`](../wiki/ships.Interface.EngineeringMaterial)[]\>\> \| `null`
 
-Defined in: [src/ships/blueprint-costs.ts:86](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/blueprint-costs.ts#L86)
+Defined in: [src/ships/blueprint-costs.ts:86](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/blueprint-costs.ts#L86)
 
 Look up all per-grade material recipes for one blueprint.
 

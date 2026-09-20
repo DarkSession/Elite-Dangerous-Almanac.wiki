@@ -2,7 +2,7 @@
 
 # Class: Shields
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:175](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L175)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:175](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L175)
 
 Shield strength in megajoules, and the resistances that decide what that strength is worth against each damage type.
 
@@ -20,7 +20,7 @@ Reference implementation: EDCD/Coriolis, `src/app/shipyard/Calculations.js`. The
 
 > `static` **MassCurveMultiplier**(`hullMass`, `generator`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:195](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L195)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:195](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L195)
 
 A shield generator's strength multiplier at a given hull mass.
 
@@ -62,7 +62,7 @@ The hull mass is not a finite number of zero or more, or the generator carries a
 
 > `static` **Metrics**(`input`): [`ShieldMetrics`](../wiki/DotNet.Ships.Record.ShieldMetrics)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:246](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L246)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:246](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L246)
 
 A build's bare shields: the strength, where it comes from, and the resistances the generator and the boosters stack up between them.
 
@@ -98,7 +98,7 @@ With a generator fitted, the hull mass is not a finite number of zero or more, o
 
 > `static` **Strength**(`hullMass`, `baseShieldStrength`, `generator`, `boostMultiplier?`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:212](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L212)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:212](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L212)
 
 A build's shield strength, in megajoules.
 

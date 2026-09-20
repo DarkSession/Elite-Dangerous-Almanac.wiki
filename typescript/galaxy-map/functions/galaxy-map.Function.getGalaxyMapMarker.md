@@ -4,7 +4,7 @@
 
 > **getGalaxyMapMarker**(`symbol`): [`GalaxyMapMarker`](../wiki/galaxy-map.Interface.GalaxyMapMarker) \| `null`
 
-Defined in: [src/galaxy-map/markers.ts:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/galaxy-map/markers.ts#L85)
+Defined in: [src/galaxy-map/markers.ts:86](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/galaxy-map/markers.ts#L86)
 
 Find a marker by its symbol.
 

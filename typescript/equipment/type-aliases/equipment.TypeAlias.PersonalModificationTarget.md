@@ -4,7 +4,7 @@
 
 > **PersonalModificationTarget** = `"suit"` \| `"weapon"`
 
-Defined in: [src/equipment/modifications.ts:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/equipment/modifications.ts#L28)
+Defined in: [src/equipment/modifications.ts:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/equipment/modifications.ts#L28)
 
 Equipment kind a personal modification can be installed on.
 

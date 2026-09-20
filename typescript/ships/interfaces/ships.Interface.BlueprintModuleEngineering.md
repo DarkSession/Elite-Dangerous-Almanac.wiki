@@ -2,7 +2,7 @@
 
 # Interface: BlueprintModuleEngineering
 
-Defined in: [src/ships/slef.ts:80](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/slef.ts#L80)
+Defined in: [src/ships/slef.ts:80](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/slef.ts#L80)
 
 A graded engineering identity and its fitted state.
 
@@ -16,7 +16,7 @@ quality; `Modifiers` may be absent because SLEF permits a compact identity-only 
 
 > `readonly` **BlueprintName**: `string`
 
-Defined in: [src/ships/slef.ts:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/slef.ts#L82)
+Defined in: [src/ships/slef.ts:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/slef.ts#L82)
 
 The blueprint's journal name, e.g. `"FSD_LongRange"`.
 
@@ -26,7 +26,7 @@ The blueprint's journal name, e.g. `"FSD_LongRange"`.
 
 > `readonly` `optional` **ExperimentalEffect?**: `string`
 
-Defined in: [src/ships/slef.ts:88](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/slef.ts#L88)
+Defined in: [src/ships/slef.ts:88](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/slef.ts#L88)
 
 The experimental effect's journal name, when one is applied.
 
@@ -36,7 +36,7 @@ The experimental effect's journal name, when one is applied.
 
 > `readonly` `optional` **ExperimentalEffect\_Localised?**: `string`
 
-Defined in: [src/ships/slef.ts:90](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/slef.ts#L90)
+Defined in: [src/ships/slef.ts:90](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/slef.ts#L90)
 
 The experimental effect's display name, when present.
 
@@ -46,7 +46,7 @@ The experimental effect's display name, when present.
 
 > `readonly` **Level**: `number`
 
-Defined in: [src/ships/slef.ts:84](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/slef.ts#L84)
+Defined in: [src/ships/slef.ts:84](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/slef.ts#L84)
 
 The blueprint grade, 1–5.
 
@@ -56,7 +56,7 @@ The blueprint grade, 1–5.
 
 > `readonly` `optional` **Modifiers?**: readonly [`EngineeringModifier`](../wiki/ships.Interface.EngineeringModifier)[]
 
-Defined in: [src/ships/slef.ts:108](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/slef.ts#L108)
+Defined in: [src/ships/slef.ts:108](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/slef.ts#L108)
 
 Every stat this engineering changed.
 
@@ -81,6 +81,6 @@ fit it with [ShipLoadout.setPreEngineeredVariant](../wiki/ships.Class.ShipLoadou
 
 > `readonly` **Quality**: `number`
 
-Defined in: [src/ships/slef.ts:86](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/slef.ts#L86)
+Defined in: [src/ships/slef.ts:86](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/slef.ts#L86)
 
 The roll quality, 0–1.
