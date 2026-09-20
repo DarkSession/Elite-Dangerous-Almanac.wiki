@@ -2,7 +2,7 @@
 
 # Enumeration: LoadoutModuleOrder
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:4](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L4)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:4](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L4)
 
 The order an export writes a build's modules in.
 
@@ -12,7 +12,7 @@ The order an export writes a build's modules in.
 
 > **Fitted**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:10](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L10)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:10](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L10)
 
 The order the build carries: an import's own module order, or the order modules were fitted.
 
@@ -20,6 +20,6 @@ The order the build carries: an import's own module order, or the order modules 
 
 > **Slots**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:16](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L16)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:16](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L16)
 
 Outfitting-panel order. A module in a mount the hull's layout does not describe keeps its relative position at the end rather than being dropped.

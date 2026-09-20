@@ -4,7 +4,7 @@
 
 > **calculateFuelCapacity**(`reserveFuelCapacity`, `modules`): [`FuelCapacity`](../wiki/ships.Interface.FuelCapacity)
 
-Defined in: [src/ships/loadout-calculations.ts:138](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/loadout-calculations.ts#L138)
+Defined in: [src/ships/loadout-calculations.ts:138](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/loadout-calculations.ts#L138)
 
 Sum fitted fuel tanks and the hull reserve.
 

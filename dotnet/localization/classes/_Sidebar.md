@@ -183,6 +183,27 @@
 
 </details>
 
+<details>
+<summary><b>GalaxyMap</b></summary>
+
+- [Overview](../wiki/DotNet.GalaxyMap)
+
+> <details>
+> <summary>Classes (1)</summary>
+>
+> - [GalaxyMapMarkerCatalogue](../wiki/DotNet.GalaxyMap.Class.GalaxyMapMarkerCatalogue)
+>
+> </details>
+>
+> <details>
+> <summary>Records (1)</summary>
+>
+> - [GalaxyMapMarker](../wiki/DotNet.GalaxyMap.Record.GalaxyMapMarker)
+>
+> </details>
+
+</details>
+
 <details open>
 <summary><b>Localization</b></summary>
 

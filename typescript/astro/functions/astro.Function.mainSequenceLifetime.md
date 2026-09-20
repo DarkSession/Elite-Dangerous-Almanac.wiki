@@ -4,7 +4,7 @@
 
 > **mainSequenceLifetime**(`body`): `number` \| `null`
 
-Defined in: [src/astro/star-physics.ts:162](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/astro/star-physics.ts#L162)
+Defined in: [src/astro/star-physics.ts:162](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/astro/star-physics.ts#L162)
 
 How long a star of a given mass spends on the main sequence, in millions of years.
 

@@ -2,7 +2,7 @@
 
 # Record: CodexRegionBounds
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs:21](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs#L21)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs:21](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs#L21)
 
 How far one codex region reaches on the plane of the galaxy, in light years.
 

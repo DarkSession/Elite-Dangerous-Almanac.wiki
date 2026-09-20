@@ -4,7 +4,7 @@
 
 > `const` **PLANETARY\_NEBULAE**: readonly [`Nebula`](../wiki/astro.Interface.Nebula)[]
 
-Defined in: [src/astro/nebulae-planetary.ts:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/astro/nebulae-planetary.ts#L35)
+Defined in: [src/astro/nebulae-planetary.ts:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/astro/nebulae-planetary.ts#L35)
 
 Every planetary nebula, sorted by name.
 

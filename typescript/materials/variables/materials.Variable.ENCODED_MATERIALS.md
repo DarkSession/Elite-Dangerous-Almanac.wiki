@@ -4,7 +4,7 @@
 
 > `const` **ENCODED\_MATERIALS**: readonly [`Material`](../wiki/materials.Interface.Material)[]
 
-Defined in: [src/materials/materials-encoded.ts:31](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/materials/materials-encoded.ts#L31)
+Defined in: [src/materials/materials-encoded.ts:31](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/materials/materials-encoded.ts#L31)
 
 All encoded materials, sorted by line then grade.
 

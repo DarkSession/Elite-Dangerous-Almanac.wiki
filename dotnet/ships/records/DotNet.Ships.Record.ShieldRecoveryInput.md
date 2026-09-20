@@ -2,7 +2,7 @@
 
 # Record: ShieldRecoveryInput
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs:20](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs#L20)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs:20](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs#L20)
 
 Everything a recovery calculation needs about a powered shield and SYS capacitor.
 

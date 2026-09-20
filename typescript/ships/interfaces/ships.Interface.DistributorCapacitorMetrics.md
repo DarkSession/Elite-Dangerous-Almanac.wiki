@@ -2,7 +2,7 @@
 
 # Interface: DistributorCapacitorMetrics
 
-Defined in: [src/ships/distributor.ts:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/distributor.ts#L45)
+Defined in: [src/ships/distributor.ts:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/distributor.ts#L45)
 
 One distributor capacitor at a chosen pip allocation.
 
@@ -12,7 +12,7 @@ One distributor capacitor at a chosen pip allocation.
 
 > `readonly` **capacity**: `number`
 
-Defined in: [src/ships/distributor.ts:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/distributor.ts#L47)
+Defined in: [src/ships/distributor.ts:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/distributor.ts#L47)
 
 Energy the capacitor holds when full, in megajoules.
 
@@ -22,7 +22,7 @@ Energy the capacitor holds when full, in megajoules.
 
 > `readonly` **ratedRecharge**: `number`
 
-Defined in: [src/ships/distributor.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/distributor.ts#L49)
+Defined in: [src/ships/distributor.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/distributor.ts#L49)
 
 Maximum recharge at four pips, in megajoules per second.
 
@@ -32,6 +32,6 @@ Maximum recharge at four pips, in megajoules per second.
 
 > `readonly` **rechargeRate**: `number`
 
-Defined in: [src/ships/distributor.ts:51](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/distributor.ts#L51)
+Defined in: [src/ships/distributor.ts:51](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/distributor.ts#L51)
 
 Actual recharge at the selected pips, in megajoules per second.

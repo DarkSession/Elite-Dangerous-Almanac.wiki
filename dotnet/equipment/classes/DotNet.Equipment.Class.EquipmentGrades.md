@@ -2,7 +2,7 @@
 
 # Class: EquipmentGrades
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/EquipmentGrades.cs:10](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Equipment/EquipmentGrades.cs#L10)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/EquipmentGrades.cs:10](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Equipment/EquipmentGrades.cs#L10)
 
 The grade ladder Pioneer Supplies sells a suit and a weapon along.
 
@@ -16,7 +16,7 @@ A grade is a whole number from one through five. The stock article is grade one,
 
 > `const` **Highest**: `int` = `5`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/EquipmentGrades.cs:16](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Equipment/EquipmentGrades.cs#L16)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/EquipmentGrades.cs:16](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Equipment/EquipmentGrades.cs#L16)
 
 The grade the last upgrade step reaches.
 
@@ -24,7 +24,7 @@ The grade the last upgrade step reaches.
 
 > `const` **Lowest**: `int` = `1`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/EquipmentGrades.cs:13](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Equipment/EquipmentGrades.cs#L13)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/EquipmentGrades.cs:13](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Equipment/EquipmentGrades.cs#L13)
 
 The stock grade every suit and weapon is sold at.
 
@@ -34,7 +34,7 @@ The stock grade every suit and weapon is sold at.
 
 > `static` **IsGrade**(`grade`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/EquipmentGrades.cs:21](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Equipment/EquipmentGrades.cs#L21)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/EquipmentGrades.cs:21](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Equipment/EquipmentGrades.cs#L21)
 
 Answers whether a figure names a grade.
 

@@ -1,0 +1,22 @@
+[@elite-dangerous-almanac/core](../wiki/modules) / [galaxy-map](../wiki/galaxy-map) / GALAXY\_MAP\_MARKERS
+
+# Variable: GALAXY\_MAP\_MARKERS
+
+> `const` **GALAXY\_MAP\_MARKERS**: readonly [`GalaxyMapMarker`](../wiki/galaxy-map.Interface.GalaxyMapMarker)[]
+
+Defined in: [src/galaxy-map/markers.ts:62](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/galaxy-map/markers.ts#L62)
+
+Every galaxy-map marker, sorted by [GalaxyMapMarker.symbol](../wiki/galaxy-map.Interface.GalaxyMapMarker#symbol).
+
+## Remarks
+
+The array and its records are frozen at runtime. Importing this catalogue costs
+about 2 KiB minified, so it carries no per-marker split.
+
+## Example
+
+```ts
+import { GALAXY_MAP_MARKERS } from '@elite-dangerous-almanac/core/galaxy-map/markers';
+
+GALAXY_MAP_MARKERS[0]; // -> { symbol: 'bookmark', color: '#FF2800', frameColor: '#FF2800' }
+```

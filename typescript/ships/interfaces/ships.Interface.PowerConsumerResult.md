@@ -2,7 +2,7 @@
 
 # Interface: PowerConsumerResult
 
-Defined in: [src/ships/power.ts:75](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/power.ts#L75)
+Defined in: [src/ships/power.ts:75](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/power.ts#L75)
 
 One power consumer as normalized for presentation and reconciliation.
 
@@ -12,7 +12,7 @@ One power consumer as normalized for presentation and reconciliation.
 
 > `readonly` **deployedOnly**: `boolean`
 
-Defined in: [src/ships/power.ts:87](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/power.ts#L87)
+Defined in: [src/ships/power.ts:87](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/power.ts#L87)
 
 Whether it draws only with hardpoints deployed.
 
@@ -22,7 +22,7 @@ Whether it draws only with hardpoints deployed.
 
 > `readonly` **draw**: `number`
 
-Defined in: [src/ships/power.ts:81](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/power.ts#L81)
+Defined in: [src/ships/power.ts:81](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/power.ts#L81)
 
 Post-engineering draw in megawatts.
 
@@ -32,7 +32,7 @@ Post-engineering draw in megawatts.
 
 > `readonly` **enabled**: `boolean`
 
-Defined in: [src/ships/power.ts:83](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/power.ts#L83)
+Defined in: [src/ships/power.ts:83](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/power.ts#L83)
 
 Whether the module is switched on. Only enabled draws contribute to totals.
 
@@ -42,7 +42,7 @@ Whether the module is switched on. Only enabled draws contribute to totals.
 
 > `readonly` `optional` **label?**: `string`
 
-Defined in: [src/ships/power.ts:77](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/power.ts#L77)
+Defined in: [src/ships/power.ts:77](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/power.ts#L77)
 
 Caller label, normally the fitted module's exact journal slot key.
 
@@ -52,7 +52,7 @@ Caller label, normally the fitted module's exact journal slot key.
 
 > `readonly` **priority**: `number`
 
-Defined in: [src/ships/power.ts:85](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/power.ts#L85)
+Defined in: [src/ships/power.ts:85](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/power.ts#L85)
 
 Effective outfitting-panel priority group, `1`–`5`.
 
@@ -62,6 +62,6 @@ Effective outfitting-panel priority group, `1`–`5`.
 
 > `readonly` `optional` **symbol?**: `string`
 
-Defined in: [src/ships/power.ts:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/power.ts#L79)
+Defined in: [src/ships/power.ts:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/power.ts#L79)
 
 Module symbol when the caller supplied one.

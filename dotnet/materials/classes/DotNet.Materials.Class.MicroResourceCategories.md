@@ -2,7 +2,7 @@
 
 # Class: MicroResourceCategories
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs:22](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs#L22)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs:22](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs#L22)
 
 Reads a [`MicroResourceCategory`](../wiki/DotNet.Materials.Enumeration.MicroResourceCategory) from its name.
 
@@ -12,7 +12,7 @@ Reads a [`MicroResourceCategory`](../wiki/DotNet.Materials.Enumeration.MicroReso
 
 > `static` **TryParse**(`name`, `category`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs:29](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs#L29)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs:29](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs#L29)
 
 Reads a category from its name.
 

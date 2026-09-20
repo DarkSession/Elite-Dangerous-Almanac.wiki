@@ -4,7 +4,7 @@
 
 > **getExperimentalsForModule**(`symbol`): readonly `string`[]
 
-Defined in: [src/ships/engineering-options.ts:299](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/engineering-options.ts#L299)
+Defined in: [src/ships/engineering-options.ts:299](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/engineering-options.ts#L299)
 
 Every experimental effect in a stock module's ordinary menu — its group's list, minus
 the effects that particular module is excluded from.

@@ -2,7 +2,7 @@
 
 # Record: ExperimentalEffect
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L79)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L79)
 
 One experimental effect: the stat modifiers and the behaviour it applies. An experimental effect is applied in one step, unlike a blueprint whose grades are rolled up to.
 

@@ -2,7 +2,7 @@
 
 # Record: SlefDiagnostic
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs:83](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs#L83)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs:83](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs#L83)
 
 One entry a SLEF inspection rejected.
 
@@ -80,7 +80,7 @@ The property path to the rejected value, the entry and module positions included
 
 > **Slot**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs:99](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs#L99)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs:99](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/SlefDiagnostics.cs#L99)
 
 The mount two modules both named, on a duplicate-mount rejection, and `null` on every other one.
 

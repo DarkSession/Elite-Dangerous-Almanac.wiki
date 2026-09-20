@@ -4,6 +4,6 @@
 
 > `const` **SPEED\_OF\_LIGHT**: `299792458` = `299_792_458`
 
-Defined in: [src/astro/star-physics.ts:41](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/astro/star-physics.ts#L41)
+Defined in: [src/astro/star-physics.ts:41](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/astro/star-physics.ts#L41)
 
 Speed of light in vacuum, in m/s.

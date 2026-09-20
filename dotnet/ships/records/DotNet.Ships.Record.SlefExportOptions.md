@@ -2,7 +2,7 @@
 
 # Record: SlefExportOptions
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L67)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:67](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L67)
 
 The export options, plus the SLEF envelope.
 
@@ -26,7 +26,7 @@ The envelope header identifying the exporting application. SLEF attribution belo
 
 > **Credits**: [`LoadoutCredits`](../wiki/DotNet.Ships.Enumeration.LoadoutCredits)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L79)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:79](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L79)
 
 Which credits to quote.
 
@@ -34,7 +34,7 @@ Which credits to quote.
 
 > **ExplicitPower**: `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:76](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L76)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:76](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L76)
 
 Whether to write an enabled flag and a power band on modules carrying neither.
 
@@ -48,7 +48,7 @@ The envelope header identifying the exporting application. SLEF attribution belo
 
 > **Indent**: `int`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:70](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L70)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:70](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L70)
 
 Spaces per indent. Zero, the default, is compact.
 
@@ -56,7 +56,7 @@ Spaces per indent. Zero, the default, is compact.
 
 > **ModuleOrder**: [`LoadoutModuleOrder`](../wiki/DotNet.Ships.Enumeration.LoadoutModuleOrder)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L73)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:73](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L73)
 
 The order to write the modules in.
 
@@ -64,6 +64,6 @@ The order to write the modules in.
 
 > **Shape**: [`LoadoutExportOptions`](../wiki/DotNet.Ships.Record.LoadoutExportOptions)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L82)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:82](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L82)
 
 The shape options this envelope carries.

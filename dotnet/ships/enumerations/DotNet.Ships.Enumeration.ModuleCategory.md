@@ -2,7 +2,7 @@
 
 # Enumeration: ModuleCategory
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:6](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L6)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:6](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L6)
 
 Frontier's outfitting category — which kind of slot a module fits.
 
@@ -12,7 +12,7 @@ Frontier's outfitting category — which kind of slot a module fits.
 
 > **Core**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:14](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L14)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:14](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L14)
 
 The core internals every hull must fit: armour, power plant, thrusters, frame shift drive, life support, power distributor, sensors and fuel tank. Frontier's own registry calls this category "standard". A fuel tank is a core module that also fits an optional slot.
 
@@ -20,7 +20,7 @@ The core internals every hull must fit: armour, power plant, thrusters, frame sh
 
 > **Internal**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:22](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L22)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:22](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L22)
 
 Optional internals — cargo racks, shield generators, fuel scoops, passenger cabins, limpet controllers and the rest. The registry also files two kinds of article here that no optional slot takes: the built-in cargo hatch, and the Guardian hybrid power plants and distributors, which go in a core mount.
 
@@ -28,7 +28,7 @@ Optional internals — cargo racks, shield generators, fuel scoops, passenger ca
 
 > **Hardpoint**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:25](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L25)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:25](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L25)
 
 The weapons and tools mounted on a hardpoint.
 
@@ -36,6 +36,6 @@ The weapons and tools mounted on a hardpoint.
 
 > **Utility**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:31](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L31)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:31](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L31)
 
 The small utility-mount fittings: chaff, heat sinks, point defence, shield boosters and scanners.

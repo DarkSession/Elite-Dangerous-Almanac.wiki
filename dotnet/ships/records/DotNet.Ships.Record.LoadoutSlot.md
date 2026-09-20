@@ -2,7 +2,7 @@
 
 # Record: LoadoutSlot
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs#L34)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs:34](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs#L34)
 
 A point-in-time view of one hull mount.
 
@@ -60,7 +60,7 @@ Why the mount cannot be emptied, and `null` when `Removable` is set.
 
 > **Key**: `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs:42](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs#L42)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs:42](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs#L42)
 
 The mount's stable journal key, which every edit takes.
 
@@ -68,7 +68,7 @@ The mount's stable journal key, which every edit takes.
 
 > **Kind**: [`SlotKind`](../wiki/DotNet.Ships.Enumeration.SlotKind)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs#L45)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs:45](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs#L45)
 
 Which kind of mount this is.
 
@@ -94,7 +94,7 @@ Whether an edit may empty this mount.
 
 > **Size**: `int`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs:48](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs#L48)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs:48](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs#L48)
 
 The mount's class.
 

@@ -2,7 +2,7 @@
 
 # Class: NebulaCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L88)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:88](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L88)
 
 The nebula catalogues, and the searches that read them.
 
@@ -20,7 +20,7 @@ Positions are light years with Sol at the origin, which is the frame a journal, 
 
 > `static` **All**: `IReadOnlyList<`[`Nebula`](../wiki/DotNet.Astronomy.Record.Nebula)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:112](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L112)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:112](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L112)
 
 Every catalogued nebula: the real, the planetary and the generated ones.
 
@@ -32,7 +32,7 @@ Read [`Nebula.Type`](../wiki/DotNet.Astronomy.Record.Nebula#type-1) to narrow it
 
 > `static` **Planetary**: `IReadOnlyList<`[`Nebula`](../wiki/DotNet.Astronomy.Record.Nebula)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:105](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L105)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:105](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L105)
 
 Every planetary nebula, in order of name.
 
@@ -40,7 +40,7 @@ Every planetary nebula, in order of name.
 
 > `static` **Procgen**: `IReadOnlyList<`[`Nebula`](../wiki/DotNet.Astronomy.Record.Nebula)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:108](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L108)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:108](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L108)
 
 Every nebula the generator made, in order of name.
 
@@ -48,7 +48,7 @@ Every nebula the generator made, in order of name.
 
 > `static` **Real**: `IReadOnlyList<`[`Nebula`](../wiki/DotNet.Astronomy.Record.Nebula)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L102)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:102](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L102)
 
 Every real nebula and dark region the game names, in order of name.
 
@@ -58,7 +58,7 @@ Every real nebula and dark region the game names, in order of name.
 
 > `static` **FindByName**(`name`, `nebulae`): [`Nebula`](../wiki/DotNet.Astronomy.Record.Nebula)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:204](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L204)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:204](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L204)
 
 Finds a nebula by name in one catalogue.
 
@@ -96,7 +96,7 @@ The catalogue is absent.
 
 > `static` **Nearest**(`position`, `nebulae`, `count?`): `IReadOnlyList<`[`NebulaNearby`](../wiki/DotNet.Astronomy.Record.NebulaNearby)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:126](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L126)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:126](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L126)
 
 Reads the nebulae nearest one place, nearest first.
 
@@ -136,7 +136,7 @@ The place or the catalogue are absent.
 
 > `static` **Within**(`position`, `nebulae`, `radiusLy`): `IReadOnlyList<`[`NebulaNearby`](../wiki/DotNet.Astronomy.Record.NebulaNearby)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:170](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L170)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:170](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L170)
 
 Reads every nebula within a distance of one place, nearest first.
 

@@ -16,6 +16,7 @@
 - [Astronomy](../wiki/DotNet.Astronomy)
 - [Commodities](../wiki/DotNet.Commodities)
 - [Equipment](../wiki/DotNet.Equipment)
+- [GalaxyMap](../wiki/DotNet.GalaxyMap)
 - [Localization](../wiki/DotNet.Localization)
 - [Materials](../wiki/DotNet.Materials)
 - [Ships](../wiki/DotNet.Ships)

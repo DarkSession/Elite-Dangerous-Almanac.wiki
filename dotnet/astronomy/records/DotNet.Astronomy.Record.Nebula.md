@@ -2,7 +2,7 @@
 
 # Record: Nebula
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:40](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L40)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:40](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L40)
 
 One catalogued nebula, and where in the galaxy it sits.
 

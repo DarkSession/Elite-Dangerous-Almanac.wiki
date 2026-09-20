@@ -4,7 +4,7 @@
 
 > **permitLockedSystemForAddress**(`address`): [`PermitLockedSystem`](../wiki/astro.Interface.PermitLockedSystem) \| `null`
 
-Defined in: [src/astro/permit-locked-systems.ts:98](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/astro/permit-locked-systems.ts#L98)
+Defined in: [src/astro/permit-locked-systems.ts:98](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/astro/permit-locked-systems.ts#L98)
 
 Find an individually permit-locked system by its system address.
 

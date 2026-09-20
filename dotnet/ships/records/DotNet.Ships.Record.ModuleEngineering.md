@@ -2,7 +2,7 @@
 
 # Record: ModuleEngineering
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:39](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L39)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:39](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L39)
 
 The durable modification applied to one module.
 
@@ -48,7 +48,7 @@ The blueprint's journal name, such as `FSD_LongRange`. It names a craftable reci
 
 > **ExperimentalEffect**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:46](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L46)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:46](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L46)
 
 The experimental effect's journal name, when one is applied.
 
@@ -56,7 +56,7 @@ The experimental effect's journal name, when one is applied.
 
 > **ExperimentalEffectLocalised**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L50)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L50)
 
 The experimental effect's display name, when the source states one.
 
@@ -70,7 +70,7 @@ The blueprint grade, 1 through 5.
 
 > **Modifiers**: `IReadOnlyList<`[`EngineeringModifier`](../wiki/DotNet.Ships.Record.EngineeringModifier)`>?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L60)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:60](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L60)
 
 Every stat this engineering changed, or `null` when none are stated.
 

@@ -2,7 +2,7 @@
 
 # Record: EngineeringModifier
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:101](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L101)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:101](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L101)
 
 One stat a module's engineering changed, in the shape a journal writes it.
 
@@ -56,7 +56,7 @@ The stock value before engineering, when the stat is numeric.
 
 > **PreciseValue**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:123](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L123)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:123](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L123)
 
 The most precise figure available for the stat.
 
@@ -68,7 +68,7 @@ A figure derived from it can land one serialized place apart depending on where 
 
 > **StoredValue**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:114](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L114)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs:114](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/Engineering.cs#L114)
 
 The unrounded stored float behind [`Value`](../wiki/DotNet.Ships.Record.EngineeringModifier#value-1).
 

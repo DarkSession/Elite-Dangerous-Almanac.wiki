@@ -350,6 +350,35 @@
 </details>
 
 <details>
+<summary><b>galaxy-map</b></summary>
+
+- [Overview](../wiki/galaxy-map)
+
+> <details>
+> <summary>Interfaces (1)</summary>
+>
+> - [GalaxyMapMarker](../wiki/galaxy-map.Interface.GalaxyMapMarker)
+>
+> </details>
+>
+> <details>
+> <summary>Variables (1)</summary>
+>
+> - [GALAXY\_MAP\_MARKERS](../wiki/galaxy-map.Variable.GALAXY_MAP_MARKERS)
+>
+> </details>
+>
+> <details>
+> <summary>Functions (2)</summary>
+>
+> - [getGalaxyMapMarker](../wiki/galaxy-map.Function.getGalaxyMapMarker)
+> - [getGalaxyMapMarkerColor](../wiki/galaxy-map.Function.getGalaxyMapMarkerColor)
+>
+> </details>
+
+</details>
+
+<details>
 <summary><b>i18n</b></summary>
 
 - [Overview](../wiki/i18n)

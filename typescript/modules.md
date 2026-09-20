@@ -21,6 +21,7 @@
 - [equipment](../wiki/equipment)
 - [equipment/modification-costs](../wiki/equipment.modification-costs)
 - [equipment/upgrade-costs](../wiki/equipment.upgrade-costs)
+- [galaxy-map](../wiki/galaxy-map)
 - [i18n](../wiki/i18n)
 - [materials](../wiki/materials)
 - [ships](../wiki/ships)

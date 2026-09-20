@@ -2,7 +2,7 @@
 
 # Interface: PowerBand
 
-Defined in: [src/ships/power.ts:91](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/power.ts#L91)
+Defined in: [src/ships/power.ts:91](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/power.ts#L91)
 
 One priority group's share of the power budget.
 
@@ -12,7 +12,7 @@ One priority group's share of the power budget.
 
 > `readonly` **deployed**: `number`
 
-Defined in: [src/ships/power.ts:101](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/power.ts#L101)
+Defined in: [src/ships/power.ts:101](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/power.ts#L101)
 
 This group's own draw with hardpoints deployed, in megawatts — everything in
 [PowerBand.retracted](#retracted) plus the weapons, which only draw once the hardpoints
@@ -24,7 +24,7 @@ are out. Always ≥ `retracted`.
 
 > `readonly` **deployedTotal**: `number`
 
-Defined in: [src/ships/power.ts:105](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/power.ts#L105)
+Defined in: [src/ships/power.ts:105](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/power.ts#L105)
 
 Draw of this group and every higher-priority one, deployed, in megawatts.
 
@@ -34,7 +34,7 @@ Draw of this group and every higher-priority one, deployed, in megawatts.
 
 > `readonly` **poweredDeployed**: `boolean`
 
-Defined in: [src/ships/power.ts:109](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/power.ts#L109)
+Defined in: [src/ships/power.ts:109](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/power.ts#L109)
 
 Whether this group stays powered with hardpoints deployed.
 
@@ -44,7 +44,7 @@ Whether this group stays powered with hardpoints deployed.
 
 > `readonly` **poweredRetracted**: `boolean`
 
-Defined in: [src/ships/power.ts:107](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/power.ts#L107)
+Defined in: [src/ships/power.ts:107](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/power.ts#L107)
 
 Whether this group stays powered with hardpoints retracted.
 
@@ -54,7 +54,7 @@ Whether this group stays powered with hardpoints retracted.
 
 > `readonly` **priority**: `number`
 
-Defined in: [src/ships/power.ts:93](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/power.ts#L93)
+Defined in: [src/ships/power.ts:93](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/power.ts#L93)
 
 The group number, `1`–`5`.
 
@@ -64,7 +64,7 @@ The group number, `1`–`5`.
 
 > `readonly` **retracted**: `number`
 
-Defined in: [src/ships/power.ts:95](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/power.ts#L95)
+Defined in: [src/ships/power.ts:95](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/power.ts#L95)
 
 This group's own draw with hardpoints retracted, in megawatts.
 
@@ -74,6 +74,6 @@ This group's own draw with hardpoints retracted, in megawatts.
 
 > `readonly` **retractedTotal**: `number`
 
-Defined in: [src/ships/power.ts:103](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/988a6011347c49cb89a0a42ffe9d9db1ef457adc/typescript/src/ships/power.ts#L103)
+Defined in: [src/ships/power.ts:103](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/power.ts#L103)
 
 Draw of this group and every higher-priority one, retracted, in megawatts.
