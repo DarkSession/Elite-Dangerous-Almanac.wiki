@@ -2,7 +2,7 @@
 
 # Interface: PersonalWeaponGrade
 
-Defined in: [src/equipment/weapons.ts:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/equipment/weapons.ts#L47)
+Defined in: [src/equipment/weapons.ts:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/equipment/weapons.ts#L47)
 
 Grade-dependent stats for one handheld weapon.
 
@@ -12,7 +12,7 @@ Grade-dependent stats for one handheld weapon.
 
 > `readonly` **damage**: `number`
 
-Defined in: [src/equipment/weapons.ts:49](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/equipment/weapons.ts#L49)
+Defined in: [src/equipment/weapons.ts:49](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/equipment/weapons.ts#L49)
 
 Damage per projectile or pellet.
 
@@ -22,6 +22,6 @@ Damage per projectile or pellet.
 
 > `readonly` **modificationSlots**: `number`
 
-Defined in: [src/equipment/weapons.ts:51](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/equipment/weapons.ts#L51)
+Defined in: [src/equipment/weapons.ts:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/equipment/weapons.ts#L51)
 
 Permanent engineering-modification slots available, from `0` through `4`.

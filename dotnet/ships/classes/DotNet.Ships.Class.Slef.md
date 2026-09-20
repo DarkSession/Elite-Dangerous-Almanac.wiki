@@ -2,7 +2,7 @@
 
 # Class: Slef
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L35)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L35)
 
 The Ship Loadout Export Format: a strict reader, a tolerant inspector and a writer.
 
@@ -25,7 +25,7 @@ The specification is Inara's, at `https://inara.cz/elite/inara-impexp-slef/`.
 
 > `static` **FindModifier**(`module`, `label`): `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:227](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L227)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:227](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L227)
 
 Reads one engineering modifier off a fitted module by its journal label.
 
@@ -59,7 +59,7 @@ The modifier's numeric value, or `null` when the module is not engineered, state
 
 > `static` **Inspect**(`json`): [`SlefInspection`](../wiki/DotNet.Ships.Record.SlefInspection)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:72](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L72)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L72)
 
 Inspects a SLEF payload without losing the entries it cannot read.
 
@@ -91,7 +91,7 @@ Every valid entry, and one diagnostic for each entry that was rejected.
 
 > `static` **Inspect**(`root`): [`SlefInspection`](../wiki/DotNet.Ships.Record.SlefInspection)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:86](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L86)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:86](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L86)
 
 Inspects an already-parsed SLEF payload.
 
@@ -113,7 +113,7 @@ Every valid entry, and one diagnostic for each entry that was rejected.
 
 > `static` **Parse**(`json`): `IReadOnlyList<`[`SlefEntry`](../wiki/DotNet.Ships.Record.SlefEntry)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:112](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L112)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:112](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L112)
 
 Reads a SLEF payload, refusing the whole export over one bad entry.
 
@@ -149,7 +149,7 @@ The payload holds no entry, or an entry, a header, a loadout, a module or an eng
 
 > `static` **Parse**(`root`): `IReadOnlyList<`[`SlefEntry`](../wiki/DotNet.Ships.Record.SlefEntry)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:120](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L120)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:120](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L120)
 
 Reads an already-parsed SLEF payload, refusing it over one bad entry.
 
@@ -177,7 +177,7 @@ The payload holds no entry, or one of its fields is malformed.
 
 > `static` **Stringify**(`slef`): `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:188](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L188)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:188](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L188)
 
 Writes a SLEF export as compact JSON.
 
@@ -205,7 +205,7 @@ The JSON text, which is what the clipboard exchange these exports travel by want
 
 > `static` **Stringify**(`slef`, `indent`): `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:200](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L200)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:200](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L200)
 
 Writes a SLEF export as indented JSON, for a file a person reads.
 
@@ -243,7 +243,7 @@ The JSON text.
 
 > `static` **Wrap**(`data`, `header`): `IReadOnlyList<`[`SlefEntry`](../wiki/DotNet.Ships.Record.SlefEntry)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:131](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L131)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:131](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L131)
 
 Wraps one loadout in a SLEF envelope.
 
@@ -281,7 +281,7 @@ The header or the loadout is malformed.
 
 > `static` **Wrap**(`data`, `header`): `IReadOnlyList<`[`SlefEntry`](../wiki/DotNet.Ships.Record.SlefEntry)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:150](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L150)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs:150](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/Slef.cs#L150)
 
 Wraps several loadouts in one SLEF export.
 

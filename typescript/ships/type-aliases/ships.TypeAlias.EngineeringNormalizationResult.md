@@ -4,6 +4,6 @@
 
 > **EngineeringNormalizationResult** = [`EngineeringNormalizationUnchanged`](../wiki/ships.Interface.EngineeringNormalizationUnchanged) \| [`EngineeringNormalized`](../wiki/ships.Interface.EngineeringNormalized) \| [`EngineeringNormalizationUnsupported`](../wiki/ships.Interface.EngineeringNormalizationUnsupported)
 
-Defined in: [src/ships/ship-loadout.ts:377](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/ship-loadout.ts#L377)
+Defined in: [src/ships/ship-loadout.ts:377](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/ship-loadout.ts#L377)
 
 Result of [ShipLoadout.completeEngineeringGrade](../wiki/ships.Class.ShipLoadout#completeengineeringgrade).

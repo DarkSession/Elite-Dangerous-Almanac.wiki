@@ -4,7 +4,7 @@
 
 > `const` **BLUEPRINTS**: `Readonly`\<`Record`\<`string`, [`Blueprint`](../wiki/ships.Interface.Blueprint)\>\>
 
-Defined in: [src/ships/blueprints.ts:64](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/blueprints.ts#L64)
+Defined in: [src/ships/blueprints.ts:64](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/blueprints.ts#L64)
 
 Every blueprint, keyed by Frontier symbol (e.g. `"FSD_LongRange"`). Each is a
 [Blueprint](../wiki/ships.Interface.Blueprint) — its display `name` and its per-grade `grades`, where each grade

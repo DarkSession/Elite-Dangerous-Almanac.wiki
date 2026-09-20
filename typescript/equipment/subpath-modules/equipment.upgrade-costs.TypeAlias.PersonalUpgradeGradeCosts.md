@@ -4,7 +4,7 @@
 
 > **PersonalUpgradeGradeCosts** = `Readonly`\<`Record`\<`"2"` \| `"3"` \| `"4"` \| `"5"`, readonly [`PersonalEngineeringIngredient`](../wiki/equipment.Interface.PersonalEngineeringIngredient)[]\>\>
 
-Defined in: [src/equipment/upgrade-costs.ts:36](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/equipment/upgrade-costs.ts#L36)
+Defined in: [src/equipment/upgrade-costs.ts:36](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/equipment/upgrade-costs.ts#L36)
 
 One equipment recipe family's costs, keyed by the target grade `"2"` through `"5"`.
 Each list is the one-time cost of upgrading from the preceding grade.

@@ -14,8 +14,8 @@ getGalaxyMapMarkerColor('conflict-zone'); // -> '#FFAE00'
 GALAXY_MAP_MARKERS[0].symbol;             // -> 'bookmark'
 ```
 
-A symbol also names the marker's vector asset, so a consumer that ships the
-shared `assets/galaxy-map/` directory builds the path from the same string:
+A symbol also names the marker's vector asset, which the package carries under
+`assets/galaxy-map/`, so one string gives both the colour and the file:
 
 ```ts
 import { getGalaxyMapMarker } from '@elite-dangerous-almanac/core/galaxy-map';
@@ -29,6 +29,13 @@ marker's own colour. A host that embeds the file inline therefore recolours it w
 one CSS `color` declaration, and one that loads it with `<img>` keeps the game's
 colour. `front-line.svg` is the exception: its frame holds the literal
 [GalaxyMapMarker.frameColor](../wiki/galaxy-map.Interface.GalaxyMapMarker#framecolor), which no `color` declaration reaches.
+
+A marker is safe to embed inline as supplied: it holds only static `svg`, `title`,
+`defs`, `mask`, `filter`, `feGaussianBlur`, `g`, `use`, `path`, `rect`, `circle` and
+`ellipse` elements, and every `href`, `mask` and `filter` points inside the same
+file. There are no scripts, styles, event-handler attributes, foreign or media
+elements, links or external references. Every definition id is unique across the
+set, so a page can inline all of them.
 
 The catalogue carries no display name. Each asset's `<title>` holds the English
 label, which is also what a screen reader announces for an inline-embedded marker.

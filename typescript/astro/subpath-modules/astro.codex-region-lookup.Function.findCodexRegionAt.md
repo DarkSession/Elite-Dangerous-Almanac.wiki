@@ -4,7 +4,7 @@
 
 > **findCodexRegionAt**(`point`): [`CodexRegion`](../wiki/astro.Interface.CodexRegion) \| `null`
 
-Defined in: [src/astro/codex-region-lookup.ts:208](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/astro/codex-region-lookup.ts#L208)
+Defined in: [src/astro/codex-region-lookup.ts:208](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/astro/codex-region-lookup.ts#L208)
 
 Find the galactic region at a point on the galactic plane.
 

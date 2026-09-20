@@ -2,7 +2,7 @@
 
 # Record: ShieldRecoveryMetrics
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs:36](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs#L36)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs:36](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs#L36)
 
 The time and the rates for a shield to return after collapsing.
 

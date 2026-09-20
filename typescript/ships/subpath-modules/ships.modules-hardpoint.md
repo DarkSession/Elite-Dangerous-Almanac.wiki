@@ -13,7 +13,7 @@ These are the modules that carry a [OutfittingModule.mount](../wiki/ships.Interf
 this module never bundles them.
 
 Identity from EDCD FDevIDs (`outfitting.csv`), stats from EDCD/coriolis-data,
-joined on `symbol`; see [`data/ships/SOURCES.md`](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/main/data/ships/SOURCES.md).
+joined on `symbol`; see [`data/ships/SOURCES.md`](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/main/data/ships/SOURCES.md).
 
 ## Variables
 

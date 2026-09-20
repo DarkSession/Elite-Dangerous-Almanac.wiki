@@ -2,7 +2,7 @@
 
 # Enumeration: PersonalWeaponClass
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:32](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L32)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L32)
 
 What kind of weapon a personal weapon is.
 
@@ -12,7 +12,7 @@ What kind of weapon a personal weapon is.
 
 > **Pistol**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L35)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L35)
 
 A one-handed sidearm.
 
@@ -20,7 +20,7 @@ A one-handed sidearm.
 
 > **Carbine**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:38](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L38)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L38)
 
 A short two-handed weapon.
 
@@ -28,7 +28,7 @@ A short two-handed weapon.
 
 > **Rifle**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:41](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L41)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L41)
 
 A general-purpose two-handed weapon.
 
@@ -36,7 +36,7 @@ A general-purpose two-handed weapon.
 
 > **Shotgun**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:44](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L44)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L44)
 
 A close-range two-handed weapon firing several projectiles a shot.
 
@@ -44,7 +44,7 @@ A close-range two-handed weapon firing several projectiles a shot.
 
 > **Sniper**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:47](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L47)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L47)
 
 A long-range two-handed weapon.
 
@@ -52,6 +52,6 @@ A long-range two-handed weapon.
 
 > **Launcher**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:50](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L50)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:50](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L50)
 
 A two-handed weapon firing an explosive projectile.

@@ -2,7 +2,7 @@
 
 # Interface: PermitLockedSystem
 
-Defined in: [src/astro/permit-locked-systems.ts:17](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/astro/permit-locked-systems.ts#L17)
+Defined in: [src/astro/permit-locked-systems.ts:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/astro/permit-locked-systems.ts#L17)
 
 One individually permit-locked system.
 
@@ -12,7 +12,7 @@ One individually permit-locked system.
 
 > `readonly` **id64**: `bigint`
 
-Defined in: [src/astro/permit-locked-systems.ts:29](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/astro/permit-locked-systems.ts#L29)
+Defined in: [src/astro/permit-locked-systems.ts:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/astro/permit-locked-systems.ts#L29)
 
 The system's 64-bit system address, as reported by the player journal's
 `SystemAddress` field.
@@ -21,7 +21,7 @@ The system's 64-bit system address, as reported by the player journal's
 
 Most of these systems are hand-named rather than procedural, so their address
 cannot be computed from the name. It is recorded from Spansh/EDSM; see
-[`data/astro/SOURCES.md`](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/main/data/astro/SOURCES.md).
+[`data/astro/SOURCES.md`](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/main/data/astro/SOURCES.md).
 
 ***
 
@@ -29,6 +29,6 @@ cannot be computed from the name. It is recorded from Spansh/EDSM; see
 
 > `readonly` **name**: `string`
 
-Defined in: [src/astro/permit-locked-systems.ts:19](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/astro/permit-locked-systems.ts#L19)
+Defined in: [src/astro/permit-locked-systems.ts:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/astro/permit-locked-systems.ts#L19)
 
 Canonically-cased system name, e.g. `"Shinrarta Dezhra"`.

@@ -2,7 +2,7 @@
 
 # Class: GalaxyMapMarkerCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs:35](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs#L35)
+Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs#L35)
 
 The galaxy map's location markers and the lookups that search them.
 
@@ -10,7 +10,7 @@ The galaxy map's location markers and the lookups that search them.
 
 The galaxy map draws an icon over a system to say what is there: a bookmark, a community goal, a conflict zone, a damaged station. Each marker has a colour the game is consistent about, and this catalogue reports it.
 
-A marker's [`GalaxyMapMarker.Symbol`](../wiki/DotNet.GalaxyMap.Record.GalaxyMapMarker#symbol-1) also names its vector asset under `assets/galaxy-map/`, whose root `<svg>` carries the same colour. The assets are shared repository files rather than package content.
+A marker's [`GalaxyMapMarker.Symbol`](../wiki/DotNet.GalaxyMap.Record.GalaxyMapMarker#symbol-1) also names its vector asset, which the package carries under `assets/galaxy-map/`. Its root `<svg>` carries the same colour.
 
 The colours are read from the in-game galaxy map. See `data/galaxy-map/SOURCES.md` for provenance and `ATTRIBUTIONS.md` for credit.
 
@@ -30,7 +30,7 @@ string frame = marker!.FrameColor;
 
 > `static` **All**: `IReadOnlyList<`[`GalaxyMapMarker`](../wiki/DotNet.GalaxyMap.Record.GalaxyMapMarker)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs:44](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs#L44)
+Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs#L44)
 
 Every galaxy-map marker, sorted by [`GalaxyMapMarker.Symbol`](../wiki/DotNet.GalaxyMap.Record.GalaxyMapMarker#symbol-1).
 
@@ -40,7 +40,7 @@ Every galaxy-map marker, sorted by [`GalaxyMapMarker.Symbol`](../wiki/DotNet.Gal
 
 > `static` **FindBySymbol**(`symbol`): [`GalaxyMapMarker`](../wiki/DotNet.GalaxyMap.Record.GalaxyMapMarker)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs:52](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs#L52)
+Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs#L52)
 
 Finds a marker by its symbol.
 
@@ -62,7 +62,7 @@ The marker, or `null` when none has that symbol.
 
 > `static` **FindColor**(`symbol`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs:63](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs#L63)
+Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs#L63)
 
 Finds the colour a marker's glyph is drawn in.
 

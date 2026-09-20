@@ -4,7 +4,7 @@
 
 > **sumMaterials**(...`lists`): [`EngineeringMaterial`](../wiki/ships.Interface.EngineeringMaterial)[]
 
-Defined in: [src/ships/engineering.ts:493](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/engineering.ts#L493)
+Defined in: [src/ships/engineering.ts:493](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/engineering.ts#L493)
 
 Combine several material lists into one, summing the counts of any material that
 appears in more than one list (matched by `symbol`, case-insensitively). Use it to

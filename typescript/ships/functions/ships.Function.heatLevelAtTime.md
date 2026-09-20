@@ -4,7 +4,7 @@
 
 > **heatLevelAtTime**(`params`): `number`
 
-Defined in: [src/ships/heat.ts:333](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/heat.ts#L333)
+Defined in: [src/ships/heat.ts:333](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/heat.ts#L333)
 
 The heat level a build reaches after holding a thermal load for a while.
 

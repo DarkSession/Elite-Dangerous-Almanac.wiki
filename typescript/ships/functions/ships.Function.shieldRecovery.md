@@ -4,7 +4,7 @@
 
 > **shieldRecovery**(`input`): [`ShieldRecovery`](../wiki/ships.Interface.ShieldRecovery)
 
-Defined in: [src/ships/shield-recovery.ts:144](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/shield-recovery.ts#L144)
+Defined in: [src/ships/shield-recovery.ts:144](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/shield-recovery.ts#L144)
 
 Calculate shield recovery and regeneration times at one SYS-pip allocation.
 

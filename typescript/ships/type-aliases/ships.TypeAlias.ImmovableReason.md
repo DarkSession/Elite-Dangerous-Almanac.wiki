@@ -4,6 +4,6 @@
 
 > **ImmovableReason** = `"cargoHatch"` \| `"moduleLimit"` \| `"requiredSlot"`
 
-Defined in: [src/ships/loadout-slot.ts:11](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/loadout-slot.ts#L11)
+Defined in: [src/ships/loadout-slot.ts:11](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/loadout-slot.ts#L11)
 
 Stable reason a hull mount cannot be emptied through [ShipLoadout.removeModule](../wiki/ships.Class.ShipLoadout#removemodule).

@@ -4,7 +4,7 @@
 
 > **BlueprintMercCoinCosts** = `Readonly`\<`Record`\<`string`, `number`\>\>
 
-Defined in: [src/ships/blueprint-costs.ts:262](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/32a8a5ef8b5c10b65f8e9e188df5ab695c614d8b/typescript/src/ships/blueprint-costs.ts#L262)
+Defined in: [src/ships/blueprint-costs.ts:262](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f41cd4359cecd9f1d5d5766721e20e887929b6e4/typescript/src/ships/blueprint-costs.ts#L262)
 
 Merc Coin charged for **one roll** of a blueprint, keyed by grade (`"1"`–`"5"`).
 

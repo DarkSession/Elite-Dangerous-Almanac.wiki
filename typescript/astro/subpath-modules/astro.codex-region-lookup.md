@@ -7,7 +7,7 @@ region**.
 
 The region a system belongs to is fixed by its position on a flat ≈49.35 ly
 (`4096 / 83` ly) grid over the galactic plane. Each region's cells are stored as
-run-length geometry in [`data/astro/galactic-region-cells.jsonc`](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/main/data/astro/galactic-region-cells.jsonc) (kept separate
+run-length geometry in [`data/astro/galactic-region-cells.jsonc`](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/main/data/astro/galactic-region-cells.jsonc) (kept separate
 from the lightweight metadata so metadata-only consumers never bundle it); this
 module rebuilds a per-row lookup index from them. The per-region metadata objects
 live in `./codex-region`.
@@ -22,7 +22,7 @@ These can differ near a region border; see the upstream discussion linked in the
 data file's attribution.
 
 Algorithm ported from klightspeed's EliteDangerousRegionMap (`RegionMap.js`).
-See [ATTRIBUTIONS.md](https://github.com/DarkSession/Elite-Dangerous-Almanac/blob/main/ATTRIBUTIONS.md) for credit and licence terms.
+See [ATTRIBUTIONS.md](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/main/ATTRIBUTIONS.md) for credit and licence terms.
 
 ## Interfaces
 
