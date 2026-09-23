@@ -4,7 +4,7 @@
 
 > `const` **GALAXY\_ORIGIN**: `Readonly`\<[`GalacticPosition`](../wiki/astro.Interface.GalacticPosition)\>
 
-Defined in: [src/astro/galaxy-grid.ts:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/astro/galaxy-grid.ts#L38)
+Defined in: [src/astro/galaxy-grid.ts:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/astro/galaxy-grid.ts#L38)
 
 The galaxy's origin corner in galactic light-years — the point sector index
 `0/0/0` starts at.

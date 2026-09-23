@@ -2,7 +2,7 @@
 
 # Class: Ammunition
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs#L48)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs#L48)
 
 How many rounds a module holds when fully rearmed: the magazine, the reserve behind it, and the two together.
 
@@ -18,7 +18,7 @@ It is not only weapons. Chaff, heat-sink and caustic-sink launchers, point defen
 
 > `static` **Capacity**(`stats`): [`AmmunitionCapacity`](../wiki/DotNet.Ships.Record.AmmunitionCapacity)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs:66](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs#L66)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs:66](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs#L66)
 
 What a module holds when fully rearmed.
 
@@ -50,7 +50,7 @@ The figures are reported as the stats give them. Where engineering is simulated,
 
 > `static` **Capacity**(`module`): [`AmmunitionCapacity`](../wiki/DotNet.Ships.Record.AmmunitionCapacity)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs:88](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs#L88)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs:88](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs#L88)
 
 What a module holds when fully rearmed.
 
@@ -78,7 +78,7 @@ The capacity, or `null` for a module that carries no ammunition.
 
 > `static` **Capacity**(`weapon`): [`AmmunitionCapacity`](../wiki/DotNet.Ships.Record.AmmunitionCapacity)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs:101](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs#L101)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs:101](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs#L101)
 
 What a fitted weapon holds when fully rearmed.
 

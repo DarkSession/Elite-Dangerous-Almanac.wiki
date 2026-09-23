@@ -2,7 +2,7 @@
 
 # Record: ShieldInput
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:99](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L99)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:99](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L99)
 
 Everything a shield calculation needs about a build.
 
@@ -38,7 +38,7 @@ The hull's base shield strength, in megajoules.
 
 > **Boosters**: `IReadOnlyList<`[`ShieldBoosterParams`](../wiki/DotNet.Ships.Record.ShieldBoosterParams)`>?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:105](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L105)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:105](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L105)
 
 Each fitted, powered shield booster.
 
@@ -46,7 +46,7 @@ Each fitted, powered shield booster.
 
 > **Generator**: [`ShieldGeneratorParams`](../wiki/DotNet.Ships.Record.ShieldGeneratorParams)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:102](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L102)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:102](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L102)
 
 The fitted shield generator, or `null` when the build has none.
 
@@ -60,7 +60,7 @@ The hull's mass, in tonnes, and not the build's unladen mass. Shields scale with
 
 > **Reinforcement**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:115](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L115)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:115](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L115)
 
 The megajoules Guardian shield reinforcement packages add flat, summed.
 

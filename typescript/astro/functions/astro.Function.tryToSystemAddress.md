@@ -4,7 +4,7 @@
 
 > **tryToSystemAddress**(`address`): `bigint` \| `null`
 
-Defined in: [src/astro/system-address-input.ts:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/astro/system-address-input.ts#L51)
+Defined in: [src/astro/system-address-input.ts:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/astro/system-address-input.ts#L51)
 
 Convert a supported address representation to a `bigint`, without accepting a
 value that may already have lost precision.

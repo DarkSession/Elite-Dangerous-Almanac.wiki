@@ -2,7 +2,7 @@
 
 # Interface: HandAuthoredSphere
 
-Defined in: [src/astro/hand-authored-regions.ts:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/astro/hand-authored-regions.ts#L41)
+Defined in: [src/astro/hand-authored-regions.ts:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/astro/hand-authored-regions.ts#L41)
 
 One sphere of a hand-authored region (centre and radius in light-years).
 
@@ -20,7 +20,7 @@ const sphere: HandAuthoredSphere = { cx: -80.6, cy: -146.7, cz: -343.3, r: 100 }
 
 > `readonly` **cx**: `number`
 
-Defined in: [src/astro/hand-authored-regions.ts:43](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/astro/hand-authored-regions.ts#L43)
+Defined in: [src/astro/hand-authored-regions.ts:43](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/astro/hand-authored-regions.ts#L43)
 
 Sphere centre X in light-years (Sol at origin).
 
@@ -30,7 +30,7 @@ Sphere centre X in light-years (Sol at origin).
 
 > `readonly` **cy**: `number`
 
-Defined in: [src/astro/hand-authored-regions.ts:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/astro/hand-authored-regions.ts#L45)
+Defined in: [src/astro/hand-authored-regions.ts:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/astro/hand-authored-regions.ts#L45)
 
 Sphere centre Y in light-years.
 
@@ -40,7 +40,7 @@ Sphere centre Y in light-years.
 
 > `readonly` **cz**: `number`
 
-Defined in: [src/astro/hand-authored-regions.ts:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/astro/hand-authored-regions.ts#L47)
+Defined in: [src/astro/hand-authored-regions.ts:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/astro/hand-authored-regions.ts#L47)
 
 Sphere centre Z in light-years.
 
@@ -50,6 +50,6 @@ Sphere centre Z in light-years.
 
 > `readonly` **r**: `number`
 
-Defined in: [src/astro/hand-authored-regions.ts:49](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/astro/hand-authored-regions.ts#L49)
+Defined in: [src/astro/hand-authored-regions.ts:49](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/astro/hand-authored-regions.ts#L49)
 
 Sphere radius in light-years.

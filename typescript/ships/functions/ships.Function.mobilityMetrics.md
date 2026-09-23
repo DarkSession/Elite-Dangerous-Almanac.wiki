@@ -6,7 +6,7 @@
 
 > **mobilityMetrics**(`input`): [`MobilityMetrics`](../wiki/ships.Interface.MobilityMetrics)
 
-Defined in: [src/ships/mobility.ts:168](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/mobility.ts#L168)
+Defined in: [src/ships/mobility.ts:168](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/mobility.ts#L168)
 
 Calculate a loaded ship's top speed, boost speed and rotation rates at **full ENG**.
 
@@ -62,7 +62,7 @@ mobilityMetrics({
 
 > **mobilityMetrics**(`input`): [`MobilityMetrics`](../wiki/ships.Interface.MobilityMetrics) \| `null`
 
-Defined in: [src/ships/mobility.ts:171](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/mobility.ts#L171)
+Defined in: [src/ships/mobility.ts:171](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/mobility.ts#L171)
 
 Calculate a loaded ship's top speed, boost speed and rotation rates at **full ENG**.
 

@@ -2,7 +2,7 @@
 
 # Interface: ModuleLimitUsage
 
-Defined in: [src/ships/module-limits.ts:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/module-limits.ts#L42)
+Defined in: [src/ships/module-limits.ts:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/module-limits.ts#L42)
 
 One per-ship limit family's resolved allowance and fitted usage.
 
@@ -12,7 +12,7 @@ One per-ship limit family's resolved allowance and fitted usage.
 
 > `readonly` **baseLimit**: `number`
 
-Defined in: [src/ships/module-limits.ts:46](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/module-limits.ts#L46)
+Defined in: [src/ships/module-limits.ts:46](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/module-limits.ts#L46)
 
 Allowance before fitted increases.
 
@@ -22,7 +22,7 @@ Allowance before fitted increases.
 
 > `readonly` **count**: `number`
 
-Defined in: [src/ships/module-limits.ts:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/module-limits.ts#L52)
+Defined in: [src/ships/module-limits.ts:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/module-limits.ts#L52)
 
 Number of fitted modules consuming the allowance.
 
@@ -32,7 +32,7 @@ Number of fitted modules consuming the allowance.
 
 > `readonly` **excess**: `number`
 
-Defined in: [src/ships/module-limits.ts:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/module-limits.ts#L54)
+Defined in: [src/ships/module-limits.ts:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/module-limits.ts#L54)
 
 Number above the effective allowance, or `0` when within it.
 
@@ -42,7 +42,7 @@ Number above the effective allowance, or `0` when within it.
 
 > `readonly` **group**: `"experimentalWeapon"`
 
-Defined in: [src/ships/module-limits.ts:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/module-limits.ts#L44)
+Defined in: [src/ships/module-limits.ts:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/module-limits.ts#L44)
 
 Stable limit-family id.
 
@@ -52,7 +52,7 @@ Stable limit-family id.
 
 > `readonly` **increase**: `number`
 
-Defined in: [src/ships/module-limits.ts:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/module-limits.ts#L48)
+Defined in: [src/ships/module-limits.ts:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/module-limits.ts#L48)
 
 Sum of the increases granted by fitted modules.
 
@@ -62,6 +62,6 @@ Sum of the increases granted by fitted modules.
 
 > `readonly` **limit**: `number`
 
-Defined in: [src/ships/module-limits.ts:50](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/module-limits.ts#L50)
+Defined in: [src/ships/module-limits.ts:50](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/module-limits.ts#L50)
 
 Effective allowance: `baseLimit + increase`.

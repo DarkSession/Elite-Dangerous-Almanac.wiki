@@ -4,7 +4,7 @@
 
 > **getExperimentalsForBlueprint**(`blueprintSymbol`): readonly `string`[]
 
-Defined in: [src/ships/engineering-options.ts:344](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/engineering-options.ts#L344)
+Defined in: [src/ships/engineering-options.ts:344](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/engineering-options.ts#L344)
 
 Every experimental effect that can be paired with a blueprint, across all the module
 groups that accept it.

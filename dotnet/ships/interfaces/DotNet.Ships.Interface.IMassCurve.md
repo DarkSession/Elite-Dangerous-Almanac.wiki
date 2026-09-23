@@ -2,7 +2,7 @@
 
 # Interface: IMassCurve
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs:18](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs#L18)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs:18](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs#L18)
 
 The three masses and three multipliers one power-law mass curve passes through.
 
@@ -18,7 +18,7 @@ The masses must be in strict order, from the minimum through the optimum to the 
 
 > **MaxMass**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs#L27)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs#L27)
 
 The mass beyond which the curve contributes nothing, in tonnes.
 
@@ -26,7 +26,7 @@ The mass beyond which the curve contributes nothing, in tonnes.
 
 > **MaxMultiplier**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs:36](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs#L36)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs:36](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs#L36)
 
 The multiplier at [`MinMass`](../wiki/DotNet.Ships.Interface.IMassCurve#minmass).
 
@@ -34,7 +34,7 @@ The multiplier at [`MinMass`](../wiki/DotNet.Ships.Interface.IMassCurve#minmass)
 
 > **MinMass**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs#L21)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs#L21)
 
 The mass at which performance reaches [`MaxMultiplier`](../wiki/DotNet.Ships.Interface.IMassCurve#maxmultiplier), in tonnes.
 
@@ -42,7 +42,7 @@ The mass at which performance reaches [`MaxMultiplier`](../wiki/DotNet.Ships.Int
 
 > **MinMultiplier**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs:30](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs#L30)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs:30](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs#L30)
 
 The multiplier at [`MaxMass`](../wiki/DotNet.Ships.Interface.IMassCurve#maxmass).
 
@@ -50,7 +50,7 @@ The multiplier at [`MaxMass`](../wiki/DotNet.Ships.Interface.IMassCurve#maxmass)
 
 > **OptMass**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs#L24)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs#L24)
 
 The mass at which performance is exactly [`OptMultiplier`](../wiki/DotNet.Ships.Interface.IMassCurve#optmultiplier), in tonnes.
 
@@ -58,6 +58,6 @@ The mass at which performance is exactly [`OptMultiplier`](../wiki/DotNet.Ships.
 
 > **OptMultiplier**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs#L33)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/IMassCurve.cs#L33)
 
 The multiplier at [`OptMass`](../wiki/DotNet.Ships.Interface.IMassCurve#optmass).

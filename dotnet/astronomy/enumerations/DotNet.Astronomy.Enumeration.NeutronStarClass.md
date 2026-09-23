@@ -2,7 +2,7 @@
 
 # Enumeration: NeutronStarClass
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L51)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L51)
 
 What kind of neutron star one scan describes.
 
@@ -18,7 +18,7 @@ The scheme is the Canonn Research Group's own, and the bands are cut at 10 ms, 5
 
 > **MillisecondPulsar**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L54)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L54)
 
 A pulsar turning faster than a hundred times a second.
 
@@ -26,7 +26,7 @@ A pulsar turning faster than a hundred times a second.
 
 > **HyperMassiveMillisecondPulsar**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L57)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L57)
 
 A millisecond pulsar heavier than any such star should be.
 
@@ -34,7 +34,7 @@ A millisecond pulsar heavier than any such star should be.
 
 > **StandardPulsar**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L60)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L60)
 
 A pulsar turning within five seconds.
 
@@ -42,7 +42,7 @@ A pulsar turning within five seconds.
 
 > **AnomalousMassPulsar**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L63)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L63)
 
 A standard pulsar heavier than any such star should be.
 
@@ -50,7 +50,7 @@ A standard pulsar heavier than any such star should be.
 
 > **SlowPeriodPulsar**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:66](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L66)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:66](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L66)
 
 A pulsar turning within thirty seconds.
 
@@ -58,7 +58,7 @@ A pulsar turning within thirty seconds.
 
 > **AnomalousMassSlowPeriodPulsar**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L69)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L69)
 
 A slow-period pulsar heavier than any such star should be.
 
@@ -66,7 +66,7 @@ A slow-period pulsar heavier than any such star should be.
 
 > **UltraLongPeriodMagnetar**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L72)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L72)
 
 A star turning within the hour, and bright enough to be a magnetar.
 
@@ -74,7 +74,7 @@ A star turning within the hour, and bright enough to be a magnetar.
 
 > **UltraLongPeriodPulsar**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L75)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L75)
 
 A star turning within the hour.
 
@@ -82,6 +82,6 @@ A star turning within the hour.
 
 > **AnomalousSlowRotator**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:78](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L78)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:78](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L78)
 
 A star that takes more than an hour to turn once.

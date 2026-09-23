@@ -2,7 +2,7 @@
 
 # Interface: ExperimentalEffectUpdated
 
-Defined in: [src/ships/ship-loadout.ts:297](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/ship-loadout.ts#L297)
+Defined in: [src/ships/ship-loadout.ts:297](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/ship-loadout.ts#L297)
 
 Successful effect-only engineering edit.
 
@@ -12,7 +12,7 @@ Successful effect-only engineering edit.
 
 > `readonly` **experimentalEffectSymbol**: `string` \| `null`
 
-Defined in: [src/ships/ship-loadout.ts:303](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/ship-loadout.ts#L303)
+Defined in: [src/ships/ship-loadout.ts:303](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/ship-loadout.ts#L303)
 
 Effect symbol after the edit, or `null` when it was removed.
 
@@ -22,7 +22,7 @@ Effect symbol after the edit, or `null` when it was removed.
 
 > `readonly` **kind**: `"updated"`
 
-Defined in: [src/ships/ship-loadout.ts:299](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/ship-loadout.ts#L299)
+Defined in: [src/ships/ship-loadout.ts:299](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/ship-loadout.ts#L299)
 
 Discriminator for an edit that changed the fitted module.
 
@@ -32,6 +32,6 @@ Discriminator for an edit that changed the fitted module.
 
 > `readonly` **previousExperimentalEffectSymbol**: `string` \| `null`
 
-Defined in: [src/ships/ship-loadout.ts:301](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/ship-loadout.ts#L301)
+Defined in: [src/ships/ship-loadout.ts:301](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/ship-loadout.ts#L301)
 
 Effect symbol before the edit, or `null` when none was present.

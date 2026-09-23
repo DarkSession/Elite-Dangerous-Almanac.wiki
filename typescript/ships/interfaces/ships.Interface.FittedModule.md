@@ -2,7 +2,7 @@
 
 # Interface: FittedModule
 
-Defined in: [src/ships/fitted-module.ts:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/fitted-module.ts#L33)
+Defined in: [src/ships/fitted-module.ts:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/fitted-module.ts#L33)
 
 A point-in-time, deeply frozen view of the module fitted in one slot.
 
@@ -31,7 +31,7 @@ after.engineering;  // the applied blueprint
 
 > `readonly` **ammunition**: [`AmmunitionCapacity`](../wiki/ships.Interface.AmmunitionCapacity) \| `null`
 
-Defined in: [src/ships/fitted-module.ts:77](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/fitted-module.ts#L77)
+Defined in: [src/ships/fitted-module.ts:77](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/fitted-module.ts#L77)
 
 Fully rearmed ammunition capacity, or `null` for modules without ammunition.
 
@@ -41,7 +41,7 @@ Fully rearmed ammunition capacity, or `null` for modules without ammunition.
 
 > `readonly` **effectiveStats**: [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule) \| `null`
 
-Defined in: [src/ships/fitted-module.ts:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/fitted-module.ts#L75)
+Defined in: [src/ships/fitted-module.ts:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/fitted-module.ts#L75)
 
 Post-engineering module stats, or `null` when unresolved. For weapons, journal
 damage per second is resolved back to per-round damage and falloff is capped at
@@ -62,7 +62,7 @@ metrics read.
 
 > `readonly` **engineering**: [`BlueprintModuleEngineering`](../wiki/ships.Interface.BlueprintModuleEngineering) \| `undefined`
 
-Defined in: [src/ships/fitted-module.ts:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/fitted-module.ts#L47)
+Defined in: [src/ships/fitted-module.ts:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/fitted-module.ts#L47)
 
 Applied engineering state; otherwise `undefined`.
 
@@ -72,7 +72,7 @@ Applied engineering state; otherwise `undefined`.
 
 > `readonly` **health**: `number` \| `undefined`
 
-Defined in: [src/ships/fitted-module.ts:43](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/fitted-module.ts#L43)
+Defined in: [src/ships/fitted-module.ts:43](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/fitted-module.ts#L43)
 
 Module health in `[0, 1]`, or `undefined` when unspecified.
 
@@ -82,7 +82,7 @@ Module health in `[0, 1]`, or `undefined` when unspecified.
 
 > `readonly` **on**: `boolean` \| `undefined`
 
-Defined in: [src/ships/fitted-module.ts:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/fitted-module.ts#L39)
+Defined in: [src/ships/fitted-module.ts:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/fitted-module.ts#L39)
 
 Whether the module was powered on, or `undefined` when unspecified.
 
@@ -92,7 +92,7 @@ Whether the module was powered on, or `undefined` when unspecified.
 
 > `readonly` **preEngineeredVariant**: [`PreEngineeredVariant`](../wiki/ships.Interface.PreEngineeredVariant) \| `null`
 
-Defined in: [src/ships/fitted-module.ts:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/fitted-module.ts#L79)
+Defined in: [src/ships/fitted-module.ts:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/fitted-module.ts#L79)
 
 Identified fixed pre-engineered variant, or `null` when not uniquely identified.
 
@@ -102,7 +102,7 @@ Identified fixed pre-engineered variant, or `null` when not uniquely identified.
 
 > `readonly` **priority**: `number` \| `undefined`
 
-Defined in: [src/ships/fitted-module.ts:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/fitted-module.ts#L41)
+Defined in: [src/ships/fitted-module.ts:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/fitted-module.ts#L41)
 
 Zero-based power-priority group, or `undefined` when unspecified.
 
@@ -112,7 +112,7 @@ Zero-based power-priority group, or `undefined` when unspecified.
 
 > `readonly` **raw**: [`LoadoutModule`](../wiki/ships.Interface.LoadoutModule)
 
-Defined in: [src/ships/fitted-module.ts:49](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/fitted-module.ts#L49)
+Defined in: [src/ships/fitted-module.ts:49](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/fitted-module.ts#L49)
 
 Detached, journal-shaped fitted record.
 
@@ -122,7 +122,7 @@ Detached, journal-shaped fitted record.
 
 > `readonly` **slot**: `string`
 
-Defined in: [src/ships/fitted-module.ts:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/fitted-module.ts#L35)
+Defined in: [src/ships/fitted-module.ts:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/fitted-module.ts#L35)
 
 Slot key in the build's own spelling.
 
@@ -132,7 +132,7 @@ Slot key in the build's own spelling.
 
 > `readonly` **stats**: [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule) \| `null`
 
-Defined in: [src/ships/fitted-module.ts:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/fitted-module.ts#L60)
+Defined in: [src/ships/fitted-module.ts:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/fitted-module.ts#L60)
 
 Snapshotted fitted-article stats before its journal modifier block is folded, or
 `null` when unresolved.
@@ -149,7 +149,7 @@ before applying the next recipe.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/ships/fitted-module.ts:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/fitted-module.ts#L37)
+Defined in: [src/ships/fitted-module.ts:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/fitted-module.ts#L37)
 
 Frontier module symbol, e.g. `"Int_Hyperdrive_Size6_Class5"`.
 
@@ -159,6 +159,6 @@ Frontier module symbol, e.g. `"Int_Hyperdrive_Size6_Class5"`.
 
 > `readonly` **value**: `number` \| `undefined`
 
-Defined in: [src/ships/fitted-module.ts:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/fitted-module.ts#L45)
+Defined in: [src/ships/fitted-module.ts:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/fitted-module.ts#L45)
 
 Captured purchase value in credits, or `undefined` when unspecified.

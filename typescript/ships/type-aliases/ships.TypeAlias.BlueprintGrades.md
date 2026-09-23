@@ -4,6 +4,6 @@
 
 > **BlueprintGrades** = `Readonly`\<`Record`\<`string`, [`BlueprintGrade`](../wiki/ships.Interface.BlueprintGrade)\>\>
 
-Defined in: [src/ships/engineering.ts:162](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/engineering.ts#L162)
+Defined in: [src/ships/engineering.ts:162](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/engineering.ts#L162)
 
 A blueprint's grades, keyed by grade number as a string (`"1"`–`"5"`).

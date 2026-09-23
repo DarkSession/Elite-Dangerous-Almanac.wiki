@@ -2,7 +2,7 @@
 
 # Interface: DefaultLoadout
 
-Defined in: [src/ships/default-loadouts.ts:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/default-loadouts.ts#L29)
+Defined in: [src/ships/default-loadouts.ts:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/default-loadouts.ts#L29)
 
 A hull's ready-to-fly module fit as supplied by the shipyard.
 
@@ -12,7 +12,7 @@ A hull's ready-to-fly module fit as supplied by the shipyard.
 
 > `readonly` **modules**: readonly [`DefaultLoadoutModule`](../wiki/ships.default-loadouts.Interface.DefaultLoadoutModule)[]
 
-Defined in: [src/ships/default-loadouts.ts:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/default-loadouts.ts#L37)
+Defined in: [src/ships/default-loadouts.ts:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/default-loadouts.ts#L37)
 
 Fitted modules in outfitting-panel order. Empty optional, hardpoint and utility
 mounts are omitted; armour, the seven core internals, planetary approach suite
@@ -24,6 +24,6 @@ and built-in cargo hatch are always present.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/ships/default-loadouts.ts:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/default-loadouts.ts#L31)
+Defined in: [src/ships/default-loadouts.ts:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/default-loadouts.ts#L31)
 
 Frontier hull symbol, e.g. `"SideWinder"`.

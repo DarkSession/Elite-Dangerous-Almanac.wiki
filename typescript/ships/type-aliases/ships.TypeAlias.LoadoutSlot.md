@@ -4,7 +4,7 @@
 
 > **LoadoutSlot** = [`BuildSlot`](../wiki/ships.TypeAlias.BuildSlot) & `object`
 
-Defined in: [src/ships/loadout-slot.ts:64](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/loadout-slot.ts#L64)
+Defined in: [src/ships/loadout-slot.ts:64](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/loadout-slot.ts#L64)
 
 A point-in-time, deeply frozen view of one hull mount.
 

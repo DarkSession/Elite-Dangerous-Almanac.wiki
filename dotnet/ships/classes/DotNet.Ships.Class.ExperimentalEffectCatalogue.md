@@ -2,7 +2,7 @@
 
 # Class: ExperimentalEffectCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCatalogue.cs:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCatalogue.cs#L17)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCatalogue.cs:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCatalogue.cs#L17)
 
 The experimental-effect mechanics catalogue: each special effect's stat modifiers and behaviour, keyed by the effect's Frontier symbol as a journal loadout event carries it.
 
@@ -16,7 +16,7 @@ Material shopping lists live in [`ExperimentalEffectCosts`](../wiki/DotNet.Ships
 
 > `static` **All**: `IReadOnlyDictionary<string, `[`ExperimentalEffect`](../wiki/DotNet.Ships.Record.ExperimentalEffect)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCatalogue.cs:22](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCatalogue.cs#L22)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCatalogue.cs:22](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCatalogue.cs#L22)
 
 Every experimental effect, keyed by Frontier symbol. Lookups ignore case.
 
@@ -26,7 +26,7 @@ Every experimental effect, keyed by Frontier symbol. Lookups ignore case.
 
 > `static` **Find**(`experimentalEffectSymbol`): [`ExperimentalEffect`](../wiki/DotNet.Ships.Record.ExperimentalEffect)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCatalogue.cs:30](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCatalogue.cs#L30)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCatalogue.cs:30](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCatalogue.cs#L30)
 
 Finds an experimental effect by its Frontier symbol.
 

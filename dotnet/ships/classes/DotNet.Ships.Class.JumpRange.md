@@ -2,7 +2,7 @@
 
 # Class: JumpRange
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs#L47)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs#L47)
 
 The frame shift drive's jump-range and fuel calculations, which are the data-free core of the ship-build arithmetic.
 
@@ -18,7 +18,7 @@ The model is the community-standard one that EDSY and coriolis use, itself deriv
 
 > `static` **FuelPerJump**(`distance`, `mass`, `fuel`, `drive`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs:139](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs#L139)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs:139](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs#L139)
 
 The fuel a single jump of a given distance costs, in tonnes.
 
@@ -72,7 +72,7 @@ A quantity is negative or not finite, or a drive constant is not above zero.
 
 > `static` **MassFactor**(`mass`, `fuel`, `optMass`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs#L75)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs#L75)
 
 The frame shift drive's mass factor at one loaded mass.
 
@@ -116,7 +116,7 @@ An input is negative or not finite, the optimised mass is not above zero, or the
 
 > `static` **SingleJump**(`mass`, `fuel`, `drive`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs:111](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs#L111)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs:111](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs#L111)
 
 The range of a single jump, in light-years.
 
@@ -164,7 +164,7 @@ A quantity is negative or not finite, or a drive constant is not above zero.
 
 > `static` **Total**(`mass`, `fuel`, `drive`): [`TotalRangeDetails`](../wiki/DotNet.Ships.Record.TotalRangeDetails)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs:172](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs#L172)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs:172](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/JumpRange.cs#L172)
 
 The total multi-jump range and jump count on one tank.
 

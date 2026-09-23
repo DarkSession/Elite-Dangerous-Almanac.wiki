@@ -2,7 +2,7 @@
 
 # Interface: LoadoutCalculationModule
 
-Defined in: [src/ships/loadout-calculations.ts:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/loadout-calculations.ts#L72)
+Defined in: [src/ships/loadout-calculations.ts:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/loadout-calculations.ts#L72)
 
 One fitted module reduced to the contributions aggregate calculations need.
 
@@ -12,7 +12,7 @@ One fitted module reduced to the contributions aggregate calculations need.
 
 > `readonly` `optional` **cabinCapacity?**: `number`
 
-Defined in: [src/ships/loadout-calculations.ts:78](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/loadout-calculations.ts#L78)
+Defined in: [src/ships/loadout-calculations.ts:78](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/loadout-calculations.ts#L78)
 
 Berths; `undefined` for anything but a passenger cabin.
 
@@ -22,7 +22,7 @@ Berths; `undefined` for anything but a passenger cabin.
 
 > `readonly` `optional` **cargoCapacity?**: `number`
 
-Defined in: [src/ships/loadout-calculations.ts:76](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/loadout-calculations.ts#L76)
+Defined in: [src/ships/loadout-calculations.ts:76](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/loadout-calculations.ts#L76)
 
 Cargo tonnes; `undefined` for anything but a cargo rack.
 
@@ -32,7 +32,7 @@ Cargo tonnes; `undefined` for anything but a cargo rack.
 
 > `readonly` `optional` **fuelCapacity?**: `number`
 
-Defined in: [src/ships/loadout-calculations.ts:80](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/loadout-calculations.ts#L80)
+Defined in: [src/ships/loadout-calculations.ts:80](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/loadout-calculations.ts#L80)
 
 Fuel tonnes; `undefined` for anything but a fuel tank.
 
@@ -42,6 +42,6 @@ Fuel tonnes; `undefined` for anything but a fuel tank.
 
 > `readonly` **mass**: `number`
 
-Defined in: [src/ships/loadout-calculations.ts:74](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/203aa0a4b822df96ecba2f6c07d73bebdba8e014/typescript/src/ships/loadout-calculations.ts#L74)
+Defined in: [src/ships/loadout-calculations.ts:74](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/loadout-calculations.ts#L74)
 
 Post-engineering mass in tonnes.
