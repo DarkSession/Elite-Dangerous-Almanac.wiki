@@ -4,7 +4,7 @@
 
 > **findHandAuthoredRegionAt**(`position`): [`HandAuthoredRegion`](../wiki/astro.Interface.HandAuthoredRegion) \| `null`
 
-Defined in: [src/astro/hand-authored-regions.ts:126](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/astro/hand-authored-regions.ts#L126)
+Defined in: [src/astro/hand-authored-regions.ts:126](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/astro/hand-authored-regions.ts#L126)
 
 The hand-authored region containing a galactic point, or `null` for procedural
 space.

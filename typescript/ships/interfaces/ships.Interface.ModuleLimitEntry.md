@@ -2,7 +2,7 @@
 
 # Interface: ModuleLimitEntry
 
-Defined in: [src/ships/module-limits.ts:34](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/module-limits.ts#L34)
+Defined in: [src/ships/module-limits.ts:34](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/module-limits.ts#L34)
 
 The limit metadata needed by [calculateModuleLimits](../wiki/ships.Function.calculateModuleLimits).
 
@@ -12,7 +12,7 @@ The limit metadata needed by [calculateModuleLimits](../wiki/ships.Function.calc
 
 > `readonly` `optional` **limitGroup?**: `"experimentalWeapon"`
 
-Defined in: [src/ships/module-limits.ts:36](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/module-limits.ts#L36)
+Defined in: [src/ships/module-limits.ts:36](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/module-limits.ts#L36)
 
 Per-ship count family this fitted module consumes, if any.
 
@@ -22,6 +22,6 @@ Per-ship count family this fitted module consumes, if any.
 
 > `readonly` `optional` **limitIncrease?**: [`ModuleLimitIncrease`](../wiki/ships.Interface.ModuleLimitIncrease)
 
-Defined in: [src/ships/module-limits.ts:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/module-limits.ts#L38)
+Defined in: [src/ships/module-limits.ts:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/module-limits.ts#L38)
 
 Allowance increase this fitted module grants, if any.

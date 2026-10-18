@@ -4,7 +4,7 @@
 
 > **FixedMountRepairResult** = \{ `slot`: `string`; `status`: `"repaired"`; `symbol`: `string`; \} \| \{ `slot`: `string`; `status`: `"unchanged"`; `symbol`: `string`; \} \| \{ `slot`: `string`; `status`: `"defaultUnavailable"`; `symbol?`: `string`; \} \| \{ `reason`: `"notFixedMount"`; `slot`: `string`; `status`: `"refused"`; \}
 
-Defined in: [src/ships/ship-loadout.ts:237](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/ship-loadout.ts#L237)
+Defined in: [src/ships/ship-loadout.ts:237](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/ship-loadout.ts#L237)
 
 Result of [ShipLoadout.repairFixedMount](../wiki/ships.Class.ShipLoadout#repairfixedmount), discriminated by `status`.
 

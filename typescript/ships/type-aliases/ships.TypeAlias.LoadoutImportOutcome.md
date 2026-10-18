@@ -4,7 +4,7 @@
 
 > **LoadoutImportOutcome** = \{ `action`: `"emptied"`; `slot`: `string`; `sourceSymbol`: `string`; \} \| \{ `action`: `"defaulted"`; `replacementSymbol`: `string`; `slot`: `string`; `sourceSymbol`: `string` \| `null`; \} \| \{ `action`: `"unresolvedEngineering"`; `blueprintSymbol`: `string`; `slot`: `string`; `sourceSymbol`: `string`; \} \| \{ `action`: `"ambiguousEngineering"`; `blueprintSymbol`: `string`; `preEngineeredVariant`: [`PreEngineeredVariant`](../wiki/ships.Interface.PreEngineeredVariant); `slot`: `string`; `sourceSymbol`: `string`; \} \| \{ `action`: `"rerolledEngineering"`; `blueprintSymbol`: `string`; `slot`: `string`; `sourceSymbol`: `string`; \}
 
-Defined in: [src/ships/loadout-import-outcome.ts:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/loadout-import-outcome.ts#L33)
+Defined in: [src/ships/loadout-import-outcome.ts:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/loadout-import-outcome.ts#L33)
 
 A change made while normalizing a journal or SLEF loadout against the catalogues.
 
@@ -109,7 +109,7 @@ The source stated a recipe and no `Modifiers`, and both readings of that
 identity are legitimate: the module's own engineering menu offers the recipe,
 *and* a catalogued fixed article carries the same blueprint at the same grade
 and effect. The roll was fitted, because that is what nearly every such block
-is; preEngineeredVariant is the article passed over.
+is; `preEngineeredVariant` is the article passed over.
 
 #### blueprintSymbol
 

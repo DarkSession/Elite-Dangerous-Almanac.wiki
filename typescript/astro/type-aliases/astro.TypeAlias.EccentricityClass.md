@@ -4,7 +4,7 @@
 
 > **EccentricityClass** = `"circular"` \| `"nearly-circular"` \| `"eccentric"` \| `"highly-eccentric"`
 
-Defined in: [src/astro/body-orbit.ts:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/astro/body-orbit.ts#L58)
+Defined in: [src/astro/body-orbit.ts:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/astro/body-orbit.ts#L58)
 
 How round an orbit is, in the four bands the Canonn tooling reports.
 

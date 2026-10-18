@@ -4,7 +4,7 @@
 
 > **resolvePersonalModificationForWeapon**(`weaponSymbol`, `journalSymbol`): `string`
 
-Defined in: [src/equipment/modification-journal.ts:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/equipment/modification-journal.ts#L37)
+Defined in: [src/equipment/modification-journal.ts:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/equipment/modification-journal.ts#L37)
 
 Resolve the modification recipe a journal symbol identifies on a handheld weapon.
 

@@ -4,7 +4,7 @@
 
 > **getSuitUpgradeCost**(`family`, `targetGrade`, `currentGrade?`): [`PersonalEngineeringIngredient`](../wiki/equipment.Interface.PersonalEngineeringIngredient)[] \| `null`
 
-Defined in: [src/equipment/upgrade-costs.ts:124](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/equipment/upgrade-costs.ts#L124)
+Defined in: [src/equipment/upgrade-costs.ts:124](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/equipment/upgrade-costs.ts#L124)
 
 Total the suit upgrade steps above `currentGrade` through `targetGrade`.
 

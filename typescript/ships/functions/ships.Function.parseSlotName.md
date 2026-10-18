@@ -4,7 +4,7 @@
 
 > **parseSlotName**(`slot`): [`ParsedSlot`](../wiki/ships.Interface.ParsedSlot) \| `null`
 
-Defined in: [src/ships/slots.ts:593](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/slots.ts#L593)
+Defined in: [src/ships/slots.ts:593](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/slots.ts#L593)
 
 Classify a journal slot name — the `Slot` field of a SLEF/journal module — into a
 [ParsedSlot](../wiki/ships.Interface.ParsedSlot).

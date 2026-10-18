@@ -4,7 +4,7 @@
 
 > **getCommodityBySymbol**(`symbol`, `commodities?`): [`Commodity`](../wiki/commodities.Interface.Commodity) \| `null`
 
-Defined in: [src/commodities/commodities.ts:144](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/commodities/commodities.ts#L144)
+Defined in: [src/commodities/commodities.ts:144](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/commodities/commodities.ts#L144)
 
 Look up a commodity by its Frontier symbol / journal id (case-insensitive).
 

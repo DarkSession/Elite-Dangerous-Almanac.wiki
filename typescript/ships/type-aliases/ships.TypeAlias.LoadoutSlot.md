@@ -4,7 +4,7 @@
 
 > **LoadoutSlot** = [`BuildSlot`](../wiki/ships.TypeAlias.BuildSlot) & `object`
 
-Defined in: [src/ships/loadout-slot.ts:64](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/loadout-slot.ts#L64)
+Defined in: [src/ships/loadout-slot.ts:64](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/loadout-slot.ts#L64)
 
 A point-in-time, deeply frozen view of one hull mount.
 
@@ -22,7 +22,7 @@ and free of lifecycle rules.
 Machine-readable reason the mount cannot currently be emptied: `cargoHatch` for
 the built-in hatch, `requiredSlot` for a core or armour mount, or `moduleLimit`
 when removing a fitted allowance-increasing module would leave too many limited
-modules. Absent when removable is true.
+modules. Absent when `removable` is true.
 
 ### module
 

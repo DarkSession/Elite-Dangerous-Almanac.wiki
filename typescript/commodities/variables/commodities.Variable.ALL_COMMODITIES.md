@@ -4,7 +4,7 @@
 
 > `const` **ALL\_COMMODITIES**: readonly [`Commodity`](../wiki/commodities.Interface.Commodity)[]
 
-Defined in: [src/commodities/commodities-all.ts:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/commodities/commodities-all.ts#L25)
+Defined in: [src/commodities/commodities-all.ts:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/commodities/commodities-all.ts#L25)
 
 Every commodity, standard first then rare.
 

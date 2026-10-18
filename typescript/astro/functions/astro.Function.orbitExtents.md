@@ -4,7 +4,7 @@
 
 > **orbitExtents**(`body`): [`OrbitExtents`](../wiki/astro.Interface.OrbitExtents) \| `null`
 
-Defined in: [src/astro/body-orbit.ts:100](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/astro/body-orbit.ts#L100)
+Defined in: [src/astro/body-orbit.ts:100](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/astro/body-orbit.ts#L100)
 
 Where a body's orbit actually reaches, from the mean distance and eccentricity the scan
 wrote.

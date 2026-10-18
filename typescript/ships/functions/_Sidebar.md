@@ -813,7 +813,7 @@
 > </details>
 >
 > <details open>
-> <summary>Functions (86)</summary>
+> <summary>Functions (87)</summary>
 >
 > - [ammunitionCapacity](../wiki/ships.Function.ammunitionCapacity)
 > - [armourMetrics](../wiki/ships.Function.armourMetrics)
@@ -845,6 +845,7 @@
 > - [getExperimentalsForBlueprint](../wiki/ships.Function.getExperimentalsForBlueprint)
 > - [getExperimentalsForModule](../wiki/ships.Function.getExperimentalsForModule)
 > - [getLoadoutModifier](../wiki/ships.Function.getLoadoutModifier)
+> - [getMenuBlueprintForModule](../wiki/ships.Function.getMenuBlueprintForModule)
 > - [getModuleBySymbol](../wiki/ships.Function.getModuleBySymbol)
 > - [getModulesByName](../wiki/ships.Function.getModulesByName)
 > - [getPreEngineeredJournalModifiers](../wiki/ships.Function.getPreEngineeredJournalModifiers)

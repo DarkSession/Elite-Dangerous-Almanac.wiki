@@ -372,6 +372,7 @@ singleJumpRange(1237.3, 6.8, {
 - [getExperimentalsForBlueprint](../wiki/ships.Function.getExperimentalsForBlueprint)
 - [getExperimentalsForModule](../wiki/ships.Function.getExperimentalsForModule)
 - [getLoadoutModifier](../wiki/ships.Function.getLoadoutModifier)
+- [getMenuBlueprintForModule](../wiki/ships.Function.getMenuBlueprintForModule)
 - [getModuleBySymbol](../wiki/ships.Function.getModuleBySymbol)
 - [getModulesByName](../wiki/ships.Function.getModulesByName)
 - [getPreEngineeredJournalModifiers](../wiki/ships.Function.getPreEngineeredJournalModifiers)

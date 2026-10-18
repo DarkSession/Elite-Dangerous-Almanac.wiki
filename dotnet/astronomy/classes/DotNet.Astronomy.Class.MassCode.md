@@ -2,7 +2,7 @@
 
 # Class: MassCode
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs:18](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs#L18)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs:18](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs#L18)
 
 The letter that states how large a boxel is, and the size class behind it.
 
@@ -18,7 +18,7 @@ The same figure is the size class the system address packs, counted from zero.
 
 > `const` **BaseBoxelLy**: `int` = `10`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs#L24)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs#L24)
 
 The edge of the smallest boxel, in light years.
 
@@ -26,7 +26,7 @@ The edge of the smallest boxel, in light years.
 
 > `const` **Count**: `int` = `8`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs#L21)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs#L21)
 
 The count of mass codes, and of size classes.
 
@@ -36,7 +36,7 @@ The count of mass codes, and of size classes.
 
 > `static` **BoxelEdgeLy**(`sizeClass`): `int`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs#L82)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs#L82)
 
 Reads the edge of a boxel of one size class, in light years.
 
@@ -64,7 +64,7 @@ The size class is outside zero through seven.
 
 > `static` **FromSizeClass**(`sizeClass`): `char`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs#L72)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs#L72)
 
 Writes a size class as its mass-code letter.
 
@@ -92,7 +92,7 @@ The size class is outside zero through seven.
 
 > `static` **ToSizeClass**(`code`): `int`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs#L32)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs#L32)
 
 Reads a mass-code letter as its size class.
 
@@ -120,7 +120,7 @@ The letter is not one of `a` through `h`.
 
 > `static` **ToSizeClass**(`code`): `int`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs#L54)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/MassCode.cs#L54)
 
 Reads a one-letter mass code as its size class.
 

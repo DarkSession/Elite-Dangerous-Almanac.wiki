@@ -2,7 +2,7 @@
 
 # Interface: SourceModuleValue
 
-Defined in: [src/ships/source-purchase.ts:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/source-purchase.ts#L17)
+Defined in: [src/ships/source-purchase.ts:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/source-purchase.ts#L17)
 
 One slot's captured purchase price, exactly as the source stated it.
 
@@ -12,7 +12,7 @@ One slot's captured purchase price, exactly as the source stated it.
 
 > `readonly` **item**: `string`
 
-Defined in: [src/ships/source-purchase.ts:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/source-purchase.ts#L21)
+Defined in: [src/ships/source-purchase.ts:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/source-purchase.ts#L21)
 
 The module symbol, in the source's own casing.
 
@@ -22,7 +22,7 @@ The module symbol, in the source's own casing.
 
 > `readonly` **slot**: `string`
 
-Defined in: [src/ships/source-purchase.ts:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/source-purchase.ts#L19)
+Defined in: [src/ships/source-purchase.ts:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/source-purchase.ts#L19)
 
 The slot key, in the source's own spelling.
 
@@ -32,6 +32,6 @@ The slot key, in the source's own spelling.
 
 > `readonly` **value**: `number`
 
-Defined in: [src/ships/source-purchase.ts:23](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/source-purchase.ts#L23)
+Defined in: [src/ships/source-purchase.ts:23](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/source-purchase.ts#L23)
 
 What the source says was paid for that module, in credits.

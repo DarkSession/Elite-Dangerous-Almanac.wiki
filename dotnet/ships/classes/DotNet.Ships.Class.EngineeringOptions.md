@@ -2,7 +2,7 @@
 
 # Class: EngineeringOptions
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs#L44)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs#L44)
 
 The ordinary engineering options: which blueprints and experimental effects appear in a stock module's ordinary engineering menu.
 
@@ -20,7 +20,7 @@ A stock module with no ordinary menu is absent. A few of those still keep a Merc
 
 > `static` **Groups**: `IReadOnlyDictionary<`[`EngineeringGroupId`](../wiki/DotNet.Ships.Enumeration.EngineeringGroupId)`, `[`EngineeringOptionGroup`](../wiki/DotNet.Ships.Record.EngineeringOptionGroup)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs:49](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs#L49)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs:49](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs#L49)
 
 Every module group that can be engineered, keyed by its group identifier.
 
@@ -30,7 +30,7 @@ Every module group that can be engineered, keyed by its group identifier.
 
 > `static` **BlueprintsFor**(`symbol`): `IReadOnlyList<string>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs#L82)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs:83](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs#L83)
 
 Every blueprint in a stock module's ordinary engineering menu.
 
@@ -50,13 +50,13 @@ The blueprint identifiers, sorted. A module this catalogue does not group answer
 
 #### Remarks
 
-Where a modification applies to several module families the game writes a family-specific identifier, and [`BlueprintCatalogue`](../wiki/DotNet.Ships.Class.BlueprintCatalogue) carries both that and the generic spelling. The family-specific identifier is the one listed, so compare identifiers with that in mind: the two are the same recipe. The three colliding journal spellings are not such pairs, and [`BlueprintJournal`](../wiki/DotNet.Ships.Class.BlueprintJournal) settles them.
+Where a modification applies to several module families the game writes a family-specific identifier, and [`BlueprintCatalogue`](../wiki/DotNet.Ships.Class.BlueprintCatalogue) carries both that and the generic spelling. The family-specific identifier is the one listed, so on a life support a fitted `Misc_LightWeight` equals no entry here: [`BlueprintMenu.FindForModule`](../wiki/DotNet.Ships.Class.BlueprintMenu#findformodule) finds the entry it is. The three colliding journal spellings are not such pairs, and [`BlueprintJournal`](../wiki/DotNet.Ships.Class.BlueprintJournal) settles them.
 
 ### ExperimentalsFor()
 
 > `static` **ExperimentalsFor**(`symbol`): `IReadOnlyList<string>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs:101](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs#L101)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs:102](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs#L102)
 
 Every experimental effect in a stock module's ordinary menu: its group's list, less the effects that particular module is excluded from.
 
@@ -82,7 +82,7 @@ Most modules take their whole group's list, but some are exceptions: most multi-
 
 > `static` **ExperimentalsForBlueprint**(`blueprintSymbol`): `IReadOnlyList<string>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs:135](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs#L135)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs:136](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs#L136)
 
 Every experimental effect that can be paired with a blueprint, across all the module groups that accept it.
 
@@ -108,7 +108,7 @@ Because availability is per module, this is the union: engineering a Rail Gun wi
 
 > `static` **GroupFor**(`symbol`): [`EngineeringGroupId`](../wiki/DotNet.Ships.Enumeration.EngineeringGroupId)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs:62](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs#L62)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs:62](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringOptions.cs#L62)
 
 The group a module is engineered as.
 

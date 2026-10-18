@@ -4,7 +4,7 @@
 
 > **hasMassCurveStats**\<`T`\>(`module`): `module is T & MassCurveStats`
 
-Defined in: [src/ships/module-capabilities.ts:204](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/module-capabilities.ts#L204)
+Defined in: [src/ships/module-capabilities.ts:204](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/module-capabilities.ts#L204)
 
 Test for a complete three-point hull-mass performance curve.
 

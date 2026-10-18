@@ -4,7 +4,7 @@
 
 > **shieldStrength**(`hullMass`, `baseShieldStrength`, `generator`, `boostMultiplier?`): `number`
 
-Defined in: [src/ships/shields.ts:303](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/shields.ts#L303)
+Defined in: [src/ships/shields.ts:303](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/shields.ts#L303)
 
 A build's shield strength, in megajoules.
 

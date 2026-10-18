@@ -2,7 +2,7 @@
 
 # Class: BlueprintJournal
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintJournal.cs:8](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintJournal.cs#L8)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintJournal.cs:8](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintJournal.cs#L8)
 
 Reads a journal blueprint name against the module it was written for.
 
@@ -12,7 +12,7 @@ Reads a journal blueprint name against the module it was written for.
 
 > `static` **ResolveForModule**(`moduleSymbol`, `blueprintSymbol`): `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintJournal.cs:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintJournal.cs#L55)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintJournal.cs:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintJournal.cs#L56)
 
 The blueprint whose numbers a module actually rolls when a journal names one on it: the same identifier back, except where the game spells two different recipes alike.
 
@@ -40,7 +40,7 @@ The identifier to look up in [`BlueprintCatalogue`](../wiki/DotNet.Ships.Class.B
 
 One journal name, two recipes. Long Range and Wide Angle are offered on the internal sensor suite and on the kill warrant, manifest and wake scanners under the same identifier, and the two roll different stats in opposite directions: Long Range costs the suite mass and the scanner power draw, and Wide Angle the reverse. The same holds for Overcharged, which the game writes as `Weapon_Overcharged` for every weapon, though a multi-cannon's also cuts the clip.
 
-Only the module can settle it, which is why this takes one, and it resolves into a menu and never out of one: a sensor suite's own identifier comes back unchanged, and so does a scanner identifier asked of a suite. A generic identifier is left alone too, because such a pair is one recipe under two published spellings. Materials are unaffected, since both spellings of a pair bill the same at every grade.
+Only the module can settle it, which is why this takes one, and it resolves into a menu and never out of one: a sensor suite's own identifier comes back unchanged, and so does a scanner identifier asked of a suite. A generic identifier is left alone too, because such a pair is one recipe under two published spellings, which can roll different magnitudes; [`BlueprintMenu.FindForModule`](../wiki/DotNet.Ships.Class.BlueprintMenu#findformodule) finds the menu entry for it. Materials are unaffected, since both spellings of a pair bill the same at every grade.
 
 #### Exceptions
 

@@ -4,7 +4,7 @@
 
 > **resolveBlueprintForModule**(`moduleSymbol`, `blueprintSymbol`): `string`
 
-Defined in: [src/ships/blueprint-journal.ts:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/506fbc1908b1bcd39ddc3081ca58bb4309e4b8c9/typescript/src/ships/blueprint-journal.ts#L79)
+Defined in: [src/ships/blueprint-journal.ts:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/blueprint-journal.ts#L81)
 
 The blueprint whose numbers a module actually rolls when a journal names `blueprint` on
 it — the same id back, except where the game spells two different recipes alike.
@@ -37,7 +37,9 @@ Only the module can settle it, which is why this takes one, and it resolves **in
 menu and never out of one: a sensor suite's `Sensor_LongRange` comes back unchanged, as
 does `Scanner_LongRange` asked of a suite — unchanged is not offered, and
 `getBlueprintsForModule` still says a suite does not take it. A generic `Misc_*` id is
-left alone too: that pair is one recipe under two published spellings. Materials are
+left alone too: that pair is one recipe under two published spellings, which can roll
+different magnitudes, and `getMenuBlueprintForModule` in `ships/blueprint-menu` finds the
+menu entry for it. Materials are
 unaffected — both spellings of a pair bill the same at every grade, so
 `getBlueprintCost` needs no module.
 

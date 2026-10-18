@@ -39,6 +39,7 @@ guide covers when you get which.
 - [BlueprintCatalogue](../wiki/DotNet.Ships.Class.BlueprintCatalogue)
 - [BlueprintCosts](../wiki/DotNet.Ships.Class.BlueprintCosts)
 - [BlueprintJournal](../wiki/DotNet.Ships.Class.BlueprintJournal)
+- [BlueprintMenu](../wiki/DotNet.Ships.Class.BlueprintMenu)
 - [BuildMetrics](../wiki/DotNet.Ships.Class.BuildMetrics)
 - [BuildSlots](../wiki/DotNet.Ships.Class.BuildSlots)
 - [CalculationResult\\<T\\>](../wiki/DotNet.Ships.Class.CalculationResult-1)
