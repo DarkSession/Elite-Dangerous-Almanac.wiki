@@ -4,7 +4,7 @@
 
 > **shieldMetrics**(`input`): [`ShieldMetrics`](../wiki/ships.Interface.ShieldMetrics)
 
-Defined in: [src/ships/shields.ts:361](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/shields.ts#L361)
+Defined in: [src/ships/shields.ts:361](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/shields.ts#L361)
 
 A build's bare shields: strength, where it comes from, and the resistances the
 generator and boosters stack up between them.

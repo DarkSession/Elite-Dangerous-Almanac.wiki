@@ -2,7 +2,7 @@
 
 # Interface: BuildWeaponMetrics
 
-Defined in: [src/ships/build-metrics.ts:346](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/build-metrics.ts#L346)
+Defined in: [src/ships/build-metrics.ts:346](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/build-metrics.ts#L346)
 
 A build's firepower: every fitted weapon, and the totals across the enabled ones.
 
@@ -12,7 +12,7 @@ A build's firepower: every fitted weapon, and the totals across the enabled ones
 
 > `readonly` **total**: [`WeaponTotals`](../wiki/ships.Interface.WeaponTotals)
 
-Defined in: [src/ships/build-metrics.ts:353](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/build-metrics.ts#L353)
+Defined in: [src/ships/build-metrics.ts:353](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/build-metrics.ts#L353)
 
 The additive totals across the **enabled** weapons.
 
@@ -22,7 +22,7 @@ The additive totals across the **enabled** weapons.
 
 > `readonly` **weapons**: readonly [`FittedWeaponMetrics`](../wiki/ships.Interface.FittedWeaponMetrics)[]
 
-Defined in: [src/ships/build-metrics.ts:351](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/build-metrics.ts#L351)
+Defined in: [src/ships/build-metrics.ts:351](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/build-metrics.ts#L351)
 
 Every fitted weapon in hull slot order. Weapons in unknown or unmapped slots
 follow the known slots in their original source order.

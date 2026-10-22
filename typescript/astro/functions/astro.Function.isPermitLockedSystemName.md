@@ -4,7 +4,7 @@
 
 > **isPermitLockedSystemName**(`name`): `boolean`
 
-Defined in: [src/astro/permit-locks.ts:153](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/astro/permit-locks.ts#L153)
+Defined in: [src/astro/permit-locks.ts:153](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/astro/permit-locks.ts#L153)
 
 Whether a system needs a permit — either its own, or its region's.
 

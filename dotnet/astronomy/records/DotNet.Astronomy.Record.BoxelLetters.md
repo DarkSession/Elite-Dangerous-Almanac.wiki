@@ -2,7 +2,7 @@
 
 # Record: BoxelLetters
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L33)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L33)
 
 The four fields one boxel code holds.
 

@@ -2,7 +2,7 @@
 
 # Record: HeatMetrics
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:119](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L119)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:119](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L119)
 
 A build's heat: what the plant and the hull make of each other, and what the build runs at stowed, flying, jumping and firing.
 

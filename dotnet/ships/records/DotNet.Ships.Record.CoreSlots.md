@@ -2,7 +2,7 @@
 
 # Record: CoreSlots
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs:76](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs#L76)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs:76](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs#L76)
 
 The size of each of a hull's seven core-internal mounts.
 
@@ -110,7 +110,7 @@ Thruster mount size (journal slot `MainEngines`).
 
 > **this**\[[`CoreSlotType`](../wiki/DotNet.Ships.Enumeration.CoreSlotType) `core`\]: `int`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs:89](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs#L89)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs:89](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs#L89)
 
 The size of one core mount.
 

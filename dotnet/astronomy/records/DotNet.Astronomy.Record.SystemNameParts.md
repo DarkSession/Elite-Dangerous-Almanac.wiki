@@ -2,7 +2,7 @@
 
 # Record: SystemNameParts
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L19)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemName.cs#L19)
 
 The parts one procedural system name is written from.
 

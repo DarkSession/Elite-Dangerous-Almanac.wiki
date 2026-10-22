@@ -2,7 +2,7 @@
 
 # Class: ModuleCapabilities
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs:12](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs#L12)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs:12](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs#L12)
 
 The capability checks a sparse outfitting record is held to.
 
@@ -16,7 +16,7 @@ An outfitting module represents every family, so the stats it carries are sparse
 
 > `static` **Has**(`module`, `capability`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs:77](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs#L77)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs:77](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs#L77)
 
 Whether the module carries a complete stat group.
 
@@ -50,7 +50,7 @@ What the check answers for the module's stats.
 
 > `static` **HasFrameShiftDriveJumpStats**(`stats`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs#L17)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs#L17)
 
 Whether the stats carry complete frame shift drive jump constants.
 
@@ -72,7 +72,7 @@ The module's stats, or `null` for no module at all.
 
 > `static` **HasMassCurveStats**(`stats`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs#L48)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs#L48)
 
 Whether the stats carry a complete three-point mass curve.
 
@@ -94,7 +94,7 @@ The module's stats, or `null` for no module at all.
 
 > `static` **HasPowerDistributorStats**(`stats`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs#L33)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs#L33)
 
 Whether the stats carry all three distributor capacitor pairs.
 
@@ -116,7 +116,7 @@ The module's stats, or `null` for no module at all.
 
 > `static` **HasPowerGenerationStats**(`stats`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs#L27)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs#L27)
 
 Whether the stats carry a complete power plant output and heat efficiency.
 
@@ -138,7 +138,7 @@ The module's stats, or `null` for no module at all.
 
 > `static` **HasShieldRegenerationStats**(`stats`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs#L60)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs#L60)
 
 Whether the stats carry both shield regeneration rates.
 
@@ -160,7 +160,7 @@ The module's stats, or `null` for no module at all.
 
 > `static` **HasWeaponDamageStats**(`stats`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs#L70)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCapabilities.cs#L70)
 
 Whether the stats carry a damage figure.
 
