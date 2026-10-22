@@ -2,7 +2,7 @@
 
 # Class: ModuleCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L25)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L25)
 
 The outfitting registry — every fittable module, split by Frontier's four categories, with the lookups that turn a journal item string into a record.
 
@@ -18,7 +18,7 @@ The four category catalogues are for listing a category — an outfitting screen
 
 > `static` **All**: `IReadOnlyList<`[`OutfittingModule`](../wiki/DotNet.Ships.Record.OutfittingModule)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L63)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L63)
 
 Every outfitting module: core, then internal, then hardpoint, then utility, each in Frontier's registry order.
 
@@ -26,7 +26,7 @@ Every outfitting module: core, then internal, then hardpoint, then utility, each
 
 > `static` **Core**: `IReadOnlyList<`[`OutfittingModule`](../wiki/DotNet.Ships.Record.OutfittingModule)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L48)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L48)
 
 Every core internal module — the eight mounts every hull must fill — in Frontier's registry order. The armour variants here are the one ship-specific module.
 
@@ -34,7 +34,7 @@ Every core internal module — the eight mounts every hull must fill — in Fron
 
 > `static` **Hardpoint**: `IReadOnlyList<`[`OutfittingModule`](../wiki/DotNet.Ships.Record.OutfittingModule)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L54)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L54)
 
 Every hardpoint weapon and tool, in Frontier's registry order.
 
@@ -42,7 +42,7 @@ Every hardpoint weapon and tool, in Frontier's registry order.
 
 > `static` **Internal**: `IReadOnlyList<`[`OutfittingModule`](../wiki/DotNet.Ships.Record.OutfittingModule)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L51)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L51)
 
 Every optional internal module, in Frontier's registry order.
 
@@ -50,7 +50,7 @@ Every optional internal module, in Frontier's registry order.
 
 > `static` **Utility**: `IReadOnlyList<`[`OutfittingModule`](../wiki/DotNet.Ships.Record.OutfittingModule)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L57)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L57)
 
 Every utility-mount fitting, in Frontier's registry order.
 
@@ -60,7 +60,7 @@ Every utility-mount fitting, in Frontier's registry order.
 
 > `static` **BulkheadsForShip**(`ship`, `modules?`): `IReadOnlyList<`[`OutfittingModule`](../wiki/DotNet.Ships.Record.OutfittingModule)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:115](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L115)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:116](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L116)
 
 Every bulkhead a hull can be fitted with, in catalogue order.
 
@@ -82,7 +82,7 @@ The subset to search. Bulkheads live in the core catalogue, so narrowing to any 
 
 `IReadOnlyList<`[`OutfittingModule`](../wiki/DotNet.Ships.Record.OutfittingModule)`>`
 
-The hull's bulkheads — five variants, or six on the Caspian Explorer — or an empty list when none are carried for that hull.
+The hull's bulkheads — five variants, or six on a hull whose stock alloy has its own `_Grade1_Default` record (the Caspian Explorer, the Anaconda Mk II) — or an empty list when none are carried for that hull.
 
 #### Remarks
 
@@ -92,7 +92,7 @@ Bulkheads are the only hull-specific module; everything else fits by slot size, 
 
 > `static` **FindByName**(`name`, `modules?`): `IReadOnlyList<`[`OutfittingModule`](../wiki/DotNet.Ships.Record.OutfittingModule)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L93)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L93)
 
 Every module with one display name, in catalogue order.
 
@@ -124,7 +124,7 @@ A display name is shared across sizes, ratings and, for armour, hulls, so this a
 
 > `static` **FindBySymbol**(`symbol`, `modules?`): [`OutfittingModule`](../wiki/DotNet.Ships.Record.OutfittingModule)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L75)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L75)
 
 Finds a module by its internal symbol.
 
@@ -152,7 +152,7 @@ The module, or `null` when no module has that symbol.
 
 > `static` **InCategory**(`category`): `IReadOnlyList<`[`OutfittingModule`](../wiki/DotNet.Ships.Record.OutfittingModule)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:123](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L123)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs:124](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/ModuleCatalogue.cs#L124)
 
 Every module in one outfitting category, in registry order.
 

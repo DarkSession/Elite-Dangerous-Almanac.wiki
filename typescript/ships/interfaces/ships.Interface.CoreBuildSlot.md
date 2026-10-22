@@ -2,7 +2,7 @@
 
 # Interface: CoreBuildSlot
 
-Defined in: [src/ships/slots.ts:201](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/slots.ts#L201)
+Defined in: [src/ships/slots.ts:202](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/slots.ts#L202)
 
 A core-internal mount, which always names the one module function it accepts.
 
@@ -12,11 +12,21 @@ A core-internal mount, which always names the one module function it accepts.
 
 ## Properties
 
+### alsoTakes?
+
+> `readonly` `optional` **alsoTakes?**: `undefined`
+
+Defined in: [src/ships/slots.ts:210](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/slots.ts#L210)
+
+Only a hardpoint takes a reserved module beside its own kind.
+
+***
+
 ### core
 
 > `readonly` **core**: [`CoreSlotType`](../wiki/ships.TypeAlias.CoreSlotType)
 
-Defined in: [src/ships/slots.ts:205](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/slots.ts#L205)
+Defined in: [src/ships/slots.ts:206](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/slots.ts#L206)
 
 The core module function this mount accepts.
 
@@ -26,7 +36,7 @@ The core module function this mount accepts.
 
 > `readonly` **key**: `string`
 
-Defined in: [src/ships/slots.ts:191](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/slots.ts#L191)
+Defined in: [src/ships/slots.ts:192](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/slots.ts#L192)
 
 Stable, journal-compatible slot key, e.g. `"PowerPlant"`, `"HugeHardpoint1"`,
 `"TinyHardpoint2"`, `"Slot01_Size6"`, `"Military01"`,
@@ -61,7 +71,7 @@ on a size-**4** mount. Such a mount carries its own `name`; see
 
 > `readonly` **kind**: `"core"`
 
-Defined in: [src/ships/slots.ts:203](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/slots.ts#L203)
+Defined in: [src/ships/slots.ts:204](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/slots.ts#L204)
 
 Discriminator for a core-internal mount.
 
@@ -71,7 +81,7 @@ Discriminator for a core-internal mount.
 
 > `readonly` `optional` **restriction?**: `undefined`
 
-Defined in: [src/ships/slots.ts:207](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/slots.ts#L207)
+Defined in: [src/ships/slots.ts:208](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/slots.ts#L208)
 
 Core mounts are never family-restricted.
 
@@ -81,7 +91,7 @@ Core mounts are never family-restricted.
 
 > `readonly` **size**: `number`
 
-Defined in: [src/ships/slots.ts:197](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/slots.ts#L197)
+Defined in: [src/ships/slots.ts:198](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/slots.ts#L198)
 
 Slot size (class). Core/optional/hardpoint slots are 1–8; utility and armour
 use `0` placeholders because their fit rules are not size-based, while the

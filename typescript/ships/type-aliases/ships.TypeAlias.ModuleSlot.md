@@ -4,7 +4,7 @@
 
 > **ModuleSlot** = [`CoreSlotType`](../wiki/ships.TypeAlias.CoreSlotType) \| `"armour"`
 
-Defined in: [src/ships/slots.ts:158](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/slots.ts#L158)
+Defined in: [src/ships/slots.ts:159](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/slots.ts#L159)
 
 The fixed mount a module is built for — [OutfittingModule.slot](../wiki/ships.Interface.OutfittingModule#slot).
 

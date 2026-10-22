@@ -4,7 +4,7 @@
 
 > **nearestNebulae**(`coords`, `nebulae`, `count?`): [`NebulaWithDistance`](../wiki/astro.Interface.NebulaWithDistance)[]
 
-Defined in: [src/astro/nebulae.ts:174](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/astro/nebulae.ts#L174)
+Defined in: [src/astro/nebulae.ts:174](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/astro/nebulae.ts#L174)
 
 The nebulae closest to a point, nearest first.
 

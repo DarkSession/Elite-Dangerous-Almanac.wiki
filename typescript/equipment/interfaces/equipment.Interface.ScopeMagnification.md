@@ -2,7 +2,7 @@
 
 # Interface: ScopeMagnification
 
-Defined in: [src/equipment/weapons.ts:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/equipment/weapons.ts#L31)
+Defined in: [src/equipment/weapons.ts:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/equipment/weapons.ts#L31)
 
 A weapon's aim-down-sights magnification, before and after the Scope modification.
 
@@ -12,7 +12,7 @@ A weapon's aim-down-sights magnification, before and after the Scope modificatio
 
 > `readonly` **default**: `number`
 
-Defined in: [src/equipment/weapons.ts:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/equipment/weapons.ts#L33)
+Defined in: [src/equipment/weapons.ts:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/equipment/weapons.ts#L33)
 
 Magnification of the sight the weapon ships with, e.g. `1.12` for 1.12x.
 
@@ -22,6 +22,6 @@ Magnification of the sight the weapon ships with, e.g. `1.12` for 1.12x.
 
 > `readonly` **upgraded**: `number`
 
-Defined in: [src/equipment/weapons.ts:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/equipment/weapons.ts#L35)
+Defined in: [src/equipment/weapons.ts:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/equipment/weapons.ts#L35)
 
 Magnification of the sight the Scope modification fits, e.g. `1.41` for 1.41x.

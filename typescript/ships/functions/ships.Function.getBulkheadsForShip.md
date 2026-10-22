@@ -4,7 +4,7 @@
 
 > **getBulkheadsForShip**(`ship`, `modules?`): [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule)[]
 
-Defined in: [src/ships/modules.ts:970](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/modules.ts#L970)
+Defined in: [src/ships/modules.ts:982](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/modules.ts#L982)
 
 Every bulkhead (armour) variant a given hull can be fitted with, in catalogue order.
 
@@ -29,7 +29,8 @@ live in `CORE_MODULES`; narrowing to any other category returns an empty array.
 
 [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule)[]
 
-The hull's bulkhead modules — five variants, or six on the Caspian Explorer —
+The hull's bulkhead modules — five variants, or six on a hull whose stock
+alloy has its own `_Grade1_Default` record (the Caspian Explorer, the Anaconda Mk II) —
 or an empty array if none are carried for that hull. The input array is not modified.
 
 ## Remarks

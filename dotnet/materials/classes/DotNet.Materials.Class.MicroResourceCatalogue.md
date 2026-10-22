@@ -2,7 +2,7 @@
 
 # Class: MicroResourceCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L28)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L28)
 
 The Odyssey micro-resource catalogues and the lookups that search them.
 
@@ -20,7 +20,7 @@ The data originates from EDCD FDevIDs, in-game verification and INARA. See `data
 
 > `static` **All**: `IReadOnlyList<`[`MicroResource`](../wiki/DotNet.Materials.Record.MicroResource)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:65](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L65)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:65](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L65)
 
 Every micro resource: components, then consumables, then data, then items.
 
@@ -28,7 +28,7 @@ Every micro resource: components, then consumables, then data, then items.
 
 > `static` **Components**: `IReadOnlyList<`[`MicroResource`](../wiki/DotNet.Materials.Record.MicroResource)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L51)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L51)
 
 The manufactured parts spent upgrading suits and hand weapons.
 
@@ -36,7 +36,7 @@ The manufactured parts spent upgrading suits and hand weapons.
 
 > `static` **Consumables**: `IReadOnlyList<`[`MicroResource`](../wiki/DotNet.Materials.Record.MicroResource)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L54)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L54)
 
 The deployable field tools.
 
@@ -44,7 +44,7 @@ The deployable field tools.
 
 > `static` **Data**: `IReadOnlyList<`[`MicroResource`](../wiki/DotNet.Materials.Record.MicroResource)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L57)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L57)
 
 The intel and files downloaded, stolen or traded on foot.
 
@@ -52,7 +52,7 @@ The intel and files downloaded, stolen or traded on foot.
 
 > `static` **Items**: `IReadOnlyList<`[`MicroResource`](../wiki/DotNet.Materials.Record.MicroResource)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L60)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L60)
 
 The physical goods collected and traded on foot.
 
@@ -62,7 +62,7 @@ The physical goods collected and traded on foot.
 
 > `static` **FindByName**(`name`, `microResources?`): [`MicroResource`](../wiki/DotNet.Materials.Record.MicroResource)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L91)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L91)
 
 Finds a micro resource by its display name.
 
@@ -90,7 +90,7 @@ The micro resource, or `null` when none has that name.
 
 > `static` **FindBySymbol**(`symbol`, `microResources?`): [`MicroResource`](../wiki/DotNet.Materials.Record.MicroResource)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L79)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L79)
 
 Finds a micro resource by its Frontier symbol, the id the player journal reports.
 
@@ -118,7 +118,7 @@ The micro resource, or `null` when none has that symbol.
 
 > `static` **InCategory**(`category`): `IReadOnlyList<`[`MicroResource`](../wiki/DotNet.Materials.Record.MicroResource)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:99](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L99)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:99](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L99)
 
 Every micro resource in one category, in catalogue order.
 
@@ -140,7 +140,7 @@ The category's own catalogue.
 
 > `static` **InCategory**(`category`): `IReadOnlyList<`[`MicroResource`](../wiki/DotNet.Materials.Record.MicroResource)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:112](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L112)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs:112](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Materials/MicroResourceCatalogue.cs#L112)
 
 Every micro resource in one category, named as the data files spell it.
 

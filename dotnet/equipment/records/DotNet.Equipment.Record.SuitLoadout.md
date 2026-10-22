@@ -2,7 +2,7 @@
 
 # Record: SuitLoadout
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/SuitLoadout.cs:128](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Equipment/SuitLoadout.cs#L128)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/SuitLoadout.cs:128](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Equipment/SuitLoadout.cs#L128)
 
 A suit loadout read from a journal event.
 
@@ -142,7 +142,7 @@ The weapons the loadout fits, in the event's own order.
 
 > `static` **Parse**(`loadout`): [`SuitLoadout`](../wiki/DotNet.Equipment.Record.SuitLoadout)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/SuitLoadout.cs:156](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Equipment/SuitLoadout.cs#L156)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/SuitLoadout.cs:156](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Equipment/SuitLoadout.cs#L156)
 
 Reads a suit loadout event.
 

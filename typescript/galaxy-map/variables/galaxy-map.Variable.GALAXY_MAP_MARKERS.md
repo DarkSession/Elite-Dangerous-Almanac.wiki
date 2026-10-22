@@ -4,7 +4,7 @@
 
 > `const` **GALAXY\_MAP\_MARKERS**: readonly [`GalaxyMapMarker`](../wiki/galaxy-map.Interface.GalaxyMapMarker)[]
 
-Defined in: [src/galaxy-map/markers.ts:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/galaxy-map/markers.ts#L63)
+Defined in: [src/galaxy-map/markers.ts:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/galaxy-map/markers.ts#L63)
 
 Every galaxy-map marker, sorted by [GalaxyMapMarker.symbol](../wiki/galaxy-map.Interface.GalaxyMapMarker#symbol).
 

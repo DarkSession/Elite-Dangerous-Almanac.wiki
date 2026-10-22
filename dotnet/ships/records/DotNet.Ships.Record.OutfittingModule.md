@@ -2,7 +2,7 @@
 
 # Record: OutfittingModule
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs:117](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs#L117)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs:124](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs#L124)
 
 One fittable outfitting module: its identity and its sparse stats.
 
@@ -90,7 +90,7 @@ The hull an armour variant belongs to. Present only on the armour modules, which
 
 `string?`
 
-Frontier's purchase-grant token, on a gated module.
+Frontier's purchase-grant token, on a gated module. The Anaconda Mk II armour (`AnacondaMkII_Armour_*`) is the exception: its token is not known, so the field is absent (https://github.com/Elite-Dangerous-Almanac/Almanac-Core/issues/84).
 
 ##### GrantOnly
 
@@ -108,7 +108,7 @@ The hulls a ship-specific module is limited to. Present only on the handful of n
 
 [`SlotRestriction`](../wiki/DotNet.Ships.Enumeration.SlotRestriction)`?`
 
-The slot restriction this module requires: it fits only mounts carrying that restriction, and no unrestricted mount at all. It is the mirror image of a mount's own restriction, and the other half of the same rule. Most restricted families bind one way only — a cargo rack fits a cargo mount and any unrestricted optional — so this is present on just the records the game sells for one kind of mount and nowhere else.
+The slot restriction this module requires: it fits only mounts carrying that restriction, either as their [`BuildSlot.Restriction`](../wiki/DotNet.Ships.Record.BuildSlot#restriction-1) or as a hardpoint's [`BuildSlot.AlsoTakes`](../wiki/DotNet.Ships.Record.BuildSlot#alsotakes-1), and no other mount. It is the mirror image of a mount's own restriction, and the other half of the same rule. Most restricted families bind one way only — a cargo rack fits a cargo mount and any unrestricted optional — so this is present on just the records the game sells for one kind of mount and nowhere else. The Mining Volley Repeater is one: it fits the Type-11 Prospector's large mining mount (`LargeMiningHardpoint1`) and the two Anaconda Mk II hardpoints that also take it.
 
 ##### ExclusionGroup
 
@@ -236,7 +236,7 @@ The stable engineering menu this stock module offers, or `null` when it has no o
 
 > **Entitlement**: `string?`
 
-Frontier's purchase-grant token, on a gated module.
+Frontier's purchase-grant token, on a gated module. The Anaconda Mk II armour (`AnacondaMkII_Armour_*`) is the exception: its token is not known, so the field is absent (https://github.com/Elite-Dangerous-Almanac/Almanac-Core/issues/84).
 
 ### ExclusionGroup
 
@@ -314,7 +314,7 @@ The hulls a ship-specific module is limited to. Present only on the handful of n
 
 > **RestrictedToSlot**: [`SlotRestriction`](../wiki/DotNet.Ships.Enumeration.SlotRestriction)`?`
 
-The slot restriction this module requires: it fits only mounts carrying that restriction, and no unrestricted mount at all. It is the mirror image of a mount's own restriction, and the other half of the same rule. Most restricted families bind one way only — a cargo rack fits a cargo mount and any unrestricted optional — so this is present on just the records the game sells for one kind of mount and nowhere else.
+The slot restriction this module requires: it fits only mounts carrying that restriction, either as their [`BuildSlot.Restriction`](../wiki/DotNet.Ships.Record.BuildSlot#restriction-1) or as a hardpoint's [`BuildSlot.AlsoTakes`](../wiki/DotNet.Ships.Record.BuildSlot#alsotakes-1), and no other mount. It is the mirror image of a mount's own restriction, and the other half of the same rule. Most restricted families bind one way only — a cargo rack fits a cargo mount and any unrestricted optional — so this is present on just the records the game sells for one kind of mount and nowhere else. The Mining Volley Repeater is one: it fits the Type-11 Prospector's large mining mount (`LargeMiningHardpoint1`) and the two Anaconda Mk II hardpoints that also take it.
 
 ### Ship
 

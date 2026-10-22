@@ -2,7 +2,7 @@
 
 # Record: ParsedSlot
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs#L52)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs#L58)
 
 What a journal slot key says about the mount it names.
 

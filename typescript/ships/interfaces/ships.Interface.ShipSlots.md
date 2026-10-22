@@ -2,7 +2,7 @@
 
 # Interface: ShipSlots
 
-Defined in: [src/ships/slots.ts:334](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/slots.ts#L334)
+Defined in: [src/ships/slots.ts:355](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/slots.ts#L355)
 
 A hull's full slot layout — the slot-bearing fields of a `Ship`, as `getShipSlots`
 returns.
@@ -19,7 +19,7 @@ are ordinary modules in `CORE_MODULES`, tied to the hull by their
 
 > `readonly` **core**: [`CoreSlots`](../wiki/ships.Interface.CoreSlots)
 
-Defined in: [src/ships/slots.ts:338](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/slots.ts#L338)
+Defined in: [src/ships/slots.ts:359](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/slots.ts#L359)
 
 The seven core-internal sizes.
 
@@ -29,7 +29,7 @@ The seven core-internal sizes.
 
 > `readonly` **hardpoints**: readonly [`HardpointSlotSpec`](../wiki/ships.Interface.HardpointSlotSpec)[]
 
-Defined in: [src/ships/slots.ts:340](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/slots.ts#L340)
+Defined in: [src/ships/slots.ts:361](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/slots.ts#L361)
 
 Weapon hardpoints, largest first.
 
@@ -39,7 +39,7 @@ Weapon hardpoints, largest first.
 
 > `readonly` **optional**: readonly [`OptionalSlotSpec`](../wiki/ships.Interface.OptionalSlotSpec)[]
 
-Defined in: [src/ships/slots.ts:344](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/slots.ts#L344)
+Defined in: [src/ships/slots.ts:365](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/slots.ts#L365)
 
 Optional-internal mounts, largest first.
 
@@ -49,7 +49,7 @@ Optional-internal mounts, largest first.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/ships/slots.ts:336](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/slots.ts#L336)
+Defined in: [src/ships/slots.ts:357](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/slots.ts#L357)
 
 Hull symbol, matching the registry's `Ship.symbol`.
 
@@ -59,6 +59,6 @@ Hull symbol, matching the registry's `Ship.symbol`.
 
 > `readonly` **utility**: `number`
 
-Defined in: [src/ships/slots.ts:342](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/slots.ts#L342)
+Defined in: [src/ships/slots.ts:363](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/slots.ts#L363)
 
 Number of tiny utility mounts.

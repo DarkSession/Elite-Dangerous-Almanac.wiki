@@ -2,7 +2,7 @@
 
 # Class: PreEngineeredStats
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs#L25)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs#L25)
 
 Resolves a pre-engineered variant into a fittable module: the base module's registry record with the variant's hand-set stat changes applied.
 
@@ -18,7 +18,7 @@ The outfitting registry carries the mechanical, defence and weapon stats. [`Unre
 
 > `static` **Identify**(`module`): [`PreEngineeredVariant`](../wiki/DotNet.Ships.Record.PreEngineeredVariant)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs:254](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs#L254)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs:254](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs#L254)
 
 Identifies the fixed article a captured fitted module describes.
 
@@ -56,7 +56,7 @@ A journal may leave out a derived modifier, so one predicted value may be absent
 
 > `static` **JournalModifiers**(`variant`): `IReadOnlyList<`[`EngineeringModifier`](../wiki/DotNet.Ships.Record.EngineeringModifier)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs:210](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs#L210)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs:210](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs#L210)
 
 The journal-shaped fixed modifiers a variant reports when fitted.
 
@@ -88,7 +88,7 @@ These are the same changes [`Modifiers`](../wiki/DotNet.Ships.Class.PreEngineere
 
 > `static` **Modifiers**(`variant`): `IReadOnlyList<`[`EngineeringModifier`](../wiki/DotNet.Ships.Record.EngineeringModifier)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs#L45)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs#L45)
 
 The primitive fixed modifiers a variant applies to its base module.
 
@@ -120,7 +120,7 @@ The variant's baked experimental effect is included. Labels stay in their recipe
 
 > `static` **Resolve**(`variant`): [`OutfittingModule`](../wiki/DotNet.Ships.Record.OutfittingModule)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs:105](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs#L105)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs:105](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs#L105)
 
 Resolves a variant into a module record ready to fit.
 
@@ -156,7 +156,7 @@ The rate of fire follows a moved firing cycle even though no recipe names it. An
 
 > `static` **UnresolvedLabels**(`variant`): `IReadOnlyList<string>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs:62](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs#L62)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs:62](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineeredStats.cs#L62)
 
 The labels a variant modifies that cannot be computed for its base module.
 

@@ -2,7 +2,7 @@
 
 # Record: WeaponMetrics
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:176](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L176)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:176](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L176)
 
 What one weapon does per second, sustained and unsustained.
 

@@ -2,7 +2,7 @@
 
 # Class: SourcePurchase
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs#L58)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs#L58)
 
 Reads the credit figures a captured loadout carries.
 
@@ -16,7 +16,7 @@ No discount is inferred. One capture can mix purchases from several stations, om
 
 > `static` **FindModuleValue**(`record`, `slotKey`): [`SourceModuleValue`](../wiki/DotNet.Ships.Record.SourceModuleValue)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs:121](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs#L121)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs:121](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs#L121)
 
 Finds the captured purchase entry for one mount.
 
@@ -50,7 +50,7 @@ The entry, or `null` when the source priced no module in that mount. A miss neve
 
 > `static` **FromLoadout**(`loadout`): [`SourcePurchaseRecord`](../wiki/DotNet.Ships.Record.SourcePurchaseRecord)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs#L71)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs#L71)
 
 Reads the purchase figures off a journal `Loadout` event.
 
@@ -82,7 +82,7 @@ A malformed event that repeats an exactly spelled mount keeps the last entry.
 
 > `static` **SumModuleValues**(`record`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs:150](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs#L150)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs:150](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs#L150)
 
 Adds up every per-mount price the source stated.
 

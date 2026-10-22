@@ -4,7 +4,7 @@
 
 > **OptionalRestriction** = `"military"` \| `"planetaryApproachSuite"` \| `"cargo"` \| `"limpetController"` \| `"vesselHangar"` \| `"passenger"`
 
-Defined in: [src/ships/slots.ts:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/slots.ts#L60)
+Defined in: [src/ships/slots.ts:61](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/a8fa5c4d6e468ef4716c9b150781f33407d6dfc2/typescript/src/ships/slots.ts#L61)
 
 A restriction limiting which **optional-internal** modules a slot accepts.
 
@@ -14,7 +14,8 @@ A restriction limiting which **optional-internal** modules a slot accepts.
   else (journal `PlanetaryApproachSuite`).
 - `cargo` — cargo racks (ordinary, Mk II and corrosion-resistant) and fuel tanks;
   the Panther Clipper Mk II's first size-8 and first size-7 optionals (journal
-  `Cargo01` and `Cargo02`).
+  `Cargo01` and `Cargo02`) and the Anaconda Mk II's size-6 optional (journal
+  `Cargo01`).
 - `limpetController` — any limpet controller, single-purpose or multi (the Type-11
   Prospector's size-5 optional; journal `LimpetController01`).
 - `vesselHangar` — Mk I and Mk II vessel hangars (the Type-11 Prospector's other
