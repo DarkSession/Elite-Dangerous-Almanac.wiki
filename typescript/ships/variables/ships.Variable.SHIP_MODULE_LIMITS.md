@@ -4,7 +4,7 @@
 
 > `const` **SHIP\_MODULE\_LIMITS**: `Readonly`\<`Record`\<[`ModuleLimitGroup`](../wiki/ships.TypeAlias.ModuleLimitGroup), `number`\>\>
 
-Defined in: [src/ships/module-limits.ts:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/module-limits.ts#L29)
+Defined in: [src/ships/module-limits.ts:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/module-limits.ts#L29)
 
 Base number of fitted modules allowed in each per-ship limit family.
 

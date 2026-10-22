@@ -2,7 +2,7 @@
 
 # Class: GalaxyGrid
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs#L19)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs#L19)
 
 The bridge from a galactic position to the naming grid.
 
@@ -18,7 +18,7 @@ The three frames the surface uses are the galactic position in light years from 
 
 > `static` `readonly` **Origin**: [`GalacticPosition`](../wiki/DotNet.Astronomy.Record.GalacticPosition)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs:26](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs#L26)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs:26](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs#L26)
 
 The corner of the galaxy, in light years from Sol.
 
@@ -30,7 +30,7 @@ Sector and boxel positions are counted from this point. The codex region map sta
 
 > `const` **SectorEdgeLy**: `int` = `1280`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs#L29)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs#L29)
 
 The edge of one sector cube, in light years.
 
@@ -40,7 +40,7 @@ The edge of one sector cube, in light years.
 
 > `static` **ToSectorGridPosition**(`position`): [`SectorGridPosition`](../wiki/DotNet.Astronomy.Record.SectorGridPosition)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs#L39)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs#L39)
 
 Reads the sector cube one galactic position falls in.
 
@@ -72,7 +72,7 @@ The position lies outside the grid of sector cubes, which is outside the galaxy 
 
 > `static` **ToSectorName**(`position`): `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs#L70)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/GalaxyGrid.cs#L70)
 
 Reads the procedural sector name of one galactic position.
 

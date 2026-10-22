@@ -2,7 +2,7 @@
 
 # Class: Heat
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:159](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L159)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:159](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L159)
 
 What a build runs at, and whether firing everything cooks it.
 
@@ -22,7 +22,7 @@ Reference implementation: EDSY, `edsy.js`, which cites the Frontier-forum resear
 
 > `const` **OverheatHeatLevel**: `double` = `1.5`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:166](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L166)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:166](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L166)
 
 The heat level the cockpit gauge shows as a full gauge, where a ship starts to cook.
 
@@ -36,7 +36,7 @@ Heat level one is where the hull's dissipation stops rising, and the gauge reads
 
 > `static` **EffectiveWeaponThermalLoad**(`thermalLoad`, `distributorDraw`, `weaponsCapacity`, `capacitorLevel`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:207](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L207)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:207](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L207)
 
 A weapon's thermal load once the weapons capacitor's state is folded in.
 
@@ -86,7 +86,7 @@ An argument is not a finite number of zero or more, or the capacitor level is ab
 
 > `static` **EquilibriumLevel**(`dissipation`, `thermalLoad`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:185](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L185)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:185](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L185)
 
 The heat level a thermal load settles at.
 
@@ -120,7 +120,7 @@ An argument is not a finite number of zero or more.
 
 > `static` **LevelAtTime**(`heatCapacity`, `heatDissipation`, `thermalLoad`, `startLevel`, `seconds`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:241](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L241)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:241](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L241)
 
 The heat level a build reaches after holding a thermal load for a while.
 
@@ -172,7 +172,7 @@ A figure is not a finite number of zero or more, or the heat capacity is zero.
 
 > `static` **Metrics**(`input`): [`HeatMetrics`](../wiki/DotNet.Ships.Record.HeatMetrics)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:347](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L347)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:347](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L347)
 
 Everything an outfitting screen shows about a build's heat: what it idles at, what it runs at flying and jumping, and whether firing everything cooks it.
 
@@ -204,7 +204,7 @@ A figure is not a finite number of zero or more, or the heat capacity is zero.
 
 > `static` **SecondsToLevel**(`heatCapacity`, `heatDissipation`, `thermalLoad`, `startLevel`, `targetLevel`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:291](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L291)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:291](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L291)
 
 How long a build takes to move from one heat level to another under a given load, heating or cooling.
 

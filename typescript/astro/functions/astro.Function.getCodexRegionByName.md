@@ -4,7 +4,7 @@
 
 > **getCodexRegionByName**(`name`): [`CodexRegion`](../wiki/astro.Interface.CodexRegion) \| `null`
 
-Defined in: [src/astro/codex-region.ts:171](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/astro/codex-region.ts#L171)
+Defined in: [src/astro/codex-region.ts:171](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/astro/codex-region.ts#L171)
 
 Look up a region by name (case-insensitive).
 

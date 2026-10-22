@@ -2,7 +2,7 @@
 
 # Record: LoadoutValidationInput
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:280](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L280)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:280](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L280)
 
 What a validation reads.
 
@@ -38,7 +38,7 @@ The fitted modules. A repeated mount key must be kept here so it can be reported
 
 > **Mass**: [`LoadoutMass`](../wiki/DotNet.Ships.Record.LoadoutMass)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:289](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L289)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:289](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L289)
 
 What the assembled ship weighs, for the one rule that reads a figure. Leave it out to check the structure alone.
 

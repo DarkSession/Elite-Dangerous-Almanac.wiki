@@ -2,7 +2,7 @@
 
 # Record: ThrusterParams
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L37)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L37)
 
 A fitted thruster's post-engineering mass curves.
 
@@ -96,7 +96,7 @@ The performance multiplier at the optimal mass.
 
 > **RotationCurve**: [`ThrusterCurveParams`](../wiki/DotNet.Ships.Record.ThrusterCurveParams)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:50](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L50)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:50](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L50)
 
 The pitch, roll and yaw curve, where it differs from the speed curve.
 
@@ -104,6 +104,6 @@ The pitch, roll and yaw curve, where it differs from the speed curve.
 
 > **SpeedCurve**: [`ThrusterCurveParams`](../wiki/DotNet.Ships.Record.ThrusterCurveParams)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L47)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L47)
 
 The speed and boost curve, where it differs from the handling curve.

@@ -2,7 +2,7 @@
 
 # Class: GalaxyMapMarkerCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs#L35)
+Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs#L35)
 
 The galaxy map's location markers and the lookups that search them.
 
@@ -30,7 +30,7 @@ string frame = marker!.FrameColor;
 
 > `static` **All**: `IReadOnlyList<`[`GalaxyMapMarker`](../wiki/DotNet.GalaxyMap.Record.GalaxyMapMarker)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs#L44)
+Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs#L44)
 
 Every galaxy-map marker, sorted by [`GalaxyMapMarker.Symbol`](../wiki/DotNet.GalaxyMap.Record.GalaxyMapMarker#symbol-1).
 
@@ -40,7 +40,7 @@ Every galaxy-map marker, sorted by [`GalaxyMapMarker.Symbol`](../wiki/DotNet.Gal
 
 > `static` **FindBySymbol**(`symbol`): [`GalaxyMapMarker`](../wiki/DotNet.GalaxyMap.Record.GalaxyMapMarker)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs#L52)
+Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs#L52)
 
 Finds a marker by its symbol.
 
@@ -62,7 +62,7 @@ The marker, or `null` when none has that symbol.
 
 > `static` **FindColor**(`symbol`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs#L63)
+Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarkerCatalogue.cs#L63)
 
 Finds the colour a marker's glyph is drawn in.
 

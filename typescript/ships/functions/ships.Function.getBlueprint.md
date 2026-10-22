@@ -4,7 +4,7 @@
 
 > **getBlueprint**(`blueprintSymbol`): [`Blueprint`](../wiki/ships.Interface.Blueprint) \| `null`
 
-Defined in: [src/ships/blueprints.ts:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/blueprints.ts#L85)
+Defined in: [src/ships/blueprints.ts:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/blueprints.ts#L85)
 
 Look up a blueprint by its Frontier symbol, case-insensitively.
 

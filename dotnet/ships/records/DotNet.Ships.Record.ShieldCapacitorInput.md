@@ -2,7 +2,7 @@
 
 # Record: ShieldCapacitorInput
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldCapacitor.cs:11](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/ShieldCapacitor.cs#L11)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldCapacitor.cs:11](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/ShieldCapacitor.cs#L11)
 
 Everything a SYS-capacitor calculation needs about one raised shield.
 
@@ -70,7 +70,7 @@ The four-SYS-pip recharge rate, in megajoules per second.
 
 > `static` **For**(`shields`, `systemsCapacity`, `systemsRecharge`): [`ShieldCapacitorInput`](../wiki/DotNet.Ships.Record.ShieldCapacitorInput)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldCapacitor.cs:23](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/ShieldCapacitor.cs#L23)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldCapacitor.cs:23](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/ShieldCapacitor.cs#L23)
 
 The bare shield a build already holds, with the distributor's SYS figures.
 

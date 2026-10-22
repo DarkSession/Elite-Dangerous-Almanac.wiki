@@ -4,7 +4,7 @@
 
 > **getPreEngineeredStats**(`variant`): [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule) \| `null`
 
-Defined in: [src/ships/pre-engineered-stats.ts:436](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/pre-engineered-stats.ts#L436)
+Defined in: [src/ships/pre-engineered-stats.ts:436](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/pre-engineered-stats.ts#L436)
 
 A pre-engineered variant resolved into a module record you can fit.
 

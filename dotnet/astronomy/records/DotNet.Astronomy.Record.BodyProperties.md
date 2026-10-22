@@ -2,7 +2,7 @@
 
 # Record: BodyProperties
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L75)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L75)
 
 Everything a scan states about one body.
 
@@ -18,7 +18,7 @@ The property names are the journal's own, so a caller passes an event straight i
 
 > **AbsoluteMagnitude**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:133](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L133)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:133](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L133)
 
 The star's absolute magnitude.
 
@@ -26,7 +26,7 @@ The star's absolute magnitude.
 
 > **AgeMY**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:137](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L137)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:137](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L137)
 
 The star's age in millions of years.
 
@@ -34,7 +34,7 @@ The star's age in millions of years.
 
 > **AscendingNode**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:99](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L99)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:99](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L99)
 
 The longitude of the ascending node in degrees.
 
@@ -42,7 +42,7 @@ The longitude of the ascending node in degrees.
 
 > **Atmosphere**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:153](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L153)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:153](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L153)
 
 The atmosphere in the game's own words.
 
@@ -50,7 +50,7 @@ The atmosphere in the game's own words.
 
 > **AtmosphereComposition**: `IReadOnlyList<`[`AtmosphereComponent`](../wiki/DotNet.Astronomy.Record.AtmosphereComponent)`>?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:161](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L161)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:161](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L161)
 
 The gases the atmosphere holds, by share.
 
@@ -58,7 +58,7 @@ The gases the atmosphere holds, by share.
 
 > **AtmosphereType**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:157](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L157)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:157](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L157)
 
 The atmosphere's type, such as `CarbonDioxide`.
 
@@ -66,7 +66,7 @@ The atmosphere's type, such as `CarbonDioxide`.
 
 > **AxialTilt**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:113](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L113)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:113](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L113)
 
 The axial tilt in radians.
 
@@ -74,7 +74,7 @@ The axial tilt in radians.
 
 > **Composition**: [`BodyComposition`](../wiki/DotNet.Astronomy.Record.BodyComposition)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:185](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L185)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:185](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L185)
 
 What the body is made of, by share.
 
@@ -82,7 +82,7 @@ What the body is made of, by share.
 
 > **Eccentricity**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:83](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L83)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:83](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L83)
 
 The orbit's eccentricity: zero is a circle.
 
@@ -90,7 +90,7 @@ The orbit's eccentricity: zero is a circle.
 
 > **Landable**: `bool?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:181](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L181)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:181](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L181)
 
 Whether a ship can land on the body.
 
@@ -98,7 +98,7 @@ Whether a ship can land on the body.
 
 > **Luminosity**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:141](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L141)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:141](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L141)
 
 The star's luminosity class, such as `V`.
 
@@ -106,7 +106,7 @@ The star's luminosity class, such as `V`.
 
 > **MassEM**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:169](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L169)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:169](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L169)
 
 The planet's mass in Earth masses.
 
@@ -114,7 +114,7 @@ The planet's mass in Earth masses.
 
 > **Materials**: `IReadOnlyList<`[`SurfaceMaterial`](../wiki/DotNet.Astronomy.Record.SurfaceMaterial)`>?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:189](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L189)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:189](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L189)
 
 The materials a landable surface carries.
 
@@ -122,7 +122,7 @@ The materials a landable surface carries.
 
 > **MeanAnomaly**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:103](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L103)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:103](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L103)
 
 The mean anomaly in degrees.
 
@@ -130,7 +130,7 @@ The mean anomaly in degrees.
 
 > **OrbitalInclination**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:87](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L87)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:87](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L87)
 
 The orbit's inclination in degrees.
 
@@ -138,7 +138,7 @@ The orbit's inclination in degrees.
 
 > **OrbitalPeriod**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:95](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L95)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:95](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L95)
 
 The orbital period in seconds.
 
@@ -146,7 +146,7 @@ The orbital period in seconds.
 
 > **Periapsis**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L91)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L91)
 
 The argument of periapsis in degrees.
 
@@ -154,7 +154,7 @@ The argument of periapsis in degrees.
 
 > **PlanetClass**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:145](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L145)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:145](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L145)
 
 The planet's class, such as `High metal content body`.
 
@@ -162,7 +162,7 @@ The planet's class, such as `High metal content body`.
 
 > **Radius**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:193](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L193)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:193](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L193)
 
 The body's radius in metres.
 
@@ -170,7 +170,7 @@ The body's radius in metres.
 
 > **ReserveLevel**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:205](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L205)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:205](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L205)
 
 How much a ring holds to mine, in the game's own words.
 
@@ -178,7 +178,7 @@ How much a ring holds to mine, in the game's own words.
 
 > **Rings**: `IReadOnlyList<`[`BodyRing`](../wiki/DotNet.Astronomy.Record.BodyRing)`>?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:201](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L201)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:201](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L201)
 
 The rings around the body.
 
@@ -186,7 +186,7 @@ The rings around the body.
 
 > **RotationPeriod**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:109](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L109)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:109](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L109)
 
 The rotation period in seconds. A negative figure is a body that turns the other way.
 
@@ -194,7 +194,7 @@ The rotation period in seconds. A negative figure is a body that turns the other
 
 > **SemiMajorAxis**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L79)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L79)
 
 The orbit's semi-major axis in metres.
 
@@ -202,7 +202,7 @@ The orbit's semi-major axis in metres.
 
 > **StarType**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:121](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L121)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:121](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L121)
 
 The star's class, such as `G`, `N` for a neutron star or `H` for a black hole.
 
@@ -210,7 +210,7 @@ The star's class, such as `G`, `N` for a neutron star or `H` for a black hole.
 
 > **StellarMass**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:129](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L129)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:129](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L129)
 
 The star's mass in solar masses.
 
@@ -218,7 +218,7 @@ The star's mass in solar masses.
 
 > **Subclass**: `int?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:125](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L125)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:125](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L125)
 
 The star's subclass, from zero through nine.
 
@@ -226,7 +226,7 @@ The star's subclass, from zero through nine.
 
 > **SurfaceGravity**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:173](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L173)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:173](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L173)
 
 The surface gravity in metres a second squared.
 
@@ -234,7 +234,7 @@ The surface gravity in metres a second squared.
 
 > **SurfacePressure**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:177](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L177)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:177](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L177)
 
 The surface pressure in pascals.
 
@@ -242,7 +242,7 @@ The surface pressure in pascals.
 
 > **SurfaceTemperature**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:197](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L197)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:197](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L197)
 
 The surface temperature in kelvin.
 
@@ -250,7 +250,7 @@ The surface temperature in kelvin.
 
 > **TerraformState**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:149](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L149)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:149](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L149)
 
 Whether the planet can be terraformed, and whether it already is.
 
@@ -258,7 +258,7 @@ Whether the planet can be terraformed, and whether it already is.
 
 > **TidalLock**: `bool?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:117](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L117)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:117](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L117)
 
 Whether the body keeps one face towards what it orbits.
 
@@ -266,6 +266,6 @@ Whether the body keeps one face towards what it orbits.
 
 > **Volcanism**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:165](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L165)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:165](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L165)
 
 The volcanism in the game's own words.

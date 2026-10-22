@@ -4,7 +4,7 @@
 
 > **secondsToHeatLevel**(`params`): `number`
 
-Defined in: [src/ships/heat.ts:398](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/heat.ts#L398)
+Defined in: [src/ships/heat.ts:398](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/heat.ts#L398)
 
 How long a build takes to move from one heat level to another under a given load —
 heating or cooling.

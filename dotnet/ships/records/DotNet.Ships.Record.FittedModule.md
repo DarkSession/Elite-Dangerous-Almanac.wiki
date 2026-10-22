@@ -2,7 +2,7 @@
 
 # Record: FittedModule
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:12](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L12)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:12](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L12)
 
 A point-in-time view of the module fitted in one mount.
 
@@ -42,7 +42,7 @@ The detached, journal-shaped fitted record.
 
 > **Ammunition**: [`AmmunitionCapacity`](../wiki/DotNet.Ships.Record.AmmunitionCapacity)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:65](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L65)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:65](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L65)
 
 The fully rearmed ammunition capacity, or `null` on a module that takes no ammunition.
 
@@ -50,7 +50,7 @@ The fully rearmed ammunition capacity, or `null` on a module that takes no ammun
 
 > **EffectiveStats**: [`OutfittingModule`](../wiki/DotNet.Ships.Record.OutfittingModule)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:59](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L59)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:59](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L59)
 
 The post-engineering stats, or `null` when the article did not resolve.
 
@@ -64,7 +64,7 @@ A thruster's or a shield generator's mass curve moves as a whole: a recipe names
 
 > **Engineering**: [`ModuleEngineering`](../wiki/DotNet.Ships.Record.ModuleEngineering)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L27)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L27)
 
 The applied engineering, or `null` when the module is stock.
 
@@ -72,7 +72,7 @@ The applied engineering, or `null` when the module is stock.
 
 > **Health**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L21)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L21)
 
 The module's health, 0 through 1, or `null` when unstated.
 
@@ -80,7 +80,7 @@ The module's health, 0 through 1, or `null` when unstated.
 
 > **On**: `bool?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:15](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L15)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:15](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L15)
 
 Whether the module is powered on, or `null` when unstated.
 
@@ -88,7 +88,7 @@ Whether the module is powered on, or `null` when unstated.
 
 > **PreEngineeredVariant**: [`PreEngineeredVariant`](../wiki/DotNet.Ships.Record.PreEngineeredVariant)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L71)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L71)
 
 The fixed pre-engineered variant this article is, or `null` when no one variant answers to it.
 
@@ -96,7 +96,7 @@ The fixed pre-engineered variant this article is, or `null` when no one variant 
 
 > **Priority**: `int?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:18](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L18)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:18](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L18)
 
 The power-priority group, or `null` when unstated.
 
@@ -116,7 +116,7 @@ The mount key, in the build's own spelling.
 
 > **Stats**: [`OutfittingModule`](../wiki/DotNet.Ships.Record.OutfittingModule)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:40](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L40)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:40](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L40)
 
 The fitted article's stats before its journal modifier block is folded in, or `null` when the article did not resolve.
 
@@ -134,6 +134,6 @@ The Frontier module symbol, such as `Int_Hyperdrive_Size6_Class5`.
 
 > **Value**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L24)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/FittedModule.cs#L24)
 
 The captured purchase value in credits, or `null` when unstated.

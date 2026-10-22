@@ -2,7 +2,7 @@
 
 # Record: Suit
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs:90](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs#L90)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs:90](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs#L90)
 
 One personal suit model sold by Pioneer Supplies.
 

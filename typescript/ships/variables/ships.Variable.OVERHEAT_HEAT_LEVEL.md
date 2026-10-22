@@ -4,7 +4,7 @@
 
 > `const` **OVERHEAT\_HEAT\_LEVEL**: `1.5` = `1.5`
 
-Defined in: [src/ships/heat.ts:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/heat.ts#L81)
+Defined in: [src/ships/heat.ts:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/heat.ts#L81)
 
 The heat level the cockpit gauge shows as `100%` — where a ship starts to cook.
 

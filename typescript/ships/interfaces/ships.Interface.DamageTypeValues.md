@@ -2,7 +2,7 @@
 
 # Interface: DamageTypeValues
 
-Defined in: [src/ships/resistances.ts:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/resistances.ts#L52)
+Defined in: [src/ships/resistances.ts:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/resistances.ts#L52)
 
 One value per damage type — whatever the value happens to be: a resistance, a pool of
 effective hit points, a share of incoming damage.
@@ -18,7 +18,7 @@ to say about it. The unit is the one the field that carries this type documents.
 
 > `readonly` **caustic**: `number`
 
-Defined in: [src/ships/resistances.ts:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/resistances.ts#L60)
+Defined in: [src/ships/resistances.ts:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/resistances.ts#L60)
 
 The caustic figure.
 
@@ -28,7 +28,7 @@ The caustic figure.
 
 > `readonly` **explosive**: `number`
 
-Defined in: [src/ships/resistances.ts:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/resistances.ts#L58)
+Defined in: [src/ships/resistances.ts:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/resistances.ts#L58)
 
 The explosive figure.
 
@@ -38,7 +38,7 @@ The explosive figure.
 
 > `readonly` **kinetic**: `number`
 
-Defined in: [src/ships/resistances.ts:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/resistances.ts#L54)
+Defined in: [src/ships/resistances.ts:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/resistances.ts#L54)
 
 The kinetic figure.
 
@@ -48,6 +48,6 @@ The kinetic figure.
 
 > `readonly` **thermal**: `number`
 
-Defined in: [src/ships/resistances.ts:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/resistances.ts#L56)
+Defined in: [src/ships/resistances.ts:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/resistances.ts#L56)
 
 The thermal figure.
