@@ -2,7 +2,7 @@
 
 # Record: LoadoutMass
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:265](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L265)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:265](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L265)
 
 What a build weighs at each load a thruster rating is read against, in tonnes.
 
@@ -30,7 +30,7 @@ The hull and every fitted module, with an empty tank and no cargo. This is the d
 
 > **Cargo**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:271](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L271)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:271](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L271)
 
 The cargo capacity, as the fitted racks allow rather than as any hold now holds.
 
@@ -44,6 +44,6 @@ The hull and every fitted module, with an empty tank and no cargo. This is the d
 
 > **Fuel**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:268](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L268)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:268](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L268)
 
 The main tank's capacity. The reserve is not counted, as the flight model does not.

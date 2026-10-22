@@ -4,7 +4,7 @@
 
 > `const` **PERMIT\_LOCKED\_REGIONS**: readonly `string`[]
 
-Defined in: [src/astro/permit-locked-regions.ts:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/astro/permit-locked-regions.ts#L27)
+Defined in: [src/astro/permit-locked-regions.ts:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/permit-locked-regions.ts#L27)
 
 The permit-locked regions, sorted by name.
 

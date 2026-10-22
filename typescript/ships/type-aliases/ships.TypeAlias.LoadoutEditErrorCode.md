@@ -4,7 +4,7 @@
 
 > **LoadoutEditErrorCode** = `"immutableSlot"` \| `"requiredSlot"` \| `"incompatibleModule"` \| `"duplicateExclusiveModule"` \| `"moduleLimitExceeded"`
 
-Defined in: [src/ships/ship-loadout.ts:174](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/ship-loadout.ts#L174)
+Defined in: [src/ships/ship-loadout.ts:174](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/ship-loadout.ts#L174)
 
 Stable machine-readable reason a [ShipLoadout](../wiki/ships.Class.ShipLoadout) edit was refused. `immutableSlot`
 identifies a mount that cannot be changed at all; `requiredSlot` identifies a core or

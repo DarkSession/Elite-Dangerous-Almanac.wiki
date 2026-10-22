@@ -4,7 +4,7 @@
 
 > **sourcePurchaseFromLoadout**(`event`): [`SourcePurchaseRecord`](../wiki/ships.Interface.SourcePurchaseRecord) \| `null`
 
-Defined in: [src/ships/source-purchase.ts:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/source-purchase.ts#L91)
+Defined in: [src/ships/source-purchase.ts:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/source-purchase.ts#L91)
 
 Capture the purchase figures from a journal `Loadout` event or SLEF data object.
 

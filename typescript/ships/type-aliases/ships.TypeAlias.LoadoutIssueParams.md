@@ -4,6 +4,6 @@
 
 > **LoadoutIssueParams** = `Readonly`\<`Record`\<`string`, [`LoadoutIssueParam`](../wiki/ships.TypeAlias.LoadoutIssueParam)\>\>
 
-Defined in: [src/ships/loadout-validation.ts:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/loadout-validation.ts#L82)
+Defined in: [src/ships/loadout-validation.ts:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/loadout-validation.ts#L82)
 
 Named [LoadoutIssueParam](../wiki/ships.TypeAlias.LoadoutIssueParam) values used to compose a localized diagnostic.

@@ -2,7 +2,7 @@
 
 # Interface: SourcePurchaseRecord
 
-Defined in: [src/ships/source-purchase.ts:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/source-purchase.ts#L54)
+Defined in: [src/ships/source-purchase.ts:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/source-purchase.ts#L54)
 
 An immutable snapshot of the credit figures carried by one captured loadout.
 
@@ -38,7 +38,7 @@ if (paid) {
 
 > `readonly` **hullValue**: `number` \| `null`
 
-Defined in: [src/ships/source-purchase.ts:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/source-purchase.ts#L56)
+Defined in: [src/ships/source-purchase.ts:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/source-purchase.ts#L56)
 
 Hull cost in credits as the source stated it, or `null` if it stated none.
 
@@ -48,7 +48,7 @@ Hull cost in credits as the source stated it, or `null` if it stated none.
 
 > `readonly` **moduleCount**: `number`
 
-Defined in: [src/ships/source-purchase.ts:64](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/source-purchase.ts#L64)
+Defined in: [src/ships/source-purchase.ts:64](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/source-purchase.ts#L64)
 
 Total modules listed by the capture, including entries with no price.
 
@@ -58,7 +58,7 @@ Total modules listed by the capture, including entries with no price.
 
 > `readonly` **modulesValue**: `number` \| `null`
 
-Defined in: [src/ships/source-purchase.ts:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/source-purchase.ts#L58)
+Defined in: [src/ships/source-purchase.ts:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/source-purchase.ts#L58)
 
 Fitted-module cost in credits as the source stated it, or `null` if absent.
 
@@ -68,7 +68,7 @@ Fitted-module cost in credits as the source stated it, or `null` if absent.
 
 > `readonly` **moduleValues**: readonly [`SourceModuleValue`](../wiki/ships.Interface.SourceModuleValue)[]
 
-Defined in: [src/ships/source-purchase.ts:62](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/source-purchase.ts#L62)
+Defined in: [src/ships/source-purchase.ts:62](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/source-purchase.ts#L62)
 
 Individually priced slots, in capture order; unpriced slots are absent.
 
@@ -78,6 +78,6 @@ Individually priced slots, in capture order; unpriced slots are absent.
 
 > `readonly` **rebuy**: `number` \| `null`
 
-Defined in: [src/ships/source-purchase.ts:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/source-purchase.ts#L60)
+Defined in: [src/ships/source-purchase.ts:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/source-purchase.ts#L60)
 
 Insurance rebuy in credits as the source stated it, or `null` if absent.

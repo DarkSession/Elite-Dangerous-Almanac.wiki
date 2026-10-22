@@ -2,7 +2,7 @@
 
 # Interface: HullReinforcementParams
 
-Defined in: [src/ships/armour.ts:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/armour.ts#L58)
+Defined in: [src/ships/armour.ts:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/armour.ts#L58)
 
 One fitted hull reinforcement package (including the Guardian and meta-alloy ones).
 
@@ -16,7 +16,7 @@ One fitted hull reinforcement package (including the Guardian and meta-alloy one
 
 > `readonly` `optional` **causticResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:94](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/resistances.ts#L94)
+Defined in: [src/ships/resistances.ts:94](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/resistances.ts#L94)
 
 Caustic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
@@ -30,7 +30,7 @@ Caustic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
 > `readonly` `optional` **explosiveResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:92](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/resistances.ts#L92)
+Defined in: [src/ships/resistances.ts:92](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/resistances.ts#L92)
 
 Explosive resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
@@ -44,7 +44,7 @@ Explosive resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
 > `readonly` `optional` **hullBoost?**: `number`
 
-Defined in: [src/ships/armour.ts:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/armour.ts#L70)
+Defined in: [src/ships/armour.ts:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/armour.ts#L70)
 
 Extra armour as a fraction of the hull's base armour, when the package has been
 engineered for it. Defaults to `0`.
@@ -61,7 +61,7 @@ carries a `DefenceModifierHealthMultiplier` modifier for the package.
 
 > `readonly` `optional` **hullReinforcement?**: `number`
 
-Defined in: [src/ships/armour.ts:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/armour.ts#L60)
+Defined in: [src/ships/armour.ts:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/armour.ts#L60)
 
 Hull hit points added. Defaults to `0`.
 
@@ -71,7 +71,7 @@ Hull hit points added. Defaults to `0`.
 
 > `readonly` `optional` **kineticResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:88](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/resistances.ts#L88)
+Defined in: [src/ships/resistances.ts:88](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/resistances.ts#L88)
 
 Kinetic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
@@ -85,7 +85,7 @@ Kinetic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
 > `readonly` `optional` **thermalResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:90](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/resistances.ts#L90)
+Defined in: [src/ships/resistances.ts:90](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/resistances.ts#L90)
 
 Thermal resistance, as a fraction (negative is a weakness). Defaults to `0`.
 

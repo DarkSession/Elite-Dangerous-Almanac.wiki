@@ -2,7 +2,7 @@
 
 # Enumeration: BlueprintRoute
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/AvailableBlueprint.cs:6](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/AvailableBlueprint.cs#L6)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/AvailableBlueprint.cs:6](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/AvailableBlueprint.cs#L6)
 
 How a module comes to accept a blueprint.
 
@@ -12,7 +12,7 @@ How a module comes to accept a blueprint.
 
 > **Ordinary**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/AvailableBlueprint.cs:9](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/AvailableBlueprint.cs#L9)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/AvailableBlueprint.cs:9](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/AvailableBlueprint.cs#L9)
 
 The module's own engineering menu offers the recipe.
 
@@ -20,6 +20,6 @@ The module's own engineering menu offers the recipe.
 
 > **Mercenary**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/AvailableBlueprint.cs:15](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/AvailableBlueprint.cs#L15)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/AvailableBlueprint.cs:15](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/AvailableBlueprint.cs#L15)
 
 The article is sold from the Mercenary shop already carrying the recipe at grade 1, so the grades above that one can still be added.

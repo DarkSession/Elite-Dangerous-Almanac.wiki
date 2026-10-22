@@ -2,7 +2,7 @@
 
 # Class: ModuleStats
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L19)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L19)
 
 The sparse numeric stats one outfitting module carries.
 
@@ -18,7 +18,7 @@ The collection is immutable. [`With`](../wiki/DotNet.Ships.Class.ModuleStats#wit
 
 > `static` `readonly` **Empty**: [`ModuleStats`](../wiki/DotNet.Ships.Class.ModuleStats)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:22](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L22)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:22](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L22)
 
 A module that states no stats at all.
 
@@ -28,7 +28,7 @@ A module that states no stats at all.
 
 > **Count**: `int`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L29)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L29)
 
 How many stats this module states.
 
@@ -36,7 +36,7 @@ How many stats this module states.
 
 > **Entries**: `IEnumerable<KeyValuePair<`[`ModuleStat`](../wiki/DotNet.Ships.Enumeration.ModuleStat)`, double>>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L79)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L79)
 
 The stats the module states, in no particular order.
 
@@ -48,7 +48,7 @@ The dictionary behind the collection is never handed out. A caller that reaches 
 
 > **Keys**: `IEnumerable<`[`ModuleStat`](../wiki/DotNet.Ships.Enumeration.ModuleStat)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:88](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L88)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:88](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L88)
 
 The stats the module states, by key.
 
@@ -58,7 +58,7 @@ The stats the module states, by key.
 
 > **this**\[[`ModuleStat`](../wiki/DotNet.Ships.Enumeration.ModuleStat) `stat`\]: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:34](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L34)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:34](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L34)
 
 Reads one stat.
 
@@ -76,7 +76,7 @@ The stat to read.
 
 > **Equals**(`other`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:97](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L97)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:97](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L97)
 
 #### Parameters
 
@@ -92,7 +92,7 @@ Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:97](https://g
 
 > `override` **Equals**(`obj`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:112](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L112)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:112](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L112)
 
 #### Parameters
 
@@ -108,7 +108,7 @@ Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:112](https://
 
 > `static` **From**(`values`): [`ModuleStats`](../wiki/DotNet.Ships.Class.ModuleStats)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L39)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L39)
 
 Builds a collection from the stats a caller already holds.
 
@@ -130,7 +130,7 @@ The collection.
 
 > `override` **GetHashCode**(): `int`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:115](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L115)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:115](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L115)
 
 #### Returns
 
@@ -140,7 +140,7 @@ Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:115](https://
 
 > **Has**(`stat`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:50](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L50)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:50](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L50)
 
 Whether the module states a stat.
 
@@ -162,7 +162,7 @@ The stat to look for.
 
 > **With**(`stat`, `value`): [`ModuleStats`](../wiki/DotNet.Ships.Class.ModuleStats)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L56)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L56)
 
 The same stats with one value set or replaced.
 
@@ -190,7 +190,7 @@ A new collection. This one is unchanged.
 
 > **Without**(`stat`): [`ModuleStats`](../wiki/DotNet.Ships.Class.ModuleStats)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:65](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L65)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs:65](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleStats.cs#L65)
 
 The same stats with one value removed.
 

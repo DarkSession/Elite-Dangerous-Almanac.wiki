@@ -2,7 +2,7 @@
 
 # Record: CodexRegion
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs#L41)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegion.cs#L41)
 
 One of the galaxy's codex regions.
 

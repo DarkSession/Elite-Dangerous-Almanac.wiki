@@ -2,7 +2,7 @@
 
 # Interface: BodyComposition
 
-Defined in: [src/astro/body-scan.ts:111](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/astro/body-scan.ts#L111)
+Defined in: [src/astro/body-scan.ts:111](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/body-scan.ts#L111)
 
 What a planet or moon is made of, as [BodyProperties.Composition](../wiki/astro.Interface.BodyProperties#composition).
 
@@ -18,7 +18,7 @@ of what can be collected from its surface.
 
 > `readonly` **Ice**: `number`
 
-Defined in: [src/astro/body-scan.ts:113](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/astro/body-scan.ts#L113)
+Defined in: [src/astro/body-scan.ts:113](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/body-scan.ts#L113)
 
 Ice share of the body, 0–1.
 
@@ -28,7 +28,7 @@ Ice share of the body, 0–1.
 
 > `readonly` **Metal**: `number`
 
-Defined in: [src/astro/body-scan.ts:117](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/astro/body-scan.ts#L117)
+Defined in: [src/astro/body-scan.ts:117](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/body-scan.ts#L117)
 
 Metal share of the body, 0–1.
 
@@ -38,6 +38,6 @@ Metal share of the body, 0–1.
 
 > `readonly` **Rock**: `number`
 
-Defined in: [src/astro/body-scan.ts:115](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/astro/body-scan.ts#L115)
+Defined in: [src/astro/body-scan.ts:115](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/body-scan.ts#L115)
 
 Rock share of the body, 0–1.

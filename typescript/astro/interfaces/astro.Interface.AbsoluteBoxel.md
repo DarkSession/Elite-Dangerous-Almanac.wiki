@@ -2,7 +2,7 @@
 
 # Interface: AbsoluteBoxel
 
-Defined in: [src/astro/system-address.ts:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/astro/system-address.ts#L69)
+Defined in: [src/astro/system-address.ts:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/system-address.ts#L69)
 
 A boxel's position on the per-size-class boxel grid, counted from the galaxy corner.
 
@@ -26,7 +26,7 @@ const boxel: AbsoluteBoxel = decodeSystemAddress(3309179996515n).absoluteBoxel;
 
 > `readonly` **x**: `number`
 
-Defined in: [src/astro/system-address.ts:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/astro/system-address.ts#L71)
+Defined in: [src/astro/system-address.ts:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/system-address.ts#L71)
 
 Boxel index along the galactic X axis.
 
@@ -36,7 +36,7 @@ Boxel index along the galactic X axis.
 
 > `readonly` **y**: `number`
 
-Defined in: [src/astro/system-address.ts:73](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/astro/system-address.ts#L73)
+Defined in: [src/astro/system-address.ts:73](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/system-address.ts#L73)
 
 Boxel index along the galactic Y axis.
 
@@ -46,6 +46,6 @@ Boxel index along the galactic Y axis.
 
 > `readonly` **z**: `number`
 
-Defined in: [src/astro/system-address.ts:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/astro/system-address.ts#L75)
+Defined in: [src/astro/system-address.ts:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/system-address.ts#L75)
 
 Boxel index along the galactic Z axis.

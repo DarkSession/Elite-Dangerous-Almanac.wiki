@@ -2,7 +2,7 @@
 
 # Interface: DamageComponents
 
-Defined in: [src/ships/modules.ts:206](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/modules.ts#L206)
+Defined in: [src/ships/modules.ts:206](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/modules.ts#L206)
 
 Exact damage amounts carried by one round, or one second of continuous fire.
 
@@ -28,7 +28,7 @@ const components: DamageComponents = { explosive: 27, antiXeno: 43 };
 
 > `readonly` `optional` **absolute?**: `number`
 
-Defined in: [src/ships/modules.ts:216](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/modules.ts#L216)
+Defined in: [src/ships/modules.ts:216](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/modules.ts#L216)
 
 Non-negative absolute damage, which no resistance reduces.
 
@@ -38,7 +38,7 @@ Non-negative absolute damage, which no resistance reduces.
 
 > `readonly` `optional` **antiXeno?**: `number`
 
-Defined in: [src/ships/modules.ts:218](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/modules.ts#L218)
+Defined in: [src/ships/modules.ts:218](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/modules.ts#L218)
 
 Non-negative damage effective against Thargoid targets, overlaid on conventional damage.
 
@@ -48,7 +48,7 @@ Non-negative damage effective against Thargoid targets, overlaid on conventional
 
 > `readonly` `optional` **caustic?**: `number`
 
-Defined in: [src/ships/modules.ts:214](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/modules.ts#L214)
+Defined in: [src/ships/modules.ts:214](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/modules.ts#L214)
 
 Non-negative caustic damage.
 
@@ -58,7 +58,7 @@ Non-negative caustic damage.
 
 > `readonly` `optional` **explosive?**: `number`
 
-Defined in: [src/ships/modules.ts:212](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/modules.ts#L212)
+Defined in: [src/ships/modules.ts:212](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/modules.ts#L212)
 
 Non-negative explosive damage.
 
@@ -68,7 +68,7 @@ Non-negative explosive damage.
 
 > `readonly` `optional` **kinetic?**: `number`
 
-Defined in: [src/ships/modules.ts:208](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/modules.ts#L208)
+Defined in: [src/ships/modules.ts:208](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/modules.ts#L208)
 
 Non-negative kinetic damage.
 
@@ -78,7 +78,7 @@ Non-negative kinetic damage.
 
 > `readonly` `optional` **thermal?**: `number`
 
-Defined in: [src/ships/modules.ts:210](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/modules.ts#L210)
+Defined in: [src/ships/modules.ts:210](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/modules.ts#L210)
 
 Non-negative thermal damage.
 
@@ -88,6 +88,6 @@ Non-negative thermal damage.
 
 > `readonly` `optional` **unclassified?**: readonly `number`[]
 
-Defined in: [src/ships/modules.ts:220](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/modules.ts#L220)
+Defined in: [src/ships/modules.ts:220](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/modules.ts#L220)
 
 Non-negative damage amounts unclassified by in-game verification.

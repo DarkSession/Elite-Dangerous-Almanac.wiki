@@ -2,7 +2,7 @@
 
 # Interface: BodyRing
 
-Defined in: [src/astro/body-scan.ts:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/astro/body-scan.ts#L54)
+Defined in: [src/astro/body-scan.ts:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/body-scan.ts#L54)
 
 One ring or belt around a body, as one entry of [BodyProperties.Rings](../wiki/astro.Interface.BodyProperties#rings).
 
@@ -19,7 +19,7 @@ solar nor Earth masses.
 
 > `readonly` **InnerRad**: `number`
 
-Defined in: [src/astro/body-scan.ts:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/astro/body-scan.ts#L69)
+Defined in: [src/astro/body-scan.ts:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/body-scan.ts#L69)
 
 Inner radius, in metres from the body's centre.
 
@@ -29,7 +29,7 @@ Inner radius, in metres from the body's centre.
 
 > `readonly` **MassMT**: `number`
 
-Defined in: [src/astro/body-scan.ts:67](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/astro/body-scan.ts#L67)
+Defined in: [src/astro/body-scan.ts:67](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/body-scan.ts#L67)
 
 The ring's total mass, in megatonnes.
 
@@ -39,7 +39,7 @@ The ring's total mass, in megatonnes.
 
 > `readonly` **Name**: `string`
 
-Defined in: [src/astro/body-scan.ts:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/astro/body-scan.ts#L56)
+Defined in: [src/astro/body-scan.ts:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/body-scan.ts#L56)
 
 The ring's in-game name, e.g. `"Synuefe EN-H d11-96 A 1 A Ring"`.
 
@@ -49,7 +49,7 @@ The ring's in-game name, e.g. `"Synuefe EN-H d11-96 A 1 A Ring"`.
 
 > `readonly` **OuterRad**: `number`
 
-Defined in: [src/astro/body-scan.ts:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/astro/body-scan.ts#L71)
+Defined in: [src/astro/body-scan.ts:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/body-scan.ts#L71)
 
 Outer radius, in metres from the body's centre.
 
@@ -59,7 +59,7 @@ Outer radius, in metres from the body's centre.
 
 > `readonly` **RingClass**: `string`
 
-Defined in: [src/astro/body-scan.ts:65](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/astro/body-scan.ts#L65)
+Defined in: [src/astro/body-scan.ts:65](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/body-scan.ts#L65)
 
 The ring's material class, as the game's internal token: `"eRingClass_Rocky"`,
 `"eRingClass_Icy"`, `"eRingClass_MetalRich"` or `"eRingClass_Metalic"`.

@@ -2,7 +2,7 @@
 
 # Interface: ParsedSlot
 
-Defined in: [src/ships/slots.ts:369](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/slots.ts#L369)
+Defined in: [src/ships/slots.ts:369](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/slots.ts#L369)
 
 What a journal slot key says about the mount, as [parseSlotName](../wiki/ships.Function.parseSlotName) reads it.
 
@@ -12,7 +12,7 @@ What a journal slot key says about the mount, as [parseSlotName](../wiki/ships.F
 
 > `readonly` `optional` **core?**: [`CoreSlotType`](../wiki/ships.TypeAlias.CoreSlotType)
 
-Defined in: [src/ships/slots.ts:392](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/slots.ts#L392)
+Defined in: [src/ships/slots.ts:392](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/slots.ts#L392)
 
 For a core key, the core function it fills (`MainEngines` → `thrusters`).
 
@@ -22,7 +22,7 @@ For a core key, the core function it fills (`MainEngines` → `thrusters`).
 
 > `readonly` **kind**: [`SlotKind`](../wiki/ships.TypeAlias.SlotKind)
 
-Defined in: [src/ships/slots.ts:371](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/slots.ts#L371)
+Defined in: [src/ships/slots.ts:371](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/slots.ts#L371)
 
 Which kind of mount the key names.
 
@@ -32,7 +32,7 @@ Which kind of mount the key names.
 
 > `readonly` `optional` **restriction?**: [`SlotRestriction`](../wiki/ships.TypeAlias.SlotRestriction)
 
-Defined in: [src/ships/slots.ts:390](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/slots.ts#L390)
+Defined in: [src/ships/slots.ts:390](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/slots.ts#L390)
 
 The restriction the key implies (`Military01` → `military`,
 `LargeMiningHardpoint1` → `mining`). Frontier gives every restricted mount its
@@ -44,7 +44,7 @@ own journal name, so a key alone is enough to tell.
 
 > `readonly` **size**: `number` \| `null`
 
-Defined in: [src/ships/slots.ts:384](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/38fef6602abe7d56745b1f9ad33ab5d880dc5241/typescript/src/ships/slots.ts#L384)
+Defined in: [src/ships/slots.ts:384](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/slots.ts#L384)
 
 Slot size (class), 1–8, or `null` when the key does not encode one and the mount
 has one to encode (`Radar`, `Military01`, `Cargo01`, …) — the hull's layout
