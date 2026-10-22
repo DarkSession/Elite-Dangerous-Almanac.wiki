@@ -2,7 +2,7 @@
 
 # Class: PermitLocks
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:61](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L61)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:61](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L61)
 
 Which systems and regions ask a commander for a permit.
 
@@ -22,7 +22,7 @@ The list comes from the community permit database. See `ATTRIBUTIONS.md` for cre
 
 > `static` **LockedRegions**: `IReadOnlyList<string>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L82)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L82)
 
 Every region whose permit covers the systems inside it, by name.
 
@@ -34,7 +34,7 @@ Each name is both a region the game names by hand and the opening of the names o
 
 > `static` **LockedSystems**: `IReadOnlyList<`[`PermitLockedSystem`](../wiki/DotNet.Astronomy.Record.PermitLockedSystem)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L75)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L75)
 
 Every system that asks for a permit of its own, by name.
 
@@ -44,7 +44,7 @@ Every system that asks for a permit of its own, by name.
 
 > `static` **FindSystemByAddress**(`id64`): [`PermitLockedSystem`](../wiki/DotNet.Astronomy.Record.PermitLockedSystem)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L98)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L98)
 
 Finds a system that asks for a permit of its own, by its address.
 
@@ -66,7 +66,7 @@ The record, or `null` where the address carries no lock of its own.
 
 > `static` **FindSystemByName**(`name`): [`PermitLockedSystem`](../wiki/DotNet.Astronomy.Record.PermitLockedSystem)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:90](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L90)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:90](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L90)
 
 Finds a system that asks for a permit of its own, by its exact name.
 
@@ -88,7 +88,7 @@ The record, or `null` where the system carries no lock of its own. A region is n
 
 > `static` **ForSystemName**(`name`): [`PermitLock`](../wiki/DotNet.Astronomy.Record.PermitLock)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:153](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L153)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:153](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L153)
 
 Reads the permit one system name asks for.
 
@@ -114,7 +114,7 @@ The systems are read first, so a system that carries a lock of its own and also 
 
 > `static` **IsLocked**(`name`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:172](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L172)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:172](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L172)
 
 Reads whether one system name asks for a permit at all.
 
@@ -140,7 +140,7 @@ Take [`ForSystemName`](../wiki/DotNet.Astronomy.Class.PermitLocks#forsystemname)
 
 > `static` **IsLockedRegionName**(`name`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:107](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L107)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:107](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L107)
 
 Reads whether one region asks for a permit, by its exact name.
 
@@ -162,7 +162,7 @@ The region name, in any casing, with any surrounding whitespace.
 
 > `static` **RegionForSystemName**(`systemName`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:125](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L125)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:125](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L125)
 
 Reads the region whose permit covers one system name.
 

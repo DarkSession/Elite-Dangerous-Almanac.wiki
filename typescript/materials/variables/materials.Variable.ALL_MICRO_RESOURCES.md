@@ -4,7 +4,7 @@
 
 > `const` **ALL\_MICRO\_RESOURCES**: readonly [`MicroResource`](../wiki/materials.Interface.MicroResource)[]
 
-Defined in: [src/materials/micro-resources-all.ts:30](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/materials/micro-resources-all.ts#L30)
+Defined in: [src/materials/micro-resources-all.ts:30](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/materials/micro-resources-all.ts#L30)
 
 Every micro resource across every category — component, then consumable, then
 data, then item.

@@ -4,7 +4,7 @@
 
 > `const` **EXPERIMENTAL\_EFFECTS**: `Readonly`\<`Record`\<`string`, [`ExperimentalEffect`](../wiki/ships.Interface.ExperimentalEffect)\>\>
 
-Defined in: [src/ships/experimental-effects.ts:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/experimental-effects.ts#L42)
+Defined in: [src/ships/experimental-effects.ts:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/experimental-effects.ts#L42)
 
 Every experimental effect, keyed by Frontier symbol (e.g. `"special_fsd_heavy"`).
 Each carries its `modifiers` (stat contributions), optional damage conversion, and

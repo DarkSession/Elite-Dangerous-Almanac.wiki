@@ -4,7 +4,7 @@
 
 > **absoluteBolometricMagnitude**(`body`): `number` \| `null`
 
-Defined in: [src/astro/star-physics.ts:200](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/astro/star-physics.ts#L200)
+Defined in: [src/astro/star-physics.ts:200](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/astro/star-physics.ts#L200)
 
 A star's absolute bolometric magnitude, worked out from how big and how hot it is.
 

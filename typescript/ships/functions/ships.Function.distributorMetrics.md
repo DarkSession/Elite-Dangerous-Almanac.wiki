@@ -4,7 +4,7 @@
 
 > **distributorMetrics**(`input`): [`DistributorMetrics`](../wiki/ships.Interface.DistributorMetrics)
 
-Defined in: [src/ships/distributor.ts:122](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/distributor.ts#L122)
+Defined in: [src/ships/distributor.ts:122](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/distributor.ts#L122)
 
 Calculate SYS, ENG and WEP recharge at one set of pip allocations.
 

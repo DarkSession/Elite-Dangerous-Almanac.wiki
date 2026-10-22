@@ -2,7 +2,7 @@
 
 # Interface: CoreSlots
 
-Defined in: [src/ships/slots.ts:280](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/slots.ts#L280)
+Defined in: [src/ships/slots.ts:280](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/slots.ts#L280)
 
 The size of each of a hull's seven core-internal mounts.
 
@@ -17,7 +17,7 @@ Keys are the core *functions* ([CoreSlotType](../wiki/ships.TypeAlias.CoreSlotTy
 
 > `readonly` **frameShiftDrive**: `number`
 
-Defined in: [src/ships/slots.ts:286](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/slots.ts#L286)
+Defined in: [src/ships/slots.ts:286](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/slots.ts#L286)
 
 Frame shift drive mount size, 1–8.
 
@@ -27,7 +27,7 @@ Frame shift drive mount size, 1–8.
 
 > `readonly` **fuelTank**: `number`
 
-Defined in: [src/ships/slots.ts:294](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/slots.ts#L294)
+Defined in: [src/ships/slots.ts:294](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/slots.ts#L294)
 
 Main fuel-tank mount size, 1–8.
 
@@ -37,7 +37,7 @@ Main fuel-tank mount size, 1–8.
 
 > `readonly` **lifeSupport**: `number`
 
-Defined in: [src/ships/slots.ts:288](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/slots.ts#L288)
+Defined in: [src/ships/slots.ts:288](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/slots.ts#L288)
 
 Life-support mount size, 1–8.
 
@@ -47,7 +47,7 @@ Life-support mount size, 1–8.
 
 > `readonly` **powerDistributor**: `number`
 
-Defined in: [src/ships/slots.ts:290](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/slots.ts#L290)
+Defined in: [src/ships/slots.ts:290](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/slots.ts#L290)
 
 Power-distributor mount size, 1–8.
 
@@ -57,7 +57,7 @@ Power-distributor mount size, 1–8.
 
 > `readonly` **powerPlant**: `number`
 
-Defined in: [src/ships/slots.ts:282](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/slots.ts#L282)
+Defined in: [src/ships/slots.ts:282](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/slots.ts#L282)
 
 Power-plant mount size, 1–8.
 
@@ -67,7 +67,7 @@ Power-plant mount size, 1–8.
 
 > `readonly` **sensors**: `number`
 
-Defined in: [src/ships/slots.ts:292](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/slots.ts#L292)
+Defined in: [src/ships/slots.ts:292](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/slots.ts#L292)
 
 Sensor mount size, 1–8 (journal slot `Radar`).
 
@@ -77,6 +77,6 @@ Sensor mount size, 1–8 (journal slot `Radar`).
 
 > `readonly` **thrusters**: `number`
 
-Defined in: [src/ships/slots.ts:284](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/slots.ts#L284)
+Defined in: [src/ships/slots.ts:284](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/slots.ts#L284)
 
 Thruster mount size, 1–8 (journal slot `MainEngines`).

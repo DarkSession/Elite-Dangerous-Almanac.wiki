@@ -2,7 +2,7 @@
 
 # Interface: GalacticPlanePosition
 
-Defined in: [src/astro/codex-region.ts:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/astro/codex-region.ts#L39)
+Defined in: [src/astro/codex-region.ts:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/astro/codex-region.ts#L39)
 
 A 2-D point on the galactic plane (X east/west, Z toward/away from the core),
 in light-years.
@@ -25,7 +25,7 @@ const point: GalacticPlanePosition = { x: 0, z: 0 };
 
 > `readonly` **x**: `number`
 
-Defined in: [src/astro/codex-region.ts:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/astro/codex-region.ts#L41)
+Defined in: [src/astro/codex-region.ts:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/astro/codex-region.ts#L41)
 
 Galactic X coordinate, in light-years.
 
@@ -35,6 +35,6 @@ Galactic X coordinate, in light-years.
 
 > `readonly` **z**: `number`
 
-Defined in: [src/astro/codex-region.ts:43](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/astro/codex-region.ts#L43)
+Defined in: [src/astro/codex-region.ts:43](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/astro/codex-region.ts#L43)
 
 Galactic Z coordinate, in light-years.

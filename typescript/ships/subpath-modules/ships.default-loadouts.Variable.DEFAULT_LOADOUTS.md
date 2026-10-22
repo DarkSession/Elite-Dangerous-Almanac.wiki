@@ -4,7 +4,7 @@
 
 > `const` **DEFAULT\_LOADOUTS**: readonly [`DefaultLoadout`](../wiki/ships.default-loadouts.Interface.DefaultLoadout)[]
 
-Defined in: [src/ships/default-loadouts.ts:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/default-loadouts.ts#L56)
+Defined in: [src/ships/default-loadouts.ts:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/default-loadouts.ts#L56)
 
 Default loadouts for every player-flyable hull, in
 [SHIPS](../wiki/ships.Variable.SHIPS) catalogue order.

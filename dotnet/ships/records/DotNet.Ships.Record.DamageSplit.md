@@ -2,7 +2,7 @@
 
 # Record: DamageSplit
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:143](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L143)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs:143](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/Weapons.cs#L143)
 
 Damage split across the established, unclassified and anti-xeno types, in the same unit as the figure it splits.
 

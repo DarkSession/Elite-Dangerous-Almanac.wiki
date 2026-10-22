@@ -2,7 +2,7 @@
 
 # Interface: DamageDistribution
 
-Defined in: [src/ships/modules.ts:169](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/modules.ts#L169)
+Defined in: [src/ships/modules.ts:169](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/modules.ts#L169)
 
 How a weapon's damage splits across the damage types, as fractions of one shot.
 
@@ -36,7 +36,7 @@ exceed `1`, so a distribution's values can sum past `1`.
 
 > `readonly` `optional` **absolute?**: `number`
 
-Defined in: [src/ships/modules.ts:179](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/modules.ts#L179)
+Defined in: [src/ships/modules.ts:179](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/modules.ts#L179)
 
 Absolute share — damage no resistance reduces — of one shot's damage, `0`–`1`.
 
@@ -46,7 +46,7 @@ Absolute share — damage no resistance reduces — of one shot's damage, `0`–
 
 > `readonly` `optional` **antiXeno?**: `number`
 
-Defined in: [src/ships/modules.ts:186](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/modules.ts#L186)
+Defined in: [src/ships/modules.ts:186](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/modules.ts#L186)
 
 Anti-xeno ratio: the amount effective against Thargoids divided by conventional
 damage. Non-negative and potentially greater than `1`; see the type's remarks.
@@ -57,7 +57,7 @@ damage. Non-negative and potentially greater than `1`; see the type's remarks.
 
 > `readonly` `optional` **caustic?**: `number`
 
-Defined in: [src/ships/modules.ts:177](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/modules.ts#L177)
+Defined in: [src/ships/modules.ts:177](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/modules.ts#L177)
 
 Caustic share of one shot's damage, `0`–`1`.
 
@@ -67,7 +67,7 @@ Caustic share of one shot's damage, `0`–`1`.
 
 > `readonly` `optional` **explosive?**: `number`
 
-Defined in: [src/ships/modules.ts:175](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/modules.ts#L175)
+Defined in: [src/ships/modules.ts:175](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/modules.ts#L175)
 
 Explosive share of one shot's damage, `0`–`1`.
 
@@ -77,7 +77,7 @@ Explosive share of one shot's damage, `0`–`1`.
 
 > `readonly` `optional` **kinetic?**: `number`
 
-Defined in: [src/ships/modules.ts:171](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/modules.ts#L171)
+Defined in: [src/ships/modules.ts:171](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/modules.ts#L171)
 
 Kinetic share of one shot's damage, `0`–`1`.
 
@@ -87,7 +87,7 @@ Kinetic share of one shot's damage, `0`–`1`.
 
 > `readonly` `optional` **thermal?**: `number`
 
-Defined in: [src/ships/modules.ts:173](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/modules.ts#L173)
+Defined in: [src/ships/modules.ts:173](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/modules.ts#L173)
 
 Thermal share of one shot's damage, `0`–`1`.
 
@@ -97,6 +97,6 @@ Thermal share of one shot's damage, `0`–`1`.
 
 > `readonly` `optional` **unclassified?**: `number`
 
-Defined in: [src/ships/modules.ts:181](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/ships/modules.ts#L181)
+Defined in: [src/ships/modules.ts:181](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/ships/modules.ts#L181)
 
 Share unclassified by in-game verification, `0`–`1`.

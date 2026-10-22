@@ -2,7 +2,7 @@
 
 # Record: LoadoutFuelCapacity
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:104](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L104)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:104](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L104)
 
 A ship's fuel-tank capacities, in tonnes.
 

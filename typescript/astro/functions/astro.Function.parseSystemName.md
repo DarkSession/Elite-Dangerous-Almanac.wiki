@@ -4,7 +4,7 @@
 
 > **parseSystemName**(`name`): [`SystemNameParts`](../wiki/astro.Interface.SystemNameParts) \| `null`
 
-Defined in: [src/astro/system-name.ts:155](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/typescript/src/astro/system-name.ts#L155)
+Defined in: [src/astro/system-name.ts:155](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/typescript/src/astro/system-name.ts#L155)
 
 Parse a procedural system name into its parts.
 

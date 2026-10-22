@@ -2,7 +2,7 @@
 
 # Record: UnpricedModule
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/587767eaf693734bba47cc8b6908382e63c19d73/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L51)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/7adb32a67bd0adba2edd10f613f91110139b26b7/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L51)
 
 One fitted module a catalogue carries no price for.
 
