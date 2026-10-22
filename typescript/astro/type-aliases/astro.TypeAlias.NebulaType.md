@@ -4,7 +4,7 @@
 
 > **NebulaType** = `"real"` \| `"planetary"` \| `"procgen"`
 
-Defined in: [src/astro/nebulae.ts:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/astro/nebulae.ts#L55)
+Defined in: [src/astro/nebulae.ts:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/astro/nebulae.ts#L55)
 
 How a nebula is classified by the source catalogue.
 

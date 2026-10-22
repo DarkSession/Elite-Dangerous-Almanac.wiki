@@ -4,7 +4,7 @@
 
 > **getBlueprintsForModule**(`symbol`): readonly `string`[]
 
-Defined in: [src/ships/engineering-options.ts:262](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/engineering-options.ts#L262)
+Defined in: [src/ships/engineering-options.ts:262](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/engineering-options.ts#L262)
 
 Every blueprint in a stock module's ordinary engineering menu.
 

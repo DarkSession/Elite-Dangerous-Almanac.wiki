@@ -2,7 +2,7 @@
 
 # Record: HeatInput
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L32)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L32)
 
 Everything a heat calculation needs about a build.
 
@@ -38,7 +38,7 @@ The fitted power plant's heat efficiency, post-engineering. It has no unit, and 
 
 > **DeployedPowerDraw**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L41)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L41)
 
 The same with the hardpoints deployed. An absent figure is the retracted draw.
 
@@ -46,7 +46,7 @@ The same with the hardpoints deployed. An absent figure is the retracted draw.
 
 > **DeployedThrusterHeatRate**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L54)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L54)
 
 The same with the hardpoints deployed. An absent figure is the stowed rate.
 
@@ -58,7 +58,7 @@ The two differ only on a build whose plant cannot feed everything. Deploying the
 
 > **FsdHeatRate**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L57)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L57)
 
 The waste heat the frame shift drive makes per second while charging a jump.
 
@@ -84,7 +84,7 @@ The fitted power plant's heat efficiency, post-engineering. It has no unit, and 
 
 > **RetractedPowerDraw**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L38)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L38)
 
 The power draw, in megawatts, of the modules the plant actually feeds with the hardpoints stowed. Any priority group the plant cannot carry is already dropped from it.
 
@@ -92,7 +92,7 @@ The power draw, in megawatts, of the modules the plant actually feeds with the h
 
 > **ThrusterHeatRate**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:46](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L46)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:46](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L46)
 
 The waste heat the thrusters make per second at top speed, with the hardpoints stowed.
 
@@ -100,7 +100,7 @@ The waste heat the thrusters make per second at top speed, with the hardpoints s
 
 > **Weapons**: `IReadOnlyList<`[`HeatWeapon`](../wiki/DotNet.Ships.Record.HeatWeapon)`>?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L60)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L60)
 
 Every enabled weapon.
 
@@ -108,6 +108,6 @@ Every enabled weapon.
 
 > **WeaponsCapacity**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:67](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L67)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:67](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L67)
 
 The power distributor's weapons-capacitor capacity, in megajoules, post-engineering. No capacity reads as a capacitor that can cover nothing, so every weapon then runs at the drained multiplier in both firing scenarios.

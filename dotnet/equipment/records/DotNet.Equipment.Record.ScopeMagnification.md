@@ -2,7 +2,7 @@
 
 # Record: ScopeMagnification
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L85)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L85)
 
 A figure the weapon's scope modification changes.
 

@@ -2,7 +2,7 @@
 
 # Record: EngineeringGradeEdit
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:225](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L225)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:225](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L225)
 
 The outcome of completing a fitted module's engineering grade.
 

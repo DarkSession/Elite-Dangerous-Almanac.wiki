@@ -4,7 +4,7 @@
 
 > **frameShiftDriveMassFactor**(`mass`, `fuel`, `fsd`): `number`
 
-Defined in: [src/ships/jump-range.ts:140](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/jump-range.ts#L140)
+Defined in: [src/ships/jump-range.ts:140](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/jump-range.ts#L140)
 
 Resolve the frame shift drive's mass factor at one loaded mass.
 

@@ -2,7 +2,7 @@
 
 # Class: StarPhysics
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L93)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L93)
 
 What a scanned star burns, weighs and turns at.
 
@@ -18,7 +18,7 @@ The maths is ported from the Canonn Research Group's [canonn-signals](https://gi
 
 > `const` **ChandrasekharLimitSolarMasses**: `double` = `1.44`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:102](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L102)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:102](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L102)
 
 The mass above which a white dwarf cannot hold itself up, in solar masses.
 
@@ -26,7 +26,7 @@ The mass above which a white dwarf cannot hold itself up, in solar masses.
 
 > `const` **NeutronStarMassDropOffSolarMasses**: `double` = `2.51`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:108](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L108)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:108](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L108)
 
 The mass above which the game states no neutron star, in solar masses.
 
@@ -34,7 +34,7 @@ The mass above which the game states no neutron star, in solar masses.
 
 > `const` **SolarRadius**: `double` = `695_700_000`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:99](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L99)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:99](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L99)
 
 The Sun's radius, in metres.
 
@@ -42,7 +42,7 @@ The Sun's radius, in metres.
 
 > `const` **SpeedOfLight**: `double` = `299_792_458`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:96](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L96)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:96](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L96)
 
 The speed of light, in metres a second.
 
@@ -50,7 +50,7 @@ The speed of light, in metres a second.
 
 > `const` **TovLimitSolarMasses**: `double` = `2.17`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:105](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L105)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:105](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L105)
 
 The mass above which a neutron star is expected to collapse, in solar masses.
 
@@ -60,7 +60,7 @@ The mass above which a neutron star is expected to collapse, in solar masses.
 
 > `static` **AbsoluteBolometricMagnitude**(`body`): `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:146](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L146)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:146](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L146)
 
 How bright a star is across every wavelength.
 
@@ -92,7 +92,7 @@ The star is absent.
 
 > `static` **AssessMassStability**(`body`): [`MassStabilityAssessment`](../wiki/DotNet.Astronomy.Record.MassStabilityAssessment)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:179](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L179)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:179](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L179)
 
 Whether a star weighs more than its class should allow.
 
@@ -120,7 +120,7 @@ The star is absent.
 
 > `static` **ClassifyNeutronStar**(`body`): [`NeutronStarClass`](../wiki/DotNet.Astronomy.Enumeration.NeutronStarClass)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:226](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L226)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:226](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L226)
 
 What kind of neutron star a scan describes.
 
@@ -152,7 +152,7 @@ The star is absent.
 
 > `static` **MainSequenceLifetime**(`body`): `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:127](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L127)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:127](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L127)
 
 How long a star burns on the main sequence, in millions of years.
 
@@ -180,7 +180,7 @@ The star is absent.
 
 > `static` **SchwarzschildRadius**(`body`): `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:164](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L164)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:164](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L164)
 
 How small a body must be squeezed to become a black hole, in metres.
 

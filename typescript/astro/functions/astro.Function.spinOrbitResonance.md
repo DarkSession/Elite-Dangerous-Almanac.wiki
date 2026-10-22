@@ -4,7 +4,7 @@
 
 > **spinOrbitResonance**(`body`): [`SpinOrbitResonance`](../wiki/astro.Interface.SpinOrbitResonance) \| `null`
 
-Defined in: [src/astro/body-orbit.ts:175](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/astro/body-orbit.ts#L175)
+Defined in: [src/astro/body-orbit.ts:175](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/astro/body-orbit.ts#L175)
 
 The simple whole-number resonance between a body's spin and its orbit, when there is one.
 

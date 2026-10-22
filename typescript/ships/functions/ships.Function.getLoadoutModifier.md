@@ -4,7 +4,7 @@
 
 > **getLoadoutModifier**(`module`, `label`): `number` \| `null`
 
-Defined in: [src/ships/slef.ts:683](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/slef.ts#L683)
+Defined in: [src/ships/slef.ts:683](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/slef.ts#L683)
 
 Read one engineering modifier off a module by its journal label.
 

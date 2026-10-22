@@ -4,7 +4,7 @@
 
 > **enumerateSlots**(`layout`): [`BuildSlot`](../wiki/ships.TypeAlias.BuildSlot)[]
 
-Defined in: [src/ships/slots.ts:483](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/slots.ts#L483)
+Defined in: [src/ships/slots.ts:485](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/slots.ts#L485)
 
 Expand a hull's [ShipSlots](../wiki/ships.Interface.ShipSlots) layout into keyed [BuildSlot](../wiki/ships.TypeAlias.BuildSlot)s, in
 outfitting-panel order: hardpoints, utility mounts, armour, the seven core
@@ -39,8 +39,10 @@ rule derives what they do instead, so a mount on one of them carries its own
 | --- | --- |
 | Anaconda | `Slot13_Size2`, `Slot14_Size1` — no 11 or 12 |
 | Type-9 Heavy | starts at `Slot00_Size8`; then jumps `Slot08` → `Slot11` |
-| Type-10 Defender, Federal Dropship, Vulture | a gap before the last mounts |
-| Type-7 Transporter | the number `09` twice, and five suffixes misreport the size |
+| Type-6 Transporter, Imperial Clipper | starts at `Slot00` |
+| Federal Dropship | starts at `Slot00`, with a gap before the last mounts |
+| Type-10 Defender, Vulture | a gap before the last mounts |
+| Type-7 Transporter | two `Slot00` mounts, the number `09` twice, and five suffixes misreport the size |
 | Keelback, Asp Scout | one suffix misreports the size |
 | Type-8 Transporter | `SmallHardpoint2` then `SmallHardpoint4` |
 | Caspian Explorer | mediums run `6, 5, 1, 2, 3, 4` — out of order, not just gapped |

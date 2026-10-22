@@ -4,7 +4,7 @@
 
 > **calculateModuleLimits**(`modules`): readonly [`ModuleLimitUsage`](../wiki/ships.Interface.ModuleLimitUsage)[]
 
-Defined in: [src/ships/module-limits.ts:80](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/module-limits.ts#L80)
+Defined in: [src/ships/module-limits.ts:80](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/module-limits.ts#L80)
 
 Resolve every per-ship module-count allowance for a fitted module list.
 

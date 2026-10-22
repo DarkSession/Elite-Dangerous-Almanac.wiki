@@ -4,7 +4,7 @@
 
 > **singleJumpRange**(`mass`, `fuel`, `fsd`): `number`
 
-Defined in: [src/ships/jump-range.ts:179](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/jump-range.ts#L179)
+Defined in: [src/ships/jump-range.ts:179](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/jump-range.ts#L179)
 
 The range of a single jump, in light-years.
 
@@ -53,6 +53,6 @@ constant is not positive.
 ```ts
 import { singleJumpRange } from '@elite-dangerous-almanac/core/ships/jump-range';
 
-singleJumpRange(1237.3, 6.8, { optMass: 7528.04, maxFuel: 6.8, fuelMul: 0.011,
-  fuelPower: 2.5025, jumpBoost: 10.5 }); // -> 89.414678
+singleJumpRange(1122.3, 6.8, { optMass: 7528.04, maxFuel: 6.8, fuelMul: 0.011,
+  fuelPower: 2.5025, jumpBoost: 10.5 }); // -> 97.452219
 ```

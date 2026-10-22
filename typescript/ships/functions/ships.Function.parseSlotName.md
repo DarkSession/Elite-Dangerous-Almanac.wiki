@@ -4,7 +4,7 @@
 
 > **parseSlotName**(`slot`): [`ParsedSlot`](../wiki/ships.Interface.ParsedSlot) \| `null`
 
-Defined in: [src/ships/slots.ts:593](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/typescript/src/ships/slots.ts#L593)
+Defined in: [src/ships/slots.ts:595](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/typescript/src/ships/slots.ts#L595)
 
 Classify a journal slot name — the `Slot` field of a SLEF/journal module — into a
 [ParsedSlot](../wiki/ships.Interface.ParsedSlot).
@@ -41,7 +41,7 @@ camelCase spelling whatever the input looked like.
 **A `_SizeN` suffix is what the name says, not what the mount is.** On some hulls
 the game's own key disagrees with the mount it names — the Keelback's
 `Slot03_Size3` is a size-4 mount, the Asp Scout's `Slot01_Size4` a size-5 one, and
-five of the Type-7 Transporter's ten are off. To size a mount, find it in the hull's
+five of the Type-7 Transporter's suffixes are off. To size a mount, find it in the hull's
 layout ([enumerateSlots](../wiki/ships.Function.enumerateSlots)) rather than trusting the number returned here.
 
 ## Throws

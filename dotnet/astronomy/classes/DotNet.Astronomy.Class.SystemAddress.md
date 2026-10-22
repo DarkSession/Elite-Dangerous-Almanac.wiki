@@ -2,7 +2,7 @@
 
 # Class: SystemAddress
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:50](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L50)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:50](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L50)
 
 The 64-bit number the game identifies a system by.
 
@@ -20,7 +20,7 @@ An address is a `ulong` throughout, because its fields reach bit 55 and the valu
 
 > `const` **SectorInternalSize**: `int` = `40960`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:53](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L53)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:53](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L53)
 
 The edge of one sector in internal units, which is 1280 light years.
 
@@ -28,7 +28,7 @@ The edge of one sector in internal units, which is 1280 light years.
 
 > `const` **UnitsPerLightYear**: `int` = `32`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L56)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L56)
 
 The internal units in one light year.
 
@@ -38,7 +38,7 @@ The internal units in one light year.
 
 > `static` **BoxelInternalSize**(`sizeClass`): `int`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L69)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L69)
 
 Reads the edge of a boxel of one size class, in internal units.
 
@@ -70,7 +70,7 @@ The size class is outside zero through seven.
 
 > `static` **Decode**(`id64`): [`DecodedSystemAddress`](../wiki/DotNet.Astronomy.Record.DecodedSystemAddress)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:104](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L104)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:104](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L104)
 
 Reads the parts one system address holds.
 
@@ -92,7 +92,7 @@ The size class, the sector, the boxel code, the sequence and the boxel.
 
 > `static` **DecodeModulated**(`id64`): [`DecodedSystemAddress`](../wiki/DotNet.Astronomy.Record.DecodedSystemAddress)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:138](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L138)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:138](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L138)
 
 Reads the parts one modulated system address holds.
 
@@ -118,7 +118,7 @@ The modulated layout carries the same system in a different order, and some comm
 
 > `static` **Encode**(`parts`, `origin`): `ulong`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:172](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L172)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:172](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L172)
 
 Writes the parts of a system name and its region origin as a system address.
 
@@ -156,7 +156,7 @@ The size class, a letter or the first index is outside its range, the origin has
 
 > `static` **EncodeModulated**(`parts`, `origin`): `ulong`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:212](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L212)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:212](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L212)
 
 Writes the parts of a system name and its region origin as a modulated address.
 
@@ -198,7 +198,7 @@ A field is outside its range, or the sequence does not fit the 15 bits the modul
 
 > `static` **Parse**(`address`): `ulong`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:94](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L94)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:94](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L94)
 
 Reads a decimal system address, and refuses text that states none.
 
@@ -230,7 +230,7 @@ The text is not a decimal number the 64-bit range holds.
 
 > `static` **ToAbsoluteBoxel**(`sizeClass`, `boxelCode`, `origin`): [`AbsoluteBoxel`](../wiki/DotNet.Astronomy.Record.AbsoluteBoxel)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:255](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L255)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:255](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L255)
 
 Reads where one boxel code sits, counted from the galaxy corner.
 
@@ -278,7 +278,7 @@ The size class is outside zero through seven, the origin has a coordinate below 
 
 > `static` **ToBoxelCode**(`sizeClass`, `boxel`, `origin`): `int?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:321](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L321)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:321](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L321)
 
 Reads the boxel code one boxel carries inside one region.
 
@@ -326,7 +326,7 @@ The size class is outside zero through seven.
 
 > `static` **TryParse**(`address`, `id64`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/816a83984173bfb813c61b9aa24775415896464e/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L79)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/df6b859ab0a6b7313f56ca75d4f7381867797a5f/dotnet/src/EliteDangerousAlmanac/Astronomy/SystemAddress.cs#L79)
 
 Reads a decimal system address.
 
