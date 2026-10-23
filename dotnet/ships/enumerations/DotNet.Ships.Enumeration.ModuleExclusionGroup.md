@@ -2,7 +2,7 @@
 
 # Enumeration: ModuleExclusionGroup
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:95](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L95)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:95](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L95)
 
 A one-per-ship family the game enforces. Two modules sharing a value cannot be fitted to one hull at the same time, even in different slots.
 
@@ -12,7 +12,7 @@ A one-per-ship family the game enforces. Two modules sharing a value cannot be f
 
 > **CargoScanner**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L98)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L98)
 
 Cargo (manifest) scanners.
 
@@ -20,7 +20,7 @@ Cargo (manifest) scanners.
 
 > **DetailedSurfaceScanner**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:101](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L101)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:101](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L101)
 
 Detailed surface scanners.
 
@@ -28,7 +28,7 @@ Detailed surface scanners.
 
 > **DiscoveryScanner**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:104](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L104)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:104](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L104)
 
 Discovery scanners.
 
@@ -36,7 +36,7 @@ Discovery scanners.
 
 > **DockingComputer**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:107](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L107)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:107](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L107)
 
 Docking computers.
 
@@ -44,7 +44,7 @@ Docking computers.
 
 > **ExperimentalModuleStabiliser**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:110](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L110)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:110](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L110)
 
 Experimental module stabilisers.
 
@@ -52,7 +52,7 @@ Experimental module stabilisers.
 
 > **ExperimentalUtility**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:113](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L113)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:113](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L113)
 
 The experimental utility fittings.
 
@@ -60,7 +60,7 @@ The experimental utility fittings.
 
 > **FighterHangar**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:116](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L116)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:116](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L116)
 
 Fighter hangars.
 
@@ -68,7 +68,7 @@ Fighter hangars.
 
 > **FrameShiftDriveInterdictor**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:119](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L119)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:119](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L119)
 
 Frame shift drive interdictors.
 
@@ -76,7 +76,7 @@ Frame shift drive interdictors.
 
 > **FrameShiftWakeScanner**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:122](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L122)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:122](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L122)
 
 Frame shift wake scanners.
 
@@ -84,7 +84,7 @@ Frame shift wake scanners.
 
 > **FuelScoop**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:125](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L125)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:125](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L125)
 
 Fuel scoops.
 
@@ -92,7 +92,7 @@ Fuel scoops.
 
 > **GuardianFsdBooster**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:128](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L128)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:128](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L128)
 
 Guardian FSD boosters.
 
@@ -100,7 +100,7 @@ Guardian FSD boosters.
 
 > **KillWarrantScanner**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:131](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L131)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:131](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L131)
 
 Kill warrant scanners.
 
@@ -108,7 +108,7 @@ Kill warrant scanners.
 
 > **MultiLimpetController**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:134](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L134)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:134](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L134)
 
 Multi-limpet controllers.
 
@@ -116,7 +116,7 @@ Multi-limpet controllers.
 
 > **PulseWaveAnalyser**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:137](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L137)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:137](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L137)
 
 Pulse wave analysers.
 
@@ -124,7 +124,7 @@ Pulse wave analysers.
 
 > **Refinery**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:140](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L140)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:140](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L140)
 
 Refineries.
 
@@ -132,7 +132,7 @@ Refineries.
 
 > **ShieldGenerator**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:143](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L143)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:143](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L143)
 
 Shield generators.
 
@@ -140,6 +140,6 @@ Shield generators.
 
 > **SupercruiseAssist**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:146](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L146)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:146](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L146)
 
 Supercruise assist.

@@ -2,7 +2,7 @@
 
 # Class: ModificationJournal
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/ModificationJournal.cs:15](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Equipment/ModificationJournal.cs#L15)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/ModificationJournal.cs:15](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Equipment/ModificationJournal.cs#L15)
 
 Resolves the modification symbol a journal writes onto its own recipe.
 
@@ -16,7 +16,7 @@ The journal leaves the technology off Greater Range, Headshot Damage and Higher 
 
 > `static` **ResolveForWeapon**(`weaponSymbol`, `journalSymbol`): `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/ModificationJournal.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Equipment/ModificationJournal.cs#L29)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/ModificationJournal.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Equipment/ModificationJournal.cs#L29)
 
 Resolves one journal modification symbol against the weapon that carries it.
 

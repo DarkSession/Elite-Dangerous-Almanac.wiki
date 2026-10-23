@@ -2,7 +2,7 @@
 
 # Class: OutfittingFamilies
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilies.cs:13](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilies.cs#L13)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilies.cs:13](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilies.cs#L13)
 
 The canonical English display name of every outfitting module family.
 
@@ -16,7 +16,7 @@ The names are Frontier's own outfitting category labels where the game publishes
 
 > `static` **All**: `IReadOnlyDictionary<`[`OutfittingFamilyId`](../wiki/DotNet.Ships.Enumeration.OutfittingFamilyId)`, string>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilies.cs:18](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilies.cs#L18)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilies.cs:18](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilies.cs#L18)
 
 Every family's canonical English display name, keyed by id.
 
@@ -26,7 +26,7 @@ Every family's canonical English display name, keyed by id.
 
 > `static` **DisplayName**(`family`): `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilies.cs:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilies.cs#L24)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilies.cs:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilies.cs#L24)
 
 The canonical English display name of one family.
 

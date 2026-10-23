@@ -4,7 +4,7 @@
 
 > **computeModifiers**(`base`, `grade`, `quality?`, `experimental?`): [`EngineeringModifier`](../wiki/ships.Interface.EngineeringModifier)[]
 
-Defined in: [src/ships/engineering.ts:216](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/engineering.ts#L216)
+Defined in: [src/ships/engineering.ts:216](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/engineering.ts#L216)
 
 Compute the primitive stat modifiers a blueprint (and optional experimental effect)
 produces on a set of base stats.

@@ -2,7 +2,7 @@
 
 # Record: MassStabilityAssessment
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L33)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Astronomy/StarPhysics.cs#L33)
 
 A star that weighs more than its class should allow.
 

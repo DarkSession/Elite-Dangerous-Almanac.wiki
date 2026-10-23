@@ -4,7 +4,7 @@
 
 > **getBulkheadsForShip**(`ship`, `modules?`): [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule)[]
 
-Defined in: [src/ships/modules.ts:982](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/modules.ts#L982)
+Defined in: [src/ships/modules.ts:982](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/modules.ts#L982)
 
 Every bulkhead (armour) variant a given hull can be fitted with, in catalogue order.
 

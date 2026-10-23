@@ -4,7 +4,7 @@
 
 > **armourPiercingFactor**(`armourPiercing`, `hardness`): `number`
 
-Defined in: [src/ships/weapons.ts:478](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/weapons.ts#L478)
+Defined in: [src/ships/weapons.ts:478](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/weapons.ts#L478)
 
 How much of a weapon's damage a hull's hardness lets through.
 

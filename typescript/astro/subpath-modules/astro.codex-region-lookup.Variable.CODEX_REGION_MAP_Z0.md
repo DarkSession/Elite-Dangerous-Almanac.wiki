@@ -4,7 +4,7 @@
 
 > `const` **CODEX\_REGION\_MAP\_Z0**: `number` = `projection.z0`
 
-Defined in: [src/astro/codex-region-lookup.ts:115](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/codex-region-lookup.ts#L115)
+Defined in: [src/astro/codex-region-lookup.ts:115](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/astro/codex-region-lookup.ts#L115)
 
 Galactic Z of the galaxy's origin corner, in light-years.
 

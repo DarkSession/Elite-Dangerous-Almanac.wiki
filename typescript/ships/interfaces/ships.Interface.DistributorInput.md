@@ -2,7 +2,7 @@
 
 # Interface: DistributorInput
 
-Defined in: [src/ships/distributor.ts:23](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/distributor.ts#L23)
+Defined in: [src/ships/distributor.ts:23](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/distributor.ts#L23)
 
 Everything [distributorMetrics](../wiki/ships.Function.distributorMetrics) needs about one power distributor.
 
@@ -12,7 +12,7 @@ Everything [distributorMetrics](../wiki/ships.Function.distributorMetrics) needs
 
 > `readonly` **enginesCapacity**: `number`
 
-Defined in: [src/ships/distributor.ts:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/distributor.ts#L29)
+Defined in: [src/ships/distributor.ts:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/distributor.ts#L29)
 
 ENG-capacitor capacity, in megajoules — finite and non-negative.
 
@@ -22,7 +22,7 @@ ENG-capacitor capacity, in megajoules — finite and non-negative.
 
 > `readonly` `optional` **enginesPips?**: `number`
 
-Defined in: [src/ships/distributor.ts:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/distributor.ts#L39)
+Defined in: [src/ships/distributor.ts:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/distributor.ts#L39)
 
 Pips assigned to ENG, in `[0, 4]`. Fractional pips are accepted; defaults to `4`.
 
@@ -32,7 +32,7 @@ Pips assigned to ENG, in `[0, 4]`. Fractional pips are accepted; defaults to `4`
 
 > `readonly` **enginesRecharge**: `number`
 
-Defined in: [src/ships/distributor.ts:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/distributor.ts#L31)
+Defined in: [src/ships/distributor.ts:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/distributor.ts#L31)
 
 Four-ENG-pip recharge rate, in megajoules per second — finite and non-negative.
 
@@ -42,7 +42,7 @@ Four-ENG-pip recharge rate, in megajoules per second — finite and non-negative
 
 > `readonly` **systemsCapacity**: `number`
 
-Defined in: [src/ships/distributor.ts:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/distributor.ts#L25)
+Defined in: [src/ships/distributor.ts:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/distributor.ts#L25)
 
 SYS-capacitor capacity, in megajoules — finite and non-negative.
 
@@ -52,7 +52,7 @@ SYS-capacitor capacity, in megajoules — finite and non-negative.
 
 > `readonly` `optional` **systemsPips?**: `number`
 
-Defined in: [src/ships/distributor.ts:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/distributor.ts#L37)
+Defined in: [src/ships/distributor.ts:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/distributor.ts#L37)
 
 Pips assigned to SYS, in `[0, 4]`. Fractional pips are accepted; defaults to `4`.
 
@@ -62,7 +62,7 @@ Pips assigned to SYS, in `[0, 4]`. Fractional pips are accepted; defaults to `4`
 
 > `readonly` **systemsRecharge**: `number`
 
-Defined in: [src/ships/distributor.ts:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/distributor.ts#L27)
+Defined in: [src/ships/distributor.ts:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/distributor.ts#L27)
 
 Four-SYS-pip recharge rate, in megajoules per second — finite and non-negative.
 
@@ -72,7 +72,7 @@ Four-SYS-pip recharge rate, in megajoules per second — finite and non-negative
 
 > `readonly` **weaponsCapacity**: `number`
 
-Defined in: [src/ships/distributor.ts:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/distributor.ts#L33)
+Defined in: [src/ships/distributor.ts:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/distributor.ts#L33)
 
 WEP-capacitor capacity, in megajoules — finite and non-negative.
 
@@ -82,7 +82,7 @@ WEP-capacitor capacity, in megajoules — finite and non-negative.
 
 > `readonly` `optional` **weaponsPips?**: `number`
 
-Defined in: [src/ships/distributor.ts:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/distributor.ts#L41)
+Defined in: [src/ships/distributor.ts:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/distributor.ts#L41)
 
 Pips assigned to WEP, in `[0, 4]`. Fractional pips are accepted; defaults to `4`.
 
@@ -92,6 +92,6 @@ Pips assigned to WEP, in `[0, 4]`. Fractional pips are accepted; defaults to `4`
 
 > `readonly` **weaponsRecharge**: `number`
 
-Defined in: [src/ships/distributor.ts:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/distributor.ts#L35)
+Defined in: [src/ships/distributor.ts:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/distributor.ts#L35)
 
 Four-WEP-pip recharge rate, in megajoules per second — finite and non-negative.

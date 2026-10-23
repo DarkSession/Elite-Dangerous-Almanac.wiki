@@ -2,7 +2,7 @@
 
 # Interface: SuitLoadout
 
-Defined in: [src/equipment/suit-loadout.ts:204](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/equipment/suit-loadout.ts#L204)
+Defined in: [src/equipment/suit-loadout.ts:204](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/equipment/suit-loadout.ts#L204)
 
 One imported suit loadout: the suit, its modifications, and the weapon at each mount.
 
@@ -18,7 +18,7 @@ one holds no weapon, which is what the game writes for an empty mount.
 
 > `readonly` **grade**: [`EquipmentGrade`](../wiki/equipment.TypeAlias.EquipmentGrade)
 
-Defined in: [src/equipment/suit-loadout.ts:208](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/equipment/suit-loadout.ts#L208)
+Defined in: [src/equipment/suit-loadout.ts:208](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/equipment/suit-loadout.ts#L208)
 
 The suit's grade, from its Frontier symbol.
 
@@ -28,7 +28,7 @@ The suit's grade, from its Frontier symbol.
 
 > `readonly` **importOutcomes**: readonly [`SuitLoadoutImportOutcome`](../wiki/equipment.Interface.SuitLoadoutImportOutcome)[]
 
-Defined in: [src/equipment/suit-loadout.ts:244](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/equipment/suit-loadout.ts#L244)
+Defined in: [src/equipment/suit-loadout.ts:244](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/equipment/suit-loadout.ts#L244)
 
 Everything the event stated that the import left out, as
 `ships/ship-loadout` reports its own import changes.
@@ -39,7 +39,7 @@ Everything the event stated that the import left out, as
 
 > `readonly` **loadoutId**: `number` \| `null`
 
-Defined in: [src/equipment/suit-loadout.ts:214](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/equipment/suit-loadout.ts#L214)
+Defined in: [src/equipment/suit-loadout.ts:214](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/equipment/suit-loadout.ts#L214)
 
 The saved loadout's id, or `null` when the event states none.
 
@@ -49,7 +49,7 @@ The saved loadout's id, or `null` when the event states none.
 
 > `readonly` **modifications**: readonly [`FittedPersonalModification`](../wiki/equipment.Interface.FittedPersonalModification)[]
 
-Defined in: [src/equipment/suit-loadout.ts:221](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/equipment/suit-loadout.ts#L221)
+Defined in: [src/equipment/suit-loadout.ts:221](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/equipment/suit-loadout.ts#L221)
 
 Each modification the catalogues resolved, in the order the event lists them.
 Anything the event stated and this leaves out is in [importOutcomes](#importoutcomes).
@@ -60,7 +60,7 @@ Anything the event stated and this leaves out is in [importOutcomes](#importoutc
 
 > `readonly` **modifiers**: readonly [`PersonalModifier`](../wiki/equipment.Interface.PersonalModifier)[]
 
-Defined in: [src/equipment/suit-loadout.ts:237](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/equipment/suit-loadout.ts#L237)
+Defined in: [src/equipment/suit-loadout.ts:237](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/equipment/suit-loadout.ts#L237)
 
 Every modifier the suit's modifications carry, ready for `applyPersonalModifiers`.
 
@@ -83,7 +83,7 @@ Use the weapon's list for a weapon stat, and this one for a suit or tool stat.
 
 > `readonly` **name**: `string` \| `null`
 
-Defined in: [src/equipment/suit-loadout.ts:216](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/equipment/suit-loadout.ts#L216)
+Defined in: [src/equipment/suit-loadout.ts:216](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/equipment/suit-loadout.ts#L216)
 
 The player-given loadout name, or `null` when the event states none.
 
@@ -93,7 +93,7 @@ The player-given loadout name, or `null` when the event states none.
 
 > `readonly` **stats**: [`SuitGrade`](../wiki/equipment.Interface.SuitGrade)
 
-Defined in: [src/equipment/suit-loadout.ts:210](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/equipment/suit-loadout.ts#L210)
+Defined in: [src/equipment/suit-loadout.ts:210](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/equipment/suit-loadout.ts#L210)
 
 The suit's stats at [grade](#grade).
 
@@ -103,7 +103,7 @@ The suit's stats at [grade](#grade).
 
 > `readonly` **suit**: [`Suit`](../wiki/equipment.Interface.Suit)
 
-Defined in: [src/equipment/suit-loadout.ts:206](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/equipment/suit-loadout.ts#L206)
+Defined in: [src/equipment/suit-loadout.ts:206](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/equipment/suit-loadout.ts#L206)
 
 The suit model.
 
@@ -113,7 +113,7 @@ The suit model.
 
 > `readonly` **suitId**: `number` \| `null`
 
-Defined in: [src/equipment/suit-loadout.ts:212](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/equipment/suit-loadout.ts#L212)
+Defined in: [src/equipment/suit-loadout.ts:212](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/equipment/suit-loadout.ts#L212)
 
 The owned suit instance's id, or `null` when the event states none.
 
@@ -123,6 +123,6 @@ The owned suit instance's id, or `null` when the event states none.
 
 > `readonly` **weapons**: readonly [`FittedPersonalWeapon`](../wiki/equipment.Interface.FittedPersonalWeapon)[]
 
-Defined in: [src/equipment/suit-loadout.ts:239](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/equipment/suit-loadout.ts#L239)
+Defined in: [src/equipment/suit-loadout.ts:239](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/equipment/suit-loadout.ts#L239)
 
 The weapon at each occupied mount, in the order the event lists them.

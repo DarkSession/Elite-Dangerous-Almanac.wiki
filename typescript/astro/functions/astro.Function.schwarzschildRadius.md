@@ -4,7 +4,7 @@
 
 > **schwarzschildRadius**(`body`): `number` \| `null`
 
-Defined in: [src/astro/star-physics.ts:236](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/star-physics.ts#L236)
+Defined in: [src/astro/star-physics.ts:236](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/astro/star-physics.ts#L236)
 
 The Schwarzschild radius for a body's mass, in metres.
 

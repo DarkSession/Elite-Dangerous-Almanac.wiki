@@ -4,6 +4,6 @@
 
 > **ShipGunsightCatalogue** = `Readonly`\<`Record`\<`string`, [`ShipGunsight`](../wiki/ships.TypeAlias.ShipGunsight)\>\>
 
-Defined in: [src/ships/gunsights.ts:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/gunsights.ts#L54)
+Defined in: [src/ships/gunsights.ts:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/gunsights.ts#L54)
 
 A hull-symbol-keyed map of gunsights.

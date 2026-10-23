@@ -4,6 +4,6 @@
 
 > **PersonalWeaponSlot** = `"primary"` \| `"secondary"`
 
-Defined in: [src/equipment/weapons.ts:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/equipment/weapons.ts#L24)
+Defined in: [src/equipment/weapons.ts:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/equipment/weapons.ts#L24)
 
 Which suit weapon slot accepts the weapon.

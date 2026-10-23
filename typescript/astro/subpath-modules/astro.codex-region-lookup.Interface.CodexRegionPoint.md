@@ -2,7 +2,7 @@
 
 # Interface: CodexRegionPoint
 
-Defined in: [src/astro/codex-region-lookup.ts:142](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/codex-region-lookup.ts#L142)
+Defined in: [src/astro/codex-region-lookup.ts:142](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/astro/codex-region-lookup.ts#L142)
 
 A point to resolve a region at: a [GalacticPlanePosition](../wiki/astro.Interface.GalacticPlanePosition), or a full
 [GalacticPosition](../wiki/astro.Interface.GalacticPosition) — from the journal, EDSM, Spansh or
@@ -28,7 +28,7 @@ findCodexRegionAt({ x: 0, y: 0, z: 0 });  // a full position, `y` and all
 
 > `readonly` **x**: `number`
 
-Defined in: [src/astro/codex-region.ts:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/codex-region.ts#L41)
+Defined in: [src/astro/codex-region.ts:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/astro/codex-region.ts#L41)
 
 Galactic X coordinate, in light-years.
 
@@ -42,7 +42,7 @@ Galactic X coordinate, in light-years.
 
 > `readonly` `optional` **y?**: `number`
 
-Defined in: [src/astro/codex-region-lookup.ts:147](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/codex-region-lookup.ts#L147)
+Defined in: [src/astro/codex-region-lookup.ts:147](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/astro/codex-region-lookup.ts#L147)
 
 Galactic Y, in light-years. Accepted and ignored: the region map is a flat X/Z
 projection, so a region has no vertical extent to test against.
@@ -53,7 +53,7 @@ projection, so a region has no vertical extent to test against.
 
 > `readonly` **z**: `number`
 
-Defined in: [src/astro/codex-region.ts:43](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/astro/codex-region.ts#L43)
+Defined in: [src/astro/codex-region.ts:43](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/astro/codex-region.ts#L43)
 
 Galactic Z coordinate, in light-years.
 

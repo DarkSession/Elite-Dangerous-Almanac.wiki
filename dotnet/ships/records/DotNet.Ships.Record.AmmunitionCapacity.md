@@ -2,7 +2,7 @@
 
 # Record: AmmunitionCapacity
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs#L28)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/Ammunition.cs#L28)
 
 What a module holds when fully rearmed.
 

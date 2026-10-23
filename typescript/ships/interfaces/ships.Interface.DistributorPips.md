@@ -2,7 +2,7 @@
 
 # Interface: DistributorPips
 
-Defined in: [src/ships/distributor.ts:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/distributor.ts#L55)
+Defined in: [src/ships/distributor.ts:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/distributor.ts#L55)
 
 Pip allocation used by [DistributorMetrics](../wiki/ships.Interface.DistributorMetrics).
 
@@ -12,7 +12,7 @@ Pip allocation used by [DistributorMetrics](../wiki/ships.Interface.DistributorM
 
 > `readonly` **engines**: `number`
 
-Defined in: [src/ships/distributor.ts:59](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/distributor.ts#L59)
+Defined in: [src/ships/distributor.ts:59](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/distributor.ts#L59)
 
 Pips assigned to ENG, in `[0, 4]`.
 
@@ -22,7 +22,7 @@ Pips assigned to ENG, in `[0, 4]`.
 
 > `readonly` **systems**: `number`
 
-Defined in: [src/ships/distributor.ts:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/distributor.ts#L57)
+Defined in: [src/ships/distributor.ts:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/distributor.ts#L57)
 
 Pips assigned to SYS, in `[0, 4]`.
 
@@ -32,6 +32,6 @@ Pips assigned to SYS, in `[0, 4]`.
 
 > `readonly` **weapons**: `number`
 
-Defined in: [src/ships/distributor.ts:61](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/distributor.ts#L61)
+Defined in: [src/ships/distributor.ts:61](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/distributor.ts#L61)
 
 Pips assigned to WEP, in `[0, 4]`.

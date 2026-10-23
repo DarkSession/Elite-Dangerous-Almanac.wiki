@@ -2,7 +2,7 @@
 
 # Record: AtmosphereComponent
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L41)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L41)
 
 One gas in a body's atmosphere.
 

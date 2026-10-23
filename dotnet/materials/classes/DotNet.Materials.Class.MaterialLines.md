@@ -2,7 +2,7 @@
 
 # Class: MaterialLines
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialLine.cs:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Materials/MaterialLine.cs#L98)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialLine.cs:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Materials/MaterialLine.cs#L98)
 
 Reads and writes the in-game spelling of a [`MaterialLine`](../wiki/DotNet.Materials.Enumeration.MaterialLine).
 
@@ -16,7 +16,7 @@ Some lines are two words in the game — mechanical components, emission data, w
 
 > `static` **DisplayName**(`line`): `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialLine.cs:135](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Materials/MaterialLine.cs#L135)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialLine.cs:135](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Materials/MaterialLine.cs#L135)
 
 The in-game name of a line, such as `"Mechanical Components"`.
 
@@ -44,7 +44,7 @@ The in-game name.
 
 > `static` **TryParse**(`name`, `line`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialLine.cs:148](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/dotnet/src/EliteDangerousAlmanac/Materials/MaterialLine.cs#L148)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialLine.cs:148](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Materials/MaterialLine.cs#L148)
 
 Reads a line from its in-game name or its member name.
 

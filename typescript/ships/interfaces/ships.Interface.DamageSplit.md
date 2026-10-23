@@ -2,7 +2,7 @@
 
 # Interface: DamageSplit
 
-Defined in: [src/ships/weapons.ts:133](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/weapons.ts#L133)
+Defined in: [src/ships/weapons.ts:133](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/weapons.ts#L133)
 
 Damage split across the established, unclassified and anti-xeno types, in the same
 unit as the figure it splits (for example, damage per second when splitting DPS).
@@ -19,7 +19,7 @@ by assigning into one.
 
 > `readonly` **absolute**: `number`
 
-Defined in: [src/ships/weapons.ts:143](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/weapons.ts#L143)
+Defined in: [src/ships/weapons.ts:143](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/weapons.ts#L143)
 
 Absolute share — the part no resistance reduces.
 
@@ -29,7 +29,7 @@ Absolute share — the part no resistance reduces.
 
 > `readonly` **antiXeno**: `number`
 
-Defined in: [src/ships/weapons.ts:150](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/weapons.ts#L150)
+Defined in: [src/ships/weapons.ts:150](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/weapons.ts#L150)
 
 The part effective against Thargoids. Overlays conventional damage rather than
 partitioning it, so it is not part of the conventional total.
@@ -40,7 +40,7 @@ partitioning it, so it is not part of the conventional total.
 
 > `readonly` **caustic**: `number`
 
-Defined in: [src/ships/weapons.ts:141](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/weapons.ts#L141)
+Defined in: [src/ships/weapons.ts:141](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/weapons.ts#L141)
 
 Caustic share.
 
@@ -50,7 +50,7 @@ Caustic share.
 
 > `readonly` **explosive**: `number`
 
-Defined in: [src/ships/weapons.ts:139](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/weapons.ts#L139)
+Defined in: [src/ships/weapons.ts:139](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/weapons.ts#L139)
 
 Explosive share.
 
@@ -60,7 +60,7 @@ Explosive share.
 
 > `readonly` **kinetic**: `number`
 
-Defined in: [src/ships/weapons.ts:135](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/weapons.ts#L135)
+Defined in: [src/ships/weapons.ts:135](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/weapons.ts#L135)
 
 Kinetic share.
 
@@ -70,7 +70,7 @@ Kinetic share.
 
 > `readonly` **thermal**: `number`
 
-Defined in: [src/ships/weapons.ts:137](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/weapons.ts#L137)
+Defined in: [src/ships/weapons.ts:137](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/weapons.ts#L137)
 
 Thermal share.
 
@@ -80,6 +80,6 @@ Thermal share.
 
 > `readonly` `optional` **unclassified?**: `number`
 
-Defined in: [src/ships/weapons.ts:145](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/18dbad9634d38f1d56a777a4ca5e012a99cbfecf/typescript/src/ships/weapons.ts#L145)
+Defined in: [src/ships/weapons.ts:145](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/weapons.ts#L145)
 
 Damage unclassified by in-game verification. Absent when zero.
