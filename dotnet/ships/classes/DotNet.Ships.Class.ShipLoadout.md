@@ -2,7 +2,7 @@
 
 # Class: ShipLoadout
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs#L28)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs#L28)
 
 A fitted ship a caller holds and edits.
 
@@ -28,7 +28,7 @@ A mount key is matched without regard to case, and with surrounding whitespace i
 
 > **CargoCapacity**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L45)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L45)
 
 The cargo the build can hold, in tonnes.
 
@@ -40,7 +40,7 @@ A capture's own figure stands on the same terms as the unladen mass.
 
 > **FuelCapacity**: [`LoadoutFuelCapacity`](../wiki/DotNet.Ships.Record.LoadoutFuelCapacity)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L33)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L33)
 
 The main tank and the hull's reserve, in tonnes.
 
@@ -52,7 +52,7 @@ A capture's own figures stand on the same terms as the unladen mass.
 
 > **HullValue**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L63)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L63)
 
 The hull price the build represents, in credits.
 
@@ -64,7 +64,7 @@ This is the live figure, kept coherent with an edit. Read [`SourcePurchase`](../
 
 > **ImportOutcomes**: `IReadOnlyList<`[`LoadoutImportOutcome`](../wiki/DotNet.Ships.Record.LoadoutImportOutcome)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:84](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L84)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:84](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L84)
 
 What an import made of this build.
 
@@ -76,7 +76,7 @@ The changes come in source order, then the mounts stocked from the hull defaults
 
 > **ModulesValue**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L71)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L71)
 
 The fitted modules' price the build represents, in credits.
 
@@ -88,7 +88,7 @@ It is absent after an edit or an import normalization discarded the capture's fi
 
 > **PassengerCapacity**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L55)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L55)
 
 The berths the fitted cabins carry.
 
@@ -100,7 +100,7 @@ This is always computed from the fit, unlike the cargo and the fuel: a journal s
 
 > **Rebuy**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L75)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L75)
 
 The insurance rebuy the build represents, in credits.
 
@@ -112,7 +112,7 @@ An edit discards it for the same reason it discards the modules price.
 
 > **ShipIdent**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:20](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L20)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:20](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L20)
 
 The ship's registered identifier, where the build carries one.
 
@@ -120,7 +120,7 @@ The ship's registered identifier, where the build carries one.
 
 > **ShipName**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L17)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L17)
 
 The commander's name for the ship, where the build carries one.
 
@@ -128,7 +128,7 @@ The commander's name for the ship, where the build carries one.
 
 > **ShipSymbol**: `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs:107](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs#L107)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs:107](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs#L107)
 
 The hull's internal identifier.
 
@@ -136,7 +136,7 @@ The hull's internal identifier.
 
 > **SourcePurchase**: [`SourcePurchaseRecord`](../wiki/DotNet.Ships.Record.SourcePurchaseRecord)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs:114](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs#L114)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs:114](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs#L114)
 
 The prices a capture stated, where it stated any.
 
@@ -148,7 +148,7 @@ It is the commander's own purchase record, at whatever discount the station gave
 
 > **UnladenMass**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L29)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L29)
 
 The hull and modules mass with an empty tank and no cargo, in tonnes.
 
@@ -162,7 +162,7 @@ A capture's own figure stands while the fit it described survives an import. Oth
 
 > **ApplyBlueprint**(`slotKey`, `blueprintSymbol`, `options`): [`ShipLoadout`](../wiki/DotNet.Ships.Class.ShipLoadout)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs#L37)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs#L37)
 
 Rolls a recipe onto one fitted module.
 
@@ -214,7 +214,7 @@ No catalogue carries stats for the fitted module, the module's own menu does not
 
 > **AvailableBlueprints**(`slotKey`): `IReadOnlyList<`[`AvailableBlueprint`](../wiki/DotNet.Ships.Record.AvailableBlueprint)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:254](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L254)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:254](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L254)
 
 The blueprints one fitted module accepts whose modifiers can be computed.
 
@@ -246,7 +246,7 @@ A fitted `BlueprintName` can equal no listed blueprint identifier, because a bui
 
 > **AvailableExperimentalEffects**(`slotKey`): `IReadOnlyList<string>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:272](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L272)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:272](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L272)
 
 The experimental effects one fitted module offers.
 
@@ -274,7 +274,7 @@ The effect symbols in engineering-menu order. It is empty where the mount is emp
 
 > **ClearEngineering**(`slotKey`): [`ShipLoadout`](../wiki/DotNet.Ships.Class.ShipLoadout)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs:537](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs#L537)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs:537](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs#L537)
 
 Strips the engineering from one fitted module, restoring its base stats.
 
@@ -310,7 +310,7 @@ The fitted article is final and its baked engineering cannot be removed.
 
 > **CompleteEngineeringGrade**(`slotKey`): [`EngineeringGradeEdit`](../wiki/DotNet.Ships.Record.EngineeringGradeEdit)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs:350](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs#L350)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs:350](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs#L350)
 
 Recomputes one fitted module's stated engineering at the best quality roll.
 
@@ -344,7 +344,7 @@ A block that names a recipe and a grade but states no modifiers at all is rolled
 
 > `static` **Default**(`shipSymbol`): [`ShipLoadout`](../wiki/DotNet.Ships.Class.ShipLoadout)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs:269](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs#L269)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs:269](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs#L269)
 
 Starts a build carrying the modules a stock ship is supplied with.
 
@@ -372,7 +372,7 @@ The catalogue carries no such hull.
 
 > `static` **Empty**(`shipSymbol`): [`ShipLoadout`](../wiki/DotNet.Ships.Class.ShipLoadout)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs:245](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs#L245)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs:245](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs#L245)
 
 Starts a build on a hull carrying only the modules it cannot fly without.
 
@@ -404,7 +404,7 @@ The catalogue carries no such hull.
 
 > **FittedModuleAt**(`slotKey`): [`FittedModule`](../wiki/DotNet.Ships.Record.FittedModule)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:202](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L202)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:202](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L202)
 
 The module one mount holds.
 
@@ -432,7 +432,7 @@ The module, or `null` where the mount is empty or unknown.
 
 > **FittedModules**(): `IReadOnlyList<`[`FittedModule`](../wiki/DotNet.Ships.Record.FittedModule)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:229](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L229)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:229](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L229)
 
 Every fitted module, in the order the build carries them.
 
@@ -446,7 +446,7 @@ The modules.
 
 > `static` **FromLoadout**(`capture`): [`ShipLoadout`](../wiki/DotNet.Ships.Class.ShipLoadout)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs:193](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs#L193)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs:193](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs#L193)
 
 Reads a build from a journal loadout event.
 
@@ -492,7 +492,7 @@ The event names a hull the catalogue does not carry.
 
 > `static` **FromSlef**(`json`, `index?`): [`ShipLoadout`](../wiki/DotNet.Ships.Class.ShipLoadout)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs:129](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs#L129)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs:129](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs#L129)
 
 Reads a build from a SLEF export.
 
@@ -542,7 +542,7 @@ The entry names a hull the catalogue does not carry.
 
 > `static` **FromSlef**(`slef`, `index?`): [`ShipLoadout`](../wiki/DotNet.Ships.Class.ShipLoadout)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs:139](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs#L139)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs:139](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.cs#L139)
 
 Reads a build from an already-read SLEF export.
 
@@ -584,7 +584,7 @@ The entry names a hull the catalogue does not carry.
 
 > **ModulesForSlot**(`slotKey`): `IReadOnlyList<`[`OutfittingModule`](../wiki/DotNet.Ships.Record.OutfittingModule)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:300](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L300)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:300](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L300)
 
 The modules one mount takes.
 
@@ -620,7 +620,7 @@ The hull has no mount with that key.
 
 > **RemoveModule**(`slotKey`): [`ShipLoadout`](../wiki/DotNet.Ships.Class.ShipLoadout)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs:276](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs#L276)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs:276](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs#L276)
 
 Empties a mount.
 
@@ -652,7 +652,7 @@ The mount is the cargo hatch, or armour or a core internal an operational build 
 
 > **RepairFixedMount**(`slotKey`): [`FixedMountRepair`](../wiki/DotNet.Ships.Record.FixedMountRepair)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs:30](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs#L30)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs:30](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs#L30)
 
 Refits one mount an operational build keeps filled, from the hull's stock.
 
@@ -688,7 +688,7 @@ The hull has no mount with that key.
 
 > **SetExperimentalEffect**(`slotKey`, `experimentalEffectSymbol`): [`ExperimentalEffectEdit`](../wiki/DotNet.Ships.Record.ExperimentalEffectEdit)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs:236](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs#L236)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs:236](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs#L236)
 
 Adds, replaces or removes one fitted module's experimental effect alone.
 
@@ -728,7 +728,7 @@ A Mercenary hardpoint keeps the experimental state it is sold with. An effect ca
 
 > **SetModule**(`slotKey`, `module`): [`ShipLoadout`](../wiki/DotNet.Ships.Class.ShipLoadout)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs:124](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs#L124)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs:124](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs#L124)
 
 Fits a module into a mount, replacing whatever it holds.
 
@@ -780,7 +780,7 @@ The module does not fit the mount, conflicts with a one-per-ship family already 
 
 > **SetModuleEnabled**(`slotKey`, `on`): [`ShipLoadout`](../wiki/DotNet.Ships.Class.ShipLoadout)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs:357](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs#L357)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs:357](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs#L357)
 
 Switches one fitted module on or off.
 
@@ -818,7 +818,7 @@ The mount is empty or unknown.
 
 > **SetModulePriority**(`slotKey`, `priority`): [`ShipLoadout`](../wiki/DotNet.Ships.Class.ShipLoadout)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs:376](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs#L376)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs:376](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Editing.cs#L376)
 
 Sets one fitted module's power band.
 
@@ -856,7 +856,7 @@ The mount is empty or unknown, or the band is not one of the five groups.
 
 > **SetPreEngineeredVariant**(`slotKey`, `variant`): [`ShipLoadout`](../wiki/DotNet.Ships.Class.ShipLoadout)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs:461](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs#L461)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs:461](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Engineering.cs#L461)
 
 Fits a catalogued pre-engineered article, replacing whatever the mount holds.
 
@@ -906,7 +906,7 @@ The article's base module does not fit the mount, or fitting it breaks a module 
 
 > **Slots**(`kind?`): `IReadOnlyList<`[`LoadoutSlot`](../wiki/DotNet.Ships.Record.LoadoutSlot)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:165](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L165)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:165](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L165)
 
 The hull's mounts in outfitting-panel order.
 
@@ -928,7 +928,7 @@ The mounts, each with the module it holds. Repeated reads for the same kind answ
 
 > **ToLoadoutEvent**(`options?`): [`LoadoutEvent`](../wiki/DotNet.Ships.Record.LoadoutEvent)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Export.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Export.cs#L29)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Export.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Export.cs#L29)
 
 This build as a journal loadout event, which is the data half of a SLEF entry.
 
@@ -956,7 +956,7 @@ Prices are quoted at retail: the bare hull's price plus every fitted module's ca
 
 > **ToSlef**(`options`): `IReadOnlyList<`[`SlefEntry`](../wiki/DotNet.Ships.Record.SlefEntry)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Export.cs:64](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Export.cs#L64)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Export.cs:64](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Export.cs#L64)
 
 This build as a one-entry SLEF export.
 
@@ -988,7 +988,7 @@ Several builds travel together in one export. Wrap their events with [`Slef.Wrap
 
 > **ToSlefString**(`options`): `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Export.cs:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Export.cs#L75)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Export.cs:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Export.cs#L75)
 
 This build as SLEF text, ready to write to a file or put on the clipboard.
 
@@ -1020,7 +1020,7 @@ The indent is outside 0 to 127 spaces.
 
 > **Validation**(): [`LoadoutValidation`](../wiki/DotNet.Ships.Record.LoadoutValidation)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:108](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L108)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs:108](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ShipLoadout.Reading.cs#L108)
 
 The structural validity and the operational completeness of this build.
 

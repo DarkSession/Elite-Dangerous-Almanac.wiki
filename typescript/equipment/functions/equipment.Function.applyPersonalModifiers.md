@@ -4,7 +4,7 @@
 
 > **applyPersonalModifiers**(`stat`, `base`, `modifiers`): `number`
 
-Defined in: [src/equipment/engineering.ts:103](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/equipment/engineering.ts#L103)
+Defined in: [src/equipment/engineering.ts:103](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/equipment/engineering.ts#L103)
 
 Apply every modifier for one stat to its base value.
 

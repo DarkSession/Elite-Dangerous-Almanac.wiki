@@ -2,7 +2,7 @@
 
 # Interface: LoadoutValidationInput
 
-Defined in: [src/ships/loadout-validation.ts:158](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/loadout-validation.ts#L158)
+Defined in: [src/ships/loadout-validation.ts:158](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/ships/loadout-validation.ts#L158)
 
 Input to [validateLoadout](../wiki/ships.Function.validateLoadout).
 
@@ -12,7 +12,7 @@ Input to [validateLoadout](../wiki/ships.Function.validateLoadout).
 
 > `readonly` `optional` **mass?**: [`LoadoutMass`](../wiki/ships.Interface.LoadoutMass)
 
-Defined in: [src/ships/loadout-validation.ts:171](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/loadout-validation.ts#L171)
+Defined in: [src/ships/loadout-validation.ts:171](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/ships/loadout-validation.ts#L171)
 
 What the assembled ship weighs, for the one rule that reads a figure: thrusters
 rated below the ship's mass cannot move it.
@@ -25,7 +25,7 @@ Omit it to check structure alone.
 
 > `readonly` **modules**: readonly [`ValidationModule`](../wiki/ships.Interface.ValidationModule)[]
 
-Defined in: [src/ships/loadout-validation.ts:164](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/loadout-validation.ts#L164)
+Defined in: [src/ships/loadout-validation.ts:164](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/ships/loadout-validation.ts#L164)
 
 Fitted modules. Duplicate keys must be retained here so they can be diagnosed.
 
@@ -35,7 +35,7 @@ Fitted modules. Duplicate keys must be retained here so they can be diagnosed.
 
 > `readonly` **shipSymbol**: `string`
 
-Defined in: [src/ships/loadout-validation.ts:160](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/loadout-validation.ts#L160)
+Defined in: [src/ships/loadout-validation.ts:160](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/ships/loadout-validation.ts#L160)
 
 Hull symbol.
 
@@ -45,6 +45,6 @@ Hull symbol.
 
 > `readonly` **slots**: readonly [`BuildSlot`](../wiki/ships.TypeAlias.BuildSlot)[]
 
-Defined in: [src/ships/loadout-validation.ts:162](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/loadout-validation.ts#L162)
+Defined in: [src/ships/loadout-validation.ts:162](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/ships/loadout-validation.ts#L162)
 
 Expanded hull layout.

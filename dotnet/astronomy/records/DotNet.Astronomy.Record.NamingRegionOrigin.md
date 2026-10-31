@@ -2,7 +2,7 @@
 
 # Record: NamingRegionOrigin
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs#L19)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Astronomy/NamingRegionOrigins.cs#L19)
 
 Where one naming region starts, and how far it reaches.
 

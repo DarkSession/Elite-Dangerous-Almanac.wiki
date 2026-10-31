@@ -4,7 +4,7 @@
 
 > `const` **HARDPOINT\_MODULES**: readonly [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule)[]
 
-Defined in: [src/ships/modules-hardpoint.ts:40](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/ships/modules-hardpoint.ts#L40)
+Defined in: [src/ships/modules-hardpoint.ts:40](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/ships/modules-hardpoint.ts#L40)
 
 Every hardpoint module, in Frontier's registry order.
 

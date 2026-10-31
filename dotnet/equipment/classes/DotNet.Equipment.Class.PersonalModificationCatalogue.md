@@ -2,7 +2,7 @@
 
 # Class: PersonalModificationCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs#L47)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs#L47)
 
 The personal-modification recipes and what each one costs.
 
@@ -18,7 +18,7 @@ The catalogues load from their shared data files on first use. Every record is i
 
 > `static` **All**: `IReadOnlyDictionary<string, `[`PersonalModification`](../wiki/DotNet.Equipment.Record.PersonalModification)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs#L58)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs#L58)
 
 Every modification recipe, keyed by its symbol.
 
@@ -26,7 +26,7 @@ Every modification recipe, keyed by its symbol.
 
 > `static` **AllCosts**: `IReadOnlyDictionary<string, IReadOnlyList<`[`PersonalEngineeringIngredient`](../wiki/DotNet.Equipment.Record.PersonalEngineeringIngredient)`>>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs:61](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs#L61)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs:61](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs#L61)
 
 Every recipe's materials, keyed by the recipe's symbol.
 
@@ -36,7 +36,7 @@ Every recipe's materials, keyed by the recipe's symbol.
 
 > `static` **Find**(`symbol`): [`PersonalModification`](../wiki/DotNet.Equipment.Record.PersonalModification)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs#L82)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs#L82)
 
 Finds a modification recipe by its symbol.
 
@@ -62,7 +62,7 @@ Case and surrounding whitespace are ignored. An absent symbol is a miss.
 
 > `static` **FindCost**(`symbol`): `IReadOnlyList<`[`PersonalEngineeringIngredient`](../wiki/DotNet.Equipment.Record.PersonalEngineeringIngredient)`>?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs:92](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs#L92)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs:92](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalModificationCatalogue.cs#L92)
 
 Finds what one modification recipe costs.
 

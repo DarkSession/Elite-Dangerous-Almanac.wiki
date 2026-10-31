@@ -2,7 +2,7 @@
 
 # Enumeration: SlotKind
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:7](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L7)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:7](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L7)
 
 The kind of mount a slot is.
 
@@ -12,7 +12,7 @@ The kind of mount a slot is.
 
 > **Core**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:10](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L10)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:10](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L10)
 
 One of the seven core internals every hull has.
 
@@ -20,7 +20,7 @@ One of the seven core internals every hull has.
 
 > **Hardpoint**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:13](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L13)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:13](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L13)
 
 A weapon hardpoint.
 
@@ -28,7 +28,7 @@ A weapon hardpoint.
 
 > **Utility**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:16](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L16)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:16](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L16)
 
 A tiny utility mount.
 
@@ -36,7 +36,7 @@ A tiny utility mount.
 
 > **Optional**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L19)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L19)
 
 An optional internal.
 
@@ -44,7 +44,7 @@ An optional internal.
 
 > **Armour**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:22](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L22)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:22](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L22)
 
 The hull's armour mount.
 
@@ -52,6 +52,6 @@ The hull's armour mount.
 
 > **CargoHatch**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L25)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L25)
 
 The fixed cargo hatch.

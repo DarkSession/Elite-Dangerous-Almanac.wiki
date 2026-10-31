@@ -2,7 +2,7 @@
 
 # Interface: HandAuthoredRegion
 
-Defined in: [src/astro/hand-authored-regions.ts:67](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/astro/hand-authored-regions.ts#L67)
+Defined in: [src/astro/hand-authored-regions.ts:67](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/astro/hand-authored-regions.ts#L67)
 
 A hand-authored named sector: its canonical name and the spheres it occupies.
 
@@ -26,7 +26,7 @@ const pleiades = HAND_AUTHORED_REGIONS.find((region) => region.name === 'Pleiade
 
 > `readonly` **name**: `string`
 
-Defined in: [src/astro/hand-authored-regions.ts:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/astro/hand-authored-regions.ts#L69)
+Defined in: [src/astro/hand-authored-regions.ts:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/astro/hand-authored-regions.ts#L69)
 
 Canonically-cased region name, e.g. `Pleiades Sector`.
 
@@ -36,6 +36,6 @@ Canonically-cased region name, e.g. `Pleiades Sector`.
 
 > `readonly` **spheres**: readonly [`HandAuthoredSphere`](../wiki/astro.Interface.HandAuthoredSphere)[]
 
-Defined in: [src/astro/hand-authored-regions.ts:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/typescript/src/astro/hand-authored-regions.ts#L71)
+Defined in: [src/astro/hand-authored-regions.ts:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/astro/hand-authored-regions.ts#L71)
 
 The spheres whose union defines the region's volume.

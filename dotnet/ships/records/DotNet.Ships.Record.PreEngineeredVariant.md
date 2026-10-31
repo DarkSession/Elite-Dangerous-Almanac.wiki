@@ -2,7 +2,7 @@
 
 # Record: PreEngineeredVariant
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5c9479ad5934b5c20b53c095566ec3cfe106466a/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L82)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L82)
 
 One pre-engineered module variant: a pairing of a stock module with the engineering identity it ships with, rather than a module in its own right.
 
