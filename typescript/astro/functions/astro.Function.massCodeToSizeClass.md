@@ -4,7 +4,7 @@
 
 > **massCodeToSizeClass**(`code`): `number`
 
-Defined in: [src/astro/mass-code.ts:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/astro/mass-code.ts#L38)
+Defined in: [src/astro/mass-code.ts:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/astro/mass-code.ts#L38)
 
 Convert a mass-code letter to its 0–7 size class.
 

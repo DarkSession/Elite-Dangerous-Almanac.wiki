@@ -2,7 +2,7 @@
 
 # Enumeration: ModuleLimitGroup
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:155](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L155)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:155](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L155)
 
 A per-ship module-count family the game enforces.
 
@@ -16,6 +16,6 @@ Unlike an exclusion group, a limit group may allow more than one fitted module, 
 
 > **ExperimentalWeapon**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:158](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L158)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:158](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L158)
 
 The experimental-weapon limit the AX and Guardian weapons share.

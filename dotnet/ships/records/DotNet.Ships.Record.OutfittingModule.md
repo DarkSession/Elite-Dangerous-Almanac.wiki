@@ -2,7 +2,7 @@
 
 # Record: OutfittingModule
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs:124](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs#L124)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs:124](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs#L124)
 
 One fittable outfitting module: its identity and its sparse stats.
 

@@ -2,7 +2,7 @@
 
 # Interface: DecodedAddress
 
-Defined in: [src/astro/system-address.ts:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/astro/system-address.ts#L79)
+Defined in: [src/astro/system-address.ts:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/astro/system-address.ts#L79)
 
 A system address decoded into its geometric components.
 
@@ -12,7 +12,7 @@ A system address decoded into its geometric components.
 
 > `readonly` **absoluteBoxel**: [`AbsoluteBoxel`](../wiki/astro.Interface.AbsoluteBoxel)
 
-Defined in: [src/astro/system-address.ts:89](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/astro/system-address.ts#L89)
+Defined in: [src/astro/system-address.ts:89](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/astro/system-address.ts#L89)
 
 The boxel's absolute position on the per-size-class boxel grid.
 
@@ -22,7 +22,7 @@ The boxel's absolute position on the per-size-class boxel grid.
 
 > `readonly` **boxelCode**: `number`
 
-Defined in: [src/astro/system-address.ts:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/astro/system-address.ts#L85)
+Defined in: [src/astro/system-address.ts:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/astro/system-address.ts#L85)
 
 The boxel's base-26 index within the sector (the "boxel code").
 
@@ -32,7 +32,7 @@ The boxel's base-26 index within the sector (the "boxel code").
 
 > `readonly` **sectorGridPosition**: [`SectorGridPosition`](../wiki/astro.Interface.SectorGridPosition)
 
-Defined in: [src/astro/system-address.ts:83](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/astro/system-address.ts#L83)
+Defined in: [src/astro/system-address.ts:83](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/astro/system-address.ts#L83)
 
 The sector's position on the galaxy grid.
 
@@ -42,7 +42,7 @@ The sector's position on the galaxy grid.
 
 > `readonly` **sequence**: `number`
 
-Defined in: [src/astro/system-address.ts:87](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/astro/system-address.ts#L87)
+Defined in: [src/astro/system-address.ts:87](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/astro/system-address.ts#L87)
 
 The system sequence number (`N2`).
 
@@ -52,6 +52,6 @@ The system sequence number (`N2`).
 
 > `readonly` **sizeClass**: `number`
 
-Defined in: [src/astro/system-address.ts:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/astro/system-address.ts#L81)
+Defined in: [src/astro/system-address.ts:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/astro/system-address.ts#L81)
 
 Size class 0–7 (mass code `a`–`h`).

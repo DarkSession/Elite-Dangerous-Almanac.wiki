@@ -4,7 +4,7 @@
 
 > **LoadoutIssueCode** = `"duplicateSlot"` \| `"unknownSlot"` \| `"missingRequiredSlot"` \| `"incompatibleModule"` \| `"duplicateExclusiveModule"` \| `"moduleLimitExceeded"` \| `"thrusterMassExceeded"`
 
-Defined in: [src/ships/loadout-validation.ts:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/ships/loadout-validation.ts#L28)
+Defined in: [src/ships/loadout-validation.ts:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/ships/loadout-validation.ts#L28)
 
 Stable machine-readable reason a loadout is invalid or incomplete.
 

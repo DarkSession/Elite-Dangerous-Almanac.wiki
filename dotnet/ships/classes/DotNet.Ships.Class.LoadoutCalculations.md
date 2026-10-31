@@ -2,7 +2,7 @@
 
 # Class: LoadoutCalculations
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:180](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L180)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:180](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L180)
 
 The four aggregate sums a build reports.
 
@@ -16,7 +16,7 @@ These read already-resolved module contributions, so they load no catalogue. Eve
 
 > `static` **CargoCapacity**(`modules`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:200](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L200)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:200](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L200)
 
 Adds up the fitted cargo racks.
 
@@ -44,7 +44,7 @@ The cargo capacity in tonnes. A build with no rack carries none.
 
 > `static` **FuelCapacity**(`reserveFuelCapacity`, `modules`): [`LoadoutFuelCapacity`](../wiki/DotNet.Ships.Record.LoadoutFuelCapacity)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:227](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L227)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:227](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L227)
 
 Adds the fitted fuel tanks to the hull's reserve.
 
@@ -78,7 +78,7 @@ The main and the reserve capacity, in tonnes. No fitted tank is a main of nothin
 
 > `static` **PassengerCapacity**(`modules`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:213](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L213)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:213](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L213)
 
 Adds up the fitted passenger cabins.
 
@@ -106,7 +106,7 @@ The passenger capacity, in berths. A build with no cabin carries none.
 
 > `static` **UnladenMass**(`hullMass`, `modules`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:187](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L187)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:187](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L187)
 
 Adds the hull and the fitted modules together.
 

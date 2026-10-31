@@ -2,7 +2,7 @@
 
 # Interface: ExperimentalEffect
 
-Defined in: [src/ships/engineering.ts:131](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/ships/engineering.ts#L131)
+Defined in: [src/ships/engineering.ts:131](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/ships/engineering.ts#L131)
 
 One experimental (special) effect — the stat modifiers and qualitative behavior it
 applies. An experimental effect is applied in one step, unlike a blueprint whose
@@ -14,7 +14,7 @@ grades are rolled up to.
 
 > `readonly` `optional` **damageDistribution?**: [`DamageDistribution`](../wiki/ships.Interface.DamageDistribution)
 
-Defined in: [src/ships/engineering.ts:152](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/ships/engineering.ts#L152)
+Defined in: [src/ships/engineering.ts:152](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/ships/engineering.ts#L152)
 
 Fixed damage-type split produced by the effect, when it converts a weapon's damage.
 Shares are fractions (`0.5` = 50%); absent types deal no damage after conversion.
@@ -25,7 +25,7 @@ Shares are fractions (`0.5` = 50%); absent types deal no damage after conversion
 
 > `readonly` `optional` **description?**: `string`
 
-Defined in: [src/ships/engineering.ts:158](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/ships/engineering.ts#L158)
+Defined in: [src/ships/engineering.ts:158](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/ships/engineering.ts#L158)
 
 A short human-readable note on what the effect does in game — present on effects
 whose behavior is not fully captured by [ExperimentalEffect.modifiers](#modifiers)
@@ -37,7 +37,7 @@ whose behavior is not fully captured by [ExperimentalEffect.modifiers](#modifier
 
 > `readonly` **modifiers**: readonly [`ExperimentalContribution`](../wiki/ships.Interface.ExperimentalContribution)[]
 
-Defined in: [src/ships/engineering.ts:147](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/ships/engineering.ts#L147)
+Defined in: [src/ships/engineering.ts:147](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/ships/engineering.ts#L147)
 
 The stat contributions this effect applies (feed to [computeModifiers](../wiki/ships.Function.computeModifiers)).
 
@@ -58,6 +58,6 @@ rather than a scalar contribution.
 
 > `readonly` **name**: `string`
 
-Defined in: [src/ships/engineering.ts:133](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/typescript/src/ships/engineering.ts#L133)
+Defined in: [src/ships/engineering.ts:133](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/ships/engineering.ts#L133)
 
 The in-game display name, e.g. `"Mass Manager"`, `"Auto Loader"`.

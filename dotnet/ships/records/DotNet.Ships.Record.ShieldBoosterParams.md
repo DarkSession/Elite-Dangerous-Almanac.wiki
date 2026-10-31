@@ -2,7 +2,7 @@
 
 # Record: ShieldBoosterParams
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:73](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L73)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:73](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L73)
 
 One fitted, powered shield booster's contribution.
 
@@ -26,7 +26,7 @@ The strength bonus, as a fraction. A fifth is a twenty percent boost.
 
 > **Resistances**: [`DamageTypeValues`](../wiki/DotNet.Ships.Record.DamageTypeValues)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:76](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L76)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:76](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L76)
 
 The booster's own resistances, each a fraction.
 
@@ -42,7 +42,7 @@ The strength bonus, as a fraction. A fifth is a twenty percent boost.
 
 > `static` **FromStats**(`stats`): [`ShieldBoosterParams`](../wiki/DotNet.Ships.Record.ShieldBoosterParams)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/71e574f8029435b3a7a5de938e2de1991ad1905e/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L82)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/Shields.cs#L82)
 
 Reads a booster's bonus and resistances off a module's stats.
 
