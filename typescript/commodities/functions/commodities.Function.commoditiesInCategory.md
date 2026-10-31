@@ -4,7 +4,7 @@
 
 > **commoditiesInCategory**(`category`): [`Commodity`](../wiki/commodities.Interface.Commodity)[]
 
-Defined in: [src/commodities/commodities.ts:196](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/commodities/commodities.ts#L196)
+Defined in: [src/commodities/commodities.ts:196](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/commodities/commodities.ts#L196)
 
 Every commodity in a given market group, in catalogue order.
 

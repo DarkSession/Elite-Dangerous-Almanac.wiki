@@ -4,7 +4,7 @@
 
 > **ringParticleDensity**(`ringClass`): `number`
 
-Defined in: [src/astro/body-rings.ts:108](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/astro/body-rings.ts#L108)
+Defined in: [src/astro/body-rings.ts:108](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/astro/body-rings.ts#L108)
 
 The density assumed for the particles making up a ring of a given class, in kg/m³.
 

@@ -2,7 +2,7 @@
 
 # Class: CommodityCategories
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L69)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L69)
 
 Reads and writes the in-game spelling of a [`CommodityCategory`](../wiki/DotNet.Commodities.Enumeration.CommodityCategory).
 
@@ -16,7 +16,7 @@ Three groups are two words in the game — consumer items, industrial materials 
 
 > `static` **DisplayName**(`category`): `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:97](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L97)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:97](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L97)
 
 The in-game name of a group, such as `"Consumer Items"`.
 
@@ -44,7 +44,7 @@ The in-game name.
 
 > `static` **TryParse**(`name`, `category`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:107](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L107)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:107](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L107)
 
 Reads a group from its in-game name or its member name.
 

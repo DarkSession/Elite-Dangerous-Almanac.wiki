@@ -2,7 +2,7 @@
 
 # Record: EngineeringEditDetail
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:176](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L176)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:176](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L176)
 
 What a refused engineering edit describes, in language-neutral values.
 
@@ -16,7 +16,7 @@ A caller presents a refusal in its own words. These are the values that sentence
 
 > **BlueprintSymbol**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:185](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L185)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:185](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L185)
 
 The recipe the fitted module states.
 
@@ -24,7 +24,7 @@ The recipe the fitted module states.
 
 > **ExperimentalEffectSymbol**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:191](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L191)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:191](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L191)
 
 The experimental effect the edit asked for, or the one the module states.
 
@@ -32,7 +32,7 @@ The experimental effect the edit asked for, or the one the module states.
 
 > **Grade**: `int?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:188](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L188)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:188](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L188)
 
 The grade the fitted module states.
 
@@ -40,7 +40,7 @@ The grade the fitted module states.
 
 > **Slot**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:179](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L179)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:179](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L179)
 
 The mount key, in the build's own spelling where it holds one.
 
@@ -48,7 +48,7 @@ The mount key, in the build's own spelling where it holds one.
 
 > **Symbol**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:182](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L182)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:182](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L182)
 
 The fitted module's identity.
 
@@ -56,6 +56,6 @@ The fitted module's identity.
 
 > **UnresolvedLabels**: `IReadOnlyList<string>?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:194](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L194)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs:194](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutEditing.cs#L194)
 
 The modifier labels the catalogues carry no base stat for.

@@ -2,7 +2,7 @@
 
 # Record: ArmourMetrics
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs:66](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs#L66)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs:66](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs#L66)
 
 A build's armour: hit points, where they come from, and what the hull resists.
 

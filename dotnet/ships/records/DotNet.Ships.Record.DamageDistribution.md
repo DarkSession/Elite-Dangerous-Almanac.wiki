@@ -2,7 +2,7 @@
 
 # Record: DamageDistribution
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:194](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L194)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs:194](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/ModuleIdentity.cs#L194)
 
 How a weapon's damage splits across the damage types, as fractions of one shot.
 

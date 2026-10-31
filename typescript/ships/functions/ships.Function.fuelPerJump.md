@@ -4,7 +4,7 @@
 
 > **fuelPerJump**(`distance`, `mass`, `fuel`, `fsd`): `number`
 
-Defined in: [src/ships/jump-range.ts:211](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/ships/jump-range.ts#L211)
+Defined in: [src/ships/jump-range.ts:211](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/jump-range.ts#L211)
 
 The fuel a single jump of a given distance costs, in tonnes.
 

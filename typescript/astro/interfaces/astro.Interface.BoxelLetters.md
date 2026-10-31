@@ -2,7 +2,7 @@
 
 # Interface: BoxelLetters
 
-Defined in: [src/astro/system-name.ts:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/astro/system-name.ts#L91)
+Defined in: [src/astro/system-name.ts:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/astro/system-name.ts#L91)
 
 A boxel's letter code unpacked — the `EN-H …11` half of a procedural name.
 
@@ -27,7 +27,7 @@ const code: BoxelLetters = boxelCodeToLetters(198_410);
 
 > `readonly` **l1**: `number`
 
-Defined in: [src/astro/system-name.ts:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/astro/system-name.ts#L93)
+Defined in: [src/astro/system-name.ts:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/astro/system-name.ts#L93)
 
 First letter as a zero-based index, `0`–`25`.
 
@@ -37,7 +37,7 @@ First letter as a zero-based index, `0`–`25`.
 
 > `readonly` **l2**: `number`
 
-Defined in: [src/astro/system-name.ts:95](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/astro/system-name.ts#L95)
+Defined in: [src/astro/system-name.ts:95](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/astro/system-name.ts#L95)
 
 Second letter as a zero-based index, `0`–`25`.
 
@@ -47,7 +47,7 @@ Second letter as a zero-based index, `0`–`25`.
 
 > `readonly` **l3**: `number`
 
-Defined in: [src/astro/system-name.ts:97](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/astro/system-name.ts#L97)
+Defined in: [src/astro/system-name.ts:97](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/astro/system-name.ts#L97)
 
 Third letter as a zero-based index, `0`–`25`.
 
@@ -57,6 +57,6 @@ Third letter as a zero-based index, `0`–`25`.
 
 > `readonly` **n1**: `number`
 
-Defined in: [src/astro/system-name.ts:99](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/astro/system-name.ts#L99)
+Defined in: [src/astro/system-name.ts:99](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/astro/system-name.ts#L99)
 
 The boxel number that follows the letters (`d11-96` → `11`).

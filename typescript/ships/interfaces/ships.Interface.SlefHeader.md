@@ -2,7 +2,7 @@
 
 # Interface: SlefHeader
 
-Defined in: [src/ships/slef.ts:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/ships/slef.ts#L37)
+Defined in: [src/ships/slef.ts:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/slef.ts#L37)
 
 The envelope header — which app produced the export.
 
@@ -12,7 +12,7 @@ The envelope header — which app produced the export.
 
 > `readonly` `optional` **appCustomProperties?**: `Readonly`\<`Record`\<`string`, `unknown`\>\>
 
-Defined in: [src/ships/slef.ts:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/ships/slef.ts#L48)
+Defined in: [src/ships/slef.ts:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/slef.ts#L48)
 
 App-specific extra fields, when given.
 
@@ -22,7 +22,7 @@ App-specific extra fields, when given.
 
 > `readonly` **appName**: `string`
 
-Defined in: [src/ships/slef.ts:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/ships/slef.ts#L39)
+Defined in: [src/ships/slef.ts:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/slef.ts#L39)
 
 Exporting app's name, e.g. `"EDSY"`.
 
@@ -32,7 +32,7 @@ Exporting app's name, e.g. `"EDSY"`.
 
 > `readonly` `optional` **appURL?**: `string`
 
-Defined in: [src/ships/slef.ts:46](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/ships/slef.ts#L46)
+Defined in: [src/ships/slef.ts:46](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/slef.ts#L46)
 
 A link back to the build in the exporting app, when given.
 
@@ -42,7 +42,7 @@ A link back to the build in the exporting app, when given.
 
 > `readonly` **appVersion**: `string` \| `number`
 
-Defined in: [src/ships/slef.ts:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/ships/slef.ts#L44)
+Defined in: [src/ships/slef.ts:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/slef.ts#L44)
 
 Exporting app's version. The spec calls for a string; some apps emit a
 number, so both are accepted.

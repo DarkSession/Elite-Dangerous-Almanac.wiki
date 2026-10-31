@@ -2,7 +2,7 @@
 
 # Class: BodyPhysics
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L31)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L31)
 
 What a scanned body weighs, how dense it is, and what it pulls on.
 
@@ -18,7 +18,7 @@ The maths is ported from the Canonn Research Group's [canonn-signals](https://gi
 
 > `const` **GravitationalConstant**: `double` = `6.6743e-11`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:34](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L34)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:34](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L34)
 
 The gravitational constant, in cubic metres a kilogram a second squared.
 
@@ -26,7 +26,7 @@ The gravitational constant, in cubic metres a kilogram a second squared.
 
 > `const` **KilogramsPerEarthMass**: `double` = `5.972e24`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L37)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L37)
 
 One Earth mass in kilograms.
 
@@ -34,7 +34,7 @@ One Earth mass in kilograms.
 
 > `const` **KilogramsPerSolarMass**: `double` = `1.989e30`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:40](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L40)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:40](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L40)
 
 One solar mass in kilograms.
 
@@ -44,7 +44,7 @@ One solar mass in kilograms.
 
 > `static` **BulkDensity**(`body`): `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:65](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L65)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:65](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L65)
 
 How dense one body is, in kilograms a cubic metre.
 
@@ -72,7 +72,7 @@ The body is absent.
 
 > `static` **HillRadius**(`body`, `primary`): `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:131](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L131)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:131](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L131)
 
 How far one body holds satellites of its own, in metres.
 
@@ -106,7 +106,7 @@ Either body is absent.
 
 > `static` **Mass**(`body`): `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:53](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L53)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:53](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L53)
 
 What one body weighs, in kilograms.
 
@@ -138,7 +138,7 @@ The body is absent.
 
 > `static` **PrimaryAngularDiameter**(`body`, `primary`): `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:156](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L156)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:156](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L156)
 
 How wide the body it orbits looks from one body, in degrees.
 
@@ -172,7 +172,7 @@ Either body is absent.
 
 > `static` **RocheLimits**(`satellite`, `primary`): [`RocheLimits`](../wiki/DotNet.Astronomy.Record.RocheLimits)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:115](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L115)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:115](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L115)
 
 Where one body pulls another apart.
 
@@ -206,7 +206,7 @@ Either body is absent.
 
 > `static` **RocheLimitsForDensity**(`primary`, `satelliteDensityKgM3`): [`RocheLimits`](../wiki/DotNet.Astronomy.Record.RocheLimits)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L82)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyPhysics.cs#L82)
 
 Where one body pulls apart a satellite of a stated density.
 

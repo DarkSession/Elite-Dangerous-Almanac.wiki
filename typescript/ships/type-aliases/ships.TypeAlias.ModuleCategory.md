@@ -4,7 +4,7 @@
 
 > **ModuleCategory** = `"core"` \| `"internal"` \| `"hardpoint"` \| `"utility"`
 
-Defined in: [src/ships/modules.ts:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/ships/modules.ts#L91)
+Defined in: [src/ships/modules.ts:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/modules.ts#L91)
 
 Frontier's outfitting category — which kind of slot a module fits.
 

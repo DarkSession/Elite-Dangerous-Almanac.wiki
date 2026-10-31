@@ -4,7 +4,7 @@
 
 > **rocheLimitsForDensity**(`primary`, `satelliteDensityKgM3`): [`RocheLimits`](../wiki/astro.Interface.RocheLimits) \| `null`
 
-Defined in: [src/astro/body-physics.ts:175](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5ee125fe267a7f4604bb4f21d58809d776a4ebcb/typescript/src/astro/body-physics.ts#L175)
+Defined in: [src/astro/body-physics.ts:175](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/astro/body-physics.ts#L175)
 
 Roche limits around a primary for a satellite of a stated density.
 
