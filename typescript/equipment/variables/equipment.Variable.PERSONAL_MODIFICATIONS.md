@@ -4,7 +4,7 @@
 
 > `const` **PERSONAL\_MODIFICATIONS**: `Readonly`\<`Record`\<`string`, [`PersonalModification`](../wiki/equipment.Interface.PersonalModification)\>\>
 
-Defined in: [src/equipment/modifications.ts:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/equipment/modifications.ts#L79)
+Defined in: [src/equipment/modifications.ts:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/equipment/modifications.ts#L79)
 
 Every suit and weapon engineering recipe, keyed by recipe symbol.
 

@@ -4,7 +4,7 @@
 
 > **boxelCodeToAbsoluteBoxel**(`sizeClass`, `boxelCode`, `origin`): [`AbsoluteBoxel`](../wiki/astro.Interface.AbsoluteBoxel)
 
-Defined in: [src/astro/system-address.ts:109](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/astro/system-address.ts#L109)
+Defined in: [src/astro/system-address.ts:109](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/astro/system-address.ts#L109)
 
 Absolute boxel indices of a name's boxel code, relative to the galaxy origin.
 

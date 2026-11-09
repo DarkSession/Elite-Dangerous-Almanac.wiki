@@ -4,7 +4,7 @@
 
 > **hasPowerGenerationStats**\<`T`\>(`module`): `module is T & PowerGenerationStats`
 
-Defined in: [src/ships/module-capabilities.ts:151](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/module-capabilities.ts#L151)
+Defined in: [src/ships/module-capabilities.ts:151](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/module-capabilities.ts#L151)
 
 Test for complete power-generation stats.
 

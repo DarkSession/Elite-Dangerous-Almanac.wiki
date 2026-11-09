@@ -2,7 +2,7 @@
 
 # Interface: PreEngineeredModifier
 
-Defined in: [src/ships/pre-engineered.ts:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/pre-engineered.ts#L70)
+Defined in: [src/ships/pre-engineered.ts:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/pre-engineered.ts#L70)
 
 One hand-set stat change a pre-engineered variant arrives with.
 
@@ -17,7 +17,7 @@ article, not a roll.
 
 > `readonly` **label**: `string`
 
-Defined in: [src/ships/pre-engineered.ts:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/pre-engineered.ts#L72)
+Defined in: [src/ships/pre-engineered.ts:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/pre-engineered.ts#L72)
 
 Journal Modifier Label, e.g. `"PowerDraw"`, `"ArmourPenetration"`.
 
@@ -27,7 +27,7 @@ Journal Modifier Label, e.g. `"PowerDraw"`, `"ArmourPenetration"`.
 
 > `readonly` **method**: `"multiplicative"` \| `"additive"` \| `"overwrite"`
 
-Defined in: [src/ships/pre-engineered.ts:74](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/pre-engineered.ts#L74)
+Defined in: [src/ships/pre-engineered.ts:74](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/pre-engineered.ts#L74)
 
 How the value applies to the base stat.
 
@@ -37,7 +37,7 @@ How the value applies to the base stat.
 
 > `readonly` **value**: `number`
 
-Defined in: [src/ships/pre-engineered.ts:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/pre-engineered.ts#L79)
+Defined in: [src/ships/pre-engineered.ts:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/pre-engineered.ts#L79)
 
 The modifier value: a fraction for `multiplicative` (`0.5` is `+50%`), an absolute
 delta for `additive`, and the replacement value for `overwrite`.

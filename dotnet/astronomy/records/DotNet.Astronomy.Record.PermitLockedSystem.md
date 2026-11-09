@@ -2,7 +2,7 @@
 
 # Record: PermitLockedSystem
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L25)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Astronomy/PermitLocks.cs#L25)
 
 One system that asks for a permit of its own.
 

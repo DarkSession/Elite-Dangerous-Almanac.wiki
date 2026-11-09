@@ -4,7 +4,7 @@
 
 > **getEngineeringGroup**(`symbol`): [`EngineeringGroupId`](../wiki/ships.TypeAlias.EngineeringGroupId) \| `null`
 
-Defined in: [src/ships/engineering-options.ts:214](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/engineering-options.ts#L214)
+Defined in: [src/ships/engineering-options.ts:214](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/engineering-options.ts#L214)
 
 The group id a module is engineered as, or `null` when this catalogue does not group
 it.
@@ -13,8 +13,8 @@ it.
 ungrouped module that is the same as "has no engineering route". A few instead keep a
 Mercenary upgrade route: the Enzyme Missile Rack, fixed Mining Laser and Abrasion
 Blaster, size-5 and size-6 cargo racks, and size-5 class-2 Module Reinforcement Package
-have no stock menu, while their qualifying Mercenary articles take grades 2–5 of their
-bespoke recipes through `ships/pre-engineered`. The fixed community-goal cargo racks are
+have no stock menu, while their qualifying Mercenary articles take their bespoke recipes, which
+start at grade 2, through `ships/pre-engineered`. The fixed community-goal cargo racks are
 final articles.
 The build corpus also contains an unsupported declaration on the Mk II Plasma Shock
 Accelerator, which upstream denies every blueprint.

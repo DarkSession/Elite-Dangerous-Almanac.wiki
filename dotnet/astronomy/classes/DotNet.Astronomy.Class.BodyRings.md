@@ -2,7 +2,7 @@
 
 # Class: BodyRings
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L33)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L33)
 
 What a ring is made of, how thick it lies, and how fast it turns.
 
@@ -18,7 +18,7 @@ The maths is ported from the Canonn Research Group's [canonn-signals](https://gi
 
 > `const` **NominalRadiusFraction**: `double` = `3d / 8d`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L37)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L37)
 
 Where along a ring its period is taken, as a fraction of its width.
 
@@ -30,7 +30,7 @@ See [`Dynamics`](../wiki/DotNet.Astronomy.Class.BodyRings#dynamics) for where th
 
 > `const` **VisibleRingMaxWidth**: `double` = `1e9`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L45)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L45)
 
 The width below which the game draws a ring whatever its density, in metres.
 
@@ -42,7 +42,7 @@ See [`IsInvisible`](../wiki/DotNet.Astronomy.Class.BodyRings#isinvisible) for wh
 
 > `const` **VisibleRingMinSurfaceDensity**: `double` = `0.1`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L41)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L41)
 
 The surface density at or above which the game draws a ring, in tonnes a square kilometre.
 
@@ -56,7 +56,7 @@ See [`IsInvisible`](../wiki/DotNet.Astronomy.Class.BodyRings#isinvisible) for wh
 
 > `static` **Dynamics**(`ring`, `primary`): [`RingDynamics`](../wiki/DotNet.Astronomy.Record.RingDynamics)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:144](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L144)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:144](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L144)
 
 How fast one ring travels around what it orbits.
 
@@ -98,7 +98,7 @@ Either the ring or the primary is absent.
 
 > `static` **IsInvisible**(`ring`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:105](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L105)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:105](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L105)
 
 Whether a ring is spread too thin over too wide a span to be seen.
 
@@ -130,7 +130,7 @@ The ring is absent.
 
 > `static` **ParticleDensity**(`ringClass`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L55)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L55)
 
 How dense one ring's particles are, in kilograms a cubic metre.
 
@@ -158,7 +158,7 @@ The class is absent.
 
 > `static` **RocheLimits**(`ring`, `primary`): [`RocheLimits`](../wiki/DotNet.Astronomy.Record.RocheLimits)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:183](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L183)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:183](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L183)
 
 Where the body a ring is around pulls that ring's particles apart.
 
@@ -196,7 +196,7 @@ Either the ring or the primary is absent.
 
 > `static` **SurfaceDensity**(`ring`): `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L71)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyRings.cs#L71)
 
 How much mass one ring carries over its area, in tonnes a square kilometre.
 

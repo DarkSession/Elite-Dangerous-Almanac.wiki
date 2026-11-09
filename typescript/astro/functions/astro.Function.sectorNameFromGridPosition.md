@@ -4,7 +4,7 @@
 
 > **sectorNameFromGridPosition**(`position`): `string`
 
-Defined in: [src/astro/sector-name.ts:754](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/astro/sector-name.ts#L754)
+Defined in: [src/astro/sector-name.ts:754](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/astro/sector-name.ts#L754)
 
 The procedural sector name for a grid position.
 

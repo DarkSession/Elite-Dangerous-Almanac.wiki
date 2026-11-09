@@ -2,7 +2,7 @@
 
 # Record: Commodity
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/Commodity.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Commodities/Commodity.cs#L21)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/Commodity.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Commodities/Commodity.cs#L21)
 
 One tradable commodity in Frontier's market registry.
 

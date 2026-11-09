@@ -2,7 +2,7 @@
 
 # Enumeration: GameLocale
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:26](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L26)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:26](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L26)
 
 A language the shared localized-name catalogues carry.
 
@@ -20,7 +20,7 @@ A source can publish a translation whose spelling equals the English name. A loo
 
 > **En**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L29)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L29)
 
 English.
 
@@ -28,7 +28,7 @@ English.
 
 > **De**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L32)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L32)
 
 German.
 
@@ -36,7 +36,7 @@ German.
 
 > **Es**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L35)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L35)
 
 Spanish.
 
@@ -44,7 +44,7 @@ Spanish.
 
 > **Fr**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L38)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L38)
 
 French.
 
@@ -52,7 +52,7 @@ French.
 
 > **Pt**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L44)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L44)
 
 Portuguese. The stored spelling is the Brazilian Portuguese every accepted source publishes under a bare tag, so `pt-PT` selects it like any other regional tag.
 
@@ -60,6 +60,6 @@ Portuguese. The stored spelling is the Brazilian Portuguese every accepted sourc
 
 > **Ru**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L47)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Localization/GameLocale.cs#L47)
 
 Russian.

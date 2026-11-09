@@ -2,7 +2,7 @@
 
 # Interface: ExperimentalEffectUnchanged
 
-Defined in: [src/ships/ship-loadout.ts:307](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ship-loadout.ts#L307)
+Defined in: [src/ships/ship-loadout.ts:307](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ship-loadout.ts#L307)
 
 Effect-only edit that requested the fitted module's current effect.
 
@@ -12,7 +12,7 @@ Effect-only edit that requested the fitted module's current effect.
 
 > `readonly` **experimentalEffectSymbol**: `string` \| `null`
 
-Defined in: [src/ships/ship-loadout.ts:311](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ship-loadout.ts#L311)
+Defined in: [src/ships/ship-loadout.ts:311](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ship-loadout.ts#L311)
 
 Current effect symbol, or `null` when none is present.
 
@@ -22,6 +22,6 @@ Current effect symbol, or `null` when none is present.
 
 > `readonly` **kind**: `"unchanged"`
 
-Defined in: [src/ships/ship-loadout.ts:309](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ship-loadout.ts#L309)
+Defined in: [src/ships/ship-loadout.ts:309](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ship-loadout.ts#L309)
 
 Discriminator for a no-op edit.

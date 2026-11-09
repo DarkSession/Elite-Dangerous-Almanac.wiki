@@ -2,7 +2,7 @@
 
 # Interface: MobilityInput
 
-Defined in: [src/ships/mobility.ts:49](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/mobility.ts#L49)
+Defined in: [src/ships/mobility.ts:49](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/mobility.ts#L49)
 
 Everything [mobilityMetrics](../wiki/ships.Function.mobilityMetrics) needs about one loaded ship.
 
@@ -16,7 +16,7 @@ Everything [mobilityMetrics](../wiki/ships.Function.mobilityMetrics) needs about
 
 > `readonly` **boost**: `number`
 
-Defined in: [src/ships/mobility.ts:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/mobility.ts#L55)
+Defined in: [src/ships/mobility.ts:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/mobility.ts#L55)
 
 Finite non-negative hull boost speed at the thruster curve's `1` multiplier, in m/s.
 
@@ -26,7 +26,7 @@ Finite non-negative hull boost speed at the thruster curve's `1` multiplier, in 
 
 > `readonly` **mass**: `number`
 
-Defined in: [src/ships/mobility.ts:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/mobility.ts#L69)
+Defined in: [src/ships/mobility.ts:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/mobility.ts#L69)
 
 Finite non-negative loaded mass — hull, modules, fuel and cargo — in tonnes.
 
@@ -36,7 +36,7 @@ Finite non-negative loaded mass — hull, modules, fuel and cargo — in tonnes.
 
 > `readonly` **maximumSpeed**: `number`
 
-Defined in: [src/ships/mobility.ts:53](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/mobility.ts#L53)
+Defined in: [src/ships/mobility.ts:53](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/mobility.ts#L53)
 
 Finite hull speed at multiplier `1` and four ENG pips, in m/s, at least [minimumSpeed](#minimumspeed).
 
@@ -46,7 +46,7 @@ Finite hull speed at multiplier `1` and four ENG pips, in m/s, at least [minimum
 
 > `readonly` **minimumSpeed**: `number`
 
-Defined in: [src/ships/mobility.ts:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/mobility.ts#L51)
+Defined in: [src/ships/mobility.ts:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/mobility.ts#L51)
 
 Finite non-negative hull speed at multiplier `1` and zero ENG pips, in m/s.
 
@@ -56,7 +56,7 @@ Finite non-negative hull speed at multiplier `1` and zero ENG pips, in m/s.
 
 > `readonly` **minPitch**: `number`
 
-Defined in: [src/ships/mobility.ts:59](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/mobility.ts#L59)
+Defined in: [src/ships/mobility.ts:59](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/mobility.ts#L59)
 
 Finite hull pitch rate at zero ENG pips, in °/s from `0` through [pitch](#pitch).
 
@@ -66,7 +66,7 @@ Finite hull pitch rate at zero ENG pips, in °/s from `0` through [pitch](#pitch
 
 > `readonly` **minRoll**: `number`
 
-Defined in: [src/ships/mobility.ts:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/mobility.ts#L63)
+Defined in: [src/ships/mobility.ts:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/mobility.ts#L63)
 
 Finite hull roll rate at zero ENG pips, in °/s from `0` through [roll](#roll).
 
@@ -76,7 +76,7 @@ Finite hull roll rate at zero ENG pips, in °/s from `0` through [roll](#roll).
 
 > `readonly` **minYaw**: `number`
 
-Defined in: [src/ships/mobility.ts:67](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/mobility.ts#L67)
+Defined in: [src/ships/mobility.ts:67](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/mobility.ts#L67)
 
 Finite hull yaw rate at zero ENG pips, in °/s from `0` through [yaw](#yaw).
 
@@ -86,7 +86,7 @@ Finite hull yaw rate at zero ENG pips, in °/s from `0` through [yaw](#yaw).
 
 > `readonly` **pitch**: `number`
 
-Defined in: [src/ships/mobility.ts:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/mobility.ts#L57)
+Defined in: [src/ships/mobility.ts:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/mobility.ts#L57)
 
 Finite non-negative pitch rate at multiplier `1` and four ENG pips, in °/s.
 
@@ -96,7 +96,7 @@ Finite non-negative pitch rate at multiplier `1` and four ENG pips, in °/s.
 
 > `readonly` **roll**: `number`
 
-Defined in: [src/ships/mobility.ts:61](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/mobility.ts#L61)
+Defined in: [src/ships/mobility.ts:61](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/mobility.ts#L61)
 
 Finite non-negative roll rate at multiplier `1` and four ENG pips, in °/s.
 
@@ -106,7 +106,7 @@ Finite non-negative roll rate at multiplier `1` and four ENG pips, in °/s.
 
 > `readonly` `optional` **thrusters?**: [`ThrusterParams`](../wiki/ships.Interface.ThrusterParams) \| `null`
 
-Defined in: [src/ships/mobility.ts:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/mobility.ts#L71)
+Defined in: [src/ships/mobility.ts:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/mobility.ts#L71)
 
 The fitted thrusters' post-engineering curve, or no curve when none are fitted.
 
@@ -116,6 +116,6 @@ The fitted thrusters' post-engineering curve, or no curve when none are fitted.
 
 > `readonly` **yaw**: `number`
 
-Defined in: [src/ships/mobility.ts:65](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/mobility.ts#L65)
+Defined in: [src/ships/mobility.ts:65](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/mobility.ts#L65)
 
 Finite non-negative yaw rate at multiplier `1` and four ENG pips, in °/s.

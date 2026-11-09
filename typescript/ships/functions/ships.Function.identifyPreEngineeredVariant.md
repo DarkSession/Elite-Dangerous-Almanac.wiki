@@ -4,7 +4,7 @@
 
 > **identifyPreEngineeredVariant**(`module`): [`PreEngineeredVariant`](../wiki/ships.Interface.PreEngineeredVariant) \| `null`
 
-Defined in: [src/ships/pre-engineered-stats.ts:280](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/pre-engineered-stats.ts#L280)
+Defined in: [src/ships/pre-engineered-stats.ts:280](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/pre-engineered-stats.ts#L280)
 
 Identify the fixed pre-engineered/reward variant described by a fitted loadout module.
 
@@ -17,7 +17,7 @@ after purchase (the V1 frame-shift drives are the common example).
 Mercenary articles are the exception: their bespoke blueprint is available only after
 buying the article, while their unpublished purchase modifier block cannot identify it.
 The module symbol and blueprint therefore identify the purchase at grade 1 and after
-upgrading it through grades 2–5. The fitted grade and experimental effect remain the
+upgrading it through its recipe, which starts at grade 2. The fitted grade and experimental effect remain the
 loadout's current engineering state; the returned variant carries the original purchase
 grade, Merc Coin price and, on the rows sold with one, the effect the shop bakes
 in. So a capture that states a different effect, or none, still identifies the article

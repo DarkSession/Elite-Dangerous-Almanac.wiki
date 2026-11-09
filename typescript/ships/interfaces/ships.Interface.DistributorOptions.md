@@ -2,7 +2,7 @@
 
 # Interface: DistributorOptions
 
-Defined in: [src/ships/build-metrics.ts:205](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/build-metrics.ts#L205)
+Defined in: [src/ships/build-metrics.ts:205](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/build-metrics.ts#L205)
 
 Optional SYS, ENG and WEP allocations for [BuildMetrics.distributorMetricsResult](../wiki/ships.Class.BuildMetrics#distributormetricsresult).
 
@@ -12,7 +12,7 @@ Optional SYS, ENG and WEP allocations for [BuildMetrics.distributorMetricsResult
 
 > `readonly` `optional` **enginesPips?**: `number`
 
-Defined in: [src/ships/build-metrics.ts:209](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/build-metrics.ts#L209)
+Defined in: [src/ships/build-metrics.ts:209](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/build-metrics.ts#L209)
 
 Pips assigned to the engines capacitor, `0`–`4`. Defaults to `4`.
 
@@ -22,7 +22,7 @@ Pips assigned to the engines capacitor, `0`–`4`. Defaults to `4`.
 
 > `readonly` `optional` **systemsPips?**: `number`
 
-Defined in: [src/ships/build-metrics.ts:207](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/build-metrics.ts#L207)
+Defined in: [src/ships/build-metrics.ts:207](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/build-metrics.ts#L207)
 
 Pips assigned to the systems capacitor, `0`–`4`. Defaults to `4`.
 
@@ -32,6 +32,6 @@ Pips assigned to the systems capacitor, `0`–`4`. Defaults to `4`.
 
 > `readonly` `optional` **weaponsPips?**: `number`
 
-Defined in: [src/ships/build-metrics.ts:211](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/build-metrics.ts#L211)
+Defined in: [src/ships/build-metrics.ts:211](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/build-metrics.ts#L211)
 
 Pips assigned to the weapons capacitor, `0`–`4`. Defaults to `4`.

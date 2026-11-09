@@ -4,7 +4,7 @@
 
 > **getPersonalModificationCost**(`symbol`): readonly [`PersonalEngineeringIngredient`](../wiki/equipment.Interface.PersonalEngineeringIngredient)[] \| `null`
 
-Defined in: [src/equipment/modification-costs.ts:49](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/equipment/modification-costs.ts#L49)
+Defined in: [src/equipment/modification-costs.ts:49](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/equipment/modification-costs.ts#L49)
 
 Look up a personal modification's one-application material cost.
 

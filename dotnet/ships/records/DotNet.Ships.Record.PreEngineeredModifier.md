@@ -2,7 +2,7 @@
 
 # Record: PreEngineeredModifier
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L41)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L41)
 
 One hand-set stat change a pre-engineered variant arrives with.
 

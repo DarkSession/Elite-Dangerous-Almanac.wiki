@@ -2,7 +2,7 @@
 
 # Interface: ReloadTime
 
-Defined in: [src/equipment/weapons.ts:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/equipment/weapons.ts#L39)
+Defined in: [src/equipment/weapons.ts:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/equipment/weapons.ts#L39)
 
 A weapon's magazine reload time, before and after the Reload Speed modification.
 
@@ -12,7 +12,7 @@ A weapon's magazine reload time, before and after the Reload Speed modification.
 
 > `readonly` **default**: `number`
 
-Defined in: [src/equipment/weapons.ts:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/equipment/weapons.ts#L41)
+Defined in: [src/equipment/weapons.ts:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/equipment/weapons.ts#L41)
 
 Seconds to reload the weapon as it ships, e.g. `2.7` for 2.7 s.
 
@@ -22,6 +22,6 @@ Seconds to reload the weapon as it ships, e.g. `2.7` for 2.7 s.
 
 > `readonly` **upgraded**: `number`
 
-Defined in: [src/equipment/weapons.ts:43](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/equipment/weapons.ts#L43)
+Defined in: [src/equipment/weapons.ts:43](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/equipment/weapons.ts#L43)
 
 Seconds to reload with the Reload Speed modification fitted, e.g. `2.16` for 2.16 s.

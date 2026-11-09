@@ -2,7 +2,7 @@
 
 # Interface: Ship
 
-Defined in: [src/ships/ships.ts:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L44)
+Defined in: [src/ships/ships.ts:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L44)
 
 One ship hull — its **identity, stats and slot layout** in one record.
 
@@ -29,7 +29,7 @@ installed values at zero/four ENG pips.
 
 > `readonly` **baseArmour**: `number`
 
-Defined in: [src/ships/ships.ts:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L85)
+Defined in: [src/ships/ships.ts:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L85)
 
 Base armour (hull hit points) before reinforcement.
 
@@ -39,7 +39,7 @@ Base armour (hull hit points) before reinforcement.
 
 > `readonly` **baseShieldStrength**: `number`
 
-Defined in: [src/ships/ships.ts:83](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L83)
+Defined in: [src/ships/ships.ts:83](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L83)
 
 Base shield strength, in megajoules, before generator and boosters.
 
@@ -49,7 +49,7 @@ Base shield strength, in megajoules, before generator and boosters.
 
 > `readonly` **boost**: `number`
 
-Defined in: [src/ships/ships.ts:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L81)
+Defined in: [src/ships/ships.ts:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L81)
 
 Boost speed, in metres per second.
 
@@ -59,7 +59,7 @@ Boost speed, in metres per second.
 
 > `readonly` **core**: [`CoreSlots`](../wiki/ships.Interface.CoreSlots)
 
-Defined in: [src/ships/ships.ts:135](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L135)
+Defined in: [src/ships/ships.ts:135](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L135)
 
 The seven core-internal mount sizes.
 
@@ -69,7 +69,7 @@ The seven core-internal mount sizes.
 
 > `readonly` **crew**: `number`
 
-Defined in: [src/ships/ships.ts:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L91)
+Defined in: [src/ships/ships.ts:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L91)
 
 Number of crew seats (SLF/multicrew).
 
@@ -79,7 +79,7 @@ Number of crew seats (SLF/multicrew).
 
 > `readonly` `optional` **entitlement?**: `string`
 
-Defined in: [src/ships/ships.ts:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L70)
+Defined in: [src/ships/ships.ts:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L70)
 
 Frontier's DLC / purchase-grant entitlement token, e.g.
 `"ELITE_HORIZONS_V_PLANETARY_LANDINGS"`.
@@ -97,7 +97,7 @@ token is not known, so the field is absent
 
 > `readonly` **hardness**: `number`
 
-Defined in: [src/ships/ships.ts:87](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L87)
+Defined in: [src/ships/ships.ts:87](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L87)
 
 Hull hardness — resistance to armour piercing.
 
@@ -107,7 +107,7 @@ Hull hardness — resistance to armour piercing.
 
 > `readonly` **hardpoints**: readonly [`HardpointSlotSpec`](../wiki/ships.Interface.HardpointSlotSpec)[]
 
-Defined in: [src/ships/ships.ts:143](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L143)
+Defined in: [src/ships/ships.ts:143](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L143)
 
 Weapon hardpoints, largest first (1 Small – 4 Huge). A mount carries a
 `restriction` only when it takes one family of weapons and nothing else — on
@@ -121,7 +121,7 @@ on the Anaconda Mk II's `LargeHardpoint3` and `LargeHardpoint4` alone.
 
 > `readonly` **heatCapacity**: `number`
 
-Defined in: [src/ships/ships.ts:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L93)
+Defined in: [src/ships/ships.ts:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L93)
 
 Heat capacity — how much heat the hull absorbs before taking damage.
 
@@ -131,7 +131,7 @@ Heat capacity — how much heat the hull absorbs before taking damage.
 
 > `readonly` **heatDissipation**: `number`
 
-Defined in: [src/ships/ships.ts:106](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L106)
+Defined in: [src/ships/ships.ts:106](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L106)
 
 Maximum heat dissipation, in thermal-load units per second — the heat the hull
 sheds at heat level `1`, and the load a build can carry indefinitely.
@@ -151,7 +151,7 @@ carries a value, from the Hauler's `16.2` through the Cutter's `72.58`.
 
 > `readonly` **hullCost**: `number`
 
-Defined in: [src/ships/ships.ts:113](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L113)
+Defined in: [src/ships/ships.ts:113](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L113)
 
 Standard price of the **hull alone**, in credits, before any discount. This is
 the figure a shipyard quotes when you already own the modules.
@@ -162,7 +162,7 @@ the figure a shipyard quotes when you already own the modules.
 
 > `readonly` **hullMass**: `number`
 
-Defined in: [src/ships/ships.ts:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L75)
+Defined in: [src/ships/ships.ts:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L75)
 
 Empty-hull mass, in tonnes. A build's unladen mass is this plus every fitted module.
 
@@ -172,7 +172,7 @@ Empty-hull mass, in tonnes. A build's unladen mass is this plus every fitted mod
 
 > `readonly` **manufacturer**: `string`
 
-Defined in: [src/ships/ships.ts:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L57)
+Defined in: [src/ships/ships.ts:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L57)
 
 Hull manufacturer as the shipyard names it, e.g. `"Faulcon DeLacy"`.
 
@@ -182,7 +182,7 @@ Hull manufacturer as the shipyard names it, e.g. `"Faulcon DeLacy"`.
 
 > `readonly` **masslock**: `number`
 
-Defined in: [src/ships/ships.ts:89](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L89)
+Defined in: [src/ships/ships.ts:89](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L89)
 
 Mass-lock factor — how strongly the hull impedes a smaller ship's FSD.
 
@@ -192,7 +192,7 @@ Mass-lock factor — how strongly the hull impedes a smaller ship's FSD.
 
 > `readonly` **maximumSpeed**: `number`
 
-Defined in: [src/ships/ships.ts:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L79)
+Defined in: [src/ships/ships.ts:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L79)
 
 Speed at four ENG pips, in metres per second.
 
@@ -202,7 +202,7 @@ Speed at four ENG pips, in metres per second.
 
 > `readonly` **minimumSpeed**: `number`
 
-Defined in: [src/ships/ships.ts:77](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L77)
+Defined in: [src/ships/ships.ts:77](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L77)
 
 Speed at zero ENG pips, in metres per second.
 
@@ -212,7 +212,7 @@ Speed at zero ENG pips, in metres per second.
 
 > `readonly` **minPitch**: `number`
 
-Defined in: [src/ships/ships.ts:120](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L120)
+Defined in: [src/ships/ships.ts:120](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L120)
 
 Pitch rate at zero ENG pips, in degrees per second from `0` through [pitch](#pitch).
 
@@ -222,7 +222,7 @@ Pitch rate at zero ENG pips, in degrees per second from `0` through [pitch](#pit
 
 > `readonly` **minRoll**: `number`
 
-Defined in: [src/ships/ships.ts:124](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L124)
+Defined in: [src/ships/ships.ts:124](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L124)
 
 Roll rate at zero ENG pips, in degrees per second from `0` through [roll](#roll).
 
@@ -232,7 +232,7 @@ Roll rate at zero ENG pips, in degrees per second from `0` through [roll](#roll)
 
 > `readonly` **minYaw**: `number`
 
-Defined in: [src/ships/ships.ts:128](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L128)
+Defined in: [src/ships/ships.ts:128](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L128)
 
 Yaw rate at zero ENG pips, in degrees per second from `0` through [yaw](#yaw).
 
@@ -242,7 +242,7 @@ Yaw rate at zero ENG pips, in degrees per second from `0` through [yaw](#yaw).
 
 > `readonly` **name**: `string`
 
-Defined in: [src/ships/ships.ts:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L55)
+Defined in: [src/ships/ships.ts:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L55)
 
 Installed English display name, e.g. `"Imperial Clipper"`. Unique across the catalogue.
 
@@ -252,7 +252,7 @@ Installed English display name, e.g. `"Imperial Clipper"`. Unique across the cat
 
 > `readonly` **optional**: readonly [`OptionalSlotSpec`](../wiki/ships.Interface.OptionalSlotSpec)[]
 
-Defined in: [src/ships/ships.ts:152](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L152)
+Defined in: [src/ships/ships.ts:152](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L152)
 
 Optional-internal mounts, largest first. A mount carries a `name` only where the
 game's slot key is not what `enumerateSlots` would number it — the Anaconda's
@@ -265,7 +265,7 @@ game's slot key is not what `enumerateSlots` would number it — the Anaconda's
 
 > `readonly` **pitch**: `number`
 
-Defined in: [src/ships/ships.ts:122](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L122)
+Defined in: [src/ships/ships.ts:122](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L122)
 
 Pitch rate at four ENG pips, in degrees per second.
 
@@ -275,7 +275,7 @@ Pitch rate at four ENG pips, in degrees per second.
 
 > `readonly` **reserveFuelCapacity**: `number`
 
-Defined in: [src/ships/ships.ts:108](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L108)
+Defined in: [src/ships/ships.ts:108](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L108)
 
 Reserve tank capacity, in tonnes (feeds the main tank from empty).
 
@@ -285,7 +285,7 @@ Reserve tank capacity, in tonnes (feeds the main tank from empty).
 
 > `readonly` **retailCost**: `number`
 
-Defined in: [src/ships/ships.ts:118](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L118)
+Defined in: [src/ships/ships.ts:118](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L118)
 
 Standard price of the hull **with its default module loadout**, in credits — the
 "retail" price a shipyard shows for a ready-to-fly ship. Always ≥ [hullCost](#hullcost).
@@ -296,7 +296,7 @@ Standard price of the hull **with its default module loadout**, in credits — t
 
 > `readonly` **roll**: `number`
 
-Defined in: [src/ships/ships.ts:126](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L126)
+Defined in: [src/ships/ships.ts:126](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L126)
 
 Roll rate at four ENG pips, in degrees per second.
 
@@ -306,7 +306,7 @@ Roll rate at four ENG pips, in degrees per second.
 
 > `readonly` **size**: `"small"` \| `"medium"` \| `"large"`
 
-Defined in: [src/ships/ships.ts:59](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L59)
+Defined in: [src/ships/ships.ts:59](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L59)
 
 Landing-pad size class required by the hull.
 
@@ -316,7 +316,7 @@ Landing-pad size class required by the hull.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/ships/ships.ts:53](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L53)
+Defined in: [src/ships/ships.ts:53](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L53)
 
 Internal identifier, e.g. `"Empire_Trader"` (Imperial Clipper).
 
@@ -332,7 +332,7 @@ This is the hull's key — Frontier's numeric ship-type id is not carried.
 
 > `readonly` **utility**: `number`
 
-Defined in: [src/ships/ships.ts:145](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L145)
+Defined in: [src/ships/ships.ts:145](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L145)
 
 Number of tiny utility mounts.
 
@@ -342,6 +342,6 @@ Number of tiny utility mounts.
 
 > `readonly` **yaw**: `number`
 
-Defined in: [src/ships/ships.ts:130](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/ships.ts#L130)
+Defined in: [src/ships/ships.ts:130](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/ships.ts#L130)
 
 Yaw rate at four ENG pips, in degrees per second.

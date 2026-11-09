@@ -2,7 +2,7 @@
 
 # Enumeration: NebulaType
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:9](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L9)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:9](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L9)
 
 How the catalogue classes one nebula.
 
@@ -12,7 +12,7 @@ How the catalogue classes one nebula.
 
 > **Real**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:12](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L12)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:12](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L12)
 
 A real nebula or dark region the game models under its own name.
 
@@ -20,7 +20,7 @@ A real nebula or dark region the game models under its own name.
 
 > **Planetary**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:15](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L15)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:15](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L15)
 
 A planetary nebula, catalogued at the system it surrounds.
 
@@ -28,6 +28,6 @@ A planetary nebula, catalogued at the system it surrounds.
 
 > **Procgen**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:18](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L18)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:18](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L18)
 
 A nebula the generator made, catalogued at a system beside it.

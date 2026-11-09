@@ -4,6 +4,6 @@
 
 > `const` **BASE\_BOXEL\_LY**: `10` = `10`
 
-Defined in: [src/astro/mass-code.ts:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/astro/mass-code.ts#L19)
+Defined in: [src/astro/mass-code.ts:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/astro/mass-code.ts#L19)
 
 Edge length of an `a`-class boxel, in light-years.

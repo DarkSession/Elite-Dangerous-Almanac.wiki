@@ -4,7 +4,7 @@
 
 > **getPersonalToolById**(`id`): [`PersonalTool`](../wiki/equipment.Interface.PersonalTool) \| `null`
 
-Defined in: [src/equipment/tools.ts:111](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/equipment/tools.ts#L111)
+Defined in: [src/equipment/tools.ts:111](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/equipment/tools.ts#L111)
 
 Look up a suit tool by its library id, case-insensitively.
 

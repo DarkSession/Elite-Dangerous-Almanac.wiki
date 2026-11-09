@@ -4,7 +4,7 @@
 
 > **calculateUnladenMass**(`hullMass`, `modules`): `number`
 
-Defined in: [src/ships/loadout-calculations.ts:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/loadout-calculations.ts#L98)
+Defined in: [src/ships/loadout-calculations.ts:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/loadout-calculations.ts#L98)
 
 Sum hull and fitted-module mass, in tonnes.
 

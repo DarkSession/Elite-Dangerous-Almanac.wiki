@@ -2,7 +2,7 @@
 
 # Class: BlueprintCosts
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs#L32)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs#L32)
 
 The blueprint cost catalogue: material shopping lists kept apart from blueprint mechanics, so a caller who only prices a recipe loads neither the mechanics nor a whole build.
 
@@ -16,7 +16,7 @@ Its identifiers and grade sets are the craftable subset of [`BlueprintCatalogue`
 
 > `static` **All**: `IReadOnlyDictionary<string, IReadOnlyDictionary<int, IReadOnlyList<`[`EngineeringMaterial`](../wiki/DotNet.Ships.Record.EngineeringMaterial)`>>>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs#L44)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs:44](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs#L44)
 
 Every craftable blueprint's per-roll material recipes, keyed by Frontier symbol and then by grade. Lookups on the outer map ignore case.
 
@@ -24,13 +24,13 @@ Every craftable blueprint's per-roll material recipes, keyed by Frontier symbol 
 
 > `static` **MercCoinCosts**: `IReadOnlyDictionary<string, IReadOnlyDictionary<int, int>>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs#L57)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs#L57)
 
 The Merc Coin charged per roll by every blueprint that charges any, keyed by Frontier symbol and then by grade. Lookups on the outer map ignore case.
 
 #### Remarks
 
-A small subset of [`All`](../wiki/DotNet.Ships.Class.BlueprintCosts#all)'s identifiers, in two shapes. Most are the bespoke grade 2 through 5 recipes that only a Mercenary article, bought already at grade 1, can be taken through. The others are ordinary engineering-menu recipes spanning grades 1 through 5 that bill the currency too. Every other blueprint is absent rather than zero.
+A small subset of [`All`](../wiki/DotNet.Ships.Class.BlueprintCosts#all)'s identifiers, in two shapes. Most are the bespoke recipes, starting at grade 2, that only a Mercenary article, bought already at grade 1, can be taken through. The others are ordinary engineering-menu recipes spanning grades 1 through 5 that bill the currency too. Every other blueprint is absent rather than zero.
 
 ## Methods
 
@@ -38,7 +38,7 @@ A small subset of [`All`](../wiki/DotNet.Ships.Class.BlueprintCosts#all)'s ident
 
 > `static` **Find**(`blueprintSymbol`): `IReadOnlyDictionary<int, IReadOnlyList<`[`EngineeringMaterial`](../wiki/DotNet.Ships.Record.EngineeringMaterial)`>>?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs#L72)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs#L72)
 
 Finds all per-grade material recipes for one blueprint.
 
@@ -64,7 +64,7 @@ The material half only. Use [`FindGradeCost`](../wiki/DotNet.Ships.Class.Bluepri
 
 > `static` **FindClimbCost**(`blueprintSymbol`, `grade`, `currentGrade?`): [`BlueprintCost`](../wiki/DotNet.Ships.Record.BlueprintCost)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs:141](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs#L141)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs:141](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs#L141)
 
 Computes the total cost of engineering a module up to a grade: every grade it still has to climb, each rolled the number of times it takes to complete, summed into one shopping list and one Merc Coin total.
 
@@ -98,7 +98,7 @@ The summed materials and Merc Coin total, or `null` when no ordinary craft cost 
 
 Grade N takes N rolls to fill its progress bar, and each roll costs that grade's recipe once, so the climb is weighted rather than a plain sum, for the materials and the Merc Coin alike. To price one grade's complete progression, set the completed grade to one below the target; use [`FindGradeCost`](../wiki/DotNet.Ships.Class.BlueprintCosts#findgradecost) for a single roll.
 
-A Mercenary article is bought at grade 1 and its recipe defines grades 2 through 5, so pass 1 to price what an engineer can still add.
+A Mercenary article is bought at grade 1 and its recipe starts at grade 2, so pass 1 to price what an engineer can still add.
 
 This is the blueprint cost alone. An experimental effect is a separate application costing materials only; fold its cost in with [`Engineering.SumMaterials`](../wiki/DotNet.Ships.Class.Engineering#summaterials).
 
@@ -112,7 +112,7 @@ This is the blueprint cost alone. An experimental effect is a separate applicati
 
 > `static` **FindGradeCost**(`blueprintSymbol`, `grade`): [`BlueprintCost`](../wiki/DotNet.Ships.Record.BlueprintCost)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs#L85)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs#L85)
 
 Finds what one roll at one blueprint grade costs.
 

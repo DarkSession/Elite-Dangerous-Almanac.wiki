@@ -2,7 +2,7 @@
 
 # Class: Distributor
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs#L72)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs#L72)
 
 The power distributor's capacitor capacities and pip-scaled recharge rates.
 
@@ -18,7 +18,7 @@ The SYS and WEP curves follow EDCD/Coriolis. The ENG curve is cross-checked agai
 
 > `static` **Metrics**(`input`): [`DistributorMetrics`](../wiki/DotNet.Ships.Record.DistributorMetrics)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs#L91)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs#L91)
 
 Calculates the SYS, ENG and WEP recharge at one set of pip allocations.
 

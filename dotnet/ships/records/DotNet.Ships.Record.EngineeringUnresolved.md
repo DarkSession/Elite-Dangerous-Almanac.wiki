@@ -2,13 +2,13 @@
 
 # Record: EngineeringUnresolved
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutImportOutcome.cs:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutImportOutcome.cs#L71)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutImportOutcome.cs:73](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutImportOutcome.cs#L73)
 
 The source stated engineering with no modifiers, and what it named could not be rolled, so the module keeps the figures of an unengineered one.
 
 ## Remarks
 
-An unknown or unoffered blueprint, an unoffered experimental effect, a grade or a quality outside the recipe, and a base stat the catalogues do not carry all read this way.
+An unknown or unoffered blueprint, an unoffered experimental effect, a grade or a quality outside the recipe, and a base stat the catalogues do not carry all read this way. A bought Mercenary article keeps its grade-1 figures instead: https://github.com/Elite-Dangerous-Almanac/Almanac-Core/issues/102.
 
 ## Constructors
 

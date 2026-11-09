@@ -4,7 +4,7 @@
 
 > **LoadoutImportOutcome** = \{ `action`: `"emptied"`; `slot`: `string`; `sourceSymbol`: `string`; \} \| \{ `action`: `"defaulted"`; `replacementSymbol`: `string`; `slot`: `string`; `sourceSymbol`: `string` \| `null`; \} \| \{ `action`: `"unresolvedEngineering"`; `blueprintSymbol`: `string`; `slot`: `string`; `sourceSymbol`: `string`; \} \| \{ `action`: `"ambiguousEngineering"`; `blueprintSymbol`: `string`; `preEngineeredVariant`: [`PreEngineeredVariant`](../wiki/ships.Interface.PreEngineeredVariant); `slot`: `string`; `sourceSymbol`: `string`; \} \| \{ `action`: `"rerolledEngineering"`; `blueprintSymbol`: `string`; `slot`: `string`; `sourceSymbol`: `string`; \}
 
-Defined in: [src/ships/loadout-import-outcome.ts:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/loadout-import-outcome.ts#L33)
+Defined in: [src/ships/loadout-import-outcome.ts:34](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/loadout-import-outcome.ts#L34)
 
 A change made while normalizing a journal or SLEF loadout against the catalogues.
 
@@ -180,7 +180,8 @@ article whenever the source left none they can hold — with a `null` `sourceSym
 the source named nothing there at all. A module whose source stated a recipe and no
 `Modifiers` reports `unresolvedEngineering` when neither a craftable recipe nor a
 catalogued article answers to what it named, because that module alone keeps the
-figures of an unengineered one. Two further entries report a *reading* the
+figures of an unengineered one. A bought Mercenary article keeps its grade-1 figures instead:
+https://github.com/Elite-Dangerous-Almanac/Almanac-Core/issues/102. Two further entries report a *reading* the
 import chose rather than a change it made: `ambiguousEngineering` where an identity-only
 block was rolled while a catalogued article answers to it just as well, and
 `rerolledEngineering` where a stated modifier block moved nothing the module has and the

@@ -4,7 +4,7 @@
 
 > **getBlueprintCost**(`blueprintSymbol`, `grade`, `currentGrade?`): [`BlueprintCost`](../wiki/ships.blueprint-costs.Interface.BlueprintCost) \| `null`
 
-Defined in: [src/ships/blueprint-costs.ts:212](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/blueprint-costs.ts#L212)
+Defined in: [src/ships/blueprint-costs.ts:212](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/blueprint-costs.ts#L212)
 
 Compute the **total** cost of engineering a module up to a grade — every grade the
 module still has to climb, each rolled the number of times it takes to complete,
@@ -19,7 +19,7 @@ only what remains. Each grade `g` in `currentGrade + 1 … grade` contributes
 `g ·` (grade `g`'s cost). To price a single grade's complete progression, set
 `currentGrade` to `grade − 1`; use [getBlueprintGradeCost](../wiki/ships.blueprint-costs.Function.getBlueprintGradeCost) for one roll.
 
-A Mercenary article is bought at grade 1 and its recipe defines grades 2–5, so pass
+A Mercenary article is bought at grade 1 and its recipe starts at grade 2, so pass
 `1` to price what an engineer can still add. The ordinary-menu recipes that also bill
 Merc Coin, `FuelScoop_Efficiency` and the `*Laser_ThermalPlasmaConversion` recipes,
 define grades 1–5 on a stock module and climb from `0` like any other recipe.

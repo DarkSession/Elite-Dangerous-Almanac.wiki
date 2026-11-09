@@ -2,7 +2,7 @@
 
 # Record: HeatWeapon
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L17)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/Heat.cs#L17)
 
 One enabled weapon's contribution to a build's heat.
 

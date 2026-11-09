@@ -4,7 +4,7 @@
 
 > `const` **BLUEPRINT\_MERC\_COIN\_COSTS**: `Readonly`\<`Record`\<`string`, [`BlueprintMercCoinCosts`](../wiki/ships.blueprint-costs.TypeAlias.BlueprintMercCoinCosts)\>\>
 
-Defined in: [src/ships/blueprint-costs.ts:287](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/blueprint-costs.ts#L287)
+Defined in: [src/ships/blueprint-costs.ts:287](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/blueprint-costs.ts#L287)
 
 The Merc Coin charged per roll by every blueprint that charges any, keyed by Frontier
 symbol and then grade.
@@ -14,7 +14,7 @@ symbol and then grade.
 The raw catalogue behind [BlueprintCost.mercCoins](../wiki/ships.blueprint-costs.Interface.BlueprintCost#merccoins); reach for
 [getBlueprintCost](../wiki/ships.blueprint-costs.Function.getBlueprintCost) or [getBlueprintGradeCost](../wiki/ships.blueprint-costs.Function.getBlueprintGradeCost) unless you want the table
 itself. A small subset of [BLUEPRINT\_COSTS](../wiki/ships.blueprint-costs.Variable.BLUEPRINT_COSTS)'s ids, in two shapes. Most are the
-bespoke grade-2–5 recipes that only a Mercenary article, bought
+bespoke recipes, starting at grade 2, that only a Mercenary article, bought
 already at grade 1, can be taken through. The others are ordinary
 engineering-menu recipes spanning grades 1–5 that happen to bill the currency too:
 `FuelScoop_Efficiency` and the `*Laser_ThermalPlasmaConversion` recipes. Every other
@@ -26,6 +26,6 @@ never folded into a material list.
 ```ts
 import { BLUEPRINT_MERC_COIN_COSTS } from '@elite-dangerous-almanac/core/ships/blueprint-costs';
 
-BLUEPRINT_MERC_COIN_COSTS['CargoRackS5C1_Extended']; // -> { '2': 5, '3': 10, '4': 15, '5': 30 }
+BLUEPRINT_MERC_COIN_COSTS['CargoRackS5C1_Extended']; // -> { '2': 5, '3': 10, '4': 15 }
 Object.hasOwn(BLUEPRINT_MERC_COIN_COSTS, 'FSD_LongRange'); // -> false
 ```
