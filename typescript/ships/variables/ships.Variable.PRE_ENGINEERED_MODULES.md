@@ -4,7 +4,7 @@
 
 > `const` **PRE\_ENGINEERED\_MODULES**: readonly [`PreEngineeredVariant`](../wiki/ships.Interface.PreEngineeredVariant)[]
 
-Defined in: [src/ships/pre-engineered.ts:164](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/pre-engineered.ts#L164)
+Defined in: [src/ships/pre-engineered.ts:164](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/pre-engineered.ts#L164)
 
 Every pre-engineered module variant, whether purchased, unlocked or awarded.
 

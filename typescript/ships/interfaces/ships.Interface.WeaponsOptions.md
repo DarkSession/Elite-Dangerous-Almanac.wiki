@@ -2,7 +2,7 @@
 
 # Interface: WeaponsOptions
 
-Defined in: [src/ships/build-metrics.ts:199](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/build-metrics.ts#L199)
+Defined in: [src/ships/build-metrics.ts:199](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/build-metrics.ts#L199)
 
 Optional WEP allocation for [BuildMetrics.weaponsCapacitorMetrics](../wiki/ships.Class.BuildMetrics#weaponscapacitormetrics).
 
@@ -12,6 +12,6 @@ Optional WEP allocation for [BuildMetrics.weaponsCapacitorMetrics](../wiki/ships
 
 > `readonly` `optional` **weaponsPips?**: `number`
 
-Defined in: [src/ships/build-metrics.ts:201](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/build-metrics.ts#L201)
+Defined in: [src/ships/build-metrics.ts:201](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/build-metrics.ts#L201)
 
 Pips assigned to the weapons capacitor, `0`–`4`. Defaults to `4`.

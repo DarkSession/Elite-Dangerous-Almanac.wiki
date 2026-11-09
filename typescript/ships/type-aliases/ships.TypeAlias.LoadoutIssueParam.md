@@ -4,7 +4,7 @@
 
 > **LoadoutIssueParam** = `string` \| `number` \| readonly `string`[]
 
-Defined in: [src/ships/loadout-validation.ts:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/loadout-validation.ts#L79)
+Defined in: [src/ships/loadout-validation.ts:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/loadout-validation.ts#L79)
 
 One language-neutral value carried by a structured loadout diagnostic: a scalar
 string/number, or a string list the consumer can format for its locale. Paired name

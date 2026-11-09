@@ -2,7 +2,7 @@
 
 # Interface: HeatState
 
-Defined in: [src/ships/heat.ts:173](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/heat.ts#L173)
+Defined in: [src/ships/heat.ts:173](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/heat.ts#L173)
 
 A build's heat under one set of circumstances.
 
@@ -12,7 +12,7 @@ A build's heat under one set of circumstances.
 
 > `readonly` **gauge**: `number`
 
-Defined in: [src/ships/heat.ts:190](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/heat.ts#L190)
+Defined in: [src/ships/heat.ts:190](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/heat.ts#L190)
 
 [heatLevel](#heatlevel) as the ship's heat gauge reads it: `1` is `100%`, the point at
 which modules start taking heat damage. `Infinity` when the heat never settles.
@@ -23,7 +23,7 @@ which modules start taking heat damage. `Infinity` when the heat never settles.
 
 > `readonly` **heatLevel**: `number`
 
-Defined in: [src/ships/heat.ts:185](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/heat.ts#L185)
+Defined in: [src/ships/heat.ts:185](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/heat.ts#L185)
 
 The heat level this load settles at, or `Infinity` when it settles nowhere
 because the load exceeds the hull's dissipation.
@@ -40,7 +40,7 @@ same number as the cockpit shows it.
 
 > `readonly` **overheats**: `boolean`
 
-Defined in: [src/ships/heat.ts:192](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/heat.ts#L192)
+Defined in: [src/ships/heat.ts:192](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/heat.ts#L192)
 
 Whether heat climbs past `100%` — `true` exactly when the load exceeds dissipation.
 
@@ -50,7 +50,7 @@ Whether heat climbs past `100%` — `true` exactly when the load exceeds dissipa
 
 > `readonly` **secondsToOverheat**: `number` \| `null`
 
-Defined in: [src/ships/heat.ts:204](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/heat.ts#L204)
+Defined in: [src/ships/heat.ts:204](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/heat.ts#L204)
 
 Seconds from the moment this scenario starts until the gauge reaches `100%`, or
 `null` when it never does.
@@ -69,6 +69,6 @@ level `1` instead, which is where dissipation stops rising.
 
 > `readonly` **thermalLoad**: `number`
 
-Defined in: [src/ships/heat.ts:175](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/heat.ts#L175)
+Defined in: [src/ships/heat.ts:175](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/heat.ts#L175)
 
 Thermal load, in thermal-load units per second, that this scenario generates.

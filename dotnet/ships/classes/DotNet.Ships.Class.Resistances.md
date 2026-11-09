@@ -2,7 +2,7 @@
 
 # Class: Resistances
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:86](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L86)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:86](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L86)
 
 How a build's shield and hull resistances stack, including the diminishing returns the game applies once they get high.
 
@@ -20,7 +20,7 @@ This type holds no data: fractions go in and fractions come out. The reference i
 
 > `static` **EffectiveHitPoints**(`total`, `resistances`): [`DamageTypeValues`](../wiki/DotNet.Ships.Record.DamageTypeValues)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:118](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L118)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:118](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L118)
 
 How much raw damage of each type a pool of hit points can soak.
 
@@ -58,7 +58,7 @@ A negative resistance is a weakness and reports fewer effective hit points than 
 
 > `static` **MapDamageTypes**(`value`): [`DamageTypeValues`](../wiki/DotNet.Ships.Record.DamageTypeValues)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:92](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L92)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:92](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L92)
 
 Builds one figure per damage type.
 
@@ -86,7 +86,7 @@ The four figures in one record.
 
 > `static` **StackArmourResistance**(`bulkhead`, `reinforcements?`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:151](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L151)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:151](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L151)
 
 A hull stack's effective resistance to one damage type.
 
@@ -114,7 +114,7 @@ The effective resistance, as a fraction.
 
 > `static` **StackShieldResistance**(`generator`, `boosters?`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:139](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L139)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:139](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L139)
 
 A shield stack's effective resistance to one damage type.
 
@@ -142,7 +142,7 @@ The effective resistance, as a fraction: the share of incoming damage of that ty
 
 > `static` **SystemsResistance**(`pips`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:172](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L172)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:172](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L172)
 
 The extra shield resistance that pips to the systems capacitor buy, on top of the generator and the boosters.
 

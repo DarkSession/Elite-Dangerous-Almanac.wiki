@@ -4,7 +4,7 @@
 
 > `const` **CHANDRASEKHAR\_LIMIT\_SOLAR\_MASSES**: `1.44` = `1.44`
 
-Defined in: [src/astro/star-physics.ts:59](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/astro/star-physics.ts#L59)
+Defined in: [src/astro/star-physics.ts:59](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/astro/star-physics.ts#L59)
 
 The Chandrasekhar limit, in solar masses — the most mass electron degeneracy pressure
 can hold up, and so the heaviest a white dwarf can be.

@@ -4,7 +4,7 @@
 
 > **ThrusterLoad** = `"dry"` \| `"unladen"` \| `"laden"`
 
-Defined in: [src/ships/loadout-validation.ts:50](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/loadout-validation.ts#L50)
+Defined in: [src/ships/loadout-validation.ts:50](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/loadout-validation.ts#L50)
 
 A load a thruster rating is read against, lightest first.
 
@@ -16,5 +16,5 @@ ship's unladen mass; [ships!ShipLoadout.unladenMass](../wiki/ships.Class.ShipLoa
 figure, because that is what a journal's `UnladenMass` states. `laden` adds a full
 hold on top.
 
-A ship cannot undock without fuel, so failing at `dry` or `unladen` is an error.
-Failing only at `laden` is a warning: the hold is the one load a pilot chooses.
+Failing at any of the three is an error: the game does not let a ship fit thrusters
+rated below a load it can reach.

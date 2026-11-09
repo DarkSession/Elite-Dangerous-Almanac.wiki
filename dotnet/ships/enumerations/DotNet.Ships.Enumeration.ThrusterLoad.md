@@ -2,13 +2,13 @@
 
 # Enumeration: ThrusterLoad
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L58)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L55)
 
 A load a thruster rating is read against, lightest first.
 
 ## Remarks
 
-A ship cannot undock without fuel, so failing dry or unladen is an error. Failing only laden is a warning, because the hold is the one load a pilot chooses.
+Failing at any of the three is an error: the game does not let a ship fit thrusters rated below a load it can reach.
 
 ## Enumeration Members
 
@@ -16,7 +16,7 @@ A ship cannot undock without fuel, so failing dry or unladen is an error. Failin
 
 > **Dry**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:61](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L61)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L58)
 
 The fit alone: hull and modules, an empty tank and no cargo.
 
@@ -24,7 +24,7 @@ The fit alone: hull and modules, an empty tank and no cargo.
 
 > **Unladen**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:64](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L64)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:61](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L61)
 
 The fit with a full main tank, which is what an outfitting tool calls unladen.
 
@@ -32,6 +32,6 @@ The fit with a full main tank, which is what an outfitting tool calls unladen.
 
 > **Laden**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:67](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L67)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:64](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L64)
 
 The fit with a full tank and a full hold.

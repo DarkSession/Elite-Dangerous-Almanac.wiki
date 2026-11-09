@@ -2,7 +2,7 @@
 
 # Record: LoadoutValidation
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:220](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L220)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs:217](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutValidation.cs#L217)
 
 What a validation found.
 
@@ -18,13 +18,13 @@ What a validation found.
 
 `bool`
 
-No structurally invalid mount, repeated key or incompatible module. Only an error clears this.
+No structurally invalid mount, repeated key, incompatible module or thruster overload. Only an error clears this.
 
 ##### Complete
 
 `bool`
 
-Valid, with the armour and every operational core mount filled. A warning leaves this alone.
+Valid, with the armour and every operational core mount filled. Any issue clears this.
 
 ##### Issues
 
@@ -38,7 +38,7 @@ Every finding, in the order the rules raised them.
 
 > **Complete**: `bool`
 
-Valid, with the armour and every operational core mount filled. A warning leaves this alone.
+Valid, with the armour and every operational core mount filled. Any issue clears this.
 
 ### Issues
 
@@ -50,4 +50,4 @@ Every finding, in the order the rules raised them.
 
 > **Valid**: `bool`
 
-No structurally invalid mount, repeated key or incompatible module. Only an error clears this.
+No structurally invalid mount, repeated key, incompatible module or thruster overload. Only an error clears this.

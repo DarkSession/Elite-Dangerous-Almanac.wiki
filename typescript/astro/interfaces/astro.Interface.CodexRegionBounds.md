@@ -2,7 +2,7 @@
 
 # Interface: CodexRegionBounds
 
-Defined in: [src/astro/codex-region.ts:62](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/astro/codex-region.ts#L62)
+Defined in: [src/astro/codex-region.ts:62](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/astro/codex-region.ts#L62)
 
 Axis-aligned bounds of a region on the galactic plane, in light-years.
 
@@ -27,7 +27,7 @@ const bounds: CodexRegionBounds = {
 
 > `readonly` **maxX**: `number`
 
-Defined in: [src/astro/codex-region.ts:66](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/astro/codex-region.ts#L66)
+Defined in: [src/astro/codex-region.ts:66](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/astro/codex-region.ts#L66)
 
 Maximum galactic X, in light-years.
 
@@ -37,7 +37,7 @@ Maximum galactic X, in light-years.
 
 > `readonly` **maxZ**: `number`
 
-Defined in: [src/astro/codex-region.ts:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/astro/codex-region.ts#L70)
+Defined in: [src/astro/codex-region.ts:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/astro/codex-region.ts#L70)
 
 Maximum galactic Z, in light-years.
 
@@ -47,7 +47,7 @@ Maximum galactic Z, in light-years.
 
 > `readonly` **minX**: `number`
 
-Defined in: [src/astro/codex-region.ts:64](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/astro/codex-region.ts#L64)
+Defined in: [src/astro/codex-region.ts:64](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/astro/codex-region.ts#L64)
 
 Minimum galactic X, in light-years.
 
@@ -57,6 +57,6 @@ Minimum galactic X, in light-years.
 
 > `readonly` **minZ**: `number`
 
-Defined in: [src/astro/codex-region.ts:68](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/astro/codex-region.ts#L68)
+Defined in: [src/astro/codex-region.ts:68](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/astro/codex-region.ts#L68)
 
 Minimum galactic Z, in light-years.

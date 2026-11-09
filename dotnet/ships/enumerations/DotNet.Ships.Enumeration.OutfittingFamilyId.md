@@ -2,7 +2,7 @@
 
 # Enumeration: OutfittingFamilyId
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L21)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L21)
 
 A stable identifier for an outfitting module family.
 
@@ -20,7 +20,7 @@ The canonical English display name of each family comes from [`OutfittingFamilie
 
 > **Armour**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L24)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L24)
 
 Armour.
 
@@ -28,7 +28,7 @@ Armour.
 
 > **PowerPlants**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L27)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L27)
 
 Power Plants.
 
@@ -36,7 +36,7 @@ Power Plants.
 
 > **Engines**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:30](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L30)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:30](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L30)
 
 Engines.
 
@@ -44,7 +44,7 @@ Engines.
 
 > **Fsd**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L33)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L33)
 
 FSD.
 
@@ -52,7 +52,7 @@ FSD.
 
 > **LifeSupport**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:36](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L36)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:36](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L36)
 
 Life Support.
 
@@ -60,7 +60,7 @@ Life Support.
 
 > **PowerDistributors**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L39)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L39)
 
 Power Distributors.
 
@@ -68,7 +68,7 @@ Power Distributors.
 
 > **Sensors**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L42)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L42)
 
 Sensors.
 
@@ -76,7 +76,7 @@ Sensors.
 
 > **FuelTanks**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L45)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L45)
 
 Fuel Tanks.
 
@@ -84,7 +84,7 @@ Fuel Tanks.
 
 > **DockingComputers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L48)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L48)
 
 Docking Computers.
 
@@ -92,7 +92,7 @@ Docking Computers.
 
 > **ShieldGenerators**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L51)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L51)
 
 Shield Generators.
 
@@ -100,7 +100,7 @@ Shield Generators.
 
 > **ShieldCellBanks**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L54)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L54)
 
 Shield Cell Banks.
 
@@ -108,7 +108,7 @@ Shield Cell Banks.
 
 > **CargoRacks**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L57)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L57)
 
 Cargo Racks.
 
@@ -116,7 +116,7 @@ Cargo Racks.
 
 > **HatchBreakerLimpets**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L60)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L60)
 
 Hatch Breaker Limpets.
 
@@ -124,7 +124,7 @@ Hatch Breaker Limpets.
 
 > **SurfaceScanners**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L63)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L63)
 
 Surface Scanners.
 
@@ -132,7 +132,7 @@ Surface Scanners.
 
 > **FuelScoops**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:66](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L66)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:66](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L66)
 
 Fuel Scoops.
 
@@ -140,7 +140,7 @@ Fuel Scoops.
 
 > **Refineries**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L69)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L69)
 
 Refineries.
 
@@ -148,7 +148,7 @@ Refineries.
 
 > **FsdInterdictors**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L72)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L72)
 
 FSD Interdictors.
 
@@ -156,7 +156,7 @@ FSD Interdictors.
 
 > **Afms**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L75)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L75)
 
 AFMs.
 
@@ -164,7 +164,7 @@ AFMs.
 
 > **HullReinforcements**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:78](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L78)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:78](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L78)
 
 Hull Reinforcements.
 
@@ -172,7 +172,7 @@ Hull Reinforcements.
 
 > **CollectorLimpets**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L81)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L81)
 
 Collector Limpets.
 
@@ -180,7 +180,7 @@ Collector Limpets.
 
 > **FuelTransferLimpets**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:84](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L84)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:84](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L84)
 
 Fuel Transfer Limpets.
 
@@ -188,7 +188,7 @@ Fuel Transfer Limpets.
 
 > **ProspectingLimpets**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:87](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L87)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:87](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L87)
 
 Prospecting Limpets.
 
@@ -196,7 +196,7 @@ Prospecting Limpets.
 
 > **PlanetaryVehicleHangars**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:90](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L90)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:90](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L90)
 
 Planetary Vehicle Hangars.
 
@@ -204,7 +204,7 @@ Planetary Vehicle Hangars.
 
 > **PlanetaryApproachSuites**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L93)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L93)
 
 Planetary Approach Suites.
 
@@ -212,7 +212,7 @@ Planetary Approach Suites.
 
 > **CargoHatches**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:96](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L96)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:96](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L96)
 
 Cargo Hatches.
 
@@ -220,7 +220,7 @@ Cargo Hatches.
 
 > **PassengerCabins**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:99](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L99)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:99](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L99)
 
 Passenger Cabins.
 
@@ -228,7 +228,7 @@ Passenger Cabins.
 
 > **VesselHangars**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:102](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L102)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:102](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L102)
 
 Vessel Hangars.
 
@@ -236,7 +236,7 @@ Vessel Hangars.
 
 > **ModuleReinforcements**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:105](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L105)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:105](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L105)
 
 Module Reinforcements.
 
@@ -244,7 +244,7 @@ Module Reinforcements.
 
 > **RepairLimpets**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:108](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L108)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:108](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L108)
 
 Repair Limpets.
 
@@ -252,7 +252,7 @@ Repair Limpets.
 
 > **ResearchLimpets**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:111](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L111)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:111](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L111)
 
 Research Limpets.
 
@@ -260,7 +260,7 @@ Research Limpets.
 
 > **DecontaminationLimpets**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:114](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L114)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:114](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L114)
 
 Decontamination Limpets.
 
@@ -268,7 +268,7 @@ Decontamination Limpets.
 
 > **GuardianShieldReinforcementPackages**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:117](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L117)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:117](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L117)
 
 Guardian Shield Reinforcement Packages.
 
@@ -276,7 +276,7 @@ Guardian Shield Reinforcement Packages.
 
 > **FsdBoosters**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:120](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L120)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:120](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L120)
 
 FSD Boosters.
 
@@ -284,7 +284,7 @@ FSD Boosters.
 
 > **GuardianHybridPowerDistributors**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:123](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L123)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:123](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L123)
 
 Guardian Hybrid Power Distributors.
 
@@ -292,7 +292,7 @@ Guardian Hybrid Power Distributors.
 
 > **GuardianHybridPowerPlants**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:126](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L126)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:126](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L126)
 
 Guardian Hybrid Power Plants.
 
@@ -300,7 +300,7 @@ Guardian Hybrid Power Plants.
 
 > **ReconLimpets**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:129](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L129)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:129](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L129)
 
 Recon Limpets.
 
@@ -308,7 +308,7 @@ Recon Limpets.
 
 > **FlightAssists**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:132](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L132)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:132](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L132)
 
 Flight Assists.
 
@@ -316,7 +316,7 @@ Flight Assists.
 
 > **MiningMultiLimpetControllers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:135](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L135)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:135](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L135)
 
 Mining Multi-Limpet Controllers.
 
@@ -324,7 +324,7 @@ Mining Multi-Limpet Controllers.
 
 > **MultiLimpetControllers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:138](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L138)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:138](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L138)
 
 Multi-Limpet Controllers.
 
@@ -332,7 +332,7 @@ Multi-Limpet Controllers.
 
 > **ExperimentalWeaponStabilisers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:141](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L141)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:141](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L141)
 
 Experimental Weapon Stabilisers.
 
@@ -340,7 +340,7 @@ Experimental Weapon Stabilisers.
 
 > **PulseLasers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:144](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L144)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:144](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L144)
 
 Pulse Lasers.
 
@@ -348,7 +348,7 @@ Pulse Lasers.
 
 > **BurstLasers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:147](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L147)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:147](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L147)
 
 Burst Lasers.
 
@@ -356,7 +356,7 @@ Burst Lasers.
 
 > **BeamLasers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:150](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L150)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:150](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L150)
 
 Beam Lasers.
 
@@ -364,7 +364,7 @@ Beam Lasers.
 
 > **Cannons**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:153](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L153)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:153](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L153)
 
 Cannons.
 
@@ -372,7 +372,7 @@ Cannons.
 
 > **FragmentCannons**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:156](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L156)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:156](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L156)
 
 Fragment Cannons.
 
@@ -380,7 +380,7 @@ Fragment Cannons.
 
 > **MultiCannons**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:159](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L159)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:159](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L159)
 
 Multi-cannons.
 
@@ -388,7 +388,7 @@ Multi-cannons.
 
 > **PlasmaAccelerators**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:162](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L162)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:162](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L162)
 
 Plasma Accelerators.
 
@@ -396,7 +396,7 @@ Plasma Accelerators.
 
 > **RailGuns**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:165](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L165)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:165](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L165)
 
 Rail Guns.
 
@@ -404,7 +404,7 @@ Rail Guns.
 
 > **Missiles**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:168](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L168)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:168](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L168)
 
 Missiles.
 
@@ -412,7 +412,7 @@ Missiles.
 
 > **Mines**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:171](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L171)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:171](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L171)
 
 Mines.
 
@@ -420,7 +420,7 @@ Mines.
 
 > **Torpedoes**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:174](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L174)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:174](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L174)
 
 Torpedoes.
 
@@ -428,7 +428,7 @@ Torpedoes.
 
 > **MiningLasers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:177](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L177)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:177](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L177)
 
 Mining Lasers.
 
@@ -436,7 +436,7 @@ Mining Lasers.
 
 > **RemoteReleaseFlakLaunchers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:180](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L180)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:180](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L180)
 
 Remote Release Flak Launchers.
 
@@ -444,7 +444,7 @@ Remote Release Flak Launchers.
 
 > **AxMissileRacks**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:183](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L183)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:183](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L183)
 
 AX Missile Racks.
 
@@ -452,7 +452,7 @@ AX Missile Racks.
 
 > **AxMultiCannons**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:186](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L186)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:186](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L186)
 
 AX Multi-Cannons.
 
@@ -460,7 +460,7 @@ AX Multi-Cannons.
 
 > **GuardianGaussCannons**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:189](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L189)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:189](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L189)
 
 Guardian Gauss Cannons.
 
@@ -468,7 +468,7 @@ Guardian Gauss Cannons.
 
 > **RemoteReleaseFlechetteLaunchers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:192](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L192)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:192](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L192)
 
 Remote Release Flechette Launchers.
 
@@ -476,7 +476,7 @@ Remote Release Flechette Launchers.
 
 > **GuardianPlasmaChargers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:195](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L195)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:195](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L195)
 
 Guardian Plasma Chargers.
 
@@ -484,7 +484,7 @@ Guardian Plasma Chargers.
 
 > **GuardianShardCannons**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:198](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L198)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:198](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L198)
 
 Guardian Shard Cannons.
 
@@ -492,7 +492,7 @@ Guardian Shard Cannons.
 
 > **ShockCannons**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:201](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L201)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:201](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L201)
 
 Shock Cannons.
 
@@ -500,7 +500,7 @@ Shock Cannons.
 
 > **SubSurfaceDisplacementMissiles**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:204](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L204)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:204](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L204)
 
 Sub-Surface Displacement Missiles.
 
@@ -508,7 +508,7 @@ Sub-Surface Displacement Missiles.
 
 > **AbrasionBlasters**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:207](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L207)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:207](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L207)
 
 Abrasion Blasters.
 
@@ -516,7 +516,7 @@ Abrasion Blasters.
 
 > **MiningTools**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:210](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L210)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:210](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L210)
 
 Mining Tools.
 
@@ -524,7 +524,7 @@ Mining Tools.
 
 > **SubSurfaceExtractionMissiles**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:213](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L213)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:213](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L213)
 
 Sub-Surface Extraction Missiles.
 
@@ -532,7 +532,7 @@ Sub-Surface Extraction Missiles.
 
 > **GuardianNaniteTorpedoPylons**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:216](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L216)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:216](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L216)
 
 Guardian Nanite Torpedo Pylons.
 
@@ -540,7 +540,7 @@ Guardian Nanite Torpedo Pylons.
 
 > **ChaffLaunchers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:219](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L219)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:219](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L219)
 
 Chaff Launchers.
 
@@ -548,7 +548,7 @@ Chaff Launchers.
 
 > **Ecms**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:222](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L222)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:222](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L222)
 
 ECMs.
 
@@ -556,7 +556,7 @@ ECMs.
 
 > **HeatsinkLaunchers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:225](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L225)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:225](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L225)
 
 Heatsink Launchers.
 
@@ -564,7 +564,7 @@ Heatsink Launchers.
 
 > **PointDefence**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:228](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L228)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:228](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L228)
 
 Point Defence.
 
@@ -572,7 +572,7 @@ Point Defence.
 
 > **ManifestScanners**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:231](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L231)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:231](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L231)
 
 Manifest Scanners.
 
@@ -580,7 +580,7 @@ Manifest Scanners.
 
 > **WakeScanners**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:234](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L234)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:234](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L234)
 
 Wake Scanners.
 
@@ -588,7 +588,7 @@ Wake Scanners.
 
 > **KillWarrantScanners**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:237](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L237)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:237](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L237)
 
 Kill Warrant Scanners.
 
@@ -596,7 +596,7 @@ Kill Warrant Scanners.
 
 > **ShieldBoosters**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:240](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L240)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:240](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L240)
 
 Shield Boosters.
 
@@ -604,7 +604,7 @@ Shield Boosters.
 
 > **ShutdownFieldNeutralisers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:243](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L243)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:243](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L243)
 
 Shutdown Field Neutralisers.
 
@@ -612,7 +612,7 @@ Shutdown Field Neutralisers.
 
 > **XenoScanners**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:246](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L246)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:246](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L246)
 
 Xeno Scanners.
 
@@ -620,7 +620,7 @@ Xeno Scanners.
 
 > **PulseWaveAnalyser**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:249](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L249)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:249](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L249)
 
 Pulse Wave Analyser.
 
@@ -628,6 +628,6 @@ Pulse Wave Analyser.
 
 > **CausticSinkLaunchers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:252](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L252)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs:252](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingFamilyId.cs#L252)
 
 Caustic Sink Launchers.

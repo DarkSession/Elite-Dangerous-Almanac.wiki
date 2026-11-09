@@ -4,7 +4,7 @@
 
 > **validateLoadout**(`input`): [`LoadoutValidation`](../wiki/ships.Interface.LoadoutValidation)
 
-Defined in: [src/ships/loadout-validation.ts:311](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/1d7bb3a69cd28e49152af4128490b58807c9bdc1/typescript/src/ships/loadout-validation.ts#L311)
+Defined in: [src/ships/loadout-validation.ts:308](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/900896230665b4dfd6738bdfe87eff066bfc5cb3/typescript/src/ships/loadout-validation.ts#L308)
 
 Validate a resolved fitted build without importing any catalogue.
 
@@ -32,10 +32,10 @@ thrusters is reported, because above that rating the thruster curve contributes
 nothing and the ship does not move at all.
 
 The rating is weighed against each [ThrusterLoad](../wiki/ships.TypeAlias.ThrusterLoad) the input can state, and the
-lightest load that is already too heavy is the one reported. A ship that cannot move
-`dry` or `unladen` is an error — it cannot leave a pad, where the tank is always
-full. One that only fails `laden` is a warning, and leaves the build both valid and
-complete: the hold is the one load a pilot chooses.
+lightest load that is already too heavy is the one reported. Every such finding is an
+error, so it clears both [LoadoutValidation.valid](../wiki/ships.Interface.LoadoutValidation#valid) and
+[LoadoutValidation.complete](../wiki/ships.Interface.LoadoutValidation#complete): the game refuses a fit whose thrusters are rated
+below any load the ship can reach, a full hold included.
 
 ## Example
 
