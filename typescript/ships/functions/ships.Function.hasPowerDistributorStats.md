@@ -4,7 +4,7 @@
 
 > **hasPowerDistributorStats**\<`T`\>(`module`): `module is T & PowerDistributorStats`
 
-Defined in: [src/ships/module-capabilities.ts:172](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/module-capabilities.ts#L172)
+Defined in: [src/ships/module-capabilities.ts:172](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/module-capabilities.ts#L172)
 
 Test for all three power-distributor capacitor stat pairs.
 

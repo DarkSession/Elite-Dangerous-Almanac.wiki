@@ -4,7 +4,7 @@
 
 > `const` **HAND\_AUTHORED\_REGIONS**: readonly [`HandAuthoredRegion`](../wiki/astro.Interface.HandAuthoredRegion)[]
 
-Defined in: [src/astro/hand-authored-regions.ts:84](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/astro/hand-authored-regions.ts#L84)
+Defined in: [src/astro/hand-authored-regions.ts:84](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/astro/hand-authored-regions.ts#L84)
 
 All hand-authored regions, sorted smallest-radius-first (overlap priority).
 

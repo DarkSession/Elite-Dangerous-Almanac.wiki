@@ -2,7 +2,7 @@
 
 # Class: BlueprintCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs#L37)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs#L37)
 
 The blueprint mechanics catalogue: every engineering blueprint's per-grade stat modifiers, keyed by the blueprint's Frontier symbol as a journal loadout event carries it.
 
@@ -22,7 +22,7 @@ Material shopping lists live in [`BlueprintCosts`](../wiki/DotNet.Ships.Class.Bl
 
 > `static` **All**: `IReadOnlyDictionary<string, `[`Blueprint`](../wiki/DotNet.Ships.Record.Blueprint)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs#L42)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs#L42)
 
 Every blueprint, keyed by Frontier symbol. Lookups ignore case.
 
@@ -32,7 +32,7 @@ Every blueprint, keyed by Frontier symbol. Lookups ignore case.
 
 > `static` **Find**(`blueprintSymbol`): [`Blueprint`](../wiki/DotNet.Ships.Record.Blueprint)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs#L55)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs#L55)
 
 Finds a blueprint by its Frontier symbol.
 
@@ -54,7 +54,7 @@ The blueprint, or `null` when this catalogue stores none under that identifier. 
 
 > `static` **FindGrade**(`blueprintSymbol`, `grade`): [`BlueprintGrade`](../wiki/DotNet.Ships.Record.BlueprintGrade)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs:68](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs#L68)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs:68](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCatalogue.cs#L68)
 
 Finds one complete grade of a blueprint.
 

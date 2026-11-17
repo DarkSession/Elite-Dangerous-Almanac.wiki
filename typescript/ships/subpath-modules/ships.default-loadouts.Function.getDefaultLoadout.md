@@ -4,7 +4,7 @@
 
 > **getDefaultLoadout**(`shipSymbol`): [`DefaultLoadout`](../wiki/ships.default-loadouts.Interface.DefaultLoadout) \| `null`
 
-Defined in: [src/ships/default-loadouts.ts:78](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/ships/default-loadouts.ts#L78)
+Defined in: [src/ships/default-loadouts.ts:78](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/default-loadouts.ts#L78)
 
 Look up a hull's default module loadout by Frontier symbol, case-insensitively.
 

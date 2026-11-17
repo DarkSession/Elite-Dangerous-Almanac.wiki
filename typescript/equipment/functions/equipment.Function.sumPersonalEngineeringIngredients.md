@@ -4,7 +4,7 @@
 
 > **sumPersonalEngineeringIngredients**(...`recipes`): [`PersonalEngineeringIngredient`](../wiki/equipment.Interface.PersonalEngineeringIngredient)[]
 
-Defined in: [src/equipment/engineering.ts:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/equipment/engineering.ts#L31)
+Defined in: [src/equipment/engineering.ts:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/equipment/engineering.ts#L31)
 
 Combine personal-engineering shopping lists by symbol.
 

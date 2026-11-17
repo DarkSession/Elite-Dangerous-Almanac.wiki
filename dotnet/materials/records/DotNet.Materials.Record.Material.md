@@ -2,7 +2,7 @@
 
 # Record: Material
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/Material.cs:23](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Materials/Material.cs#L23)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/Material.cs:23](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Materials/Material.cs#L23)
 
 One engineering material and how it is classified.
 

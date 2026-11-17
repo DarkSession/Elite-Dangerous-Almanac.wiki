@@ -2,7 +2,7 @@
 
 # Record: BlueprintCost
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs:20](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs#L20)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs:20](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintCosts.cs#L20)
 
 What one engineering step costs: the materials it consumes and the Merc Coin it bills.
 

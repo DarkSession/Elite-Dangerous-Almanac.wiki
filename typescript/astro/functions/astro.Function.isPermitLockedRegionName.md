@@ -4,7 +4,7 @@
 
 > **isPermitLockedRegionName**(`name`): `boolean`
 
-Defined in: [src/astro/permit-locked-regions.ts:46](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/astro/permit-locked-regions.ts#L46)
+Defined in: [src/astro/permit-locked-regions.ts:46](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/astro/permit-locked-regions.ts#L46)
 
 Whether a region is permit-locked, by its exact name.
 

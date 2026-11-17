@@ -4,7 +4,7 @@
 
 > **getGalaxyMapMarkerColor**(`symbol`): `string` \| `null`
 
-Defined in: [src/galaxy-map/markers.ts:106](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/typescript/src/galaxy-map/markers.ts#L106)
+Defined in: [src/galaxy-map/markers.ts:106](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/galaxy-map/markers.ts#L106)
 
 The colour a marker's glyph is drawn in.
 

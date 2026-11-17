@@ -2,7 +2,7 @@
 
 # Record: HardpointSlotSpec
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs:120](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs#L120)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs:120](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs#L120)
 
 One weapon hardpoint in a hull's layout.
 

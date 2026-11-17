@@ -2,7 +2,7 @@
 
 # Class: BlueprintMenu
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintMenu.cs:9](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintMenu.cs#L9)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintMenu.cs:9](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintMenu.cs#L9)
 
 Finds the entry a module's engineering menu lists for a fitted blueprint.
 
@@ -12,7 +12,7 @@ Finds the entry a module's engineering menu lists for a fitted blueprint.
 
 > `static` **FindForModule**(`moduleSymbol`, `blueprintSymbol`): `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintMenu.cs:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/42e874ed8f8b2ad89f99b9a21cc575851415f646/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintMenu.cs#L70)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintMenu.cs:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintMenu.cs#L70)
 
 The identifier a module's ordinary engineering menu lists for the recipe a fitted `BlueprintName` names.
 
