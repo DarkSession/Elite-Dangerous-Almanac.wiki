@@ -4,7 +4,7 @@
 
 > **CalculationResult**\<`T`\> = \{ `complete`: `true`; `issues`: readonly \[\]; `value`: `T`; \} \| \{ `complete`: `false`; `issues`: readonly \[[`CalculationIssue`](../wiki/ships.Interface.CalculationIssue), `...CalculationIssue[]`\]; `value`: `null`; \}
 
-Defined in: [src/ships/loadout-calculations.ts:53](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/loadout-calculations.ts#L53)
+Defined in: [src/ships/loadout-calculations.ts:53](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/loadout-calculations.ts#L53)
 
 A metric and the evidence for whether it is complete.
 

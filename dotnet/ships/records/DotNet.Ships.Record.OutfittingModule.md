@@ -2,7 +2,7 @@
 
 # Record: OutfittingModule
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs:124](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs#L124)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs:122](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs#L122)
 
 One fittable outfitting module: its identity and its sparse stats.
 
@@ -90,7 +90,7 @@ The hull an armour variant belongs to. Present only on the armour modules, which
 
 `string?`
 
-Frontier's purchase-grant token, on a gated module. The Anaconda Mk II armour (`AnacondaMkII_Armour_*`) is the exception: its token is not known, so the field is absent (https://github.com/Elite-Dangerous-Almanac/Almanac-Core/issues/84).
+Frontier's purchase-grant token, on a gated module.
 
 ##### GrantOnly
 
@@ -236,7 +236,7 @@ The stable engineering menu this stock module offers, or `null` when it has no o
 
 > **Entitlement**: `string?`
 
-Frontier's purchase-grant token, on a gated module. The Anaconda Mk II armour (`AnacondaMkII_Armour_*`) is the exception: its token is not known, so the field is absent (https://github.com/Elite-Dangerous-Almanac/Almanac-Core/issues/84).
+Frontier's purchase-grant token, on a gated module.
 
 ### ExclusionGroup
 

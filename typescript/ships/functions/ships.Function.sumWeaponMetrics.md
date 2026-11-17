@@ -4,7 +4,7 @@
 
 > **sumWeaponMetrics**(`metrics`): [`WeaponTotals`](../wiki/ships.Interface.WeaponTotals)
 
-Defined in: [src/ships/weapons.ts:550](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/weapons.ts#L550)
+Defined in: [src/ships/weapons.ts:550](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/weapons.ts#L550)
 
 Add several weapons' metrics together — a build's total firepower.
 

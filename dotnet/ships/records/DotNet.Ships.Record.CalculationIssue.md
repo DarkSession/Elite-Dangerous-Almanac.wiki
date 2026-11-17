@@ -2,7 +2,7 @@
 
 # Record: CalculationIssue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L63)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L63)
 
 One input or fitted-module state that stopped a build metric.
 
@@ -56,7 +56,7 @@ Which kind of unavailability this is.
 
 > **Slot**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L69)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L69)
 
 The mount holding the incomplete module, when the input belongs to a module.
 
@@ -64,6 +64,6 @@ The mount holding the incomplete module, when the input belongs to a module.
 
 > **Symbol**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L72)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L72)
 
 The module symbol, when the input belongs to a module.

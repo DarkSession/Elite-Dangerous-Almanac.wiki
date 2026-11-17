@@ -2,7 +2,7 @@
 
 # Record: DistributorPips
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs#L48)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs#L48)
 
 The pip allocation one distributor result was calculated at.
 

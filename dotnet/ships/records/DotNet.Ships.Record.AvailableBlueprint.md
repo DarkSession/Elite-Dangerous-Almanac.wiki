@@ -2,7 +2,7 @@
 
 # Record: AvailableBlueprint
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/AvailableBlueprint.cs:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/AvailableBlueprint.cs#L25)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/AvailableBlueprint.cs:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/AvailableBlueprint.cs#L25)
 
 One blueprint a fitted module accepts, and the grades it can be rolled at.
 

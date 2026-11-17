@@ -2,15 +2,15 @@
 
 # Record: Ship
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:99](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L99)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:96](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L96)
 
 One ship hull: its identity, its stats and its slot layout in one record.
 
 ## Remarks
 
-The symbol and any entitlement come from Frontier's shipyard registry, except on the Anaconda Mk II (below). The name is the installed English localisation string where in-game verification differs from that registry. The manufacturer, the size, the stats and the slot layout come primarily from coriolis-data, with verified in-game readings governing disagreements and omissions.
+The symbol and any entitlement come from Frontier's shipyard registry. The name is the installed English localisation string where in-game verification differs from that registry. The manufacturer, the size, the stats and the slot layout come primarily from coriolis-data, with verified in-game readings governing disagreements and omissions.
 
-The Lynx Highliner (`MediumTransport01`), which is absent from the pinned coriolis-data revision, takes its stats and slot layout from EDSY, Frontier's update notes and in-game verification. The unreleased Anaconda Mk II (`AnacondaMkII`), which is absent from the pinned registries, takes its identity, stats and slot layout from an in-game observation and its prices from EDSY.
+The Lynx Highliner (`MediumTransport01`), which is absent from the pinned coriolis-data revision, takes its stats and slot layout from EDSY, Frontier's update notes and in-game verification. The Anaconda Mk II (`AnacondaMkII`), which is absent from the pinned coriolis-data revision, takes its stats and slot layout from an in-game observation and its prices from EDSY.
 
 Masses are tonnes, speeds are metres per second, and rotation rates are degrees per second. A minimum and full pair is the installed value at zero and at four ENG pips.
 
@@ -50,7 +50,7 @@ The landing-pad size class the hull requires.
 
 `string?`
 
-Frontier's purchase-grant token, present only when the hull is gated behind one. The Anaconda Mk II is the exception: its token is not known, so the field is absent (https://github.com/Elite-Dangerous-Almanac/Almanac-Core/issues/84).
+Frontier's purchase-grant token, present only when the hull is gated behind one.
 
 ##### HullMass
 
@@ -232,7 +232,7 @@ Number of crew seats, for a fighter pilot or multicrew.
 
 > **Entitlement**: `string?`
 
-Frontier's purchase-grant token, present only when the hull is gated behind one. The Anaconda Mk II is the exception: its token is not known, so the field is absent (https://github.com/Elite-Dangerous-Almanac/Almanac-Core/issues/84).
+Frontier's purchase-grant token, present only when the hull is gated behind one.
 
 ### Hardness
 
@@ -378,7 +378,7 @@ Yaw rate at four ENG pips, in degrees per second.
 
 > **Slots**(): [`ShipSlots`](../wiki/DotNet.Ships.Record.ShipSlots)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:136](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L136)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:133](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L133)
 
 This hull's slot layout on its own, ready to enumerate.
 

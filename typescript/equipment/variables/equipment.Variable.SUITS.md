@@ -4,7 +4,7 @@
 
 > `const` **SUITS**: readonly [`Suit`](../wiki/equipment.Interface.Suit)[]
 
-Defined in: [src/equipment/suits.ts:165](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/equipment/suits.ts#L165)
+Defined in: [src/equipment/suits.ts:165](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/equipment/suits.ts#L165)
 
 Every personal suit, including the non-upgradeable Flight Suit.
 

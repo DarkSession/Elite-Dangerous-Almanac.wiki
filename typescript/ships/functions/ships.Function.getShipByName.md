@@ -4,7 +4,7 @@
 
 > **getShipByName**(`name`): [`Ship`](../wiki/ships.Interface.Ship) \| `null`
 
-Defined in: [src/ships/ships.ts:213](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/ships.ts#L213)
+Defined in: [src/ships/ships.ts:210](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/ships.ts#L210)
 
 Look up a ship by display name, case-insensitively.
 

@@ -4,7 +4,7 @@
 
 > **resolveBlueprintForModule**(`moduleSymbol`, `blueprintSymbol`): `string`
 
-Defined in: [src/ships/blueprint-journal.ts:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/blueprint-journal.ts#L81)
+Defined in: [src/ships/blueprint-journal.ts:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/blueprint-journal.ts#L81)
 
 The blueprint whose numbers a module actually rolls when a journal names `blueprint` on
 it — the same id back, except where the game spells two different recipes alike.
@@ -25,7 +25,7 @@ written would charge the build mass where the game charges power draw.
 The same holds for `Weapon_Overcharged`, which the game writes for every weapon, though
 a multi-cannon's also cuts the clip — 3% at grade 1 falling to 15% at grade 5.
 `BLUEPRINTS` keys that side under `MC_Overcharged`, and this is the common case: 70 of
-the build corpus's 1902 declared entries go through it, against a single entry for the
+the build corpus's 1935 declared entries go through it, against a single entry for the
 Long Range collision above.
 The clip penalty is folded only where a module's menu offers the multi-cannon recipe —
 anti-xeno multi-cannons have no ordinary menu, and cannons, fragment cannons and plasma

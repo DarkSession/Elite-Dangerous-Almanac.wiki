@@ -2,7 +2,7 @@
 
 # Interface: LoadoutEvent
 
-Defined in: [src/ships/slef.ts:171](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/slef.ts#L171)
+Defined in: [src/ships/slef.ts:171](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/slef.ts#L171)
 
 A journal `Loadout` event — the `data` half of a SLEF entry.
 
@@ -23,7 +23,7 @@ input object carrying those keys.
 
 > `readonly` `optional` **CargoCapacity?**: `number`
 
-Defined in: [src/ships/slef.ts:187](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/slef.ts#L187)
+Defined in: [src/ships/slef.ts:187](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/slef.ts#L187)
 
 Cargo rack capacity, in tonnes.
 
@@ -33,7 +33,7 @@ Cargo rack capacity, in tonnes.
 
 > `readonly` `optional` **event?**: `string`
 
-Defined in: [src/ships/slef.ts:173](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/slef.ts#L173)
+Defined in: [src/ships/slef.ts:173](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/slef.ts#L173)
 
 `"Loadout"` when a journal line supplied it. Accepted on input, never written.
 
@@ -43,7 +43,7 @@ Defined in: [src/ships/slef.ts:173](https://github.com/Elite-Dangerous-Almanac/A
 
 > `readonly` `optional` **FuelCapacity?**: `object`
 
-Defined in: [src/ships/slef.ts:191](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/slef.ts#L191)
+Defined in: [src/ships/slef.ts:191](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/slef.ts#L191)
 
 Fuel-tank capacities, in tonnes.
 
@@ -61,7 +61,7 @@ Fuel-tank capacities, in tonnes.
 
 > `readonly` `optional` **HullValue?**: `number`
 
-Defined in: [src/ships/slef.ts:181](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/slef.ts#L181)
+Defined in: [src/ships/slef.ts:181](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/slef.ts#L181)
 
 Hull cost in credits.
 
@@ -71,7 +71,7 @@ Hull cost in credits.
 
 > `readonly` `optional` **MaxJumpRange?**: `number`
 
-Defined in: [src/ships/slef.ts:189](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/slef.ts#L189)
+Defined in: [src/ships/slef.ts:189](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/slef.ts#L189)
 
 The exporter's own best single-jump range, in light-years.
 
@@ -81,7 +81,7 @@ The exporter's own best single-jump range, in light-years.
 
 > `readonly` **Modules**: readonly [`LoadoutModule`](../wiki/ships.Interface.LoadoutModule)[]
 
-Defined in: [src/ships/slef.ts:195](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/slef.ts#L195)
+Defined in: [src/ships/slef.ts:195](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/slef.ts#L195)
 
 Every fitted module.
 
@@ -91,7 +91,7 @@ Every fitted module.
 
 > `readonly` `optional` **ModulesValue?**: `number`
 
-Defined in: [src/ships/slef.ts:183](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/slef.ts#L183)
+Defined in: [src/ships/slef.ts:183](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/slef.ts#L183)
 
 Fitted-modules cost in credits.
 
@@ -101,7 +101,7 @@ Fitted-modules cost in credits.
 
 > `readonly` `optional` **Rebuy?**: `number`
 
-Defined in: [src/ships/slef.ts:193](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/slef.ts#L193)
+Defined in: [src/ships/slef.ts:193](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/slef.ts#L193)
 
 Insurance rebuy cost in credits.
 
@@ -111,7 +111,7 @@ Insurance rebuy cost in credits.
 
 > `readonly` **Ship**: `string`
 
-Defined in: [src/ships/slef.ts:175](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/slef.ts#L175)
+Defined in: [src/ships/slef.ts:175](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/slef.ts#L175)
 
 The hull's internal id, e.g. `"explorer_nx"` (lower-cased).
 
@@ -121,7 +121,7 @@ The hull's internal id, e.g. `"explorer_nx"` (lower-cased).
 
 > `readonly` `optional` **ShipIdent?**: `string`
 
-Defined in: [src/ships/slef.ts:179](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/slef.ts#L179)
+Defined in: [src/ships/slef.ts:179](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/slef.ts#L179)
 
 The player-given ship ID plate.
 
@@ -131,7 +131,7 @@ The player-given ship ID plate.
 
 > `readonly` `optional` **ShipName?**: `string`
 
-Defined in: [src/ships/slef.ts:177](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/slef.ts#L177)
+Defined in: [src/ships/slef.ts:177](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/slef.ts#L177)
 
 The player-given ship name.
 
@@ -141,6 +141,6 @@ The player-given ship name.
 
 > `readonly` `optional` **UnladenMass?**: `number`
 
-Defined in: [src/ships/slef.ts:185](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/typescript/src/ships/slef.ts#L185)
+Defined in: [src/ships/slef.ts:185](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/slef.ts#L185)
 
 Hull + modules mass with an empty tank and no cargo, in tonnes.

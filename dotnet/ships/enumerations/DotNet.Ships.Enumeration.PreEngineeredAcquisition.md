@@ -2,7 +2,7 @@
 
 # Enumeration: PreEngineeredAcquisition
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:9](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L9)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:9](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L9)
 
 Where a pre-engineered variant is obtained.
 
@@ -12,7 +12,7 @@ Where a pre-engineered variant is obtained.
 
 > **Mercenary**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:15](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L15)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:15](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L15)
 
 Bought from the Merc-Coin shop. Every such article arrives at grade 1, some of them with an experimental effect already applied beside that grade-1 blueprint.
 
@@ -20,7 +20,7 @@ Bought from the Merc-Coin shop. Every such article arrives at grade 1, some of t
 
 > **CommunityGoal**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L21)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L21)
 
 Awarded for taking part in a community goal. Most are grade 5, and a minority carry an experimental effect.
 
@@ -28,7 +28,7 @@ Awarded for taking part in a community goal. Most are grade 5, and a minority ca
 
 > **TechBroker**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L24)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L24)
 
 Unlocked at a tech broker. It records the route the source states.
 
@@ -36,6 +36,6 @@ Unlocked at a tech broker. It records the route the source states.
 
 > **EventReward**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L27)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L27)
 
 Awarded already transformed by an event. The festive articles are grade 5.

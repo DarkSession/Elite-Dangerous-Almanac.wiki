@@ -2,7 +2,7 @@
 
 # Enumeration: CoreSlotType
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:80](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L80)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:80](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L80)
 
 The seven fixed core-internal mounts, by function.
 
@@ -16,7 +16,7 @@ These are not slot keys. A core mount has two names: this function, and the jour
 
 > **PowerPlant**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:83](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L83)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:83](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L83)
 
 The power plant (journal slot `PowerPlant`).
 
@@ -24,7 +24,7 @@ The power plant (journal slot `PowerPlant`).
 
 > **Thrusters**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:86](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L86)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:86](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L86)
 
 The thrusters (journal slot `MainEngines`).
 
@@ -32,7 +32,7 @@ The thrusters (journal slot `MainEngines`).
 
 > **FrameShiftDrive**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:89](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L89)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:89](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L89)
 
 The frame shift drive (journal slot `FrameShiftDrive`).
 
@@ -40,7 +40,7 @@ The frame shift drive (journal slot `FrameShiftDrive`).
 
 > **LifeSupport**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:92](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L92)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:92](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L92)
 
 Life support (journal slot `LifeSupport`).
 
@@ -48,7 +48,7 @@ Life support (journal slot `LifeSupport`).
 
 > **PowerDistributor**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:95](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L95)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:95](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L95)
 
 The power distributor (journal slot `PowerDistributor`).
 
@@ -56,7 +56,7 @@ The power distributor (journal slot `PowerDistributor`).
 
 > **Sensors**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L98)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L98)
 
 The sensors (journal slot `Radar`).
 
@@ -64,6 +64,6 @@ The sensors (journal slot `Radar`).
 
 > **FuelTank**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:101](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L101)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:101](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L101)
 
 The main fuel tank (journal slot `FuelTank`).

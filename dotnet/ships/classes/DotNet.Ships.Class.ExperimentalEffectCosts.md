@@ -2,7 +2,7 @@
 
 # Class: ExperimentalEffectCosts
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCosts.cs:18](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCosts.cs#L18)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCosts.cs:18](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCosts.cs#L18)
 
 The experimental-effect cost catalogue: one-application material shopping lists, kept apart from the effect mechanics so a caller who only prices an effect loads neither the mechanics nor a whole build.
 
@@ -16,7 +16,7 @@ Its identifiers match [`ExperimentalEffectCatalogue.All`](../wiki/DotNet.Ships.C
 
 > `static` **All**: `IReadOnlyDictionary<string, IReadOnlyList<`[`EngineeringMaterial`](../wiki/DotNet.Ships.Record.EngineeringMaterial)`>>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCosts.cs:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCosts.cs#L27)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCosts.cs:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCosts.cs#L27)
 
 Every effect's one-application material list, keyed by Frontier symbol. Lookups ignore case.
 
@@ -26,7 +26,7 @@ Every effect's one-application material list, keyed by Frontier symbol. Lookups 
 
 > `static` **Find**(`experimentalEffectSymbol`): `IReadOnlyList<`[`EngineeringMaterial`](../wiki/DotNet.Ships.Record.EngineeringMaterial)`>?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCosts.cs:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/be5678fa767926bbae72af32e534fed4664c8dd4/dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCosts.cs#L39)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCosts.cs:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/ExperimentalEffectCosts.cs#L39)
 
 Finds an experimental effect's one-application material cost.
 
