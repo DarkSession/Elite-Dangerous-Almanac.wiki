@@ -4,7 +4,7 @@
 
 > **lettersToBoxelCode**(`l1`, `l2`, `l3`, `n1`): `number`
 
-Defined in: [src/astro/system-name.ts:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/astro/system-name.ts#L71)
+Defined in: [src/astro/system-name.ts:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/astro/system-name.ts#L71)
 
 Pack a boxel's `(l1, l2, l3, n1)` letter code into the single base-26 index the
 address format uses (the **boxel code**).

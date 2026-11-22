@@ -2,7 +2,7 @@
 
 # Record: MobilityInput
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:68](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L68)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:68](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L68)
 
 Everything a mobility calculation needs about one loaded ship.
 
@@ -138,7 +138,7 @@ The hull's roll rate at four ENG pips, in degrees per second.
 
 > **Thrusters**: [`ThrusterParams`](../wiki/DotNet.Ships.Record.ThrusterParams)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L81)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L81)
 
 The fitted thrusters' post-engineering curve, or `null` for none.
 

@@ -4,7 +4,7 @@
 
 > **decodeModSystemAddress**(`id64`): [`DecodedAddress`](../wiki/astro.Interface.DecodedAddress)
 
-Defined in: [src/astro/system-address.ts:305](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/astro/system-address.ts#L305)
+Defined in: [src/astro/system-address.ts:305](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/astro/system-address.ts#L305)
 
 Decode a **modulated** system address into its geometric components.
 

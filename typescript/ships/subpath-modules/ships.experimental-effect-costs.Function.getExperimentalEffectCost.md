@@ -4,7 +4,7 @@
 
 > **getExperimentalEffectCost**(`experimentalEffectSymbol`): readonly [`EngineeringMaterial`](../wiki/ships.Interface.EngineeringMaterial)[] \| `null`
 
-Defined in: [src/ships/experimental-effect-costs.ts:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/experimental-effect-costs.ts#L60)
+Defined in: [src/ships/experimental-effect-costs.ts:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/experimental-effect-costs.ts#L60)
 
 Look up an experimental effect's one-application material cost.
 

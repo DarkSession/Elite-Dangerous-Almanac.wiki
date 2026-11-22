@@ -2,7 +2,7 @@
 
 # Interface: PermitLockedSystem
 
-Defined in: [src/astro/permit-locked-systems.ts:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/astro/permit-locked-systems.ts#L17)
+Defined in: [src/astro/permit-locked-systems.ts:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/astro/permit-locked-systems.ts#L17)
 
 One individually permit-locked system.
 
@@ -12,7 +12,7 @@ One individually permit-locked system.
 
 > `readonly` **id64**: `bigint`
 
-Defined in: [src/astro/permit-locked-systems.ts:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/astro/permit-locked-systems.ts#L29)
+Defined in: [src/astro/permit-locked-systems.ts:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/astro/permit-locked-systems.ts#L29)
 
 The system's 64-bit system address, as reported by the player journal's
 `SystemAddress` field.
@@ -29,6 +29,6 @@ cannot be computed from the name. It is recorded from Spansh/EDSM; see
 
 > `readonly` **name**: `string`
 
-Defined in: [src/astro/permit-locked-systems.ts:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/astro/permit-locked-systems.ts#L19)
+Defined in: [src/astro/permit-locked-systems.ts:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/astro/permit-locked-systems.ts#L19)
 
 Canonically-cased system name, e.g. `"Shinrarta Dezhra"`.

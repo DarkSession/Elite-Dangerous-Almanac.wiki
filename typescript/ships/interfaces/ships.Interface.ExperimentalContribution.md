@@ -2,7 +2,7 @@
 
 # Interface: ExperimentalContribution
 
-Defined in: [src/ships/engineering.ts:89](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/engineering.ts#L89)
+Defined in: [src/ships/engineering.ts:89](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/engineering.ts#L89)
 
 One stat an experimental effect modifies (a fixed contribution).
 
@@ -12,7 +12,7 @@ One stat an experimental effect modifies (a fixed contribution).
 
 > `readonly` **label**: `string`
 
-Defined in: [src/ships/engineering.ts:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/engineering.ts#L91)
+Defined in: [src/ships/engineering.ts:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/engineering.ts#L91)
 
 The journal Modifier Label.
 
@@ -22,7 +22,7 @@ The journal Modifier Label.
 
 > `readonly` **method**: [`ModifierMethod`](../wiki/ships.TypeAlias.ModifierMethod)
 
-Defined in: [src/ships/engineering.ts:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/engineering.ts#L93)
+Defined in: [src/ships/engineering.ts:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/engineering.ts#L93)
 
 How the value applies.
 
@@ -32,6 +32,6 @@ How the value applies.
 
 > `readonly` **value**: `number`
 
-Defined in: [src/ships/engineering.ts:95](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/engineering.ts#L95)
+Defined in: [src/ships/engineering.ts:95](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/engineering.ts#L95)
 
 The contribution value (a fraction for percentage modifiers).

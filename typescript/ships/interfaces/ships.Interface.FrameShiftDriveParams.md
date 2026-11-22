@@ -2,7 +2,7 @@
 
 # Interface: FrameShiftDriveParams
 
-Defined in: [src/ships/jump-range.ts:34](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/jump-range.ts#L34)
+Defined in: [src/ships/jump-range.ts:34](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/jump-range.ts#L34)
 
 The frame shift drive constants a jump calculation needs — all post-engineering.
 
@@ -20,7 +20,7 @@ drive and never modified. Read these off the drive's module record from
 
 > `readonly` **fuelMul**: `number`
 
-Defined in: [src/ships/jump-range.ts:40](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/jump-range.ts#L40)
+Defined in: [src/ships/jump-range.ts:40](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/jump-range.ts#L40)
 
 The drive's finite, positive rating (linear) fuel constant.
 
@@ -30,7 +30,7 @@ The drive's finite, positive rating (linear) fuel constant.
 
 > `readonly` **fuelPower**: `number`
 
-Defined in: [src/ships/jump-range.ts:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/jump-range.ts#L42)
+Defined in: [src/ships/jump-range.ts:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/jump-range.ts#L42)
 
 The drive's finite, positive size (power) fuel constant.
 
@@ -40,7 +40,7 @@ The drive's finite, positive size (power) fuel constant.
 
 > `readonly` `optional` **jumpBoost?**: `number`
 
-Defined in: [src/ships/jump-range.ts:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/jump-range.ts#L47)
+Defined in: [src/ships/jump-range.ts:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/jump-range.ts#L47)
 
 Flat bonus added to every jump, in light-years, from a Guardian FSD Booster.
 Finite and non-negative. Defaults to `0` (no booster).
@@ -51,7 +51,7 @@ Finite and non-negative. Defaults to `0` (no booster).
 
 > `readonly` **maxFuel**: `number`
 
-Defined in: [src/ships/jump-range.ts:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/jump-range.ts#L38)
+Defined in: [src/ships/jump-range.ts:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/jump-range.ts#L38)
 
 Maximum fuel drawn for a single jump, in tonnes — finite and non-negative.
 
@@ -61,6 +61,6 @@ Maximum fuel drawn for a single jump, in tonnes — finite and non-negative.
 
 > `readonly` **optMass**: `number`
 
-Defined in: [src/ships/jump-range.ts:36](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/jump-range.ts#L36)
+Defined in: [src/ships/jump-range.ts:36](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/jump-range.ts#L36)
 
 Optimised mass, in tonnes — finite and positive.

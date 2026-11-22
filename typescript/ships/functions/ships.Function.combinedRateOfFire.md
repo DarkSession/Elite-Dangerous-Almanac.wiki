@@ -4,7 +4,7 @@
 
 > **combinedRateOfFire**(`weapon`): `number` \| `undefined`
 
-Defined in: [src/ships/weapons.ts:275](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/weapons.ts#L275)
+Defined in: [src/ships/weapons.ts:275](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/weapons.ts#L275)
 
 The combined rate of fire a weapon's firing cycle implies — the journal's own
 `RateOfFire`, rebuilt from its parts.

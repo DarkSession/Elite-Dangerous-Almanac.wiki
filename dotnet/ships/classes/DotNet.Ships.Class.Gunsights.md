@@ -2,7 +2,7 @@
 
 # Class: Gunsights
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs:36](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs#L36)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs:36](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs#L36)
 
 The fixed-weapon frontal gunsights for every player-flyable ship.
 
@@ -20,7 +20,7 @@ The offsets are observed in-game. See `data/ships/SOURCES.md`.
 
 > `static` **All**: `IReadOnlyDictionary<string, IReadOnlyList<`[`GunsightOffset`](../wiki/DotNet.Ships.Record.GunsightOffset)`>>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs:46](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs#L46)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs:46](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs#L46)
 
 Every hull's fixed-weapon offsets, keyed by hull symbol.
 
@@ -34,7 +34,7 @@ It covers every hardpoint of every player-flyable hull. The map and its lists re
 
 > `static` **Find**(`shipSymbol`): `IReadOnlyList<`[`GunsightOffset`](../wiki/DotNet.Ships.Record.GunsightOffset)`>?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs:53](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs#L53)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs:53](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs#L53)
 
 Looks up a hull's gunsight by its internal symbol, ignoring case.
 
@@ -56,7 +56,7 @@ The hull's offsets, or `null` where the hull is unknown.
 
 > `static` **Project**(`gunsight`, `targetRangeMetres`): `IReadOnlyList<`[`GunsightPoint`](../wiki/DotNet.Ships.Record.GunsightPoint)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs#L72)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs:72](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/Gunsights.cs#L72)
 
 Projects a gunsight onto a target plane at a chosen range.
 

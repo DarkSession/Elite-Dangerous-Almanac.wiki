@@ -2,7 +2,7 @@
 
 # Interface: HeatInput
 
-Defined in: [src/ships/heat.ts:110](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/heat.ts#L110)
+Defined in: [src/ships/heat.ts:110](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/heat.ts#L110)
 
 Everything [heatMetrics](../wiki/ships.Function.heatMetrics) needs about a build.
 
@@ -12,7 +12,7 @@ Everything [heatMetrics](../wiki/ships.Function.heatMetrics) needs about a build
 
 > `readonly` `optional` **deployedPowerDraw?**: `number`
 
-Defined in: [src/ships/heat.ts:139](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/heat.ts#L139)
+Defined in: [src/ships/heat.ts:139](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/heat.ts#L139)
 
 The same with the hardpoints **deployed**, in megawatts. Defaults to
 [retractedPowerDraw](#retractedpowerdraw).
@@ -23,7 +23,7 @@ The same with the hardpoints **deployed**, in megawatts. Defaults to
 
 > `readonly` `optional` **deployedThrusterHeatRate?**: `number`
 
-Defined in: [src/ships/heat.ts:155](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/heat.ts#L155)
+Defined in: [src/ships/heat.ts:155](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/heat.ts#L155)
 
 The same with the hardpoints **deployed**. Defaults to [thrusterHeatRate](#thrusterheatrate).
 
@@ -40,7 +40,7 @@ while [thrusterHeatRate](#thrusterheatrate) is not.
 
 > `readonly` `optional` **fsdHeatRate?**: `number`
 
-Defined in: [src/ships/heat.ts:160](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/heat.ts#L160)
+Defined in: [src/ships/heat.ts:160](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/heat.ts#L160)
 
 Waste heat the frame shift drive makes per second while charging a jump
 ([OutfittingModule.fsdHeatRate](../wiki/ships.Interface.OutfittingModule#fsdheatrate)). Defaults to `0`.
@@ -51,7 +51,7 @@ Waste heat the frame shift drive makes per second while charging a jump
 
 > `readonly` **heatCapacity**: `number`
 
-Defined in: [src/ships/heat.ts:116](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/heat.ts#L116)
+Defined in: [src/ships/heat.ts:116](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/heat.ts#L116)
 
 The hull's heat capacity ([Ship.heatCapacity](../wiki/ships.Interface.Ship#heatcapacity)) — its thermal inertia, in
 thermal-load units per unit of heat level. It decides how quickly heat moves, and
@@ -63,7 +63,7 @@ never where it settles.
 
 > `readonly` **heatDissipation**: `number`
 
-Defined in: [src/ships/heat.ts:122](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/heat.ts#L122)
+Defined in: [src/ships/heat.ts:122](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/heat.ts#L122)
 
 The hull's maximum heat dissipation ([Ship.heatDissipation](../wiki/ships.Interface.Ship#heatdissipation)), in
 thermal-load units per second — the load the build has to stay under to be safe
@@ -75,7 +75,7 @@ indefinitely.
 
 > `readonly` **heatEfficiency**: `number`
 
-Defined in: [src/ships/heat.ts:128](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/heat.ts#L128)
+Defined in: [src/ships/heat.ts:128](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/heat.ts#L128)
 
 The fitted power plant's heat efficiency
 ([OutfittingModule.heatEfficiency](../wiki/ships.Interface.OutfittingModule#heatefficiency)), post-engineering. Dimensionless, and
@@ -87,7 +87,7 @@ lower runs cooler.
 
 > `readonly` `optional` **retractedPowerDraw?**: `number`
 
-Defined in: [src/ships/heat.ts:134](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/heat.ts#L134)
+Defined in: [src/ships/heat.ts:134](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/heat.ts#L134)
 
 Power draw, in megawatts, of the modules the plant actually feeds with the
 hardpoints **stowed** — the retracted draw with any unpowered priority group
@@ -99,7 +99,7 @@ already dropped. Defaults to `0`.
 
 > `readonly` `optional` **thrusterHeatRate?**: `number`
 
-Defined in: [src/ships/heat.ts:145](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/heat.ts#L145)
+Defined in: [src/ships/heat.ts:145](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/heat.ts#L145)
 
 Waste heat the thrusters make per second at top speed
 ([OutfittingModule.engineHeatRate](../wiki/ships.Interface.OutfittingModule#engineheatrate)), with the hardpoints stowed. Defaults
@@ -111,7 +111,7 @@ to `0`.
 
 > `readonly` `optional` **weapons?**: readonly [`HeatWeapon`](../wiki/ships.Interface.HeatWeapon)[]
 
-Defined in: [src/ships/heat.ts:162](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/heat.ts#L162)
+Defined in: [src/ships/heat.ts:162](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/heat.ts#L162)
 
 Every enabled weapon. Defaults to none.
 
@@ -121,7 +121,7 @@ Every enabled weapon. Defaults to none.
 
 > `readonly` `optional` **weaponsCapacity?**: `number`
 
-Defined in: [src/ships/heat.ts:169](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/ships/heat.ts#L169)
+Defined in: [src/ships/heat.ts:169](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/heat.ts#L169)
 
 The power distributor's weapons-capacitor capacity, in megajoules
 ([OutfittingModule.weaponsCapacity](../wiki/ships.Interface.OutfittingModule#weaponscapacity)), post-engineering. Defaults to `0`,

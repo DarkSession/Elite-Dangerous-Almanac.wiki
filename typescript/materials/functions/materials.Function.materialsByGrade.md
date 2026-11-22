@@ -4,7 +4,7 @@
 
 > **materialsByGrade**(`grade`): [`Material`](../wiki/materials.Interface.Material)[]
 
-Defined in: [src/materials/materials.ts:307](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/materials/materials.ts#L307)
+Defined in: [src/materials/materials.ts:307](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/materials/materials.ts#L307)
 
 Every material of a given grade, across all three categories, in catalogue order.
 

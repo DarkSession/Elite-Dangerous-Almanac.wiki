@@ -2,7 +2,7 @@
 
 # Interface: SuitLoadoutModuleEvent
 
-Defined in: [src/equipment/suit-loadout.ts:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/equipment/suit-loadout.ts#L56)
+Defined in: [src/equipment/suit-loadout.ts:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/equipment/suit-loadout.ts#L56)
 
 One weapon entry in a journal suit-loadout event.
 
@@ -12,7 +12,7 @@ One weapon entry in a journal suit-loadout event.
 
 > `readonly` **Class**: `number`
 
-Defined in: [src/equipment/suit-loadout.ts:66](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/equipment/suit-loadout.ts#L66)
+Defined in: [src/equipment/suit-loadout.ts:66](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/equipment/suit-loadout.ts#L66)
 
 The weapon's Pioneer Supplies grade, 1–5.
 
@@ -22,7 +22,7 @@ The weapon's Pioneer Supplies grade, 1–5.
 
 > `readonly` **ModuleName**: `string`
 
-Defined in: [src/equipment/suit-loadout.ts:62](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/equipment/suit-loadout.ts#L62)
+Defined in: [src/equipment/suit-loadout.ts:62](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/equipment/suit-loadout.ts#L62)
 
 The weapon's Frontier symbol, e.g. `"wpn_m_launcher_rocket_sauto"`.
 
@@ -32,7 +32,7 @@ The weapon's Frontier symbol, e.g. `"wpn_m_launcher_rocket_sauto"`.
 
 > `readonly` `optional` **ModuleName\_Localised?**: `string`
 
-Defined in: [src/equipment/suit-loadout.ts:64](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/equipment/suit-loadout.ts#L64)
+Defined in: [src/equipment/suit-loadout.ts:64](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/equipment/suit-loadout.ts#L64)
 
 The weapon's display name, when the event states one.
 
@@ -42,7 +42,7 @@ The weapon's display name, when the event states one.
 
 > `readonly` **SlotName**: `string`
 
-Defined in: [src/equipment/suit-loadout.ts:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/equipment/suit-loadout.ts#L58)
+Defined in: [src/equipment/suit-loadout.ts:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/equipment/suit-loadout.ts#L58)
 
 The mount it occupies, e.g. `"PrimaryWeapon1"`.
 
@@ -52,7 +52,7 @@ The mount it occupies, e.g. `"PrimaryWeapon1"`.
 
 > `readonly` `optional` **SuitModuleID?**: `number`
 
-Defined in: [src/equipment/suit-loadout.ts:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/equipment/suit-loadout.ts#L60)
+Defined in: [src/equipment/suit-loadout.ts:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/equipment/suit-loadout.ts#L60)
 
 The owned weapon instance's id.
 
@@ -62,6 +62,6 @@ The owned weapon instance's id.
 
 > `readonly` `optional` **WeaponMods?**: readonly `string`[]
 
-Defined in: [src/equipment/suit-loadout.ts:68](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/typescript/src/equipment/suit-loadout.ts#L68)
+Defined in: [src/equipment/suit-loadout.ts:68](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/equipment/suit-loadout.ts#L68)
 
 Each permanent modification on the weapon, in the game's own spelling.

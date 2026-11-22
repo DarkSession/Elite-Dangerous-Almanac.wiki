@@ -2,7 +2,7 @@
 
 # Class: Mobility
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:125](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L125)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:125](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L125)
 
 The data-free speed and handling arithmetic for a loaded ship, at full ENG. The figures are the hull's four-pip endpoints with the fitted thruster mass curves applied.
 
@@ -18,7 +18,7 @@ Ported from EDCD/Coriolis and cross-checked against EDSY's mass-curve calculatio
 
 > `static` **Metrics**(`input`): [`MobilityMetrics`](../wiki/DotNet.Ships.Record.MobilityMetrics)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:165](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L165)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:165](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L165)
 
 Calculates a loaded ship's top speed, boost speed and rotation rates at full ENG.
 
@@ -56,7 +56,7 @@ An input is not finite or is outside its documented range, or a thruster curve i
 
 > `static` **ThrusterMassCurveMultiplier**(`mass`, `thrusters`): `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:138](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L138)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:138](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L138)
 
 Resolves a thruster's performance multiplier at a loaded mass.
 

@@ -2,7 +2,7 @@
 
 # Record: LoadoutEvent
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:118](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L118)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:118](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L118)
 
 A journal `Loadout` event, which is the data half of a SLEF entry.
 
@@ -36,7 +36,7 @@ Every fitted module.
 
 > **CargoCapacity**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:155](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L155)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:155](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L155)
 
 The cargo rack capacity, in tonnes.
 
@@ -44,7 +44,7 @@ The cargo rack capacity, in tonnes.
 
 > **Event**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:125](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L125)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:125](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L125)
 
 The journal line's own name, which is `Loadout` when a journal supplied it.
 
@@ -52,7 +52,7 @@ The journal line's own name, which is `Loadout` when a journal supplied it.
 
 > **FuelCapacity**: [`LoadoutFuelCapacity`](../wiki/DotNet.Ships.Record.LoadoutFuelCapacity)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:165](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L165)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:165](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L165)
 
 The fuel-tank capacities, in tonnes.
 
@@ -60,7 +60,7 @@ The fuel-tank capacities, in tonnes.
 
 > **HullValue**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:140](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L140)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:140](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L140)
 
 The hull cost, in credits.
 
@@ -68,7 +68,7 @@ The hull cost, in credits.
 
 > **MaxJumpRange**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:160](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L160)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:160](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L160)
 
 The exporter's own best single-jump range, in light-years.
 
@@ -82,7 +82,7 @@ Every fitted module.
 
 > **ModulesValue**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:145](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L145)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:145](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L145)
 
 The fitted modules' cost, in credits.
 
@@ -90,7 +90,7 @@ The fitted modules' cost, in credits.
 
 > **Rebuy**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:170](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L170)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:170](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L170)
 
 The insurance rebuy cost, in credits.
 
@@ -104,7 +104,7 @@ The hull's internal identifier, such as `explorer_nx`.
 
 > **ShipIdent**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:135](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L135)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:135](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L135)
 
 The player-given ship identification plate.
 
@@ -112,7 +112,7 @@ The player-given ship identification plate.
 
 > **ShipName**: `string?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:130](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L130)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:130](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L130)
 
 The player-given ship name.
 
@@ -120,6 +120,6 @@ The player-given ship name.
 
 > **UnladenMass**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:150](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/47f07b921b4d2b795d17c42c6b43370f55e4a3c6/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L150)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:150](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L150)
 
 The hull and module mass with an empty tank and no cargo, in tonnes.
