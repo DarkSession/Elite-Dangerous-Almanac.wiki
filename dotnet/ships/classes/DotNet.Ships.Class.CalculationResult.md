@@ -2,7 +2,7 @@
 
 # Class: CalculationResult
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:118](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L118)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:118](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L118)
 
 Builds a [`CalculationResult<T>`](../wiki/DotNet.Ships.Class.CalculationResult-1).
 
@@ -12,7 +12,7 @@ Builds a [`CalculationResult<T>`](../wiki/DotNet.Ships.Class.CalculationResult-1
 
 > `static` **Of**\<`T`\>(`value`): [`CalculationResult`](../wiki/DotNet.Ships.Class.CalculationResult-1)`<T>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:128](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L128)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:128](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L128)
 
 Wraps a value that is already known.
 
@@ -40,7 +40,7 @@ A complete result that names no issue.
 
 > `static` **Unavailable**\<`T`\>(`issues`): [`CalculationResult`](../wiki/DotNet.Ships.Class.CalculationResult-1)`<T>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:138](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L138)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:138](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L138)
 
 Wraps the inputs that stopped the calculation.
 
@@ -72,7 +72,7 @@ An incomplete result.
 
 > `static` **Unavailable**\<`T`\>(`issue`): [`CalculationResult`](../wiki/DotNet.Ships.Class.CalculationResult-1)`<T>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:156](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L156)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs:156](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutCalculations.cs#L156)
 
 Wraps the one input that stopped the calculation.
 

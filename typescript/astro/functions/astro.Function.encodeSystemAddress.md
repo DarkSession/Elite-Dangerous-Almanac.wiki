@@ -4,7 +4,7 @@
 
 > **encodeSystemAddress**(`parts`, `origin`): `bigint`
 
-Defined in: [src/astro/system-address.ts:354](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/astro/system-address.ts#L354)
+Defined in: [src/astro/system-address.ts:354](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/astro/system-address.ts#L354)
 
 Encode system-name parts and a resolved region origin into a system address.
 

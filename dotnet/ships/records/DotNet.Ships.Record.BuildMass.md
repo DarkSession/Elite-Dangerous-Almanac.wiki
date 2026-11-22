@@ -2,7 +2,7 @@
 
 # Record: BuildMass
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:113](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L113)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:113](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L113)
 
 What a build weighs, in tonnes, broken down the way it is assembled.
 

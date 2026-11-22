@@ -4,7 +4,7 @@
 
 > **getPreEngineeredJournalModifiers**(`variant`): [`EngineeringModifier`](../wiki/ships.Interface.EngineeringModifier)[]
 
-Defined in: [src/ships/pre-engineered-stats.ts:155](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/pre-engineered-stats.ts#L155)
+Defined in: [src/ships/pre-engineered-stats.ts:155](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/ships/pre-engineered-stats.ts#L155)
 
 The journal-shaped fixed modifiers a pre-engineered variant reports when fitted.
 

@@ -2,7 +2,7 @@
 
 # Class: ShipCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs#L25)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs#L25)
 
 The Elite Dangerous ship catalogue: every player-flyable hull's identity, stats and slot layout, with the lookups that turn an internal symbol or a display name into a hull.
 
@@ -18,7 +18,7 @@ Symbols and entitlements come from EDCD FDevIDs, with exact English display name
 
 > `static` **All**: `IReadOnlyList<`[`Ship`](../wiki/DotNet.Ships.Record.Ship)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs#L39)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs#L39)
 
 Every player-flyable hull, in Frontier's shipyard order — roughly the order the hulls were introduced, beginning with the Sidewinder.
 
@@ -28,7 +28,7 @@ Every player-flyable hull, in Frontier's shipyard order — roughly the order th
 
 > `static` **FindByName**(`name`): [`Ship`](../wiki/DotNet.Ships.Record.Ship)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs#L55)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs#L55)
 
 Finds a hull by its display name.
 
@@ -50,7 +50,7 @@ The hull, or `null` when no hull has that name.
 
 > `static` **FindBySymbol**(`symbol`): [`Ship`](../wiki/DotNet.Ships.Record.Ship)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs#L47)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs#L47)
 
 Finds a hull by its internal symbol.
 
@@ -72,7 +72,7 @@ The hull, or `null` when no hull has that symbol.
 
 > `static` **FindSlots**(`symbol`): [`ShipSlots`](../wiki/DotNet.Ships.Record.ShipSlots)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs#L63)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/ShipCatalogue.cs#L63)
 
 A hull's slot layout, ready to enumerate.
 

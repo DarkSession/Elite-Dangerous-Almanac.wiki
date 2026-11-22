@@ -2,7 +2,7 @@
 
 # Record: ThrusterCurveParams
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L17)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/Mobility.cs#L17)
 
 One post-engineering thruster performance curve.
 

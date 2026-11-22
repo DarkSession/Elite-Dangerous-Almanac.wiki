@@ -4,7 +4,7 @@
 
 > **MassStabilityLimit** = `"chandrasekhar"` \| `"tolman-oppenheimer-volkoff"` \| `"neutron-star-mass-drop-off"`
 
-Defined in: [src/astro/star-physics.ts:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/astro/star-physics.ts#L81)
+Defined in: [src/astro/star-physics.ts:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/astro/star-physics.ts#L81)
 
 Which mass threshold a star has passed: one of the two degeneracy-pressure ceilings, or
 the mass past which the game rarely generates neutron stars.

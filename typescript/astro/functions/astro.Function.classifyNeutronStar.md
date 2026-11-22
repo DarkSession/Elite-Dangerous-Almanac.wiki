@@ -4,7 +4,7 @@
 
 > **classifyNeutronStar**(`body`): [`NeutronStarClass`](../wiki/astro.TypeAlias.NeutronStarClass) \| `null`
 
-Defined in: [src/astro/star-physics.ts:350](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/astro/star-physics.ts#L350)
+Defined in: [src/astro/star-physics.ts:350](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/astro/star-physics.ts#L350)
 
 What kind of pulsar a neutron star's spin makes it.
 

@@ -2,7 +2,7 @@
 
 # Record: DamageTypeValues
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:40](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L40)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:40](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L40)
 
 One figure per damage type, whatever the figure happens to be.
 
@@ -48,7 +48,7 @@ The caustic figure.
 
 > `static` `readonly` **None**: [`DamageTypeValues`](../wiki/DotNet.Ships.Record.DamageTypeValues)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L47)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L47)
 
 No figure at all for any damage type.
 
@@ -84,7 +84,7 @@ The thermal figure.
 
 > **this**\[[`DamageType`](../wiki/DotNet.Ships.Enumeration.DamageType) `type`\]: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:53](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L53)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs:53](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/Resistances.cs#L53)
 
 The figure for one damage type.
 

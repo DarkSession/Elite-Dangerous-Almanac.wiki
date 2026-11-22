@@ -4,6 +4,6 @@
 
 > **ExperimentalEffectMutationCode** = `"emptySlot"` \| `"notEngineered"` \| `"unknownExperimentalEffect"` \| `"unsupportedExperimentalEffect"` \| `"finalArticle"` \| `"unsupportedEngineering"` \| `"unidentifiedPreEngineeredVariant"` \| `"unresolvedModifiers"`
 
-Defined in: [src/ships/ship-loadout.ts:286](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/ships/ship-loadout.ts#L286)
+Defined in: [src/ships/ship-loadout.ts:286](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/ships/ship-loadout.ts#L286)
 
 Stable reason [ShipLoadout.setExperimentalEffect](../wiki/ships.Class.ShipLoadout#setexperimentaleffect) cannot perform an edit.

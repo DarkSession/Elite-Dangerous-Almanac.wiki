@@ -2,7 +2,7 @@
 
 # Interface: FittedPersonalModification
 
-Defined in: [src/equipment/suit-loadout.ts:102](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/equipment/suit-loadout.ts#L102)
+Defined in: [src/equipment/suit-loadout.ts:102](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/equipment/suit-loadout.ts#L102)
 
 One modification an event states, resolved against the recipe catalogue.
 
@@ -12,7 +12,7 @@ One modification an event states, resolved against the recipe catalogue.
 
 > `readonly` **journalSymbol**: `string`
 
-Defined in: [src/equipment/suit-loadout.ts:104](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/equipment/suit-loadout.ts#L104)
+Defined in: [src/equipment/suit-loadout.ts:104](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/equipment/suit-loadout.ts#L104)
 
 The symbol the event wrote, e.g. `"weapon_range"`.
 
@@ -22,7 +22,7 @@ The symbol the event wrote, e.g. `"weapon_range"`.
 
 > `readonly` **modification**: [`PersonalModification`](../wiki/equipment.Interface.PersonalModification)
 
-Defined in: [src/equipment/suit-loadout.ts:118](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/equipment/suit-loadout.ts#L118)
+Defined in: [src/equipment/suit-loadout.ts:118](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/equipment/suit-loadout.ts#L118)
 
 The recipe itself.
 
@@ -32,7 +32,7 @@ The recipe itself.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/equipment/suit-loadout.ts:116](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/equipment/suit-loadout.ts#L116)
+Defined in: [src/equipment/suit-loadout.ts:116](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/equipment/suit-loadout.ts#L116)
 
 The recipe key, e.g. `"weapon_range_kinetic"`, ready to index
 `PERSONAL_MODIFICATIONS` and `PERSONAL_MODIFICATION_COSTS`.

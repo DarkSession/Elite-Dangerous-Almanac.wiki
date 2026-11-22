@@ -4,7 +4,7 @@
 
 > **rocheLimits**(`satellite`, `primary`): [`RocheLimits`](../wiki/astro.Interface.RocheLimits) \| `null`
 
-Defined in: [src/astro/body-physics.ts:224](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/74a55c40731efe1b2b1061273d09df641d6311dc/typescript/src/astro/body-physics.ts#L224)
+Defined in: [src/astro/body-physics.ts:224](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/astro/body-physics.ts#L224)
 
 Roche limits around a primary for one scanned satellite.
 
