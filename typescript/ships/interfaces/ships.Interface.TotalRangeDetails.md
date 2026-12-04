@@ -2,7 +2,7 @@
 
 # Interface: TotalRangeDetails
 
-Defined in: [src/ships/jump-range.ts:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/ships/jump-range.ts#L58)
+Defined in: [src/ships/jump-range.ts:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/jump-range.ts#L58)
 
 A multi-jump tank-range result and the number of jumps that produce it.
 
@@ -18,7 +18,7 @@ by assigning into one.
 
 > `readonly` **jumps**: `number`
 
-Defined in: [src/ships/jump-range.ts:62](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/ships/jump-range.ts#L62)
+Defined in: [src/ships/jump-range.ts:62](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/jump-range.ts#L62)
 
 Jumps made before the available fuel is exhausted.
 
@@ -28,6 +28,6 @@ Jumps made before the available fuel is exhausted.
 
 > `readonly` **range**: `number`
 
-Defined in: [src/ships/jump-range.ts:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/ships/jump-range.ts#L60)
+Defined in: [src/ships/jump-range.ts:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/jump-range.ts#L60)
 
 Sum of the successive jumps as the tank drains, in light-years.

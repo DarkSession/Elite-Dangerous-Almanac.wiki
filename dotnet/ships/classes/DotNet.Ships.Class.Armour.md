@@ -2,7 +2,7 @@
 
 # Class: Armour
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs:89](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs#L89)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs:89](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs#L89)
 
 The hull's hit points and the resistances that decide how far they go.
 
@@ -18,7 +18,7 @@ This type holds no data. The reference implementation is EDCD coriolis, and the 
 
 > `static` **Metrics**(`input`): [`ArmourMetrics`](../wiki/DotNet.Ships.Record.ArmourMetrics)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs#L98)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs#L98)
 
 Everything an outfitting screen shows about a build's armour.
 

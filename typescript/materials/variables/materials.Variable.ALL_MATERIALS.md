@@ -4,7 +4,7 @@
 
 > `const` **ALL\_MATERIALS**: readonly [`Material`](../wiki/materials.Interface.Material)[]
 
-Defined in: [src/materials/materials-all.ts:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/materials/materials-all.ts#L27)
+Defined in: [src/materials/materials-all.ts:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/materials/materials-all.ts#L27)
 
 Every material across every category, raw then manufactured then encoded.
 

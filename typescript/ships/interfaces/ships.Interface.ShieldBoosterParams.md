@@ -2,7 +2,7 @@
 
 # Interface: ShieldBoosterParams
 
-Defined in: [src/ships/shields.ts:96](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/ships/shields.ts#L96)
+Defined in: [src/ships/shields.ts:96](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/shields.ts#L96)
 
 One fitted, powered shield booster's contribution.
 
@@ -16,7 +16,7 @@ One fitted, powered shield booster's contribution.
 
 > `readonly` `optional` **causticResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:94](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/ships/resistances.ts#L94)
+Defined in: [src/ships/resistances.ts:94](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/resistances.ts#L94)
 
 Caustic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
@@ -30,7 +30,7 @@ Caustic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
 > `readonly` `optional` **explosiveResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:92](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/ships/resistances.ts#L92)
+Defined in: [src/ships/resistances.ts:92](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/resistances.ts#L92)
 
 Explosive resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
@@ -44,7 +44,7 @@ Explosive resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
 > `readonly` `optional` **kineticResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:88](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/ships/resistances.ts#L88)
+Defined in: [src/ships/resistances.ts:88](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/resistances.ts#L88)
 
 Kinetic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
@@ -58,7 +58,7 @@ Kinetic resistance, as a fraction (negative is a weakness). Defaults to `0`.
 
 > `readonly` `optional` **shieldBoost?**: `number`
 
-Defined in: [src/ships/shields.ts:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/ships/shields.ts#L98)
+Defined in: [src/ships/shields.ts:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/shields.ts#L98)
 
 Strength bonus, as a fraction (`0.2` = +20%). Defaults to `0`.
 
@@ -68,7 +68,7 @@ Strength bonus, as a fraction (`0.2` = +20%). Defaults to `0`.
 
 > `readonly` `optional` **thermalResistance?**: `number`
 
-Defined in: [src/ships/resistances.ts:90](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/ships/resistances.ts#L90)
+Defined in: [src/ships/resistances.ts:90](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/resistances.ts#L90)
 
 Thermal resistance, as a fraction (negative is a weakness). Defaults to `0`.
 

@@ -2,7 +2,7 @@
 
 # Enumeration: CommodityCategory
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:12](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L12)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:12](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L12)
 
 A market group — the shelf a commodity sits on at the commodity market.
 
@@ -16,7 +16,7 @@ These are Frontier's own groups. Standard and rare commodities draw from the sam
 
 > **Chemicals**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:15](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L15)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:15](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L15)
 
 Chemicals, such as water and explosives.
 
@@ -24,7 +24,7 @@ Chemicals, such as water and explosives.
 
 > **ConsumerItems**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:18](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L18)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:18](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L18)
 
 Consumer items, such as clothing and consumer technology.
 
@@ -32,7 +32,7 @@ Consumer items, such as clothing and consumer technology.
 
 > **Foods**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L21)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L21)
 
 Foods, from grain to animal meat.
 
@@ -40,7 +40,7 @@ Foods, from grain to animal meat.
 
 > **IndustrialMaterials**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L24)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L24)
 
 Industrial materials, such as polymers and semiconductors.
 
@@ -48,7 +48,7 @@ Industrial materials, such as polymers and semiconductors.
 
 > **LegalDrugs**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L27)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L27)
 
 Legal drugs, such as beer, wine and tobacco.
 
@@ -56,7 +56,7 @@ Legal drugs, such as beer, wine and tobacco.
 
 > **Machinery**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:30](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L30)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:30](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L30)
 
 Machinery, such as power generators and mineral extractors.
 
@@ -64,7 +64,7 @@ Machinery, such as power generators and mineral extractors.
 
 > **Medicines**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L33)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L33)
 
 Medicines, such as basic medicines and performance enhancers.
 
@@ -72,7 +72,7 @@ Medicines, such as basic medicines and performance enhancers.
 
 > **Metals**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:36](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L36)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:36](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L36)
 
 Metals, such as gold and platinum.
 
@@ -80,7 +80,7 @@ Metals, such as gold and platinum.
 
 > **Minerals**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L39)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:39](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L39)
 
 Minerals, such as painite and low-temperature diamonds.
 
@@ -88,7 +88,7 @@ Minerals, such as painite and low-temperature diamonds.
 
 > **NonMarketable**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L42)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L42)
 
 Frontier's group for goods that are not freely traded, such as limpets.
 
@@ -96,7 +96,7 @@ Frontier's group for goods that are not freely traded, such as limpets.
 
 > **Salvage**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L45)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L45)
 
 Salvage, such as wreckage components and mission commodities.
 
@@ -104,7 +104,7 @@ Salvage, such as wreckage components and mission commodities.
 
 > **Slavery**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L48)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L48)
 
 Slavery, both legal imperial slaves and illegal slaves.
 
@@ -112,7 +112,7 @@ Slavery, both legal imperial slaves and illegal slaves.
 
 > **Technology**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L51)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L51)
 
 Technology, such as advanced catalysers and skimmer components.
 
@@ -120,7 +120,7 @@ Technology, such as advanced catalysers and skimmer components.
 
 > **Textiles**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L54)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L54)
 
 Textiles, such as leather and synthetic fabrics.
 
@@ -128,7 +128,7 @@ Textiles, such as leather and synthetic fabrics.
 
 > **Waste**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L57)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:57](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L57)
 
 Waste, such as biowaste and scrap.
 
@@ -136,6 +136,6 @@ Waste, such as biowaste and scrap.
 
 > **Weapons**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L60)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Commodities/CommodityCategory.cs#L60)
 
 Weapons, from non-lethal weapons to reactive armour.

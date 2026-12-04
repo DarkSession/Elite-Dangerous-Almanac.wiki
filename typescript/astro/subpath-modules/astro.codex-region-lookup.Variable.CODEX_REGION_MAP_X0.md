@@ -4,7 +4,7 @@
 
 > `const` **CODEX\_REGION\_MAP\_X0**: `number` = `projection.x0`
 
-Defined in: [src/astro/codex-region-lookup.ts:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/astro/codex-region-lookup.ts#L93)
+Defined in: [src/astro/codex-region-lookup.ts:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/astro/codex-region-lookup.ts#L93)
 
 Galactic X of the galaxy's origin corner, in light-years.
 

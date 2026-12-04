@@ -2,7 +2,7 @@
 
 # Enumeration: MaterialGrade
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs:12](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs#L12)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs:12](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs#L12)
 
 A material grade, 1 to 5. A material's grade is its rarity: each member is named for the rarity the grade denotes, so a material carries no separate rarity field.
 
@@ -16,7 +16,7 @@ Raw materials only reach [`Rare`](../wiki/DotNet.Materials.Enumeration.MaterialG
 
 > **VeryCommon** = `1`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs:15](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs#L15)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs:15](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs#L15)
 
 Grade 1 — very common.
 
@@ -24,7 +24,7 @@ Grade 1 — very common.
 
 > **Common** = `2`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs:18](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs#L18)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs:18](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs#L18)
 
 Grade 2 — common.
 
@@ -32,7 +32,7 @@ Grade 2 — common.
 
 > **Standard** = `3`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs#L21)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs#L21)
 
 Grade 3 — standard.
 
@@ -40,7 +40,7 @@ Grade 3 — standard.
 
 > **Rare** = `4`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs#L24)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs:24](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs#L24)
 
 Grade 4 — rare. The highest grade a raw element reaches.
 
@@ -48,6 +48,6 @@ Grade 4 — rare. The highest grade a raw element reaches.
 
 > **VeryRare** = `5`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs#L27)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Materials/MaterialGrade.cs#L27)
 
 Grade 5 — very rare. Manufactured and encoded materials only.

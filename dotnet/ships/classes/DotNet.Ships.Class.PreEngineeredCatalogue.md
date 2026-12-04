@@ -2,7 +2,7 @@
 
 # Class: PreEngineeredCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:118](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L118)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:118](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L118)
 
 The pre-engineered module catalogue: the outfitting rows bought or received already modified, each paired with the base module it fits as and the engineering identity baked in.
 
@@ -20,7 +20,7 @@ A Mercenary article is bought at grade 1. A measured bespoke recipe starts at gr
 
 > `static` **All**: `IReadOnlyList<`[`PreEngineeredVariant`](../wiki/DotNet.Ships.Record.PreEngineeredVariant)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:123](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L123)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:123](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L123)
 
 Every pre-engineered module variant, whether purchased, unlocked or awarded.
 
@@ -30,7 +30,7 @@ Every pre-engineered module variant, whether purchased, unlocked or awarded.
 
 > `static` **IsPreEngineered**(`symbol`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:140](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L140)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:140](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L140)
 
 Whether a module has at least one known pre-engineered form.
 
@@ -52,7 +52,7 @@ A module symbol. Whitespace and case are ignored.
 
 > `static` **VariantsFor**(`symbol`): `IReadOnlyList<`[`PreEngineeredVariant`](../wiki/DotNet.Ships.Record.PreEngineeredVariant)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:134](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L134)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:134](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L134)
 
 Every pre-engineered variant of one base module.
 

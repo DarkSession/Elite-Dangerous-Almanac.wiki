@@ -2,7 +2,7 @@
 
 # Interface: EngineeringNormalized
 
-Defined in: [src/ships/ship-loadout.ts:353](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/ships/ship-loadout.ts#L353)
+Defined in: [src/ships/ship-loadout.ts:353](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/ship-loadout.ts#L353)
 
 Engineering state recomputed at completed quality.
 
@@ -12,7 +12,7 @@ Engineering state recomputed at completed quality.
 
 > `readonly` **kind**: `"normalized"`
 
-Defined in: [src/ships/ship-loadout.ts:355](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/ships/ship-loadout.ts#L355)
+Defined in: [src/ships/ship-loadout.ts:355](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/ship-loadout.ts#L355)
 
 Discriminator for a successful normalization.
 
@@ -22,7 +22,7 @@ Discriminator for a successful normalization.
 
 > `readonly` **previousQuality**: `number`
 
-Defined in: [src/ships/ship-loadout.ts:361](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/ships/ship-loadout.ts#L361)
+Defined in: [src/ships/ship-loadout.ts:361](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/ship-loadout.ts#L361)
 
 Quality reported by the fitted module before normalization, in `[0, 1]`. A block
 that stated no modifiers still reports the quality it stated, so this reads `1` for
@@ -34,6 +34,6 @@ a completed roll whose figures this call was the first to spell out.
 
 > `readonly` **quality**: `1`
 
-Defined in: [src/ships/ship-loadout.ts:363](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/typescript/src/ships/ship-loadout.ts#L363)
+Defined in: [src/ships/ship-loadout.ts:363](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/ship-loadout.ts#L363)
 
 Completed engineering quality. Always `1`.

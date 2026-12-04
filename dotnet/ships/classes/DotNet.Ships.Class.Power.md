@@ -2,7 +2,7 @@
 
 # Class: Power
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:125](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L125)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:125](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L125)
 
 What the power plant makes, what the build draws, and which priority groups stay lit when it draws more than the plant makes.
 
@@ -18,7 +18,7 @@ Reference implementation: EDCD/Coriolis, `src/app/shipyard/Ship.js`. The algorit
 
 > `static` **Budget**(`available`, `consumers`): [`PowerBudget`](../wiki/DotNet.Ships.Record.PowerBudget)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:158](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/5e8ac31e9d3f40df18570584b411b6cf86c24fdd/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L158)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:158](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L158)
 
 Works out a build's power budget: what the plant makes, what the modules draw retracted and deployed, and which priority groups survive.
 
