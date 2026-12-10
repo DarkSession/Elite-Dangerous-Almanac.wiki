@@ -2,7 +2,7 @@
 
 # Enumeration: WeaponUpgradeGroup
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:6](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L6)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:6](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L6)
 
 The upgrade ladder a weapon climbs, named after its maker.
 
@@ -12,7 +12,7 @@ The upgrade ladder a weapon climbs, named after its maker.
 
 > **Karma**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:9](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L9)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:9](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L9)
 
 The Karma kinetic weapons.
 
@@ -20,7 +20,7 @@ The Karma kinetic weapons.
 
 > **Takada**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:12](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L12)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:12](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L12)
 
 The Takada laser weapons.
 
@@ -28,6 +28,6 @@ The Takada laser weapons.
 
 > **Manticore**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:15](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L15)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs:15](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalWeapon.cs#L15)
 
 The Manticore plasma weapons.

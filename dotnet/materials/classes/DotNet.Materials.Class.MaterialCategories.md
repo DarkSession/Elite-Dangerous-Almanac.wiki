@@ -2,7 +2,7 @@
 
 # Class: MaterialCategories
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs#L19)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs#L19)
 
 Reads a [`MaterialCategory`](../wiki/DotNet.Materials.Enumeration.MaterialCategory) from its name.
 
@@ -12,7 +12,7 @@ Reads a [`MaterialCategory`](../wiki/DotNet.Materials.Enumeration.MaterialCatego
 
 > `static` **TryParse**(`name`, `category`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs#L29)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Materials/MaterialCategory.cs#L29)
 
 Reads a category from its name.
 

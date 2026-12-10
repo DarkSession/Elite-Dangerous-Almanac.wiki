@@ -4,7 +4,7 @@
 
 > **armourMetrics**(`input`): [`ArmourMetrics`](../wiki/ships.Interface.ArmourMetrics)
 
-Defined in: [src/ships/armour.ts:167](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/armour.ts#L167)
+Defined in: [src/ships/armour.ts:167](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/armour.ts#L167)
 
 Everything an outfitting screen shows about a build's armour.
 

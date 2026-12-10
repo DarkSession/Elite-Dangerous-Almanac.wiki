@@ -2,7 +2,7 @@
 
 # Interface: SlefEntry
 
-Defined in: [src/ships/slef.ts:199](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/slef.ts#L199)
+Defined in: [src/ships/slef.ts:199](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/slef.ts#L199)
 
 One `{ header, data }` pair in a SLEF export.
 
@@ -12,7 +12,7 @@ One `{ header, data }` pair in a SLEF export.
 
 > `readonly` **data**: [`LoadoutEvent`](../wiki/ships.Interface.LoadoutEvent)
 
-Defined in: [src/ships/slef.ts:203](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/slef.ts#L203)
+Defined in: [src/ships/slef.ts:203](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/slef.ts#L203)
 
 The fitted-ship loadout.
 
@@ -22,6 +22,6 @@ The fitted-ship loadout.
 
 > `readonly` **header**: [`SlefHeader`](../wiki/ships.Interface.SlefHeader)
 
-Defined in: [src/ships/slef.ts:201](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/slef.ts#L201)
+Defined in: [src/ships/slef.ts:201](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/slef.ts#L201)
 
 Which app produced this entry.

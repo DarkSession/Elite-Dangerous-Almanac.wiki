@@ -4,7 +4,7 @@
 
 > **permitLockedSystemForName**(`name`): [`PermitLockedSystem`](../wiki/astro.Interface.PermitLockedSystem) \| `null`
 
-Defined in: [src/astro/permit-locked-systems.ts:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/astro/permit-locked-systems.ts#L75)
+Defined in: [src/astro/permit-locked-systems.ts:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/astro/permit-locked-systems.ts#L75)
 
 Find an individually permit-locked system by exact name.
 

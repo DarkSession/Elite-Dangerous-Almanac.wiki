@@ -4,6 +4,6 @@
 
 > **SlefDiagnosticCode** = `"invalidHeader"` \| `"invalidLoadout"` \| `"invalidModule"` \| `"invalidEngineering"` \| `"duplicateSlot"`
 
-Defined in: [src/ships/slef.ts:418](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/slef.ts#L418)
+Defined in: [src/ships/slef.ts:418](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/slef.ts#L418)
 
 Stable machine-readable reason an entry was rejected.

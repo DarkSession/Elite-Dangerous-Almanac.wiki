@@ -2,7 +2,7 @@
 
 # Class: DefaultLoadouts
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/DefaultLoadouts.cs:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Ships/DefaultLoadouts.cs#L35)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/DefaultLoadouts.cs:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Ships/DefaultLoadouts.cs#L35)
 
 The stock module loadout for every player-flyable ship.
 
@@ -18,7 +18,7 @@ The stock builds come from EDSY, with coriolis-data and captured Frontier journa
 
 > `static` **All**: `IReadOnlyList<`[`DefaultLoadout`](../wiki/DotNet.Ships.Record.DefaultLoadout)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/DefaultLoadouts.cs:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Ships/DefaultLoadouts.cs#L41)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/DefaultLoadouts.cs:41](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Ships/DefaultLoadouts.cs#L41)
 
 Every hull's default loadout, in the ship catalogue's own order.
 
@@ -32,7 +32,7 @@ The list and its nested module lists refuse mutation.
 
 > `static` **Find**(`shipSymbol`): [`DefaultLoadout`](../wiki/DotNet.Ships.Record.DefaultLoadout)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/DefaultLoadouts.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Ships/DefaultLoadouts.cs#L48)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/DefaultLoadouts.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Ships/DefaultLoadouts.cs#L48)
 
 Looks up a hull's default module loadout by symbol, ignoring case.
 

@@ -4,7 +4,7 @@
 
 > **stringifySlef**(`slef`, `options?`): `string`
 
-Defined in: [src/ships/slef.ts:657](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/slef.ts#L657)
+Defined in: [src/ships/slef.ts:657](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/slef.ts#L657)
 
 Serialise a SLEF export to its JSON string.
 

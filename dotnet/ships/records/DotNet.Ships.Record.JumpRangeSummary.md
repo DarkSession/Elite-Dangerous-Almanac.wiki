@@ -2,7 +2,7 @@
 
 # Record: JumpRangeSummary
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:175](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L175)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:175](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L175)
 
 A build's jump ranges at the loads that matter.
 

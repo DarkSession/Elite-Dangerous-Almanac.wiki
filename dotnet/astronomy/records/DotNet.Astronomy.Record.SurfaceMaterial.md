@@ -2,7 +2,7 @@
 
 # Record: SurfaceMaterial
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:49](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L49)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:49](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L49)
 
 One material a landable body's surface carries.
 

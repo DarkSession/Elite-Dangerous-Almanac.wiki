@@ -4,7 +4,7 @@
 
 > **CalculationIssueReason** = `"missing"` \| `"unresolved"` \| `"disabled"` \| `"shed"` \| `"invalid"`
 
-Defined in: [src/ships/loadout-calculations.ts:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/ships/loadout-calculations.ts#L21)
+Defined in: [src/ships/loadout-calculations.ts:21](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/loadout-calculations.ts#L21)
 
 Stable reason a build metric could not produce a value.
 

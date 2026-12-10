@@ -4,7 +4,7 @@
 
 > `const` **DATA\_MICRO\_RESOURCES**: readonly [`MicroResource`](../wiki/materials.Interface.MicroResource)[]
 
-Defined in: [src/materials/micro-resources-data.ts:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/4bf16d259662847c8857498ed17b9d27a2d67997/typescript/src/materials/micro-resources-data.ts#L32)
+Defined in: [src/materials/micro-resources-data.ts:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/materials/micro-resources-data.ts#L32)
 
 Every data micro resource, in catalogue order.
 
