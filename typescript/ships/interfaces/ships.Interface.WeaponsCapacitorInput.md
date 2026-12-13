@@ -2,7 +2,7 @@
 
 # Interface: WeaponsCapacitorInput
 
-Defined in: [src/ships/weapons-capacitor.ts:26](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/weapons-capacitor.ts#L26)
+Defined in: [src/ships/weapons-capacitor.ts:26](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/ships/weapons-capacitor.ts#L26)
 
 Everything [weaponsCapacitorMetrics](../wiki/ships.Function.weaponsCapacitorMetrics) needs about one firing load.
 
@@ -12,7 +12,7 @@ Everything [weaponsCapacitorMetrics](../wiki/ships.Function.weaponsCapacitorMetr
 
 > `readonly` **sustainedEnergyPerSecond**: `number`
 
-Defined in: [src/ships/weapons-capacitor.ts:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/weapons-capacitor.ts#L32)
+Defined in: [src/ships/weapons-capacitor.ts:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/ships/weapons-capacitor.ts#L32)
 
 Sustained weapons-capacitor draw, in megajoules per second — finite and non-negative.
 
@@ -22,7 +22,7 @@ Sustained weapons-capacitor draw, in megajoules per second — finite and non-ne
 
 > `readonly` **weaponsCapacity**: `number`
 
-Defined in: [src/ships/weapons-capacitor.ts:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/weapons-capacitor.ts#L28)
+Defined in: [src/ships/weapons-capacitor.ts:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/ships/weapons-capacitor.ts#L28)
 
 WEP-capacitor capacity, in megajoules — finite and non-negative.
 
@@ -32,7 +32,7 @@ WEP-capacitor capacity, in megajoules — finite and non-negative.
 
 > `readonly` `optional` **weaponsPips?**: `number`
 
-Defined in: [src/ships/weapons-capacitor.ts:34](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/weapons-capacitor.ts#L34)
+Defined in: [src/ships/weapons-capacitor.ts:34](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/ships/weapons-capacitor.ts#L34)
 
 Pips assigned to WEP, in `[0, 4]`. Fractional pips are accepted; defaults to `4`.
 
@@ -42,6 +42,6 @@ Pips assigned to WEP, in `[0, 4]`. Fractional pips are accepted; defaults to `4`
 
 > `readonly` **weaponsRecharge**: `number`
 
-Defined in: [src/ships/weapons-capacitor.ts:30](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/weapons-capacitor.ts#L30)
+Defined in: [src/ships/weapons-capacitor.ts:30](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/ships/weapons-capacitor.ts#L30)
 
 Four-WEP-pip recharge rate, in megajoules per second — finite and non-negative.

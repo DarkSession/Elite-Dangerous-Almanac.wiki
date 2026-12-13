@@ -4,7 +4,7 @@
 
 > **getSuitGrade**(`suit`, `grade`): [`SuitGrade`](../wiki/equipment.Interface.SuitGrade) \| `null`
 
-Defined in: [src/equipment/suits.ts:252](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/equipment/suits.ts#L252)
+Defined in: [src/equipment/suits.ts:252](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/equipment/suits.ts#L252)
 
 Read a suit's stats at one grade.
 

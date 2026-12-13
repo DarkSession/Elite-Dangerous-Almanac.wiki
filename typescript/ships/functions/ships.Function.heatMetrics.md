@@ -4,7 +4,7 @@
 
 > **heatMetrics**(`input`): [`HeatMetrics`](../wiki/ships.Interface.HeatMetrics)
 
-Defined in: [src/ships/heat.ts:471](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/heat.ts#L471)
+Defined in: [src/ships/heat.ts:471](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/ships/heat.ts#L471)
 
 Everything an outfitting screen shows about a build's heat: what it idles at, what it
 runs at flying and jumping, and whether firing everything cooks it.

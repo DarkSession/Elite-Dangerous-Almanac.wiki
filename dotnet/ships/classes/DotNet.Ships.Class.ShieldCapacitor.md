@@ -2,7 +2,7 @@
 
 # Class: ShieldCapacitor
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldCapacitor.cs:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Ships/ShieldCapacitor.cs#L81)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldCapacitor.cs:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/ShieldCapacitor.cs#L81)
 
 The SYS capacitor: what pips to SYS buy a raised shield, and what the shield is worth once they are folded in.
 
@@ -20,7 +20,7 @@ Reference implementation: EDCD/Coriolis, `src/app/shipyard/Calculations.js`. The
 
 > `static` **Metrics**(`input`, `systemsPips?`): [`ShieldCapacitorMetrics`](../wiki/DotNet.Ships.Record.ShieldCapacitorMetrics)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldCapacitor.cs:103](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Ships/ShieldCapacitor.cs#L103)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldCapacitor.cs:103](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/ShieldCapacitor.cs#L103)
 
 Calculates what a SYS-pip allocation gives a raised shield.
 

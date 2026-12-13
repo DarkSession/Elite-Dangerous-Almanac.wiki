@@ -4,7 +4,7 @@
 
 > **ShipGunsight** = readonly [`GunsightOffset`](../wiki/ships.TypeAlias.GunsightOffset)[]
 
-Defined in: [src/ships/gunsights.ts:43](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/gunsights.ts#L43)
+Defined in: [src/ships/gunsights.ts:43](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/ships/gunsights.ts#L43)
 
 A hull's fixed-weapon offsets, in exactly the same order as [Ship.hardpoints](../wiki/ships.Interface.Ship#hardpoints).
 

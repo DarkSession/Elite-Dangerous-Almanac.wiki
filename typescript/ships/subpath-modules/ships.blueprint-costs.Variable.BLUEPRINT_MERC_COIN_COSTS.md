@@ -4,7 +4,7 @@
 
 > `const` **BLUEPRINT\_MERC\_COIN\_COSTS**: `Readonly`\<`Record`\<`string`, [`BlueprintMercCoinCosts`](../wiki/ships.blueprint-costs.TypeAlias.BlueprintMercCoinCosts)\>\>
 
-Defined in: [src/ships/blueprint-costs.ts:287](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/blueprint-costs.ts#L287)
+Defined in: [src/ships/blueprint-costs.ts:287](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/ships/blueprint-costs.ts#L287)
 
 The Merc Coin charged per roll by every blueprint that charges any, keyed by Frontier
 symbol and then grade.

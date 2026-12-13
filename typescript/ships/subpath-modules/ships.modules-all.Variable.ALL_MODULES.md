@@ -4,7 +4,7 @@
 
 > `const` **ALL\_MODULES**: readonly [`OutfittingModule`](../wiki/ships.Interface.OutfittingModule)[]
 
-Defined in: [src/ships/modules-all.ts:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/modules-all.ts#L42)
+Defined in: [src/ships/modules-all.ts:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/ships/modules-all.ts#L42)
 
 Every outfitting module — the concatenation of `CORE_MODULES`,
 `INTERNAL_MODULES`, `HARDPOINT_MODULES` and `UTILITY_MODULES`, in that order

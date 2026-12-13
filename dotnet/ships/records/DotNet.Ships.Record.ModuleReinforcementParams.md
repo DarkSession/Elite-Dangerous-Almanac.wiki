@@ -2,7 +2,7 @@
 
 # Record: ModuleReinforcementParams
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs#L31)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/Armour.cs#L31)
 
 One fitted module reinforcement package.
 

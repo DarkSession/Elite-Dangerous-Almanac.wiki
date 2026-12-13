@@ -2,7 +2,7 @@
 
 # Enumeration: PersonalWeaponSlot
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs:6](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs#L6)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs:6](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs#L6)
 
 Which weapons a suit mount takes.
 
@@ -12,7 +12,7 @@ Which weapons a suit mount takes.
 
 > **Primary**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs:9](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs#L9)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs:9](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs#L9)
 
 A two-handed weapon: a rifle, a carbine, a shotgun, a sniper or a launcher.
 
@@ -20,6 +20,6 @@ A two-handed weapon: a rifle, a carbine, a shotgun, a sniper or a launcher.
 
 > **Secondary**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs:12](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs#L12)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs:12](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Equipment/Suit.cs#L12)
 
 A one-handed weapon, which is a pistol.

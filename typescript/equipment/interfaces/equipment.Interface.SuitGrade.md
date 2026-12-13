@@ -2,7 +2,7 @@
 
 # Interface: SuitGrade
 
-Defined in: [src/equipment/suits.ts:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/equipment/suits.ts#L71)
+Defined in: [src/equipment/suits.ts:71](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/equipment/suits.ts#L71)
 
 The stats of one suit at one equipment grade.
 
@@ -30,7 +30,7 @@ getSuitGrade(suit, 5)!.armourThermalResistance; // -> 0.8
 
 > `readonly` **armourExplosiveResistance**: `number`
 
-Defined in: [src/equipment/suits.ts:87](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/equipment/suits.ts#L87)
+Defined in: [src/equipment/suits.ts:87](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/equipment/suits.ts#L87)
 
 Armour explosive damage resistance as a fraction.
 
@@ -40,7 +40,7 @@ Armour explosive damage resistance as a fraction.
 
 > `readonly` **armourKineticResistance**: `number`
 
-Defined in: [src/equipment/suits.ts:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/equipment/suits.ts#L81)
+Defined in: [src/equipment/suits.ts:81](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/equipment/suits.ts#L81)
 
 Armour kinetic damage resistance as a fraction; negative values increase damage.
 
@@ -50,7 +50,7 @@ Armour kinetic damage resistance as a fraction; negative values increase damage.
 
 > `readonly` **armourPlasmaResistance**: `number`
 
-Defined in: [src/equipment/suits.ts:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/equipment/suits.ts#L85)
+Defined in: [src/equipment/suits.ts:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/equipment/suits.ts#L85)
 
 Armour plasma damage resistance as a fraction; negative values increase damage.
 
@@ -60,7 +60,7 @@ Armour plasma damage resistance as a fraction; negative values increase damage.
 
 > `readonly` **armourThermalResistance**: `number`
 
-Defined in: [src/equipment/suits.ts:83](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/equipment/suits.ts#L83)
+Defined in: [src/equipment/suits.ts:83](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/equipment/suits.ts#L83)
 
 Armour thermal damage resistance as a fraction.
 
@@ -70,7 +70,7 @@ Armour thermal damage resistance as a fraction.
 
 > `readonly` **modificationSlots**: `number`
 
-Defined in: [src/equipment/suits.ts:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/equipment/suits.ts#L75)
+Defined in: [src/equipment/suits.ts:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/equipment/suits.ts#L75)
 
 Permanent engineering-modification slots available, from `0` through `4`.
 
@@ -80,7 +80,7 @@ Permanent engineering-modification slots available, from `0` through `4`.
 
 > `readonly` **shieldRegeneration**: `number`
 
-Defined in: [src/equipment/suits.ts:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/equipment/suits.ts#L79)
+Defined in: [src/equipment/suits.ts:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/equipment/suits.ts#L79)
 
 Shield points regenerated per second.
 
@@ -90,7 +90,7 @@ Shield points regenerated per second.
 
 > `readonly` **shieldStrength**: `number`
 
-Defined in: [src/equipment/suits.ts:77](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/equipment/suits.ts#L77)
+Defined in: [src/equipment/suits.ts:77](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/equipment/suits.ts#L77)
 
 Base shield strength in shield points.
 
@@ -100,6 +100,6 @@ Base shield strength in shield points.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/equipment/suits.ts:73](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/equipment/suits.ts#L73)
+Defined in: [src/equipment/suits.ts:73](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/equipment/suits.ts#L73)
 
 Frontier item symbol for this exact suit and grade.

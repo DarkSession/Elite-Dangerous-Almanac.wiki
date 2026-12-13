@@ -4,7 +4,7 @@
 
 > **CoreSlotType** = `"powerPlant"` \| `"thrusters"` \| `"frameShiftDrive"` \| `"lifeSupport"` \| `"powerDistributor"` \| `"sensors"` \| `"fuelTank"`
 
-Defined in: [src/ships/slots.ts:132](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/slots.ts#L132)
+Defined in: [src/ships/slots.ts:132](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/ships/slots.ts#L132)
 
 The seven fixed core-internal mounts, by function.
 

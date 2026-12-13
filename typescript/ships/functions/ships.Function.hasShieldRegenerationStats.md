@@ -4,7 +4,7 @@
 
 > **hasShieldRegenerationStats**\<`T`\>(`module`): `module is T & ShieldRegenerationStats`
 
-Defined in: [src/ships/module-capabilities.ts:235](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/module-capabilities.ts#L235)
+Defined in: [src/ships/module-capabilities.ts:235](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/ships/module-capabilities.ts#L235)
 
 Test for both shield regeneration rates.
 

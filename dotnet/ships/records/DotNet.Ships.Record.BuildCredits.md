@@ -2,7 +2,7 @@
 
 # Record: BuildCredits
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L69)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:69](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L69)
 
 What a build costs in shop credits, at the catalogue prices.
 

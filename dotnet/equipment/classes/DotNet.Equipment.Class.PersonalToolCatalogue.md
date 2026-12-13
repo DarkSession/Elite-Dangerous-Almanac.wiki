@@ -2,7 +2,7 @@
 
 # Class: PersonalToolCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalToolCatalogue.cs:14](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalToolCatalogue.cs#L14)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalToolCatalogue.cs:14](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalToolCatalogue.cs#L14)
 
 The suit-tool catalogue and the lookup that searches it.
 
@@ -16,7 +16,7 @@ The catalogue loads from its shared data file on first use. Every record is immu
 
 > `static` **All**: `IReadOnlyList<`[`PersonalTool`](../wiki/DotNet.Equipment.Record.PersonalTool)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalToolCatalogue.cs:22](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalToolCatalogue.cs#L22)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalToolCatalogue.cs:22](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalToolCatalogue.cs#L22)
 
 Every suit tool.
 
@@ -26,7 +26,7 @@ Every suit tool.
 
 > `static` **FindById**(`id`): [`PersonalTool`](../wiki/DotNet.Equipment.Record.PersonalTool)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalToolCatalogue.cs:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalToolCatalogue.cs#L28)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Equipment/PersonalToolCatalogue.cs:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Equipment/PersonalToolCatalogue.cs#L28)
 
 Finds a tool by its library identifier.
 

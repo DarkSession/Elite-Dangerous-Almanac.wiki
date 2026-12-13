@@ -2,7 +2,7 @@
 
 # Record: SourcePurchaseRecord
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs#L45)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/SourcePurchase.cs#L45)
 
 The credit figures one captured loadout arrived with.
 

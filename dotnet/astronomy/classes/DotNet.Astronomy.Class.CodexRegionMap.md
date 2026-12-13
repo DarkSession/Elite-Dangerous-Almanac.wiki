@@ -2,7 +2,7 @@
 
 # Class: CodexRegionMap
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L37)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L37)
 
 Which codex region one place in the galaxy belongs to.
 
@@ -20,7 +20,7 @@ The reading is the EliteDangerousRegionMap algorithm. See `ATTRIBUTIONS.md` for 
 
 > `static` **LightYearsPerCell**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L54)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L54)
 
 The edge of one cell of the region grid, in light years.
 
@@ -28,7 +28,7 @@ The edge of one cell of the region grid, in light years.
 
 > `static` **OriginX**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L45)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L45)
 
 The galactic X of the galaxy's corner, in light years.
 
@@ -36,7 +36,7 @@ The galactic X of the galaxy's corner, in light years.
 
 > `static` **OriginY**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L48)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:48](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L48)
 
 The galactic Y of the galaxy's corner, in light years.
 
@@ -44,7 +44,7 @@ The galactic Y of the galaxy's corner, in light years.
 
 > `static` **OriginZ**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L51)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:51](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L51)
 
 The galactic Z of the galaxy's corner, in light years.
 
@@ -54,7 +54,7 @@ The galactic Z of the galaxy's corner, in light years.
 
 > `static` **FindAt**(`point`): [`CodexRegion`](../wiki/DotNet.Astronomy.Record.CodexRegion)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L63)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L63)
 
 Finds the codex region at one place on the plane of the galaxy.
 
@@ -82,7 +82,7 @@ The place is absent.
 
 > `static` **FindAt**(`position`): [`CodexRegion`](../wiki/DotNet.Astronomy.Record.CodexRegion)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:80](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L80)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:80](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L80)
 
 Finds the codex region at one place in the galaxy.
 
@@ -114,7 +114,7 @@ The position is absent.
 
 > `static` **FindAt**(`x`, `z`): [`CodexRegion`](../wiki/DotNet.Astronomy.Record.CodexRegion)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L93)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L93)
 
 Finds the codex region at one place on the plane of the galaxy.
 
@@ -142,7 +142,7 @@ The region there, or `null` where the place lies outside the mapped grid.
 
 > `static` **FindForBoxel**(`id64`): [`BoxelCodexRegion`](../wiki/DotNet.Astronomy.Record.BoxelCodexRegion)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:116](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L116)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs:116](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/CodexRegionMap.cs#L116)
 
 Finds the codex region of a system's boxel, from its address.
 

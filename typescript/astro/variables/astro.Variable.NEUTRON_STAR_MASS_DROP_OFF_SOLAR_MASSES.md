@@ -4,7 +4,7 @@
 
 > `const` **NEUTRON\_STAR\_MASS\_DROP\_OFF\_SOLAR\_MASSES**: `2.51` = `2.51`
 
-Defined in: [src/astro/star-physics.ts:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/astro/star-physics.ts#L75)
+Defined in: [src/astro/star-physics.ts:75](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/astro/star-physics.ts#L75)
 
 The mass, in solar masses, past which neutron stars become rare **in Elite Dangerous**.
 

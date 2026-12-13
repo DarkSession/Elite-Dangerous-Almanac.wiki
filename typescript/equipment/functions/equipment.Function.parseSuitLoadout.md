@@ -4,7 +4,7 @@
 
 > **parseSuitLoadout**(`event`): [`SuitLoadout`](../wiki/equipment.Interface.SuitLoadout)
 
-Defined in: [src/equipment/suit-loadout.ts:327](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/equipment/suit-loadout.ts#L327)
+Defined in: [src/equipment/suit-loadout.ts:327](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/equipment/suit-loadout.ts#L327)
 
 Import a journal `SuitLoadout`, `SwitchSuitLoadout` or `CreateSuitLoadout` event.
 

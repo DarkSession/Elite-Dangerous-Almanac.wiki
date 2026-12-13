@@ -2,7 +2,7 @@
 
 # Class: BlueprintJournal
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintJournal.cs:8](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintJournal.cs#L8)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintJournal.cs:8](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintJournal.cs#L8)
 
 Reads a journal blueprint name against the module it was written for.
 
@@ -12,7 +12,7 @@ Reads a journal blueprint name against the module it was written for.
 
 > `static` **ResolveForModule**(`moduleSymbol`, `blueprintSymbol`): `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintJournal.cs:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintJournal.cs#L56)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BlueprintJournal.cs:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/BlueprintJournal.cs#L56)
 
 The blueprint whose numbers a module actually rolls when a journal names one on it: the same identifier back, except where the game spells two different recipes alike.
 

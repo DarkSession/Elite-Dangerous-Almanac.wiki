@@ -4,7 +4,7 @@
 
 > **getPersonalWeaponUpgradeStepCost**(`symbol`, `targetGrade`): readonly [`PersonalEngineeringIngredient`](../wiki/equipment.Interface.PersonalEngineeringIngredient)[] \| `null`
 
-Defined in: [src/equipment/upgrade-costs.ts:152](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/equipment/upgrade-costs.ts#L152)
+Defined in: [src/equipment/upgrade-costs.ts:152](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/equipment/upgrade-costs.ts#L152)
 
 Get the one-step cost of upgrading a handheld weapon to a target grade.
 

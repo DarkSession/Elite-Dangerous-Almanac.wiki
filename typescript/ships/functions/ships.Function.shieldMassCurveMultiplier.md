@@ -4,7 +4,7 @@
 
 > **shieldMassCurveMultiplier**(`hullMass`, `generator`): `number`
 
-Defined in: [src/ships/shields.ts:281](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/typescript/src/ships/shields.ts#L281)
+Defined in: [src/ships/shields.ts:281](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/ships/shields.ts#L281)
 
 A shield generator's strength multiplier at a given hull mass.
 

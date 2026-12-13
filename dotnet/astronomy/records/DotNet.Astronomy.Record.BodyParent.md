@@ -2,7 +2,7 @@
 
 # Record: BodyParent
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L17)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L17)
 
 The body one scanned body orbits, as the journal names it.
 

@@ -2,7 +2,7 @@
 
 # Class: BodyOrbit
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs#L54)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs#L54)
 
 Where one orbit takes a body, and how the body turns along it.
 
@@ -18,7 +18,7 @@ The maths is ported from the Canonn Research Group's [canonn-signals](https://gi
 
 > `static` **ClassifyEccentricity**(`eccentricity`): [`EccentricityClass`](../wiki/DotNet.Astronomy.Enumeration.EccentricityClass)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs#L85)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs#L85)
 
 How far from a circle one orbit is.
 
@@ -46,7 +46,7 @@ The eccentricity is not a finite figure of zero or more.
 
 > `static` **EquatorialVelocity**(`body`): `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs:147](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs#L147)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs:147](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs#L147)
 
 How fast a body's equator travels as it turns, in metres a second.
 
@@ -74,7 +74,7 @@ The body is absent.
 
 > `static` **Extents**(`body`): [`OrbitExtents`](../wiki/DotNet.Astronomy.Record.OrbitExtents)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs:66](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs#L66)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs:66](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs#L66)
 
 How near and how far one orbit takes a body.
 
@@ -106,7 +106,7 @@ The body is absent.
 
 > `static` **Resonance**(`body`): [`SpinOrbitResonance`](../wiki/DotNet.Astronomy.Record.SpinOrbitResonance)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs:111](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs#L111)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs:111](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyOrbit.cs#L111)
 
 Whether a body's turning and its orbit keep step.
 

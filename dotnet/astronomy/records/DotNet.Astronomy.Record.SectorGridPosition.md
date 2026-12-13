@@ -2,7 +2,7 @@
 
 # Record: SectorGridPosition
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/082ae1084a3d71fb5e1342e786101a56dd848b18/dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs#L19)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/SectorName.cs#L19)
 
 Where a sector sits on the galaxy's grid of sector cubes.
 
