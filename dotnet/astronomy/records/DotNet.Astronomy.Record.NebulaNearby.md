@@ -2,7 +2,7 @@
 
 # Record: NebulaNearby
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L58)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/Nebulae.cs#L58)
 
 One catalogued nebula, and how far it is from a place that was asked about.
 

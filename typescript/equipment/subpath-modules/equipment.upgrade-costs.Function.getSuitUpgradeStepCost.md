@@ -4,7 +4,7 @@
 
 > **getSuitUpgradeStepCost**(`family`, `targetGrade`): readonly [`PersonalEngineeringIngredient`](../wiki/equipment.Interface.PersonalEngineeringIngredient)[] \| `null`
 
-Defined in: [src/equipment/upgrade-costs.ts:97](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/equipment/upgrade-costs.ts#L97)
+Defined in: [src/equipment/upgrade-costs.ts:97](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/equipment/upgrade-costs.ts#L97)
 
 Get the one-step cost of upgrading a suit to a target grade.
 

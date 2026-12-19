@@ -4,7 +4,7 @@
 
 > **PermitLock** = \{ `id64`: `bigint`; `kind`: `"system"`; `name`: `string`; \} \| \{ `kind`: `"region"`; `name`: `string`; \}
 
-Defined in: [src/astro/permit-locks.ts:78](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/astro/permit-locks.ts#L78)
+Defined in: [src/astro/permit-locks.ts:78](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/astro/permit-locks.ts#L78)
 
 Why a system needs a permit: because that exact system is locked
 (`kind: 'system'`), or because it lies inside a locked region

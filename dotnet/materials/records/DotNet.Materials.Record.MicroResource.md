@@ -2,7 +2,7 @@
 
 # Record: MicroResource
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs#L45)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Materials/MicroResource.cs#L45)
 
 One Odyssey micro resource in Frontier's registry.
 

@@ -2,7 +2,7 @@
 
 # Record: BuildWeaponMetrics
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:161](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L161)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:161](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L161)
 
 A build's firepower: every fitted weapon, and the totals across the enabled ones.
 

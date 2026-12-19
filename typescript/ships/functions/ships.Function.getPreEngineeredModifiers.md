@@ -4,7 +4,7 @@
 
 > **getPreEngineeredModifiers**(`variant`): [`EngineeringModifier`](../wiki/ships.Interface.EngineeringModifier)[]
 
-Defined in: [src/ships/pre-engineered-stats.ts:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/ships/pre-engineered-stats.ts#L98)
+Defined in: [src/ships/pre-engineered-stats.ts:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/ships/pre-engineered-stats.ts#L98)
 
 The primitive fixed modifiers a pre-engineered variant applies to its base module.
 

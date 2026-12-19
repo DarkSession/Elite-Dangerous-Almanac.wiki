@@ -4,7 +4,7 @@
 
 > `const` **PERSONAL\_TOOLS**: readonly [`PersonalTool`](../wiki/equipment.Interface.PersonalTool)[]
 
-Defined in: [src/equipment/tools.ts:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/equipment/tools.ts#L91)
+Defined in: [src/equipment/tools.ts:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/equipment/tools.ts#L91)
 
 Every suit tool, in catalogue order.
 

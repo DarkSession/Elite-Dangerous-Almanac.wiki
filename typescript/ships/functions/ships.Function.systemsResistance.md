@@ -4,7 +4,7 @@
 
 > **systemsResistance**(`pips`): `number`
 
-Defined in: [src/ships/resistances.ts:276](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/ships/resistances.ts#L276)
+Defined in: [src/ships/resistances.ts:276](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/ships/resistances.ts#L276)
 
 The extra shield resistance pips to SYS buy, on top of the generator and boosters.
 

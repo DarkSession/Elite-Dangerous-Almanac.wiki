@@ -4,7 +4,7 @@
 
 > **boxelCodeToLetters**(`boxelCode`): [`BoxelLetters`](../wiki/astro.Interface.BoxelLetters)
 
-Defined in: [src/astro/system-name.ts:119](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/astro/system-name.ts#L119)
+Defined in: [src/astro/system-name.ts:119](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/astro/system-name.ts#L119)
 
 Unpack a base-26 boxel code into its `(l1, l2, l3, n1)` letter code — the inverse
 of [lettersToBoxelCode](../wiki/astro.Function.lettersToBoxelCode).

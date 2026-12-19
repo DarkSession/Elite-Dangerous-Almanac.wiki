@@ -2,7 +2,7 @@
 
 # Interface: BoxelCodexRegionLookup
 
-Defined in: [src/astro/codex-region-lookup.ts:162](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/astro/codex-region-lookup.ts#L162)
+Defined in: [src/astro/codex-region-lookup.ts:162](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/astro/codex-region-lookup.ts#L162)
 
 A system's boxel `0/0/0` corner (galactic coordinates, in light-years) and the
 region it falls in.
@@ -22,7 +22,7 @@ const result: BoxelCodexRegionLookup = findCodexRegionForBoxel(3309179996515n);
 
 > `readonly` **region**: [`CodexRegion`](../wiki/astro.Interface.CodexRegion) \| `null`
 
-Defined in: [src/astro/codex-region-lookup.ts:170](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/astro/codex-region-lookup.ts#L170)
+Defined in: [src/astro/codex-region-lookup.ts:170](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/astro/codex-region-lookup.ts#L170)
 
 The region at the boxel corner, or `null` if it lies outside the mapped grid.
 
@@ -32,7 +32,7 @@ The region at the boxel corner, or `null` if it lies outside the mapped grid.
 
 > `readonly` **x**: `number`
 
-Defined in: [src/astro/codex-region-lookup.ts:164](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/astro/codex-region-lookup.ts#L164)
+Defined in: [src/astro/codex-region-lookup.ts:164](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/astro/codex-region-lookup.ts#L164)
 
 Galactic X of the boxel corner, in light-years.
 
@@ -42,7 +42,7 @@ Galactic X of the boxel corner, in light-years.
 
 > `readonly` **y**: `number`
 
-Defined in: [src/astro/codex-region-lookup.ts:166](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/astro/codex-region-lookup.ts#L166)
+Defined in: [src/astro/codex-region-lookup.ts:166](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/astro/codex-region-lookup.ts#L166)
 
 Galactic Y of the boxel corner, in light-years.
 
@@ -52,6 +52,6 @@ Galactic Y of the boxel corner, in light-years.
 
 > `readonly` **z**: `number`
 
-Defined in: [src/astro/codex-region-lookup.ts:168](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/astro/codex-region-lookup.ts#L168)
+Defined in: [src/astro/codex-region-lookup.ts:168](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/astro/codex-region-lookup.ts#L168)
 
 Galactic Z of the boxel corner, in light-years.

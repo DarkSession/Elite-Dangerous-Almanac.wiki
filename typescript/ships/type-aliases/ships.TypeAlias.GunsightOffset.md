@@ -4,7 +4,7 @@
 
 > **GunsightOffset** = readonly \[`horizontalOffsetMetres`: `number`, `verticalOffsetMetres`: `number`\]
 
-Defined in: [src/ships/gunsights.ts:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/ships/gunsights.ts#L27)
+Defined in: [src/ships/gunsights.ts:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/ships/gunsights.ts#L27)
 
 One fixed weapon's camera-relative origin in metres.
 

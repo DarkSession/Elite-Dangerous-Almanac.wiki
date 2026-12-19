@@ -4,7 +4,7 @@
 
 > **bodyMass**(`body`): `number` \| `null`
 
-Defined in: [src/astro/body-physics.ts:104](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/astro/body-physics.ts#L104)
+Defined in: [src/astro/body-physics.ts:104](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/astro/body-physics.ts#L104)
 
 A body's mass in kilograms, whichever unit the scan wrote it in.
 

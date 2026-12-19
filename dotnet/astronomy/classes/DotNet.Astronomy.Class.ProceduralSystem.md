@@ -2,7 +2,7 @@
 
 # Class: ProceduralSystem
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L31)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L31)
 
 One system the generator named, read from its name or its address.
 
@@ -22,7 +22,7 @@ Read the codex region of a system by handing its address to [`CodexRegionMap.Fin
 
 > **MassCode**: `char`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:73](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L73)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:73](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L73)
 
 The mass-code letter, `a` through `h`.
 
@@ -30,7 +30,7 @@ The mass-code letter, `a` through `h`.
 
 > **ModulatedSystemAddress**: `ulong?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L93)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:93](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L93)
 
 The system's address in the modulated layout, or `null` where that layout has no room for the system's own number.
 
@@ -38,7 +38,7 @@ The system's address in the modulated layout, or `null` where that layout has no
 
 > **Name**: `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L63)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:63](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L63)
 
 The system name as the game writes it.
 
@@ -46,7 +46,7 @@ The system name as the game writes it.
 
 > **NamingRegionName**: `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L70)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L70)
 
 The region name: a sector the generator names, or, where the system sits inside a region the game names by hand, that region.
 
@@ -58,7 +58,7 @@ The region name: a sector the generator names, or, where the system sits inside 
 
 > **Parts**: [`SystemNameParts`](../wiki/DotNet.Astronomy.Record.SystemNameParts)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:84](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L84)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:84](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L84)
 
 The parts the name is written from.
 
@@ -70,7 +70,7 @@ The letters and the mass code are held as counts, which is the form the address 
 
 > **Position**: [`GalacticPosition`](../wiki/DotNet.Astronomy.Record.GalacticPosition)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:102](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L102)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:102](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L102)
 
 The position in light years, with Sol at the origin, where one is known.
 
@@ -82,7 +82,7 @@ This is the position that was handed over, and nothing else. Neither a name nor 
 
 > **RequiresRegionPermit**: `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L60)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L60)
 
 Whether the system's region asks a commander for a permit.
 
@@ -94,7 +94,7 @@ This reads the region alone. A system that asks for a permit of its own carries 
 
 > **Sequence**: `long`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:76](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L76)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:76](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L76)
 
 The system's own number inside its boxel.
 
@@ -102,7 +102,7 @@ The system's own number inside its boxel.
 
 > **SystemAddress**: `ulong`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:87](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L87)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:87](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L87)
 
 The system's 64-bit address.
 
@@ -110,7 +110,7 @@ The system's 64-bit address.
 
 > **UsesHandAuthoredRegion**: `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L52)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L52)
 
 Whether the name reads a region the game names by hand, and not a sector.
 
@@ -120,7 +120,7 @@ Whether the name reads a region the game names by hand, and not a sector.
 
 > `static` **FromModulatedSystemAddress**(`id64`, `position?`): [`ProceduralSystem`](../wiki/DotNet.Astronomy.Class.ProceduralSystem)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:179](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L179)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:179](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L179)
 
 Builds a system from its address in the modulated layout.
 
@@ -154,7 +154,7 @@ The grid position carries no procedural name, or the system's own number has no 
 
 > `static` **FromName**(`name`): [`ProceduralSystem`](../wiki/DotNet.Astronomy.Class.ProceduralSystem)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:121](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L121)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:121](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L121)
 
 Builds a system from a procedural name.
 
@@ -190,7 +190,7 @@ The name reads cleanly, and no region answers to it, or a field of it has no roo
 
 > `static` **FromSystemAddress**(`id64`, `position?`): [`ProceduralSystem`](../wiki/DotNet.Astronomy.Class.ProceduralSystem)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:165](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L165)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs:165](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/ProceduralSystem.cs#L165)
 
 Builds a system from its 64-bit address.
 

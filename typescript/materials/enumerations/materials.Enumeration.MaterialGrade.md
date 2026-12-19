@@ -2,7 +2,7 @@
 
 # Enumeration: MaterialGrade
 
-Defined in: [src/materials/materials.ts:84](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/materials/materials.ts#L84)
+Defined in: [src/materials/materials.ts:84](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/materials/materials.ts#L84)
 
 A material grade, 1–5. **A material's grade is its rarity** — the members are named
 for the rarity each grade denotes, so there is no separate rarity field.
@@ -21,7 +21,7 @@ if you need a string.
 
 > **Common**: `2`
 
-Defined in: [src/materials/materials.ts:88](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/materials/materials.ts#L88)
+Defined in: [src/materials/materials.ts:88](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/materials/materials.ts#L88)
 
 Grade 2 — Common.
 
@@ -31,7 +31,7 @@ Grade 2 — Common.
 
 > **Rare**: `4`
 
-Defined in: [src/materials/materials.ts:92](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/materials/materials.ts#L92)
+Defined in: [src/materials/materials.ts:92](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/materials/materials.ts#L92)
 
 Grade 4 — Rare. The highest grade a raw element reaches.
 
@@ -41,7 +41,7 @@ Grade 4 — Rare. The highest grade a raw element reaches.
 
 > **Standard**: `3`
 
-Defined in: [src/materials/materials.ts:90](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/materials/materials.ts#L90)
+Defined in: [src/materials/materials.ts:90](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/materials/materials.ts#L90)
 
 Grade 3 — Standard.
 
@@ -51,7 +51,7 @@ Grade 3 — Standard.
 
 > **VeryCommon**: `1`
 
-Defined in: [src/materials/materials.ts:86](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/materials/materials.ts#L86)
+Defined in: [src/materials/materials.ts:86](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/materials/materials.ts#L86)
 
 Grade 1 — Very Common.
 
@@ -61,6 +61,6 @@ Grade 1 — Very Common.
 
 > **VeryRare**: `5`
 
-Defined in: [src/materials/materials.ts:94](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/materials/materials.ts#L94)
+Defined in: [src/materials/materials.ts:94](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/materials/materials.ts#L94)
 
 Grade 5 — Very Rare. Manufactured and encoded materials only.

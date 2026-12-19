@@ -2,7 +2,7 @@
 
 # Enumeration: ImmovableReason
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs:4](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs#L4)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs:4](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs#L4)
 
 Why a hull mount cannot be emptied.
 
@@ -12,7 +12,7 @@ Why a hull mount cannot be emptied.
 
 > **CargoHatch**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs:7](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs#L7)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs:7](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs#L7)
 
 The built-in cargo hatch, which every hull carries and no edit removes.
 
@@ -20,7 +20,7 @@ The built-in cargo hatch, which every hull carries and no edit removes.
 
 > **RequiredSlot**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs:10](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs#L10)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs:10](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs#L10)
 
 An armour or core-internal mount, which an operational build keeps filled.
 
@@ -28,6 +28,6 @@ An armour or core-internal mount, which an operational build keeps filled.
 
 > **ModuleLimit**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs:16](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs#L16)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs:16](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutSlot.cs#L16)
 
 Emptying the mount would drop an allowance-increasing module and leave the build over a per-ship module limit.

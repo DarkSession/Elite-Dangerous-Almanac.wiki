@@ -2,7 +2,7 @@
 
 # Record: PowerBudget
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:97](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L97)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Power.cs:97](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/Power.cs#L97)
 
 What a build's power plant makes and what the build asks of it.
 

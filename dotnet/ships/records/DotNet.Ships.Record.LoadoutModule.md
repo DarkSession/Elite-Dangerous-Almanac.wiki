@@ -2,7 +2,7 @@
 
 # Record: LoadoutModule
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:73](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L73)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:73](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L73)
 
 One fitted module in a `Loadout` event.
 
@@ -36,7 +36,7 @@ The module's internal identifier, such as `int_hyperdrive_size5_class5`.
 
 > **Engineering**: [`ModuleEngineering`](../wiki/DotNet.Ships.Record.ModuleEngineering)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L98)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L98)
 
 The engineering, present only on a modified module.
 
@@ -44,7 +44,7 @@ The engineering, present only on a modified module.
 
 > **Health**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:87](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L87)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:87](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L87)
 
 The module's health, 0 through 1.
 
@@ -58,7 +58,7 @@ The module's internal identifier, such as `int_hyperdrive_size5_class5`.
 
 > **On**: `bool?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L79)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L79)
 
 Whether the module is powered on. An absent value means it is on.
 
@@ -66,7 +66,7 @@ Whether the module is powered on. An absent value means it is on.
 
 > **Priority**: `int?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:83](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L83)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:83](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L83)
 
 The module's power-priority group, 0 through 4.
 
@@ -80,6 +80,6 @@ The mount it occupies, such as `FrameShiftDrive` or `Slot07_Size5`.
 
 > **Value**: `double?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:94](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L94)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs:94](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/SlefRecords.cs#L94)
 
 What the capture says was paid for this module, in credits, net of whatever discount its owner had. It is not the catalogue's list price, and an absent figure is not free.

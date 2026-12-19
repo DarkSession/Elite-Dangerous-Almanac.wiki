@@ -4,7 +4,7 @@
 
 > **boxelEdgeLy**(`sizeClass`): `number`
 
-Defined in: [src/astro/mass-code.ts:74](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/219e8325bda2324ac04a863021a6a551cd31a443/typescript/src/astro/mass-code.ts#L74)
+Defined in: [src/astro/mass-code.ts:74](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/astro/mass-code.ts#L74)
 
 Edge length, in light-years, of a boxel of the given size class.
 
