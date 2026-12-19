@@ -2,7 +2,7 @@
 
 # Interface: OrbitExtents
 
-Defined in: [src/astro/body-orbit.ts:34](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/astro/body-orbit.ts#L34)
+Defined in: [src/astro/body-orbit.ts:34](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/astro/body-orbit.ts#L34)
 
 How far an orbit actually reaches at each end, in metres from the primary's centre.
 
@@ -12,7 +12,7 @@ How far an orbit actually reaches at each end, in metres from the primary's cent
 
 > `readonly` **apoapsis**: `number`
 
-Defined in: [src/astro/body-orbit.ts:40](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/astro/body-orbit.ts#L40)
+Defined in: [src/astro/body-orbit.ts:40](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/astro/body-orbit.ts#L40)
 
 Furthest recession, in metres — `a(1 + e)`.
 
@@ -22,7 +22,7 @@ Furthest recession, in metres — `a(1 + e)`.
 
 > `readonly` **eccentricity**: `number`
 
-Defined in: [src/astro/body-orbit.ts:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/astro/body-orbit.ts#L42)
+Defined in: [src/astro/body-orbit.ts:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/astro/body-orbit.ts#L42)
 
 The eccentricity used, which is `0` when the scan wrote none.
 
@@ -32,7 +32,7 @@ The eccentricity used, which is `0` when the scan wrote none.
 
 > `readonly` **periapsis**: `number`
 
-Defined in: [src/astro/body-orbit.ts:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/astro/body-orbit.ts#L38)
+Defined in: [src/astro/body-orbit.ts:38](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/astro/body-orbit.ts#L38)
 
 Closest approach, in metres — `a(1 − e)`.
 
@@ -42,6 +42,6 @@ Closest approach, in metres — `a(1 − e)`.
 
 > `readonly` **semiMajorAxis**: `number`
 
-Defined in: [src/astro/body-orbit.ts:36](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/astro/body-orbit.ts#L36)
+Defined in: [src/astro/body-orbit.ts:36](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/astro/body-orbit.ts#L36)
 
 The orbit's semi-major axis, in metres — its mean distance, as the scan wrote it.

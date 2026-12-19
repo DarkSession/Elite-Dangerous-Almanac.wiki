@@ -2,7 +2,7 @@
 
 # Class: HandAuthoredRegions
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/HandAuthoredRegions.cs:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/HandAuthoredRegions.cs#L47)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/HandAuthoredRegions.cs:47](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Astronomy/HandAuthoredRegions.cs#L47)
 
 The sectors the game names by hand, found by where a system sits.
 
@@ -20,7 +20,7 @@ The word region carries three meanings in this galaxy. This one is a sector the 
 
 > `static` **All**: `IReadOnlyList<`[`HandAuthoredRegion`](../wiki/DotNet.Astronomy.Record.HandAuthoredRegion)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/HandAuthoredRegions.cs:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/HandAuthoredRegions.cs#L52)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/HandAuthoredRegions.cs:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Astronomy/HandAuthoredRegions.cs#L52)
 
 Every sector the game names by hand, smallest ball of space first.
 
@@ -30,7 +30,7 @@ Every sector the game names by hand, smallest ball of space first.
 
 > `static` **FindAt**(`position`): [`HandAuthoredRegion`](../wiki/DotNet.Astronomy.Record.HandAuthoredRegion)`?`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/HandAuthoredRegions.cs:65](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Astronomy/HandAuthoredRegions.cs#L65)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/HandAuthoredRegions.cs:65](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Astronomy/HandAuthoredRegions.cs#L65)
 
 Reads the region one place in the galaxy belongs to.
 

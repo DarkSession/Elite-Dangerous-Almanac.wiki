@@ -4,7 +4,7 @@
 
 > **HardpointRestriction** = `"mining"`
 
-Defined in: [src/ships/slots.ts:40](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/ships/slots.ts#L40)
+Defined in: [src/ships/slots.ts:40](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/slots.ts#L40)
 
 A restriction limiting which weapons a **hardpoint** accepts.
 

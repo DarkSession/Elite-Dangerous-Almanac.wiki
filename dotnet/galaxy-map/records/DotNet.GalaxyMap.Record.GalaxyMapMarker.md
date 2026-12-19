@@ -2,7 +2,7 @@
 
 # Record: GalaxyMapMarker
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarker.cs:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarker.cs#L28)
+Defined in: [dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarker.cs:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/GalaxyMap/GalaxyMapMarker.cs#L28)
 
 One galaxy-map location marker and the two colours the game draws it in.
 

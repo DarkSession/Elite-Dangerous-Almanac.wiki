@@ -2,7 +2,7 @@
 
 # Record: StandardLoadFigures
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L42)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:42](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L42)
 
 What one standard load carries, and what the ship weighs carrying it.
 
@@ -54,7 +54,7 @@ The main-tank fuel carried, in tonnes.
 
 > **Load**: [`BuildLoad`](../wiki/DotNet.Ships.Record.BuildLoad)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L45)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs:45](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/BuildMetrics.cs#L45)
 
 This load as the options a calculation takes.
 

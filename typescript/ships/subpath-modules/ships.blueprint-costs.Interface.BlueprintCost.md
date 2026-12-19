@@ -2,7 +2,7 @@
 
 # Interface: BlueprintCost
 
-Defined in: [src/ships/blueprint-costs.ts:100](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/ships/blueprint-costs.ts#L100)
+Defined in: [src/ships/blueprint-costs.ts:100](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/blueprint-costs.ts#L100)
 
 What one engineering step costs — the materials it consumes and the Merc Coin billed
 beside them.
@@ -20,7 +20,7 @@ one — a step that is catalogued at all reports both halves of its cost.
 
 > `readonly` **materials**: readonly [`EngineeringMaterial`](../wiki/ships.Interface.EngineeringMaterial)[]
 
-Defined in: [src/ships/blueprint-costs.ts:105](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/ships/blueprint-costs.ts#L105)
+Defined in: [src/ships/blueprint-costs.ts:105](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/blueprint-costs.ts#L105)
 
 Every material the step consumes. One entry per distinct material, each `count`
 already multiplied out for however many rolls the step covers.
@@ -31,7 +31,7 @@ already multiplied out for however many rolls the step covers.
 
 > `readonly` **mercCoins**: `number`
 
-Defined in: [src/ships/blueprint-costs.ts:115](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/ships/blueprint-costs.ts#L115)
+Defined in: [src/ships/blueprint-costs.ts:115](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/blueprint-costs.ts#L115)
 
 The Merc Coin the step bills, already weighted for however many rolls the step
 covers, exactly as the `materials` counts are.

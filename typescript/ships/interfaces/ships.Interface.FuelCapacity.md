@@ -2,7 +2,7 @@
 
 # Interface: FuelCapacity
 
-Defined in: [src/ships/loadout-calculations.ts:84](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/ships/loadout-calculations.ts#L84)
+Defined in: [src/ships/loadout-calculations.ts:84](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/loadout-calculations.ts#L84)
 
 A ship's fuel-tank capacities, in tonnes.
 
@@ -12,7 +12,7 @@ A ship's fuel-tank capacities, in tonnes.
 
 > `readonly` **main**: `number`
 
-Defined in: [src/ships/loadout-calculations.ts:86](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/ships/loadout-calculations.ts#L86)
+Defined in: [src/ships/loadout-calculations.ts:86](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/loadout-calculations.ts#L86)
 
 Main tank capacity — the fuel jumps and supercruise draw from.
 
@@ -22,6 +22,6 @@ Main tank capacity — the fuel jumps and supercruise draw from.
 
 > `readonly` **reserve**: `number`
 
-Defined in: [src/ships/loadout-calculations.ts:88](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/ships/loadout-calculations.ts#L88)
+Defined in: [src/ships/loadout-calculations.ts:88](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/loadout-calculations.ts#L88)
 
 Reserve tank capacity — the small emergency reserve.

@@ -2,7 +2,7 @@
 
 # Interface: LoadoutValidation
 
-Defined in: [src/ships/loadout-validation.ts:108](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/ships/loadout-validation.ts#L108)
+Defined in: [src/ships/loadout-validation.ts:108](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/loadout-validation.ts#L108)
 
 Summary returned by [validateLoadout](../wiki/ships.Function.validateLoadout).
 
@@ -12,7 +12,7 @@ Summary returned by [validateLoadout](../wiki/ships.Function.validateLoadout).
 
 > `readonly` **complete**: `boolean`
 
-Defined in: [src/ships/loadout-validation.ts:112](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/ships/loadout-validation.ts#L112)
+Defined in: [src/ships/loadout-validation.ts:112](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/loadout-validation.ts#L112)
 
 Valid, with armour and every operational core mount filled.
 
@@ -22,7 +22,7 @@ Valid, with armour and every operational core mount filled.
 
 > `readonly` **issues**: readonly [`LoadoutIssue`](../wiki/ships.Interface.LoadoutIssue)[]
 
-Defined in: [src/ships/loadout-validation.ts:114](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/ships/loadout-validation.ts#L114)
+Defined in: [src/ships/loadout-validation.ts:114](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/loadout-validation.ts#L114)
 
 All validation diagnostics.
 
@@ -32,6 +32,6 @@ All validation diagnostics.
 
 > `readonly` **valid**: `boolean`
 
-Defined in: [src/ships/loadout-validation.ts:110](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/ships/loadout-validation.ts#L110)
+Defined in: [src/ships/loadout-validation.ts:110](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/loadout-validation.ts#L110)
 
 No structurally invalid slots, duplicate keys, incompatible modules or thruster overload.

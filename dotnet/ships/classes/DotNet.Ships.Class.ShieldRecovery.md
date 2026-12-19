@@ -2,7 +2,7 @@
 
 # Class: ShieldRecovery
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs:94](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs#L94)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs:94](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs#L94)
 
 Shield collapse, regeneration and cell-bank aggregation, all data-free.
 
@@ -16,7 +16,7 @@ The recovery timing is ported from EDCD/Coriolis at the revision `data/ships/SOU
 
 > `static` **Metrics**(`input`, `systemsPips?`): [`ShieldRecoveryMetrics`](../wiki/DotNet.Ships.Record.ShieldRecoveryMetrics)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs:110](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs#L110)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs:110](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs#L110)
 
 Calculates shield recovery and regeneration times at one SYS-pip allocation.
 
@@ -54,7 +54,7 @@ The allocation is outside zero through four, or a figure is negative or not fini
 
 > `static` **SummariseCellBanks**(`banks`): [`CellBankSummary`](../wiki/DotNet.Ships.Record.CellBankSummary)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs:141](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs#L141)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs:141](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/ShieldRecovery.cs#L141)
 
 Aggregates fitted shield cell banks while keeping each one's power state.
 

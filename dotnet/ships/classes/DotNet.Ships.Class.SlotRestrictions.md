@@ -2,7 +2,7 @@
 
 # Class: SlotRestrictions
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:155](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L155)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:155](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L155)
 
 What each slot restriction accepts, as a phrase fit for an outfitting screen.
 
@@ -16,7 +16,7 @@ This is the same wording a loadout uses when it refuses a module, so a label you
 
 > `static` **IsHardpointRestriction**(`restriction`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:180](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L180)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:180](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L180)
 
 Whether a restriction is one a weapon hardpoint can carry.
 
@@ -38,7 +38,7 @@ The restriction to classify.
 
 > `static` **IsOptionalRestriction**(`restriction`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:186](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L186)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:186](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L186)
 
 Whether a restriction is one an optional internal can carry.
 
@@ -60,7 +60,7 @@ The restriction to classify.
 
 > `static` **Label**(`restriction`): `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:172](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L172)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:172](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L172)
 
 What a restricted mount accepts, as a short phrase.
 
@@ -88,7 +88,7 @@ The phrase.
 
 > `static` **SlotKey**(`core`): `string`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:193](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L193)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs:193](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/SlotModel.cs#L193)
 
 The journal slot key a core mount has.
 

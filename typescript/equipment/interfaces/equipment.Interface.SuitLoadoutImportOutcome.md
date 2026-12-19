@@ -2,7 +2,7 @@
 
 # Interface: SuitLoadoutImportOutcome
 
-Defined in: [src/equipment/suit-loadout.ts:166](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/equipment/suit-loadout.ts#L166)
+Defined in: [src/equipment/suit-loadout.ts:166](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/equipment/suit-loadout.ts#L166)
 
 Something an event states that the import could not use.
 
@@ -20,7 +20,7 @@ event is refused too, and [parseSuitLoadout](../wiki/equipment.Function.parseSui
 
 > `readonly` **action**: `"unknownWeapon"` \| `"unknownMount"` \| `"refusedMount"` \| `"unknownGrade"` \| `"unknownModification"` \| `"refusedModification"`
 
-Defined in: [src/equipment/suit-loadout.ts:180](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/equipment/suit-loadout.ts#L180)
+Defined in: [src/equipment/suit-loadout.ts:180](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/equipment/suit-loadout.ts#L180)
 
 Why the entry is left out:
 
@@ -40,7 +40,7 @@ Why the entry is left out:
 
 > `readonly` **mount**: `string` \| `null`
 
-Defined in: [src/equipment/suit-loadout.ts:191](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/equipment/suit-loadout.ts#L191)
+Defined in: [src/equipment/suit-loadout.ts:191](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/equipment/suit-loadout.ts#L191)
 
 The mount the event named, in its own spelling, or `null` for a modification on
 the suit itself.
@@ -51,6 +51,6 @@ the suit itself.
 
 > `readonly` **sourceSymbol**: `string`
 
-Defined in: [src/equipment/suit-loadout.ts:193](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/afcac1cfc9fd9e390519184af7bf3fd14207bddc/typescript/src/equipment/suit-loadout.ts#L193)
+Defined in: [src/equipment/suit-loadout.ts:193](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/equipment/suit-loadout.ts#L193)
 
 The weapon or recipe symbol the event stated.
