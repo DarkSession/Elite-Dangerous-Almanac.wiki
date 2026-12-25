@@ -4,7 +4,7 @@
 
 > **getMenuBlueprintForModule**(`moduleSymbol`, `blueprintSymbol`): `string` \| `null`
 
-Defined in: [src/ships/blueprint-menu.ts:74](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/blueprint-menu.ts#L74)
+Defined in: [src/ships/blueprint-menu.ts:74](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/ships/blueprint-menu.ts#L74)
 
 The id a module's ordinary engineering menu lists for the recipe a fitted
 `BlueprintName` names, or `null` when the menu lists no such recipe.

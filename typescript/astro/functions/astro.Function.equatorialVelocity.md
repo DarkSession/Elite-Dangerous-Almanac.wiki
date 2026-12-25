@@ -4,7 +4,7 @@
 
 > **equatorialVelocity**(`body`): `number` \| `null`
 
-Defined in: [src/astro/body-orbit.ts:222](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/astro/body-orbit.ts#L222)
+Defined in: [src/astro/body-orbit.ts:222](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/astro/body-orbit.ts#L222)
 
 How fast a body's equator moves as it turns, in metres per second.
 

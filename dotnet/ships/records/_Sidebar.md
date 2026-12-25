@@ -317,7 +317,7 @@
 > </details>
 >
 > <details open>
-> <summary>Records (115)</summary>
+> <summary>Records (116)</summary>
 >
 > - [AmmunitionCapacity](../wiki/DotNet.Ships.Record.AmmunitionCapacity)
 > - [ApplyBlueprintOptions](../wiki/DotNet.Ships.Record.ApplyBlueprintOptions)
@@ -396,6 +396,7 @@
 > - [ModuleLimitIncrease](../wiki/DotNet.Ships.Record.ModuleLimitIncrease)
 > - [ModuleLimitUsage](../wiki/DotNet.Ships.Record.ModuleLimitUsage)
 > - [ModuleReinforcementParams](../wiki/DotNet.Ships.Record.ModuleReinforcementParams)
+> - [ModuleUnfittable](../wiki/DotNet.Ships.Record.ModuleUnfittable)
 > - [OptionalSlotSpec](../wiki/DotNet.Ships.Record.OptionalSlotSpec)
 > - [OutfittingModule](../wiki/DotNet.Ships.Record.OutfittingModule)
 > - [ParsedSlot](../wiki/DotNet.Ships.Record.ParsedSlot)

@@ -4,7 +4,7 @@
 
 > **getMaterialByElementSymbol**(`elementSymbol`, `materials?`): [`Material`](../wiki/materials.Interface.Material) \| `null`
 
-Defined in: [src/materials/materials.ts:272](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/materials/materials.ts#L272)
+Defined in: [src/materials/materials.ts:272](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/materials/materials.ts#L272)
 
 Look up a raw material by its chemical element symbol (case-insensitive).
 

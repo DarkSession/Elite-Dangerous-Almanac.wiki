@@ -2,7 +2,7 @@
 
 # Record: Ship
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:96](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L96)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L98)
 
 One ship hull: its identity, its stats and its slot layout in one record.
 
@@ -194,7 +194,7 @@ Number of tiny utility mounts.
 
 `IReadOnlyList<`[`OptionalSlotSpec`](../wiki/DotNet.Ships.Record.OptionalSlotSpec)`>`
 
-Optional-internal mounts, largest first. A mount carries a name only where the game's slot key is not what the numbering rules produce.
+Optional-internal mounts, largest first. A mount carries a name only where the game's slot key is not what the numbering rules produce. A mount carries [`OptionalSlotSpec.AlsoTakes`](../wiki/DotNet.Ships.Record.OptionalSlotSpec#alsotakes-1) when it takes every ordinary optional module and also a module reserved for a restricted mount.
 
 ## Properties
 
@@ -322,7 +322,7 @@ The installed English display name. It is unique across the catalogue.
 
 > **Optional**: `IReadOnlyList<`[`OptionalSlotSpec`](../wiki/DotNet.Ships.Record.OptionalSlotSpec)`>`
 
-Optional-internal mounts, largest first. A mount carries a name only where the game's slot key is not what the numbering rules produce.
+Optional-internal mounts, largest first. A mount carries a name only where the game's slot key is not what the numbering rules produce. A mount carries [`OptionalSlotSpec.AlsoTakes`](../wiki/DotNet.Ships.Record.OptionalSlotSpec#alsotakes-1) when it takes every ordinary optional module and also a module reserved for a restricted mount.
 
 ### Pitch
 
@@ -378,7 +378,7 @@ Yaw rate at four ENG pips, in degrees per second.
 
 > **Slots**(): [`ShipSlots`](../wiki/DotNet.Ships.Record.ShipSlots)
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:133](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L133)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs:135](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/Ship.cs#L135)
 
 This hull's slot layout on its own, ready to enumerate.
 

@@ -2,7 +2,7 @@
 
 # Interface: PersonalUpgradeCosts
 
-Defined in: [src/equipment/upgrade-costs.ts:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/equipment/upgrade-costs.ts#L54)
+Defined in: [src/equipment/upgrade-costs.ts:54](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/equipment/upgrade-costs.ts#L54)
 
 The complete personal-equipment grade-upgrade cost catalogue.
 
@@ -24,7 +24,7 @@ costs.suits['utilitysuit']?.['2']?.[0]?.symbol; // -> 'suitschematic'
 
 > `readonly` **suits**: `Readonly`\<`Record`\<`"utilitysuit"` \| `"tacticalsuit"` \| `"explorationsuit"`, [`PersonalUpgradeGradeCosts`](../wiki/equipment.upgrade-costs.TypeAlias.PersonalUpgradeGradeCosts)\>\>
 
-Defined in: [src/equipment/upgrade-costs.ts:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/equipment/upgrade-costs.ts#L56)
+Defined in: [src/equipment/upgrade-costs.ts:56](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/equipment/upgrade-costs.ts#L56)
 
 Upgradeable suits keyed by grade-independent family.
 
@@ -34,6 +34,6 @@ Upgradeable suits keyed by grade-independent family.
 
 > `readonly` **weaponGroups**: `Readonly`\<`Record`\<[`WeaponUpgradeGroup`](../wiki/equipment.TypeAlias.WeaponUpgradeGroup), [`PersonalUpgradeGradeCosts`](../wiki/equipment.upgrade-costs.TypeAlias.PersonalUpgradeGradeCosts)\>\>
 
-Defined in: [src/equipment/upgrade-costs.ts:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/equipment/upgrade-costs.ts#L60)
+Defined in: [src/equipment/upgrade-costs.ts:60](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/equipment/upgrade-costs.ts#L60)
 
 Handheld-weapon recipes shared by Karma, Takada or Manticore family.

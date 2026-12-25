@@ -2,9 +2,9 @@
 
 # Type Alias: LoadoutImportOutcome
 
-> **LoadoutImportOutcome** = \{ `action`: `"emptied"`; `slot`: `string`; `sourceSymbol`: `string`; \} \| \{ `action`: `"defaulted"`; `replacementSymbol`: `string`; `slot`: `string`; `sourceSymbol`: `string` \| `null`; \} \| \{ `action`: `"unresolvedEngineering"`; `blueprintSymbol`: `string`; `slot`: `string`; `sourceSymbol`: `string`; \} \| \{ `action`: `"ambiguousEngineering"`; `blueprintSymbol`: `string`; `preEngineeredVariant`: [`PreEngineeredVariant`](../wiki/ships.Interface.PreEngineeredVariant); `slot`: `string`; `sourceSymbol`: `string`; \} \| \{ `action`: `"rerolledEngineering"`; `blueprintSymbol`: `string`; `slot`: `string`; `sourceSymbol`: `string`; \}
+> **LoadoutImportOutcome** = \{ `action`: `"emptied"`; `slot`: `string`; `sourceSymbol`: `string`; \} \| \{ `action`: `"unfittable"`; `slot`: `string`; `sourceSymbol`: `string`; \} \| \{ `action`: `"defaulted"`; `replacementSymbol`: `string`; `slot`: `string`; `sourceSymbol`: `string` \| `null`; \} \| \{ `action`: `"unresolvedEngineering"`; `blueprintSymbol`: `string`; `slot`: `string`; `sourceSymbol`: `string`; \} \| \{ `action`: `"ambiguousEngineering"`; `blueprintSymbol`: `string`; `preEngineeredVariant`: [`PreEngineeredVariant`](../wiki/ships.Interface.PreEngineeredVariant); `slot`: `string`; `sourceSymbol`: `string`; \} \| \{ `action`: `"rerolledEngineering"`; `blueprintSymbol`: `string`; `slot`: `string`; `sourceSymbol`: `string`; \}
 
-Defined in: [src/ships/loadout-import-outcome.ts:34](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/loadout-import-outcome.ts#L34)
+Defined in: [src/ships/loadout-import-outcome.ts:35](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/ships/loadout-import-outcome.ts#L35)
 
 A change made while normalizing a journal or SLEF loadout against the catalogues.
 
@@ -31,6 +31,31 @@ Exact slot spelling used by the imported build.
 > `readonly` **sourceSymbol**: `string`
 
 Unresolved module identity supplied by the source.
+
+***
+
+### Type Literal
+
+\{ `action`: `"unfittable"`; `slot`: `string`; `sourceSymbol`: `string`; \}
+
+#### action
+
+> `readonly` **action**: `"unfittable"`
+
+The module was removed because the game fits it to no mount, although the
+catalogue resolves it. The Kill Warrant Scanners are the example.
+
+#### slot
+
+> `readonly` **slot**: `string`
+
+Exact slot spelling used by the imported build.
+
+#### sourceSymbol
+
+> `readonly` **sourceSymbol**: `string`
+
+The unfittable module identity supplied by the source.
 
 ***
 
@@ -174,7 +199,8 @@ Module identity the recipe was stated for.
 ## Remarks
 
 `ShipLoadout.fromLoadout` states the rules these outcomes report: a removable mount is
-`emptied` of an article the catalogue cannot resolve, while armour, a core internal,
+`emptied` of an article the catalogue cannot resolve, and loses an `unfittable` article
+that the game fits to no mount (`OutfittingModule.unfittable`), while armour, a core internal,
 the cargo hatch and the planetary approach suite are `defaulted` to the hull's stock
 article whenever the source left none they can hold — with a `null` `sourceSymbol` when
 the source named nothing there at all. A module whose source stated a recipe and no

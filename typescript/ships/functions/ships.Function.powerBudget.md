@@ -4,7 +4,7 @@
 
 > **powerBudget**(`available`, `consumers`): [`PowerBudget`](../wiki/ships.Interface.PowerBudget)
 
-Defined in: [src/ships/power.ts:184](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/power.ts#L184)
+Defined in: [src/ships/power.ts:184](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/ships/power.ts#L184)
 
 Work out a build's power budget: what the plant makes, what the modules draw
 retracted and deployed, and which priority groups survive.

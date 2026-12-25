@@ -2,7 +2,7 @@
 
 # Record: OutfittingModule
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs:122](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs#L122)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs:138](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/OutfittingModule.cs#L138)
 
 One fittable outfitting module: its identity and its sparse stats.
 
@@ -12,11 +12,17 @@ The identity fields say what the module is and where it goes. The stats say what
 
 Identity comes primarily from EDCD FDevIDs and the stats from EDCD coriolis-data and EDSY, joined on the symbol. See `data/ships/SOURCES.md` for provenance and `ATTRIBUTIONS.md` for credit.
 
+## Example
+
+```csharp
+ModuleCatalogue.FindBySymbol("Hpt_CrimeScanner_Size0_Class5")!.Unfittable; // -> true
+```
+
 ## Constructors
 
 ### new OutfittingModule()
 
-> **new OutfittingModule**(`Symbol`, `Category`, `EngineeringGroup`, `FamilyId`, `Slot`, `Name`, `Class`, `Rating`, `Mount`, `Guidance`, `Ship`, `Entitlement`, `GrantOnly`, `RestrictedToShips`, `RestrictedToSlot`, `ExclusionGroup`, `LimitGroup`, `LimitIncrease`, `Cost`, `Stats`, `DamageDistribution?`, `DamageComponents?`, `ProjectileRange?`, `SupercruiseOvercharge?`, `GuardianZoneResistance?`, `AlwaysPowered?`, `EngineeringLocked?`)
+> **new OutfittingModule**(`Symbol`, `Category`, `EngineeringGroup`, `FamilyId`, `Slot`, `Name`, `Class`, `Rating`, `Mount`, `Guidance`, `Ship`, `Entitlement`, `GrantOnly`, `RestrictedToShips`, `RestrictedToSlot`, `ExclusionGroup`, `LimitGroup`, `LimitIncrease`, `Cost`, `Stats`, `DamageDistribution?`, `DamageComponents?`, `ProjectileRange?`, `SupercruiseOvercharge?`, `GuardianZoneResistance?`, `AlwaysPowered?`, `EngineeringLocked?`, `Unfittable?`)
 
 #### Parameters
 
@@ -108,7 +114,7 @@ The hulls a ship-specific module is limited to. Present only on the handful of n
 
 [`SlotRestriction`](../wiki/DotNet.Ships.Enumeration.SlotRestriction)`?`
 
-The slot restriction this module requires: it fits only mounts carrying that restriction, either as their [`BuildSlot.Restriction`](../wiki/DotNet.Ships.Record.BuildSlot#restriction-1) or as a hardpoint's [`BuildSlot.AlsoTakes`](../wiki/DotNet.Ships.Record.BuildSlot#alsotakes-1), and no other mount. It is the mirror image of a mount's own restriction, and the other half of the same rule. Most restricted families bind one way only — a cargo rack fits a cargo mount and any unrestricted optional — so this is present on just the records the game sells for one kind of mount and nowhere else. The Mining Volley Repeater is one: it fits the Type-11 Prospector's large mining mount (`LargeMiningHardpoint1`) and the two Anaconda Mk II hardpoints that also take it.
+The slot restriction this module requires: it fits only mounts carrying that restriction, either as their [`BuildSlot.Restriction`](../wiki/DotNet.Ships.Record.BuildSlot#restriction-1) or as their [`BuildSlot.AlsoTakes`](../wiki/DotNet.Ships.Record.BuildSlot#alsotakes-1), and no other mount. It is the mirror image of a mount's own restriction, and the other half of the same rule. Most restricted families bind one way only — a cargo rack fits a cargo mount and any unrestricted optional — so this is present on just the records the game sells for one kind of mount and nowhere else. The Mining Volley Repeater is one: it fits the Type-11 Prospector's large mining mount (`LargeMiningHardpoint1`) and the two Anaconda Mk II hardpoints that also take it. In the same way, the Mk II Cargo Racks fit the Copperhead's `Slot02_Size6` and `Slot03_Size5`, which take every ordinary optional module too.
 
 ##### ExclusionGroup
 
@@ -181,6 +187,12 @@ Projectile boundary parameters, which are not effective distances.
 `bool` = `false`
 
 `true` when this particular resolved article accepts no further engineering. A stock catalogue record never carries it; a final pre-engineered Guardian weapon does, so a fitted article exposes an empty engineering menu and refuses both blueprints and experimental effects.
+
+##### Unfittable
+
+`bool` = `false`
+
+`true` when the game fits this module to no mount. The Kill Warrant Scanners carry it: the game removed their mount eligibility, so no ship can fit one. The records stay in the catalogues, so a build captured before that change still resolves every symbol. A loadout import removes the module and reports a [`ModuleUnfittable`](../wiki/DotNet.Ships.Record.ModuleUnfittable) outcome; [`ShipLoadout.SetModule`](../wiki/DotNet.Ships.Class.ShipLoadout#setmodule) refuses it with [`ModuleFitConstraint.Unfittable`](../wiki/DotNet.Ships.Enumeration.ModuleFitConstraint#unfittable), and [`ShipLoadout.ModulesForSlot`](../wiki/DotNet.Ships.Class.ShipLoadout#modulesforslot) does not list it.
 
 ## Properties
 
@@ -314,7 +326,7 @@ The hulls a ship-specific module is limited to. Present only on the handful of n
 
 > **RestrictedToSlot**: [`SlotRestriction`](../wiki/DotNet.Ships.Enumeration.SlotRestriction)`?`
 
-The slot restriction this module requires: it fits only mounts carrying that restriction, either as their [`BuildSlot.Restriction`](../wiki/DotNet.Ships.Record.BuildSlot#restriction-1) or as a hardpoint's [`BuildSlot.AlsoTakes`](../wiki/DotNet.Ships.Record.BuildSlot#alsotakes-1), and no other mount. It is the mirror image of a mount's own restriction, and the other half of the same rule. Most restricted families bind one way only — a cargo rack fits a cargo mount and any unrestricted optional — so this is present on just the records the game sells for one kind of mount and nowhere else. The Mining Volley Repeater is one: it fits the Type-11 Prospector's large mining mount (`LargeMiningHardpoint1`) and the two Anaconda Mk II hardpoints that also take it.
+The slot restriction this module requires: it fits only mounts carrying that restriction, either as their [`BuildSlot.Restriction`](../wiki/DotNet.Ships.Record.BuildSlot#restriction-1) or as their [`BuildSlot.AlsoTakes`](../wiki/DotNet.Ships.Record.BuildSlot#alsotakes-1), and no other mount. It is the mirror image of a mount's own restriction, and the other half of the same rule. Most restricted families bind one way only — a cargo rack fits a cargo mount and any unrestricted optional — so this is present on just the records the game sells for one kind of mount and nowhere else. The Mining Volley Repeater is one: it fits the Type-11 Prospector's large mining mount (`LargeMiningHardpoint1`) and the two Anaconda Mk II hardpoints that also take it. In the same way, the Mk II Cargo Racks fit the Copperhead's `Slot02_Size6` and `Slot03_Size5`, which take every ordinary optional module too.
 
 ### Ship
 
@@ -345,3 +357,9 @@ The sparse performance and capability stats this module carries.
 > **Symbol**: `string`
 
 The internal identifier, such as `Hpt_PulseLaser_Fixed_Small`. It is unique across every category, and it is the module's key.
+
+### Unfittable
+
+> **Unfittable**: `bool`
+
+`true` when the game fits this module to no mount. The Kill Warrant Scanners carry it: the game removed their mount eligibility, so no ship can fit one. The records stay in the catalogues, so a build captured before that change still resolves every symbol. A loadout import removes the module and reports a [`ModuleUnfittable`](../wiki/DotNet.Ships.Record.ModuleUnfittable) outcome; [`ShipLoadout.SetModule`](../wiki/DotNet.Ships.Class.ShipLoadout#setmodule) refuses it with [`ModuleFitConstraint.Unfittable`](../wiki/DotNet.Ships.Enumeration.ModuleFitConstraint#unfittable), and [`ShipLoadout.ModulesForSlot`](../wiki/DotNet.Ships.Class.ShipLoadout#modulesforslot) does not list it.

@@ -2,7 +2,7 @@
 
 # Interface: LoadoutIssue
 
-Defined in: [src/ships/loadout-validation.ts:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/loadout-validation.ts#L85)
+Defined in: [src/ships/loadout-validation.ts:87](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/ships/loadout-validation.ts#L87)
 
 One validation diagnostic.
 
@@ -12,7 +12,7 @@ One validation diagnostic.
 
 > `readonly` **code**: [`LoadoutIssueCode`](../wiki/ships.TypeAlias.LoadoutIssueCode)
 
-Defined in: [src/ships/loadout-validation.ts:87](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/loadout-validation.ts#L87)
+Defined in: [src/ships/loadout-validation.ts:89](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/ships/loadout-validation.ts#L89)
 
 Machine-readable reason.
 
@@ -22,7 +22,7 @@ Machine-readable reason.
 
 > `readonly` **message**: `string`
 
-Defined in: [src/ships/loadout-validation.ts:102](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/loadout-validation.ts#L102)
+Defined in: [src/ships/loadout-validation.ts:104](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/ships/loadout-validation.ts#L104)
 
 Human-readable explanation.
 
@@ -32,7 +32,7 @@ Human-readable explanation.
 
 > `readonly` `optional` **params?**: `Readonly`\<`Record`\<`string`, [`LoadoutIssueParam`](../wiki/ships.TypeAlias.LoadoutIssueParam)\>\>
 
-Defined in: [src/ships/loadout-validation.ts:104](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/loadout-validation.ts#L104)
+Defined in: [src/ships/loadout-validation.ts:106](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/ships/loadout-validation.ts#L106)
 
 Values interpolated into `message`, for consumers composing localized text.
 
@@ -42,7 +42,7 @@ Values interpolated into `message`, for consumers composing localized text.
 
 > `readonly` **severity**: `"error"` \| `"incomplete"`
 
-Defined in: [src/ships/loadout-validation.ts:96](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/loadout-validation.ts#L96)
+Defined in: [src/ships/loadout-validation.ts:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/ships/loadout-validation.ts#L98)
 
 Invalid input is an error; a missing required module makes the build incomplete.
 
@@ -58,7 +58,7 @@ one severity covers findings that belong in different places on a panel.
 
 > `readonly` `optional` **slot?**: `string`
 
-Defined in: [src/ships/loadout-validation.ts:98](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/loadout-validation.ts#L98)
+Defined in: [src/ships/loadout-validation.ts:100](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/ships/loadout-validation.ts#L100)
 
 Slot involved, in the build's own spelling when possible.
 
@@ -68,6 +68,6 @@ Slot involved, in the build's own spelling when possible.
 
 > `readonly` `optional` **symbol?**: `string`
 
-Defined in: [src/ships/loadout-validation.ts:100](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/loadout-validation.ts#L100)
+Defined in: [src/ships/loadout-validation.ts:102](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/ships/loadout-validation.ts#L102)
 
 Module symbol involved, when any.

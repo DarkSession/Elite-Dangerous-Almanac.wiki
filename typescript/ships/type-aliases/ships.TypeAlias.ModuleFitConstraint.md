@@ -2,11 +2,12 @@
 
 # Type Alias: ModuleFitConstraint
 
-> **ModuleFitConstraint** = `"immutableSlot"` \| `"builtInHullModule"` \| `"armourRequired"` \| `"wrongHullArmour"` \| `"restrictedHull"` \| `"restrictedMount"` \| `"wrongCoreType"` \| `"hardpointRequired"` \| `"utilityRequired"` \| `"optionalInternalRequired"` \| `"coreModuleInOptionalSlot"` \| `"oversized"` \| `"exactSizeRequired"` \| `"unknownConstraint"`
+> **ModuleFitConstraint** = `"immutableSlot"` \| `"builtInHullModule"` \| `"unfittable"` \| `"armourRequired"` \| `"wrongHullArmour"` \| `"restrictedHull"` \| `"restrictedMount"` \| `"wrongCoreType"` \| `"hardpointRequired"` \| `"utilityRequired"` \| `"optionalInternalRequired"` \| `"coreModuleInOptionalSlot"` \| `"oversized"` \| `"exactSizeRequired"` \| `"unknownConstraint"`
 
-Defined in: [src/ships/loadout-validation.ts:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/loadout-validation.ts#L58)
+Defined in: [src/ships/loadout-validation.ts:59](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/ships/loadout-validation.ts#L59)
 
 Stable machine-readable constraint behind an `incompatibleModule` issue.
 
-`builtInHullModule` is the only one that does not depend on the mount: the cargo hatch
-comes with the hull and goes in no mount an editor can set.
+`builtInHullModule` and `unfittable` are the two that do not depend on the mount. The
+cargo hatch comes with the hull and goes in no mount an editor can set. An `unfittable`
+module (`OutfittingModule.unfittable`) is one the game fits to no mount.

@@ -2,7 +2,7 @@
 
 # Record: DistributorInput
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs#L17)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs:17](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs#L17)
 
 Everything a distributor calculation needs about one power distributor.
 
@@ -66,7 +66,7 @@ The ENG-capacitor capacity, in megajoules.
 
 > **EnginesPips**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs#L29)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs:29](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs#L29)
 
 The pips assigned to ENG, from zero through four.
 
@@ -86,7 +86,7 @@ The SYS-capacitor capacity, in megajoules.
 
 > **SystemsPips**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs:26](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs#L26)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs:26](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs#L26)
 
 The pips assigned to SYS, from zero through four.
 
@@ -106,7 +106,7 @@ The WEP-capacitor capacity, in megajoules.
 
 > **WeaponsPips**: `double`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs#L32)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/Distributor.cs#L32)
 
 The pips assigned to WEP, from zero through four.
 

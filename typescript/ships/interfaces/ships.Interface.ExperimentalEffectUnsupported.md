@@ -2,7 +2,7 @@
 
 # Interface: ExperimentalEffectUnsupported
 
-Defined in: [src/ships/ship-loadout.ts:315](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/ship-loadout.ts#L315)
+Defined in: [src/ships/ship-loadout.ts:315](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/ships/ship-loadout.ts#L315)
 
 Effect-only edit that cannot be performed losslessly.
 
@@ -12,7 +12,7 @@ Effect-only edit that cannot be performed losslessly.
 
 > `readonly` **code**: [`ExperimentalEffectMutationCode`](../wiki/ships.TypeAlias.ExperimentalEffectMutationCode)
 
-Defined in: [src/ships/ship-loadout.ts:319](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/ship-loadout.ts#L319)
+Defined in: [src/ships/ship-loadout.ts:319](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/ships/ship-loadout.ts#L319)
 
 Stable machine-readable reason for the refusal.
 
@@ -22,7 +22,7 @@ Stable machine-readable reason for the refusal.
 
 > `readonly` **kind**: `"unsupported"`
 
-Defined in: [src/ships/ship-loadout.ts:317](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/ship-loadout.ts#L317)
+Defined in: [src/ships/ship-loadout.ts:317](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/ships/ship-loadout.ts#L317)
 
 Discriminator for a refused edit.
 
@@ -32,6 +32,6 @@ Discriminator for a refused edit.
 
 > `readonly` **params**: [`LoadoutIssueParams`](../wiki/ships.TypeAlias.LoadoutIssueParams)
 
-Defined in: [src/ships/ship-loadout.ts:321](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/ships/ship-loadout.ts#L321)
+Defined in: [src/ships/ship-loadout.ts:321](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/ships/ship-loadout.ts#L321)
 
 Language-neutral values describing the fitted article and requested edit.

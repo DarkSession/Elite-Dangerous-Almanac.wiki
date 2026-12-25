@@ -2,13 +2,13 @@
 
 # Record: BuildSlot
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs:33](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs#L33)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs:34](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/BuildSlot.cs#L34)
 
 One mount on a hull — its stable key, its kind and its size.
 
 ## Remarks
 
-[`Kind`](../wiki/DotNet.Ships.Record.BuildSlot#kind-1) decides which of the optional fields carries a value. A core mount names its [`Core`](../wiki/DotNet.Ships.Record.BuildSlot#core-1) function and carries no restriction; a hardpoint or an optional internal may carry a [`Restriction`](../wiki/DotNet.Ships.Record.BuildSlot#restriction-1) and never names a core function; only a hardpoint may carry [`AlsoTakes`](../wiki/DotNet.Ships.Record.BuildSlot#alsotakes-1); a utility, armour or cargo-hatch mount carries none of them.
+[`Kind`](../wiki/DotNet.Ships.Record.BuildSlot#kind-1) decides which of the optional fields carries a value. A core mount names its [`Core`](../wiki/DotNet.Ships.Record.BuildSlot#core-1) function and carries no restriction; a hardpoint or an optional internal may carry a [`Restriction`](../wiki/DotNet.Ships.Record.BuildSlot#restriction-1) and never names a core function; only a hardpoint or an optional internal may carry [`AlsoTakes`](../wiki/DotNet.Ships.Record.BuildSlot#alsotakes-1); a utility, armour or cargo-hatch mount carries none of them.
 
 ## Constructors
 
@@ -52,7 +52,7 @@ The module family this mount requires, when it is restricted.
 
 [`SlotRestriction`](../wiki/DotNet.Ships.Enumeration.SlotRestriction)`?` = `null`
 
-A restriction whose reserved modules this unrestricted hardpoint takes in addition to every weapon, on a hardpoint only. See [`HardpointSlotSpec.AlsoTakes`](../wiki/DotNet.Ships.Record.HardpointSlotSpec#alsotakes-1).
+A restriction whose reserved modules this unrestricted mount takes in addition to every module of its own kind, on a hardpoint or an optional internal only. See [`HardpointSlotSpec.AlsoTakes`](../wiki/DotNet.Ships.Record.HardpointSlotSpec#alsotakes-1) and [`OptionalSlotSpec.AlsoTakes`](../wiki/DotNet.Ships.Record.OptionalSlotSpec#alsotakes-1).
 
 ## Properties
 
@@ -60,7 +60,7 @@ A restriction whose reserved modules this unrestricted hardpoint takes in additi
 
 > **AlsoTakes**: [`SlotRestriction`](../wiki/DotNet.Ships.Enumeration.SlotRestriction)`?`
 
-A restriction whose reserved modules this unrestricted hardpoint takes in addition to every weapon, on a hardpoint only. See [`HardpointSlotSpec.AlsoTakes`](../wiki/DotNet.Ships.Record.HardpointSlotSpec#alsotakes-1).
+A restriction whose reserved modules this unrestricted mount takes in addition to every module of its own kind, on a hardpoint or an optional internal only. See [`HardpointSlotSpec.AlsoTakes`](../wiki/DotNet.Ships.Record.HardpointSlotSpec#alsotakes-1) and [`OptionalSlotSpec.AlsoTakes`](../wiki/DotNet.Ships.Record.OptionalSlotSpec#alsotakes-1).
 
 ### Core
 

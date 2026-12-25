@@ -2,7 +2,7 @@
 
 # Enumeration: EngineeringGroupId
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:16](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L16)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:16](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L16)
 
 A stock module's ordinary engineering menu.
 
@@ -18,7 +18,7 @@ A group is one menu, so modules of the same kind with different menus are differ
 
 > **PowerPlants**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L19)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:19](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L19)
 
 The engineering menu the power plants share.
 
@@ -26,7 +26,7 @@ The engineering menu the power plants share.
 
 > **GuardianPowerPlants**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:22](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L22)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:22](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L22)
 
 The engineering menu the guardian power plants share.
 
@@ -34,7 +34,7 @@ The engineering menu the guardian power plants share.
 
 > **Thrusters**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L25)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:25](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L25)
 
 The engineering menu the thrusters share.
 
@@ -42,7 +42,7 @@ The engineering menu the thrusters share.
 
 > **FrameShiftDrives**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L28)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:28](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L28)
 
 The engineering menu the frame shift drives share.
 
@@ -50,7 +50,7 @@ The engineering menu the frame shift drives share.
 
 > **PowerDistributors**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L31)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L31)
 
 The engineering menu the power distributors share.
 
@@ -58,7 +58,7 @@ The engineering menu the power distributors share.
 
 > **GuardianPowerDistributors**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:34](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L34)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:34](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L34)
 
 The engineering menu the guardian power distributors share.
 
@@ -66,7 +66,7 @@ The engineering menu the guardian power distributors share.
 
 > **FrameShiftDrivesSCO**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L37)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L37)
 
 The engineering menu the SCO frame shift drives share.
 
@@ -74,7 +74,7 @@ The engineering menu the SCO frame shift drives share.
 
 > **ShieldGenerators**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:40](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L40)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:40](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L40)
 
 The engineering menu the shield generators share.
 
@@ -82,7 +82,7 @@ The engineering menu the shield generators share.
 
 > **ShieldCellBanks**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:43](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L43)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:43](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L43)
 
 The engineering menu the shield cell banks share.
 
@@ -90,7 +90,7 @@ The engineering menu the shield cell banks share.
 
 > **HullReinforcements**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:46](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L46)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:46](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L46)
 
 The engineering menu the hull reinforcements share.
 
@@ -98,7 +98,7 @@ The engineering menu the hull reinforcements share.
 
 > **GuardianHullReinforcements**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:49](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L49)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:49](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L49)
 
 The engineering menu the guardian hull reinforcements share.
 
@@ -106,7 +106,7 @@ The engineering menu the guardian hull reinforcements share.
 
 > **PulseLasers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L52)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:52](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L52)
 
 The engineering menu the pulse lasers share.
 
@@ -114,7 +114,7 @@ The engineering menu the pulse lasers share.
 
 > **BurstLasers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L55)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:55](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L55)
 
 The engineering menu the burst lasers share.
 
@@ -122,7 +122,7 @@ The engineering menu the burst lasers share.
 
 > **BeamLasers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L58)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:58](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L58)
 
 The engineering menu the beam lasers share.
 
@@ -130,7 +130,7 @@ The engineering menu the beam lasers share.
 
 > **Cannons**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:61](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L61)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:61](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L61)
 
 The engineering menu the cannons share.
 
@@ -138,7 +138,7 @@ The engineering menu the cannons share.
 
 > **FragmentCannons**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:64](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L64)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:64](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L64)
 
 The engineering menu the fragment cannons share.
 
@@ -146,7 +146,7 @@ The engineering menu the fragment cannons share.
 
 > **MultiCannons**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:67](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L67)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:67](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L67)
 
 The engineering menu the multi cannons share.
 
@@ -154,7 +154,7 @@ The engineering menu the multi cannons share.
 
 > **PlasmaAccelerators**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L70)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:70](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L70)
 
 The engineering menu the plasma accelerators share.
 
@@ -162,7 +162,7 @@ The engineering menu the plasma accelerators share.
 
 > **RailGuns**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:73](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L73)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:73](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L73)
 
 The engineering menu the rail guns share.
 
@@ -170,7 +170,7 @@ The engineering menu the rail guns share.
 
 > **Missiles**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:76](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L76)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:76](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L76)
 
 The engineering menu the missiles share.
 
@@ -178,7 +178,7 @@ The engineering menu the missiles share.
 
 > **Mines**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L79)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:79](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L79)
 
 The engineering menu the mines share.
 
@@ -186,7 +186,7 @@ The engineering menu the mines share.
 
 > **Torpedoes**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L82)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:82](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L82)
 
 The engineering menu the torpedoes share.
 
@@ -194,7 +194,7 @@ The engineering menu the torpedoes share.
 
 > **ShieldBoosters**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L85)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:85](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L85)
 
 The engineering menu the shield boosters share.
 
@@ -202,7 +202,7 @@ The engineering menu the shield boosters share.
 
 > **Bulkheads**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:88](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L88)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:88](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L88)
 
 The engineering menu the bulkheads share.
 
@@ -210,7 +210,7 @@ The engineering menu the bulkheads share.
 
 > **LifeSupports**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L91)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:91](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L91)
 
 The engineering menu the life supports share.
 
@@ -218,7 +218,7 @@ The engineering menu the life supports share.
 
 > **Sensors**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:94](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L94)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:94](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L94)
 
 The engineering menu the sensors share.
 
@@ -226,7 +226,7 @@ The engineering menu the sensors share.
 
 > **AutoFieldMaintenanceUnits**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:97](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L97)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:97](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L97)
 
 The engineering menu the auto field maintenance units share.
 
@@ -234,7 +234,7 @@ The engineering menu the auto field maintenance units share.
 
 > **CollectionLimpets**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:100](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L100)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:100](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L100)
 
 The engineering menu the collection limpets share.
 
@@ -242,7 +242,7 @@ The engineering menu the collection limpets share.
 
 > **FsdBoosters**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:103](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L103)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:103](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L103)
 
 The engineering menu the fsd boosters share.
 
@@ -250,7 +250,7 @@ The engineering menu the fsd boosters share.
 
 > **FsdInterdictors**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:106](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L106)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:106](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L106)
 
 The engineering menu the fsd interdictors share.
 
@@ -258,7 +258,7 @@ The engineering menu the fsd interdictors share.
 
 > **FuelScoops**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:109](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L109)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:109](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L109)
 
 The engineering menu the fuel scoops share.
 
@@ -266,7 +266,7 @@ The engineering menu the fuel scoops share.
 
 > **FuelTransferLimpets**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:112](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L112)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:112](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L112)
 
 The engineering menu the fuel transfer limpets share.
 
@@ -274,7 +274,7 @@ The engineering menu the fuel transfer limpets share.
 
 > **HatchBreakerLimpets**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:115](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L115)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:115](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L115)
 
 The engineering menu the hatch breaker limpets share.
 
@@ -282,7 +282,7 @@ The engineering menu the hatch breaker limpets share.
 
 > **ModuleReinforcements**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:118](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L118)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:118](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L118)
 
 The engineering menu the module reinforcements share.
 
@@ -290,7 +290,7 @@ The engineering menu the module reinforcements share.
 
 > **ProspectingLimpets**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:121](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L121)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:121](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L121)
 
 The engineering menu the prospecting limpets share.
 
@@ -298,7 +298,7 @@ The engineering menu the prospecting limpets share.
 
 > **Refineries**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:124](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L124)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:124](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L124)
 
 The engineering menu the refineries share.
 
@@ -306,7 +306,7 @@ The engineering menu the refineries share.
 
 > **ShieldReinforcements**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:127](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L127)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:127](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L127)
 
 The engineering menu the shield reinforcements share.
 
@@ -314,7 +314,7 @@ The engineering menu the shield reinforcements share.
 
 > **SurfaceScanners**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:130](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L130)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:130](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L130)
 
 The engineering menu the surface scanners share.
 
@@ -322,7 +322,7 @@ The engineering menu the surface scanners share.
 
 > **ChaffLaunchers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:133](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L133)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:133](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L133)
 
 The engineering menu the chaff launchers share.
 
@@ -330,7 +330,7 @@ The engineering menu the chaff launchers share.
 
 > **Ecms**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:136](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L136)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:136](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L136)
 
 The engineering menu the ecms share.
 
@@ -338,7 +338,7 @@ The engineering menu the ecms share.
 
 > **HeatSinkLaunchers**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:139](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L139)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:139](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L139)
 
 The engineering menu the heat sink launchers share.
 
@@ -346,7 +346,7 @@ The engineering menu the heat sink launchers share.
 
 > **KillWarrantScanners**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:142](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L142)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:142](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L142)
 
 The engineering menu the kill warrant scanners share.
 
@@ -354,7 +354,7 @@ The engineering menu the kill warrant scanners share.
 
 > **ManifestScanners**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:145](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L145)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:145](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L145)
 
 The engineering menu the manifest scanners share.
 
@@ -362,7 +362,7 @@ The engineering menu the manifest scanners share.
 
 > **PointDefence**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:148](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L148)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:148](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L148)
 
 The engineering menu the point defence share.
 
@@ -370,7 +370,7 @@ The engineering menu the point defence share.
 
 > **WakeScanners**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:151](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L151)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:151](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L151)
 
 The engineering menu the wake scanners share.
 
@@ -378,7 +378,7 @@ The engineering menu the wake scanners share.
 
 > **GuardianGauss**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:154](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L154)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:154](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L154)
 
 The engineering menu the guardian gauss share.
 
@@ -386,7 +386,7 @@ The engineering menu the guardian gauss share.
 
 > **GuardianPlasma**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:157](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L157)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:157](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L157)
 
 The engineering menu the guardian plasma share.
 
@@ -394,6 +394,6 @@ The engineering menu the guardian plasma share.
 
 > **GuardianShard**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:160](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L160)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs:160](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/EngineeringGroupId.cs#L160)
 
 The engineering menu the guardian shard share.

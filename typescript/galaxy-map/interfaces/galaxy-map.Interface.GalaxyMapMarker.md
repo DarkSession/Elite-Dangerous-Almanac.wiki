@@ -2,7 +2,7 @@
 
 # Interface: GalaxyMapMarker
 
-Defined in: [src/galaxy-map/markers.ts:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/galaxy-map/markers.ts#L27)
+Defined in: [src/galaxy-map/markers.ts:27](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/galaxy-map/markers.ts#L27)
 
 One galaxy-map marker and the two colours the game draws it in.
 
@@ -17,7 +17,7 @@ hand either straight to CSS, to a canvas fill, or to a colour parser.
 
 > `readonly` **color**: `string`
 
-Defined in: [src/galaxy-map/markers.ts:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/galaxy-map/markers.ts#L37)
+Defined in: [src/galaxy-map/markers.ts:37](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/galaxy-map/markers.ts#L37)
 
 The glyph's colour, as `#RRGGBB`. This is the marker's primary colour: the one
 a caller uses to tint an icon, draw a legend swatch, or colour a map pin.
@@ -28,7 +28,7 @@ a caller uses to tint an icon, draw a legend swatch, or colour a map pin.
 
 > `readonly` **frameColor**: `string`
 
-Defined in: [src/galaxy-map/markers.ts:46](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/galaxy-map/markers.ts#L46)
+Defined in: [src/galaxy-map/markers.ts:46](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/galaxy-map/markers.ts#L46)
 
 The square border's colour, as `#RRGGBB`.
 
@@ -44,7 +44,7 @@ so a caller never has to fall back to `color`.
 
 > `readonly` **symbol**: `string`
 
-Defined in: [src/galaxy-map/markers.ts:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/typescript/src/galaxy-map/markers.ts#L32)
+Defined in: [src/galaxy-map/markers.ts:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/typescript/src/galaxy-map/markers.ts#L32)
 
 The marker's stable identifier, in lower-case kebab case, which is also the
 base name of its asset file (`bookmark`, `front-line`, `station-under-attack`).

@@ -2,7 +2,7 @@
 
 # Class: PreEngineeredCatalogue
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:118](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L118)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:118](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L118)
 
 The pre-engineered module catalogue: the outfitting rows bought or received already modified, each paired with the base module it fits as and the engineering identity baked in.
 
@@ -12,7 +12,7 @@ A pre-engineered module has no symbol of its own. The game sells an ordinary mod
 
 One base module can appear more than once, because the medium Seeker Missile Rack is sold or awarded in several flavours. Look variants up with [`VariantsFor`](../wiki/DotNet.Ships.Class.PreEngineeredCatalogue#variantsfor) rather than assuming there is one.
 
-A Mercenary article is bought at grade 1. A measured bespoke recipe starts at grade 2. Price the remaining upgrade with [`BlueprintCosts.FindClimbCost`](../wiki/DotNet.Ships.Class.BlueprintCosts#findclimbcost). It returns `null` when numeric grades and costs are not measured. A community-goal or tech-broker article instead names a fixed reward, and its blueprint identifier grants no recipe to the stock module.
+A Mercenary article is bought at grade 1. A measured bespoke recipe starts at grade 2. Price the remaining upgrade with [`BlueprintCosts.FindClimbCost`](../wiki/DotNet.Ships.Class.BlueprintCosts#findclimbcost). It returns `null` when the costs of the recipe are not known. A community-goal or tech-broker article instead names a fixed reward, and its blueprint identifier grants no recipe to the stock module.
 
 ## Properties
 
@@ -20,7 +20,7 @@ A Mercenary article is bought at grade 1. A measured bespoke recipe starts at gr
 
 > `static` **All**: `IReadOnlyList<`[`PreEngineeredVariant`](../wiki/DotNet.Ships.Record.PreEngineeredVariant)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:123](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L123)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:123](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L123)
 
 Every pre-engineered module variant, whether purchased, unlocked or awarded.
 
@@ -30,7 +30,7 @@ Every pre-engineered module variant, whether purchased, unlocked or awarded.
 
 > `static` **IsPreEngineered**(`symbol`): `bool`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:140](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L140)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:140](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L140)
 
 Whether a module has at least one known pre-engineered form.
 
@@ -52,7 +52,7 @@ A module symbol. Whitespace and case are ignored.
 
 > `static` **VariantsFor**(`symbol`): `IReadOnlyList<`[`PreEngineeredVariant`](../wiki/DotNet.Ships.Record.PreEngineeredVariant)`>`
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:134](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L134)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs:134](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/PreEngineered.cs#L134)
 
 Every pre-engineered variant of one base module.
 

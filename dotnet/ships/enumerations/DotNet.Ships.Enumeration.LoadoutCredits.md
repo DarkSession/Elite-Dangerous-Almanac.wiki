@@ -2,7 +2,7 @@
 
 # Enumeration: LoadoutCredits
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:20](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L20)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:20](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L20)
 
 Which credits an export quotes.
 
@@ -12,7 +12,7 @@ Which credits an export quotes.
 
 > **Retail**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:26](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L26)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:26](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L26)
 
 The catalogue's own prices: the bare hull, every fitted module's list price, and a rebuy of one twentieth of the two.
 
@@ -20,6 +20,6 @@ The catalogue's own prices: the bare hull, every fitted module's list price, and
 
 > **Source**
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L32)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs:32](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Ships/LoadoutExportOptions.cs#L32)
 
 The source purchase record, exactly as the capture stated it, and nothing at all for a build that has no such record.

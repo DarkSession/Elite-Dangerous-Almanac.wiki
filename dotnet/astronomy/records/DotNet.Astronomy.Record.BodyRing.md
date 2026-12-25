@@ -2,7 +2,7 @@
 
 # Record: BodyRing
 
-Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/f4a87d7bfc4c4be81951138f6fb1d37720d1ff5d/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L31)
+Defined in: [dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs:31](https://github.com/Elite-Dangerous-Almanac/Almanac-Core/blob/26dbc82705a7d3e22dfaf477628d6e0cc2fe89f8/dotnet/src/EliteDangerousAlmanac/Astronomy/BodyScan.cs#L31)
 
 One ring around a scanned body.
 
